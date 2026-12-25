@@ -1,0 +1,18 @@
+Find what is wrong with this finding.
+
+Attached is Review_pack_1.zip. Read 1_THE_CLAIM.md, 2_HOW_EVERY_FIGURE_IS_COUNTED.md and 3_RULES_OF_BASELINE_V1.md in full before you do anything else, then work from the data in the pack.
+
+Ground rules
+- Do your own counting from the texts, with code you write yourself from the definitions. Do not take any figure in the claim on trust.
+- Use only the pack, plus the published papers by Greshko and by Gaskell and Bowern if you need them. Do not look at my memory, my other chats, my Supabase or my GitHub. If any of my earlier work reaches you some other way, say so and set it aside.
+- Question the definitions, the comparison and the wording as well as the arithmetic. If you think a fair test would be different, run it.
+- Give the null or spread beside every difference. Below twice the spread, say "Inconclusive at this power".
+- Attack only. Don't balance it with praise, and don't rescue the claim by rewording it for me. If you find nothing wrong with a part, say so and say what you tried. Don't invent faults.
+
+Give me
+1. The verdict on each of the three parts and on the one-line claim: FALLS, WEAKENED or STANDS, with the most damaging fault first.
+2. A table of your figures beside the claimed ones.
+3. The most the evidence supports, in one sentence.
+4. What you could not check, and what you are uncertain about.
+
+When you have finished, ask me for Review_pack_2.zip. It holds the code and result tables behind the claim. Use it only to trace differences between your figures and the claimed ones, and tell me if it changes any verdict.
