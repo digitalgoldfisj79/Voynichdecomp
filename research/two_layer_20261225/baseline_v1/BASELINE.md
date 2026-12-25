@@ -36,4 +36,4 @@ The change must be registered before it is run.
 
 **Out of date:** the simulator page, the hand-trial sheets, the two-pager and the film all use older rules.
 
-**Rebuild and check it:** run `bash reproduce.sh /an/empty/folder`. It writes the 20 books again from the frozen files and compares every value with `SCORECARD.csv`. Run on 25 December 2026, it printed ALL SAME. Hashes of every frozen file: `SHA256SUMS.txt`. Git tag: `two-layer-baseline-v1`.
+**Rebuild and check it:** run `bash reproduce.sh /an/empty/folder`. It writes the 20 books again from the frozen files and compares every value with `SCORECARD.csv`. Run on 25 December 2026, it printed ALL SAME. Hashes of every frozen file: `SHA256SUMS.txt`. The frozen files are pinned by commit 9dfeb19712cb24837a0e2fcf31d256a04cd0d9ac on branch research/two-layer-20261225. GitHub refused a tag pushed from this session (HTTP 403), so there is no tag.
