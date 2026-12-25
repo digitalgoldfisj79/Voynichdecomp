@@ -1,0 +1,66 @@
+yardstick,text,distance,SD,texts
+his target,"his 20 texts, his own figures",4.2371,0.111,20
+his target,ours,3.1998,0.1015,20
+his target,T122D,3.2124,0.1106,20
+his target,byplace,3.7837,0.094,20
+his target,published,4.2377,0.1332,10
+his target,hisA,4.0517,0.0967,20
+his target,refit,3.2896,0.1035,20
+his target,ms,3.6376,0.2058,10
+his target,mshalf0,3.715,0.1021,10
+his target,mshalf1,3.5639,0.1212,10
+same pages,ours,1.6946,0.1734,20
+same pages,T122D,1.609,0.1686,20
+same pages,byplace,1.4716,0.1373,20
+same pages,published,3.3179,0.1765,10
+same pages,hisA,3.1608,0.1507,20
+same pages,refit,3.0256,0.1396,20
+same pages,ms,0.4462,0.1764,10
+same pages,mshalf0,0.4525,0.0905,10
+same pages,mshalf1,0.5259,0.108,10
+same pages,half against half,0.5291,,1
+Herbal A,ours,2.1496,0.1622,10
+Herbal A,byplace,1.4076,0.2355,10
+Herbal A,hisA,2.9206,0.2024,10
+Herbal A,refit,2.8134,0.1298,10
+Herbal A,ms,0.3863,0.0614,10
+Herbal B,ours,1.6516,0.3816,10
+Herbal B,byplace,1.6194,0.2921,10
+Herbal B,hisA,3.1024,0.3413,10
+Herbal B,refit,2.5823,0.2077,10
+Herbal B,ms,0.3487,0.0467,10
+Astronomy,ours,2.7316,0.3352,10
+Astronomy,byplace,2.8103,0.2153,10
+Astronomy,hisA,3.2259,0.3478,10
+Astronomy,refit,2.8008,0.2483,10
+Astronomy,ms,0.33,0.0854,10
+Text and marginalia,ours,2.735,0.5614,10
+Text and marginalia,byplace,2.4879,0.259,10
+Text and marginalia,hisA,3.9397,0.488,10
+Text and marginalia,refit,3.0833,0.2661,10
+Text and marginalia,ms,0.2599,0.0703,10
+Zodiac,ours,2.9009,0.5119,10
+Zodiac,byplace,3.4841,0.5162,10
+Zodiac,hisA,4.3032,0.6767,10
+Zodiac,refit,3.1786,0.2543,10
+Zodiac,ms,0.2557,0.0677,10
+Baths,ours,2.5094,0.2994,10
+Baths,byplace,1.6827,0.1823,10
+Baths,hisA,5.2601,0.1236,10
+Baths,refit,4.917,0.1331,10
+Baths,ms,0.3414,0.0669,10
+Rosettes,ours,2.0209,0.3953,10
+Rosettes,byplace,1.8033,0.1487,10
+Rosettes,hisA,3.3026,0.3536,10
+Rosettes,refit,3.2056,0.2002,10
+Rosettes,ms,0.3094,0.0752,10
+Pharmaceutical,ours,1.5582,0.1368,10
+Pharmaceutical,byplace,1.8406,0.1702,10
+Pharmaceutical,hisA,2.8795,0.1753,10
+Pharmaceutical,refit,3.2543,0.2168,10
+Pharmaceutical,ms,0.3196,0.0723,10
+Stars,ours,2.105,0.1896,10
+Stars,byplace,1.9666,0.1325,10
+Stars,hisA,3.6946,0.1529,10
+Stars,refit,2.6999,0.152,10
+Stars,ms,0.3753,0.0845,10

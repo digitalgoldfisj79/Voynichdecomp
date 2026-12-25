@@ -1,0 +1,51 @@
+(1) HIS TARGET, EVA Basic, whole manuscript; measures 42 reference texts 952
+  his 20 texts, his own figures 4.24 (0.11) n 20
+  ours       3.20 (0.10) n 20 nearer than 100.0 % of his reference texts
+  T122D      3.21 (0.11) n 20 nearer than 100.0 % of his reference texts
+  byplace    3.78 (0.09) n 20 nearer than 97.9 % of his reference texts
+  published  4.24 (0.13) n 10 nearer than 94.2 % of his reference texts
+  hisA       4.05 (0.10) n 20 nearer than 96.7 % of his reference texts
+  refit      3.29 (0.10) n 20 nearer than 100.0 % of his reference texts
+  ms         3.64 (0.21) n 10 nearer than 99.3 % of his reference texts
+  mshalf0    3.72 (0.10) n 10 nearer than 98.5 % of his reference texts
+  mshalf1    3.56 (0.12) n 10 nearer than 99.6 % of his reference texts
+(2) SAME PAGES, ZL3b, nine sections together
+  ours       1.69 (0.17) n 20
+  T122D      1.61 (0.17) n 20
+  byplace    1.47 (0.14) n 20
+  published  3.32 (0.18) n 10
+  hisA       3.16 (0.15) n 20
+  refit      3.03 (0.14) n 20
+  ms         0.45 (0.18) n 10
+  mshalf0    0.45 (0.09) n 10
+  mshalf1    0.53 (0.11) n 10
+  one half of the manuscript against the other 0.53
+  best Naibbe refit | ours nearer by 1.33 = 6.0 SD | this morning's rules moved it 0.09 = 0.4 SD
+(3) SECTION BY SECTION
+  Herbal A             ours 2.15 (0.16) | byplace 1.41 (0.24) | hisA 2.92 (0.20) | refit 2.81 (0.13) | ms 0.39 (0.06) | best Naibbe refit ours nearer by 3.2 SD AHEAD
+  Herbal B             ours 1.65 (0.38) | byplace 1.62 (0.29) | hisA 3.10 (0.34) | refit 2.58 (0.21) | ms 0.35 (0.05) | best Naibbe refit ours nearer by 2.1 SD AHEAD
+  Astronomy            ours 2.73 (0.34) | byplace 2.81 (0.22) | hisA 3.23 (0.35) | refit 2.80 (0.25) | ms 0.33 (0.09) | best Naibbe refit ours nearer by 0.2 SD level
+  Text and marginalia  ours 2.73 (0.56) | byplace 2.49 (0.26) | hisA 3.94 (0.49) | refit 3.08 (0.27) | ms 0.26 (0.07) | best Naibbe refit ours nearer by 0.6 SD level
+  Zodiac               ours 2.90 (0.51) | byplace 3.48 (0.52) | hisA 4.30 (0.68) | refit 3.18 (0.25) | ms 0.26 (0.07) | best Naibbe refit ours nearer by 0.5 SD level
+  Baths                ours 2.51 (0.30) | byplace 1.68 (0.18) | hisA 5.26 (0.12) | refit 4.92 (0.13) | ms 0.34 (0.07) | best Naibbe refit ours nearer by 7.3 SD AHEAD
+  Rosettes             ours 2.02 (0.40) | byplace 1.80 (0.15) | hisA 3.30 (0.35) | refit 3.21 (0.20) | ms 0.31 (0.08) | best Naibbe refit ours nearer by 2.7 SD AHEAD
+  Pharmaceutical       ours 1.56 (0.14) | byplace 1.84 (0.17) | hisA 2.88 (0.18) | refit 3.25 (0.22) | ms 0.32 (0.07) | best Naibbe hisA ours nearer by 5.9 SD AHEAD
+  Stars                ours 2.10 (0.19) | byplace 1.97 (0.13) | hisA 3.69 (0.15) | refit 2.70 (0.15) | ms 0.38 (0.08) | best Naibbe refit ours nearer by 2.4 SD AHEAD
+(4) WHERE: signed gap on the nine sections together, in reference spreads
+  measure                    ours    T122D  byplace     hisA    refit
+  zipf                      +0.81    +0.78    +0.40    +0.76    +0.62
+  wordlen_autocorr          -0.57    -0.54    -0.97    -1.61    -1.32
+  worddist_shape            -0.48    -0.42    -0.43    -0.41    -0.47
+  repeated_words            -0.44    -0.42    -0.43    -1.14    -1.14
+  charbias_mean             -0.37    -0.37    -0.18    -0.54    -0.51
+  wordlen_skew              +0.35    +0.34    -0.01    +0.08    +0.56
+  flipped_pairs             -0.33    -0.30    -0.39    -0.66    -0.71
+  wordlen_unique_skew       +0.32    +0.32    +0.00    +0.24    +0.54
+  worddist_max              -0.29    -0.25    -0.24    -0.54    -0.60
+  charbias_words_std        -0.28    -0.22    +0.03    +0.14    -0.17
+  charbias_std              -0.27    -0.26    -0.11    -0.83    -0.64
+  tripled_words             -0.26    -0.28    -0.28    -0.45    -0.45
+  charbias_skew             +0.25    +0.28    +0.05    -0.41    -0.35
+  wordunique_skew           +0.23    +0.22    -0.04    -0.64    +0.37
+  worst of best Naibbe: [('wordlen_autocorr', -1.61), ('repeated_words', -1.14), ('charbias_std', -0.83), ('zipf', 0.76), ('wordunique_std', -0.69), ('flipped_pairs', -0.66), ('wordunique_skew', -0.64), ('wordchange_skew', -0.59)]
+  measures nearer than hisA: 29 of 42 | than refit: 31

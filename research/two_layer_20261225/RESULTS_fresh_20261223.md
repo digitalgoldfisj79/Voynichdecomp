@@ -2360,3 +2360,30 @@ P(survives 60d): ours ahead by ten rows or more on a recount 90%; ahead on rows 
 
 ### STORED 25 Dec 07:35 (Ed, 07:13: "put everything else in GitHub and keep a note in Supabase of where you put it")
 GitHub digitalgoldfisj79/Voynichdecomp, branch research/two-layer-20261225, folder research/two_layer_20261225, first commit 0c9669b. Location noted in Supabase row voynich_two_layer_claude_20261225_HANDOVER, version 2. Rerun from the committed copy: T124 and T125 tables the same byte for byte.
+
+## T126 · GRESHKO'S OWN 42 MEASURES, THIS BUILD AGAINST NAIBBE (Ed, 07:40: "Yes") · registered 07:41 before any T126 text is scored
+**The measures:** his choice, Gaskell and Bowern's script (100 random stretches of 200 vords, 42 word-level figures), distance after dividing by the spread over his reference texts, as in his Figure 6. Script unmodified but for a faster edit distance that gives the same integers (T69).
+**Three yardsticks.** (1) HIS OWN TARGET, "EVA Basic", whole manuscript, as in his Figure 6; with his 20 published texts at his own published figures. (2) SAME PAGES: ZL3b, Ed's nine sections together, the manuscript averaged over ten runs. (3) SECTION BY SECTION, nine sections, each against its own pages.
+**Arms:** ours (T124, two-line card); his published texts poured into the same lines; his tables with his A recipe on Herbal A and Pharmaceutical; refitted by me; real vords by place; T122 D, to see what this morning's rules did. 20 whole books an arm (10 for the published), 10 a section.
+**For scale:** half the manuscript against the other half.
+**OURS AHEAD ON HIS GROUND if** nearer than the best of his by 2 combined SD on (2), AND nearer by 2 in at least six of nine sections with none behind by 2. (1) is given beside it whatever it shows: if he is nearer on (1) that goes in the first lines.
+**Known before this:** the T112 build was ahead of the nearer Naibbe on (3) in five sections of five; the build has changed since (tables T116, line rules T122, T124) and has not been scored. His target (1) differs from ZL3b mostly in vord-length skew (T71). His tables were fitted to Voynich B.
+**Predictions:** ahead on (2) 80%; six of nine sections 65%; ours nearer on (1) 50%; real vords by place nearer than both of us 90%; this morning's rules change the score by less than 2 SD 70%.
+
+### T126 · RESULT, 08:09 (scripts/t126_texts.py, t126_score.py; T126_results_table.csv; T126_42_measures_each.csv; 680 texts)
+**OURS IS AHEAD ON HIS GROUND, by the registered line, but only just on the section count: six of nine needed, six of nine got.** Lower is nearer; SD over texts in brackets.
+| | ours | his published texts | his tables, A recipe | refitted by me | real vords by place |
+|---|---|---|---|---|---|
+| nine sections together | **1.69 (0.17)** | 3.32 (0.18) | 3.16 (0.15) | 3.03 (0.14) | 1.47 (0.14) |
+| mean of nine sections taken singly | **2.26 (0.12)** | - | 3.63 (0.12) | 3.17 (0.07) | 2.12 (0.09) |
+Gap to the best Naibbe on the nine together 1.33, combined SD 0.22, ratio 6.0. For scale, one half of the manuscript against the other 0.53, one run of the manuscript against its own average 0.45.
+**Section by section, against the nearer Naibbe:** ahead in Baths (7.3 SD), Pharmaceutical (5.9), Herbal A (3.2), Rosettes (2.7), Stars (2.4), Herbal B (2.1). Astronomy (0.2 SD), Zodiac (0.5) and Text and marginalia (0.6): Inconclusive at this power, power not measured; each has under 1,800 vords. Behind in none.
+**PLAIN COMPARISON: REAL VORDS DEALT OUT BY PLACE DO AS WELL AS OUR RULES OR BETTER.** 1.47 against 1.69 on the nine together (gap 0.22, combined SD 0.22, ratio 1.0: Inconclusive at this power); nearer than ours in Herbal A (2.6 SD) and Baths (2.4 SD), ours nearer in none by 2. So on these measures our lead over Naibbe is bought by tables counted by place, not by the page and line rules.
+**HIS OWN TARGET CANNOT RANK COPIES THIS CLOSE.** On EVA Basic, ours 3.20 (0.10), refitted 3.29 (0.10), his A recipe 4.05 (0.10), his published 4.24 (his own figures and my rerun agree), and THE MANUSCRIPT ITSELF in ZL3b 3.64 (0.21). Two copies sit nearer his target than the manuscript does, so that file is not a fair stand-in for these pages (T71 said the same: vord-length skew). Ours against refitted there: gap 0.09, combined SD 0.14, ratio 0.6: Inconclusive at this power.
+**This morning's rules changed nothing here:** 1.69 against 1.61 before them, gap 0.09, combined SD 0.24, ratio 0.4: Inconclusive at this power. These measures hardly see the tie between neighbouring vords.
+**Where the gap is (in his reference spreads):** ours: evenness of the commonest vords +0.81, length of neighbours -0.57. Best Naibbe: length of neighbours -1.3 to -1.6, doubles -1.1. Ours is nearer on 29 of 42 against his A recipe, 31 of 42 against the refit.
+**NOT UNTOUCHED GROUND:** dials of our build were chosen in T72 and passed through these 42 measures as a gate in T112 to T115. Greshko fitted his tables to Voynich B, but not, as far as his paper says, to these 42.
+Predictions: ahead on (2) 80%, yes; six of nine 65%, yes, just; ours nearer on (1) 50%, yes against his own, undecided against the refit; by place nearer than both 90%, yes in the mean, not by 2 SD against ours; morning's rules under 2 SD 70%, yes.
+Speed-up: his script's library also runs 999 permutations nobody reads; a stand-in without them gives the same 42 figures exactly on the same seed (largest relative difference 0).
+Failure mode: falsifier, a recount where the refit comes within 2 SD on the nine together; weakest link, Herbal B at 2.1 SD, on which the six of nine rests; survives, ours is about half as far from the manuscript as any Naibbe on his measures, and so are real vords dealt out by place.
+P(survives 60d): ahead on the nine together 92%; six or more of nine on a rerun 60%; by place as good as ours or better 85%.
