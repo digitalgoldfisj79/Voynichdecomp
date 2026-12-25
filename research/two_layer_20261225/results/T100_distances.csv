@@ -1,0 +1,98 @@
+what,one,other,kind,vords each side,"distance (bits, floor taken off)",SD
+endings,herbalA,pharma,same language,1106,0.0937,0.0091
+endings,herbalA,herbalB,A v B,1652,0.1664,0.008
+endings,herbalA,bathing,A v B,2000,0.2667,0.0081
+endings,herbalA,stars,A v B,2000,0.2086,0.008
+endings,herbalA,textB,A v B,1014,0.1676,0.0109
+endings,pharma,herbalB,A v B,1106,0.195,0.0101
+endings,pharma,bathing,A v B,1106,0.2666,0.0117
+endings,pharma,stars,A v B,1106,0.1747,0.0081
+endings,pharma,textB,A v B,1014,0.1817,0.0135
+endings,herbalB,bathing,same language,1652,0.1066,0.0079
+endings,herbalB,stars,same language,1652,0.0506,0.0061
+endings,herbalB,textB,same language,1014,0.0165,0.0067
+endings,bathing,stars,same language,2000,0.0882,0.0068
+endings,bathing,textB,same language,1014,0.0749,0.0089
+endings,stars,textB,same language,1014,0.0394,0.0076
+endings,herbalA,herbalA,"two halves, different folios",,0.0072,0.0071
+endings,pharma,pharma,"two halves, different folios",,0.0232,0.0141
+endings,herbalB,herbalB,"two halves, different folios",,0.0107,0.0091
+endings,bathing,bathing,"two halves, different folios",,0.0099,0.0048
+endings,stars,stars,"two halves, different folios",,0.0215,0.0129
+endings,textB,textB,"two halves, different folios",,0.0644,0.0153
+fronts,herbalA,pharma,same language,1106,0.0823,0.009
+fronts,herbalA,herbalB,A v B,1652,0.1495,0.0084
+fronts,herbalA,bathing,A v B,2000,0.1997,0.0103
+fronts,herbalA,stars,A v B,2000,0.1597,0.0106
+fronts,herbalA,textB,A v B,1014,0.1568,0.0105
+fronts,pharma,herbalB,A v B,1106,0.0871,0.0086
+fronts,pharma,bathing,A v B,1106,0.1186,0.0096
+fronts,pharma,stars,A v B,1106,0.1036,0.0102
+fronts,pharma,textB,A v B,1014,0.1018,0.0101
+fronts,herbalB,bathing,same language,1652,0.1037,0.0091
+fronts,herbalB,stars,same language,1652,0.0729,0.0064
+fronts,herbalB,textB,same language,1014,0.0395,0.0099
+fronts,bathing,stars,same language,2000,0.056,0.0056
+fronts,bathing,textB,same language,1014,0.0521,0.0085
+fronts,stars,textB,same language,1014,0.0264,0.0089
+fronts,herbalA,herbalA,"two halves, different folios",,0.0043,0.0029
+fronts,pharma,pharma,"two halves, different folios",,0.0137,0.006
+fronts,herbalB,herbalB,"two halves, different folios",,0.0107,0.0075
+fronts,bathing,bathing,"two halves, different folios",,0.0116,0.0067
+fronts,stars,stars,"two halves, different folios",,0.0108,0.0069
+fronts,textB,textB,"two halves, different folios",,0.0738,0.0257
+German,GART 1487 full,Gart 1485 sample,herbal v herbal,2000,0.0095,0.0029
+German,GART 1487 full,Herbal 1511,herbal v herbal,2000,0.0133,0.0034
+German,GART 1487 full,Ortolf,different subject,2000,0.1443,0.0077
+German,GART 1487 full,Admont,different subject,1927,0.1315,0.0088
+German,GART 1487 full,Breslau,different subject,2000,0.0965,0.0075
+German,GART 1487 full,Ulm wounds,different subject,1248,0.1807,0.012
+German,GART 1487 full,Pfalzpaint,different subject,1196,0.2369,0.0127
+German,GART 1487 full,Surgery 1497,different subject,989,0.3349,0.0174
+German,GART 1487 full,Health 1443,different subject,997,0.263,0.0147
+German,GART 1487 full,Nature c1350,different subject,780,0.3088,0.018
+German,Gart 1485 sample,Herbal 1511,herbal v herbal,2000,0.0309,0.0035
+German,Gart 1485 sample,Ortolf,different subject,2000,0.143,0.0056
+German,Gart 1485 sample,Admont,different subject,1927,0.1531,0.0069
+German,Gart 1485 sample,Breslau,different subject,2000,0.107,0.0076
+German,Gart 1485 sample,Ulm wounds,different subject,1248,0.1908,0.0103
+German,Gart 1485 sample,Pfalzpaint,different subject,1196,0.2516,0.0102
+German,Gart 1485 sample,Surgery 1497,different subject,989,0.3298,0.0112
+German,Gart 1485 sample,Health 1443,different subject,997,0.2431,0.0117
+German,Gart 1485 sample,Nature c1350,different subject,780,0.2787,0.0185
+German,Herbal 1511,Ortolf,different subject,2000,0.1482,0.0061
+German,Herbal 1511,Admont,different subject,1927,0.113,0.0057
+German,Herbal 1511,Breslau,different subject,2000,0.1029,0.0077
+German,Herbal 1511,Ulm wounds,different subject,1248,0.1636,0.0108
+German,Herbal 1511,Pfalzpaint,different subject,1196,0.2327,0.0115
+German,Herbal 1511,Surgery 1497,different subject,989,0.3324,0.0136
+German,Herbal 1511,Health 1443,different subject,997,0.2764,0.0128
+German,Herbal 1511,Nature c1350,different subject,780,0.3344,0.0131
+German,Ortolf,Admont,different subject,1927,0.0889,0.0069
+German,Ortolf,Breslau,different subject,2000,0.1132,0.0065
+German,Ortolf,Ulm wounds,different subject,1248,0.0979,0.0085
+German,Ortolf,Pfalzpaint,different subject,1196,0.2236,0.0135
+German,Ortolf,Surgery 1497,different subject,989,0.305,0.0188
+German,Ortolf,Health 1443,different subject,997,0.1874,0.0151
+German,Ortolf,Nature c1350,different subject,780,0.2675,0.0153
+German,Admont,Breslau,different subject,1927,0.1034,0.0074
+German,Admont,Ulm wounds,different subject,1248,0.085,0.0063
+German,Admont,Pfalzpaint,different subject,1196,0.1716,0.0153
+German,Admont,Surgery 1497,different subject,989,0.2705,0.0114
+German,Admont,Health 1443,different subject,997,0.2778,0.0111
+German,Admont,Nature c1350,different subject,780,0.3179,0.018
+German,Breslau,Ulm wounds,different subject,1248,0.1417,0.008
+German,Breslau,Pfalzpaint,different subject,1196,0.2049,0.0102
+German,Breslau,Surgery 1497,different subject,989,0.3496,0.0143
+German,Breslau,Health 1443,different subject,997,0.2666,0.0125
+German,Breslau,Nature c1350,different subject,780,0.3352,0.0159
+German,Ulm wounds,Pfalzpaint,different subject,1196,0.1715,0.0098
+German,Ulm wounds,Surgery 1497,different subject,989,0.2856,0.0139
+German,Ulm wounds,Health 1443,different subject,997,0.285,0.016
+German,Ulm wounds,Nature c1350,different subject,780,0.3832,0.0139
+German,Pfalzpaint,Surgery 1497,different subject,989,0.168,0.0106
+German,Pfalzpaint,Health 1443,different subject,997,0.2944,0.0124
+German,Pfalzpaint,Nature c1350,different subject,780,0.3835,0.0171
+German,Surgery 1497,Health 1443,different subject,989,0.3129,0.0112
+German,Surgery 1497,Nature c1350,different subject,780,0.2982,0.0153
+German,Health 1443,Nature c1350,different subject,780,0.1653,0.0113

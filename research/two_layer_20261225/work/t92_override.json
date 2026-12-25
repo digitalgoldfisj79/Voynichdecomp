@@ -1,0 +1,1826 @@
+{
+"gelegt": [
+"legen",
+"verb"
+],
+"gelagt": [
+"legen",
+"verb"
+],
+"gesoten": [
+"sieden",
+"verb"
+],
+"soten": [
+"sieden",
+"verb"
+],
+"sotten": [
+"sieden",
+"verb"
+],
+"seude": [
+"sieden",
+"verb"
+],
+"haiss": [
+"heisz",
+"adj"
+],
+"haisser": [
+"heisz",
+"adj"
+],
+"haisse": [
+"heisz",
+"adj"
+],
+"haissen": [
+"heisz",
+"adj"
+],
+"heiss": [
+"heisz",
+"adj"
+],
+"haisz": [
+"heisz",
+"adj"
+],
+"hais": [
+"heisz",
+"adj"
+],
+"grad": [
+"grad",
+"noun"
+],
+"grade": [
+"grad",
+"noun"
+],
+"grads": [
+"grad",
+"noun"
+],
+"graidt": [
+"grad",
+"noun"
+],
+"gradt": [
+"grad",
+"noun"
+],
+"graden": [
+"grad",
+"noun"
+],
+"gradu": [
+"grad",
+"noun"
+],
+"uee": [
+"weh",
+"noun"
+],
+"uehe": [
+"weh",
+"noun"
+],
+"ueetumb": [
+"weh",
+"noun"
+],
+"uetumb": [
+"weh",
+"noun"
+],
+"ueetagen": [
+"weh",
+"noun"
+],
+"uetun": [
+"weh",
+"noun"
+],
+"haubtuee": [
+"weh",
+"noun"
+],
+"gestossen": [
+"stoszen",
+"verb"
+],
+"gestozen": [
+"stoszen",
+"verb"
+],
+"gestozin": [
+"stoszen",
+"verb"
+],
+"zerstossen": [
+"stoszen",
+"verb"
+],
+"stosz": [
+"stoszen",
+"verb"
+],
+"stoh": [
+"stoszen",
+"verb"
+],
+"gestoszen": [
+"stoszen",
+"verb"
+],
+"zenutzen": [
+"nutzen",
+"verb"
+],
+"getrun": [
+"trinken",
+"verb"
+],
+"getrunk": [
+"trinken",
+"verb"
+],
+"zetrinken": [
+"trinken",
+"verb"
+],
+"zettinken": [
+"trinken",
+"verb"
+],
+"trinchk": [
+"trinken",
+"verb"
+],
+"trinchken": [
+"trinken",
+"verb"
+],
+"trinchkt": [
+"trinken",
+"verb"
+],
+"getrunkn": [
+"trinken",
+"verb"
+],
+"getrunkin": [
+"trinken",
+"verb"
+],
+"zetrinchken": [
+"trinken",
+"verb"
+],
+"zeessen": [
+"essen",
+"verb"
+],
+"isst": [
+"essen",
+"verb"
+],
+"geissen": [
+"essen",
+"verb"
+],
+"eissen": [
+"essen",
+"verb"
+],
+"eisse": [
+"essen",
+"verb"
+],
+"feuchtikait": [
+"feuchtigkeit",
+"noun"
+],
+"feuchtigkait": [
+"feuchtigkeit",
+"noun"
+],
+"feuchticheit": [
+"feuchtigkeit",
+"noun"
+],
+"fuchtikait": [
+"feuchtigkeit",
+"noun"
+],
+"uuchte": [
+"feuchte",
+"noun"
+],
+"buluer": [
+"pulver",
+"noun"
+],
+"bulfer": [
+"pulver",
+"noun"
+],
+"bulur": [
+"pulver",
+"noun"
+],
+"puluer": [
+"pulver",
+"noun"
+],
+"gebulfert": [
+"pulvern",
+"verb"
+],
+"gebuluert": [
+"pulvern",
+"verb"
+],
+"gepuluert": [
+"pulvern",
+"verb"
+],
+"uergift": [
+"vergift",
+"noun"
+],
+"ieglichs": [
+"jeglich",
+"function"
+],
+"iegklichs": [
+"jeglich",
+"function"
+],
+"iegkliches": [
+"jeglich",
+"function"
+],
+"iegkliche": [
+"jeglich",
+"function"
+],
+"pegklichs": [
+"jeglich",
+"function"
+],
+"gunmi": [
+"gummi",
+"noun"
+],
+"gumi": [
+"gummi",
+"noun"
+],
+"gummi": [
+"gummi",
+"noun"
+],
+"baumol": [
+"öl",
+"noun"
+],
+"baumole": [
+"öl",
+"noun"
+],
+"rosenol": [
+"öl",
+"noun"
+],
+"oli": [
+"öl",
+"noun"
+],
+"ole": [
+"öl",
+"noun"
+],
+"latine": [
+"Latin",
+"latin"
+],
+"latin": [
+"Latin",
+"latin"
+],
+"latie": [
+"Latin",
+"latin"
+],
+"grece": [
+"Latin",
+"latin"
+],
+"arabice": [
+"Latin",
+"latin"
+],
+"arabite": [
+"Latin",
+"latin"
+],
+"capitulum": [
+"Latin",
+"latin"
+],
+"capitulo": [
+"Latin",
+"latin"
+],
+"aggregatoris": [
+"Latin",
+"latin"
+],
+"aggrega": [
+"Latin",
+"latin"
+],
+"gregatoris": [
+"Latin",
+"latin"
+],
+"instans": [
+"Latin",
+"latin"
+],
+"circa": [
+"Latin",
+"latin"
+],
+"siue": [
+"Latin",
+"latin"
+],
+"apio": [
+"Latin",
+"latin"
+],
+"simplicium": [
+"Latin",
+"latin"
+],
+"simpliciun": [
+"Latin",
+"latin"
+],
+"simplicio": [
+"Latin",
+"latin"
+],
+"uiribus": [
+"Latin",
+"latin"
+],
+"aut": [
+"Latin",
+"latin"
+],
+"febres": [
+"Latin",
+"latin"
+],
+"asa": [
+"Latin",
+"latin"
+],
+"fetida": [
+"Latin",
+"latin"
+],
+"cordis": [
+"Latin",
+"latin"
+],
+"aies": [
+"Latin",
+"latin"
+],
+"minor": [
+"Latin",
+"latin"
+],
+"maior": [
+"Latin",
+"latin"
+],
+"farmacorum": [
+"Latin",
+"latin"
+],
+"farmacorun": [
+"Latin",
+"latin"
+],
+"farmacorr": [
+"Latin",
+"latin"
+],
+"scamonea": [
+"Latin",
+"latin"
+],
+"capite": [
+"Latin",
+"latin"
+],
+"spica": [
+"Latin",
+"latin"
+],
+"cassia": [
+"Latin",
+"latin"
+],
+"rotund": [
+"Latin",
+"latin"
+],
+"galieni": [
+"Latin",
+"latin"
+],
+"diagridion": [
+"Latin",
+"latin"
+],
+"emblici": [
+"Latin",
+"latin"
+],
+"arabicum": [
+"Latin",
+"latin"
+],
+"arabicun": [
+"Latin",
+"latin"
+],
+"sigillata": [
+"Latin",
+"latin"
+],
+"lienus": [
+"Latin",
+"latin"
+],
+"reubarbara": [
+"Latin",
+"latin"
+],
+"antimonium": [
+"Latin",
+"latin"
+],
+"stranguiriosis": [
+"Latin",
+"latin"
+],
+"pastoris": [
+"Latin",
+"latin"
+],
+"bolus": [
+"Latin",
+"latin"
+],
+"armenus": [
+"Latin",
+"latin"
+],
+"bitumen": [
+"Latin",
+"latin"
+],
+"ueneris": [
+"Latin",
+"latin"
+],
+"capillus": [
+"Latin",
+"latin"
+],
+"fistula": [
+"Latin",
+"latin"
+],
+"felix": [
+"Latin",
+"latin"
+],
+"orides": [
+"Latin",
+"latin"
+],
+"ascorides": [
+"Latin",
+"latin"
+],
+"scorides": [
+"Latin",
+"latin"
+],
+"diasc": [
+"Latin",
+"latin"
+],
+"diasco": [
+"Latin",
+"latin"
+],
+"dia": [
+"Latin",
+"latin"
+],
+"uel": [
+"Latin",
+"latin"
+],
+"et": [
+"Latin",
+"latin"
+],
+"id": [
+"Latin",
+"latin"
+],
+"est": [
+"Latin",
+"latin"
+],
+"idem": [
+"Latin",
+"latin"
+],
+"de": [
+"Latin",
+"latin"
+],
+"ara": [
+"Latin",
+"latin"
+],
+"menta": [
+"Latin",
+"latin"
+],
+"mulsa": [
+"Latin",
+"latin"
+],
+"aloe": [
+"Latin",
+"latin"
+],
+"aloes": [
+"Latin",
+"latin"
+],
+"orum": [
+"Latin",
+"latin"
+],
+"uachsst": [
+"wachsen",
+"verb"
+],
+"uechsst": [
+"wachsen",
+"verb"
+],
+"uachssent": [
+"wachsen",
+"verb"
+],
+"uachss": [
+"wachs",
+"noun"
+],
+"uachsse": [
+"wachs",
+"noun"
+],
+"genisst": [
+"genesen",
+"verb"
+],
+"geniset": [
+"genesen",
+"verb"
+],
+"flegma": [
+"schleim",
+"noun"
+],
+"halss": [
+"hals",
+"noun"
+],
+"keichen": [
+"keichen",
+"verb"
+],
+"uertreibet": [
+"vertreiben",
+"verb"
+],
+"uerdrift": [
+"vertreiben",
+"verb"
+],
+"uertribet": [
+"vertreiben",
+"verb"
+],
+"uertribit": [
+"vertreiben",
+"verb"
+],
+"uertribt": [
+"vertreiben",
+"verb"
+],
+"raut": [
+"raute",
+"noun"
+],
+"ruiten": [
+"raute",
+"noun"
+],
+"krant": [
+"kraut",
+"noun"
+],
+"krautes": [
+"kraut",
+"noun"
+],
+"kraute": [
+"kraut",
+"noun"
+],
+"krau": [
+"kraut",
+"noun"
+],
+"krutt": [
+"kraut",
+"noun"
+],
+"gelsucht": [
+"gelbsucht",
+"noun"
+],
+"uaichet": [
+"erweichen",
+"verb"
+],
+"uaicht": [
+"erweichen",
+"verb"
+],
+"totet": [
+"töten",
+"verb"
+],
+"toedet": [
+"töten",
+"verb"
+],
+"fisteln": [
+"fistel",
+"noun"
+],
+"pletern": [
+"blatt",
+"noun"
+],
+"blader": [
+"blatt",
+"noun"
+],
+"blaeder": [
+"blatt",
+"noun"
+],
+"pleterr": [
+"blatt",
+"noun"
+],
+"biter": [
+"bitter",
+"adj"
+],
+"bitter": [
+"bitter",
+"adj"
+],
+"deuen": [
+"verdauen",
+"verb"
+],
+"deuuen": [
+"verdauen",
+"verb"
+],
+"gekeuet": [
+"verdauen",
+"verb"
+],
+"uerdeuen": [
+"verdauen",
+"verb"
+],
+"melancolei": [
+"melancholie",
+"noun"
+],
+"mele": [
+"mehl",
+"noun"
+],
+"maell": [
+"mehl",
+"noun"
+],
+"mell": [
+"mehl",
+"noun"
+],
+"safte": [
+"saft",
+"noun"
+],
+"faft": [
+"saft",
+"noun"
+],
+"safst": [
+"saft",
+"noun"
+],
+"mandel": [
+"mandel",
+"noun"
+],
+"mandeln": [
+"mandel",
+"noun"
+],
+"menstruum": [
+"menstruum",
+"noun"
+],
+"menstruun": [
+"menstruum",
+"noun"
+],
+"zuibeln": [
+"zwiebel",
+"noun"
+],
+"siessholtz": [
+"süszholz",
+"noun"
+],
+"siess": [
+"süsz",
+"adj"
+],
+"siessen": [
+"süsz",
+"adj"
+],
+"suissen": [
+"süsz",
+"adj"
+],
+"holuurtz": [
+"hohlwurz",
+"noun"
+],
+"kal": [
+"kahl",
+"adj"
+],
+"zerschuollen": [
+"zerschwellen",
+"verb"
+],
+"mischt": [
+"mischen",
+"verb"
+],
+"gemengt": [
+"vermengen",
+"verb"
+],
+"mengt": [
+"vermengen",
+"verb"
+],
+"gemegt": [
+"vermengen",
+"verb"
+],
+"beschreibent": [
+"beschreiben",
+"verb"
+],
+"beschrei": [
+"beschreiben",
+"verb"
+],
+"ertzneie": [
+"arznei",
+"noun"
+],
+"artzedien": [
+"arznei",
+"noun"
+],
+"artzedie": [
+"arznei",
+"noun"
+],
+"blu": [
+"blume",
+"noun"
+],
+"bloeme": [
+"blume",
+"noun"
+],
+"haubts": [
+"haupt",
+"noun"
+],
+"darmen": [
+"darm",
+"noun"
+],
+"harm": [
+"harn",
+"noun"
+],
+"harms": [
+"harn",
+"noun"
+],
+"harmen": [
+"harn",
+"noun"
+],
+"harnn": [
+"harn",
+"noun"
+],
+"harnns": [
+"harn",
+"noun"
+],
+"harum": [
+"harn",
+"noun"
+],
+"harnnes": [
+"harn",
+"noun"
+],
+"harumb": [
+"harn",
+"noun"
+],
+"saich": [
+"seichen",
+"verb"
+],
+"liue": [
+"leib",
+"noun"
+],
+"liues": [
+"leib",
+"noun"
+],
+"natuir": [
+"natur",
+"noun"
+],
+"hoinich": [
+"honig",
+"noun"
+],
+"eissich": [
+"essich",
+"noun"
+],
+"esseich": [
+"essich",
+"noun"
+],
+"ezzige": [
+"essich",
+"noun"
+],
+"beninpt": [
+"benehmen",
+"verb"
+],
+"benim": [
+"benehmen",
+"verb"
+],
+"farue": [
+"farbe",
+"noun"
+],
+"plaester": [
+"pflaster",
+"noun"
+],
+"perflaster": [
+"pflaster",
+"noun"
+],
+"perflasteer": [
+"pflaster",
+"noun"
+],
+"borstz": [
+"wind",
+"noun"
+],
+"starket": [
+"stärken",
+"verb"
+],
+"buoich": [
+"bauch",
+"noun"
+],
+"buich": [
+"bauch",
+"noun"
+],
+"ouighen": [
+"auge",
+"noun"
+],
+"ouigen": [
+"auge",
+"noun"
+],
+"huoit": [
+"haut",
+"noun"
+],
+"moisz": [
+"musz",
+"noun"
+],
+"finchel": [
+"fenchel",
+"noun"
+],
+"gestrigen": [
+"streichen",
+"verb"
+],
+"oiren": [
+"ohr",
+"noun"
+],
+"fuchtung": [
+"feuchtung",
+"noun"
+],
+"fluisz": [
+"flusz",
+"noun"
+],
+"gesueir": [
+"geschwür",
+"noun"
+],
+"gesuer": [
+"geschwür",
+"noun"
+],
+"knoflouch": [
+"knoblauch",
+"noun"
+],
+"knoblauch": [
+"knoblauch",
+"noun"
+],
+"salue": [
+"salbe",
+"noun"
+],
+"koellen": [
+"kühlen",
+"verb"
+],
+"kuillet": [
+"kühlen",
+"verb"
+],
+"aussetzigkait": [
+"aussatz",
+"noun"
+],
+"uissetzicheit": [
+"aussatz",
+"noun"
+],
+"uuntden": [
+"wunde",
+"noun"
+],
+"saem": [
+"same",
+"noun"
+],
+"gesuolstz": [
+"schwellen",
+"verb"
+],
+"gesuoltz": [
+"schwellen",
+"verb"
+],
+"truk": [
+"drücken",
+"verb"
+],
+"truket": [
+"drücken",
+"verb"
+],
+"getruket": [
+"drücken",
+"verb"
+],
+"duik": [
+"drücken",
+"verb"
+],
+"muoitter": [
+"mutter",
+"noun"
+],
+"muoider": [
+"mutter",
+"noun"
+],
+"muoiter": [
+"mutter",
+"noun"
+],
+"muotde": [
+"mund",
+"noun"
+],
+"gebluit": [
+"geblüt",
+"noun"
+],
+"schmiere": [
+"schmieren",
+"verb"
+],
+"gesmiret": [
+"schmieren",
+"verb"
+],
+"boem": [
+"baum",
+"noun"
+],
+"staem": [
+"stamm",
+"noun"
+],
+"koimet": [
+"kommen",
+"verb"
+],
+"schmer": [
+"schmalz",
+"noun"
+],
+"suartze": [
+"schwarz",
+"adj"
+],
+"heillet": [
+"heilen",
+"verb"
+],
+"hailet": [
+"heilen",
+"verb"
+],
+"gip": [
+"geben",
+"verb"
+],
+"gipt": [
+"geben",
+"verb"
+],
+"sichtum": [
+"siechtum",
+"noun"
+],
+"siechtumb": [
+"siechtum",
+"noun"
+],
+"siechtub": [
+"siechtum",
+"noun"
+],
+"siechtum": [
+"siechtum",
+"noun"
+],
+"quintein": [
+"quintlein",
+"noun"
+],
+"quintin": [
+"quintlein",
+"noun"
+],
+"quintem": [
+"quintlein",
+"noun"
+],
+"quintei": [
+"quintlein",
+"noun"
+],
+"quintlin": [
+"quintlein",
+"noun"
+],
+"beteut": [
+"bedeuten",
+"verb"
+],
+"bedeut": [
+"bedeuten",
+"verb"
+],
+"beteutet": [
+"bedeuten",
+"verb"
+],
+"beceut": [
+"bedeuten",
+"verb"
+],
+"bereut": [
+"bedeuten",
+"verb"
+],
+"beueut": [
+"bedeuten",
+"verb"
+],
+"dritten": [
+"dritte",
+"number"
+],
+"driten": [
+"dritte",
+"number"
+],
+"dritte": [
+"dritte",
+"number"
+],
+"drit": [
+"dritte",
+"number"
+],
+"ersten": [
+"erste",
+"number"
+],
+"erste": [
+"erste",
+"number"
+],
+"erster": [
+"erste",
+"number"
+],
+"ter": [
+"der",
+"function"
+],
+"tem": [
+"der",
+"function"
+],
+"ten": [
+"der",
+"function"
+],
+"tes": [
+"noise",
+"x"
+],
+"ces": [
+"der",
+"function"
+],
+"cem": [
+"der",
+"function"
+],
+"cet": [
+"der",
+"function"
+],
+"aem": [
+"der",
+"function"
+],
+"eet": [
+"der",
+"function"
+],
+"een": [
+"der",
+"function"
+],
+"eer": [
+"der",
+"function"
+],
+"ees": [
+"der",
+"function"
+],
+"eem": [
+"der",
+"function"
+],
+"te": [
+"noise",
+"x"
+],
+"dr": [
+"der",
+"function"
+],
+"er": [
+"der",
+"function"
+],
+"uii": [
+"und",
+"function"
+],
+"un": [
+"und",
+"function"
+],
+"unn": [
+"und",
+"function"
+],
+"ein": [
+"ein",
+"function"
+],
+"driuet": [
+"treiben",
+"verb"
+],
+"dribet": [
+"treiben",
+"verb"
+],
+"triebet": [
+"treiben",
+"verb"
+],
+"kelt": [
+"kälte",
+"noun"
+],
+"kelten": [
+"kälte",
+"noun"
+],
+"kelte": [
+"kälte",
+"noun"
+],
+"uig": [
+"feige",
+"noun"
+],
+"uigen": [
+"feige",
+"noun"
+],
+"suer": [
+"swer",
+"function"
+],
+"fol": [
+"fol",
+"x"
+],
+"ge": [
+"noise",
+"x"
+],
+"be": [
+"noise",
+"x"
+],
+"en": [
+"noise",
+"x"
+],
+"e": [
+"noise",
+"x"
+],
+"i": [
+"noise",
+"x"
+],
+"a": [
+"noise",
+"x"
+],
+"b": [
+"noise",
+"x"
+],
+"c": [
+"noise",
+"x"
+],
+"d": [
+"noise",
+"x"
+],
+"f": [
+"noise",
+"x"
+],
+"g": [
+"noise",
+"x"
+],
+"h": [
+"noise",
+"x"
+],
+"k": [
+"noise",
+"x"
+],
+"l": [
+"noise",
+"x"
+],
+"m": [
+"noise",
+"x"
+],
+"n": [
+"noise",
+"x"
+],
+"o": [
+"noise",
+"x"
+],
+"p": [
+"noise",
+"x"
+],
+"q": [
+"noise",
+"x"
+],
+"r": [
+"noise",
+"x"
+],
+"s": [
+"noise",
+"x"
+],
+"t": [
+"noise",
+"x"
+],
+"u": [
+"noise",
+"x"
+],
+"x": [
+"noise",
+"x"
+],
+"z": [
+"noise",
+"x"
+],
+"cht": [
+"noise",
+"x"
+],
+"chen": [
+"noise",
+"x"
+],
+"ben": [
+"noise",
+"x"
+],
+"sa": [
+"noise",
+"x"
+],
+"el": [
+"noise",
+"x"
+],
+"ken": [
+"noise",
+"x"
+],
+"nn": [
+"noise",
+"x"
+],
+"chet": [
+"noise",
+"x"
+],
+"spri": [
+"noise",
+"x"
+],
+"re": [
+"noise",
+"x"
+],
+"ster": [
+"noise",
+"x"
+],
+"sen": [
+"noise",
+"x"
+],
+"at": [
+"noise",
+"x"
+],
+"mi": [
+"noise",
+"x"
+],
+"na": [
+"noise",
+"x"
+],
+"ma": [
+"noise",
+"x"
+],
+"au": [
+"noise",
+"x"
+],
+"se": [
+"noise",
+"x"
+],
+"sch": [
+"noise",
+"x"
+],
+"ch": [
+"noise",
+"x"
+],
+"lich": [
+"noise",
+"x"
+],
+"ca": [
+"noise",
+"x"
+],
+"ze": [
+"noise",
+"x"
+],
+"gesch": [
+"noise",
+"x"
+],
+"pitel": [
+"noise",
+"x"
+],
+"le": [
+"noise",
+"x"
+],
+"fen": [
+"noise",
+"x"
+],
+"pla": [
+"noise",
+"x"
+],
+"nd": [
+"noise",
+"x"
+],
+"nei": [
+"noise",
+"x"
+],
+"net": [
+"noise",
+"x"
+],
+"tern": [
+"noise",
+"x"
+],
+"tzel": [
+"noise",
+"x"
+],
+"bu": [
+"noise",
+"x"
+],
+"tdas": [
+"noise",
+"x"
+],
+"dern": [
+"noise",
+"x"
+],
+"tearius": [
+"noise",
+"x"
+],
+"bice": [
+"noise",
+"x"
+],
+"gu": [
+"noise",
+"x"
+],
+"tel": [
+"noise",
+"x"
+],
+"zel": [
+"noise",
+"x"
+],
+"rapio": [
+"noise",
+"x"
+],
+"fie": [
+"noise",
+"x"
+],
+"pio": [
+"noise",
+"x"
+],
+"ri": [
+"noise",
+"x"
+],
+"nius": [
+"noise",
+"x"
+],
+"ga": [
+"noise",
+"x"
+],
+"ar": [
+"noise",
+"x"
+],
+"ui": [
+"noise",
+"x"
+],
+"ha": [
+"noise",
+"x"
+],
+"di": [
+"noise",
+"x"
+],
+"uch": [
+"noise",
+"x"
+],
+"ren": [
+"noise",
+"x"
+],
+"nen": [
+"noise",
+"x"
+],
+"ne": [
+"noise",
+"x"
+],
+"len": [
+"noise",
+"x"
+],
+"al": [
+"noise",
+"x"
+],
+"st": [
+"noise",
+"x"
+],
+"as": [
+"noise",
+"x"
+],
+"no": [
+"noise",
+"x"
+],
+"ra": [
+"noise",
+"x"
+],
+"nt": [
+"noise",
+"x"
+],
+"gre": [
+"noise",
+"x"
+],
+"gra": [
+"noise",
+"x"
+],
+"co": [
+"noise",
+"x"
+],
+"cc": [
+"noise",
+"x"
+],
+"rn": [
+"noise",
+"x"
+],
+"sst": [
+"noise",
+"x"
+],
+"ait": [
+"noise",
+"x"
+],
+"gemi": [
+"noise",
+"x"
+],
+"hai": [
+"noise",
+"x"
+],
+"derlich": [
+"noise",
+"x"
+],
+"zuk": [
+"noise",
+"x"
+],
+"pli": [
+"noise",
+"x"
+],
+"schet": [
+"noise",
+"x"
+],
+"spre": [
+"noise",
+"x"
+],
+"rides": [
+"noise",
+"x"
+],
+"uur": [
+"noise",
+"x"
+],
+"uer": [
+"noise",
+"x"
+],
+"bet": [
+"noise",
+"x"
+],
+"nig": [
+"noise",
+"x"
+],
+"nant": [
+"noise",
+"x"
+],
+"ti": [
+"noise",
+"x"
+],
+"sto": [
+"noise",
+"x"
+],
+"cuon": [
+"noise",
+"x"
+],
+"zen": [
+"noise",
+"x"
+],
+"tapitel": [
+"noise",
+"x"
+],
+"itez": [
+"noise",
+"x"
+],
+"licher": [
+"noise",
+"x"
+],
+"oste": [
+"noise",
+"x"
+],
+"uendig": [
+"noise",
+"x"
+],
+"tung": [
+"noise",
+"x"
+],
+"raumet": [
+"noise",
+"x"
+],
+"antlit": [
+"noise",
+"x"
+]
+}

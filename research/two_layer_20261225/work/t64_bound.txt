@@ -1,0 +1,14 @@
+
+== B herbal half by half
+manuscript           sign: page +0.139 (draws nan; null SD 0.013) beyond leaf +0.018 (0.009) | front: page +0.104 (draws nan; null SD 0.013) beyond leaf +0.023 (0.008) | already on page 20.7%, over shuffle +2.9%
+plain list, old      sign: page +0.229 (draws 0.028; null SD 0.016) beyond leaf +0.088 (0.011) | front: page +0.028 (draws 0.007; null SD 0.011) beyond leaf +0.014 (0.007) | already on page 17.7%, over shuffle +3.4%
+plain list, placebo  sign: page +0.230 (draws 0.028; null SD 0.016) beyond leaf +0.088 (0.011) | front: page +0.035 (draws 0.004; null SD 0.011) beyond leaf +0.016 (0.008) | already on page 17.6%, over shuffle +3.4%
+Naibbe n             sign: page -0.009 (draws nan; null SD 0.014) beyond leaf +0.001 (0.009) | front: page +0.006 (draws nan; null SD 0.015) beyond leaf -0.007 (0.012) | already on page 15.4%, over shuffle -0.2%
+Naibbe c             sign: page -0.024 (draws nan; null SD 0.013) beyond leaf -0.016 (0.009) | front: page -0.002 (draws nan; null SD 0.015) beyond leaf -0.002 (0.010) | already on page 15.6%, over shuffle -0.4%
+
+== herbal A half by half
+manuscript           sign: page +0.198 (draws nan; null SD 0.008) beyond leaf +0.043 (0.006) | front: page +0.149 (draws nan; null SD 0.009) beyond leaf +0.035 (0.006) | already on page 19.5%, over shuffle +4.0%
+plain list, old      sign: page +0.277 (draws 0.013; null SD 0.011) beyond leaf +0.103 (0.008) | front: page +0.029 (draws 0.007; null SD 0.008) beyond leaf +0.013 (0.005) | already on page 12.7%, over shuffle +3.2%
+plain list, placebo  sign: page +0.277 (draws 0.013; null SD 0.011) beyond leaf +0.103 (0.008) | front: page +0.031 (draws 0.007; null SD 0.008) beyond leaf +0.016 (0.006) | already on page 14.9%, over shuffle +3.4%
+Naibbe n             sign: page -0.001 (draws nan; null SD 0.009) beyond leaf +0.003 (0.006) | front: page -0.006 (draws nan; null SD 0.009) beyond leaf -0.006 (0.007) | already on page 12.8%, over shuffle +0.1%
+Naibbe c             sign: page -0.011 (draws nan; null SD 0.009) beyond leaf -0.007 (0.007) | front: page -0.014 (draws nan; null SD 0.009) beyond leaf -0.006 (0.006) | already on page 13.3%, over shuffle -0.2%

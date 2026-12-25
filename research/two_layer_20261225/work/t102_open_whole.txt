@@ -1,0 +1,32 @@
+herbalB stars raw {'ratio': 0.605, 'sd': 0.43, 'z': 1.406, 'wx': 0.06, 'wy': 0.069}
+herbalB bathing raw {'ratio': -0.583, 'sd': 0.847, 'z': -0.688, 'wx': 0.035, 'wy': 0.034}
+stars bathing raw {'ratio': 0.625, 'sd': 0.336, 'z': 1.857, 'wx': 0.055, 'wy': 0.04}
+THREE-PAIR MEAN raw +0.216 null SD 0.336 (names swapped separately in each pair) to 0.538 (tied): 0.6 to 0.4
+herbalA pharma raw {'ratio': 1.286, 'sd': 0.649, 'z': 1.981, 'wx': 0.046, 'wy': 0.087}
+herbalB stars shape {'ratio': 1.022, 'sd': 0.618, 'z': 1.655, 'wx': 0.038, 'wy': 0.061}
+herbalB bathing shape {'ratio': -4517.683, 'sd': 4732.006, 'z': -0.955, 'wx': 0.039, 'wy': -0.011}
+stars bathing shape {'ratio': 3755.291, 'sd': 2112.56, 'z': 1.778, 'wx': 0.049, 'wy': -0.006}
+THREE-PAIR MEAN shape -253.790 null SD 1727.387 (names swapped separately in each pair) to 2281.728 (tied): -0.1 to -0.1
+herbalA pharma shape {'ratio': 9165.51, 'sd': 4123.989, 'z': 2.222, 'wx': -0.013, 'wy': 0.092}
+exploratory, across the two languages:
+herbalA herbalB raw {'ratio': 1.151, 'sd': 0.547, 'z': 2.106, 'wx': 0.066, 'wy': 0.125}
+herbalA stars raw {'ratio': 0.861, 'sd': 0.265, 'z': 3.255, 'wx': 0.063, 'wy': 0.07}
+herbalA bathing raw {'ratio': -0.013, 'sd': 0.303, 'z': -0.044, 'wx': 0.061, 'wy': 0.046}
+pharma herbalB raw {'ratio': 7567.587, 'sd': 9369.651, 'z': 0.808, 'wx': -0.033, 'wy': 0.06}
+pharma stars raw {'ratio': 0.179, 'sd': 0.275, 'z': 0.652, 'wx': 0.158, 'wy': 0.057}
+pharma bathing raw {'ratio': 0.285, 'sd': 0.352, 'z': 0.808, 'wx': 0.124, 'wy': 0.04}
+which neighbours carry it (stars / bathing, as it stands):
+   ey ain 0.098 oftener
+   aiin air 0.084 oftener
+   eey y 0.076 rarer
+   ol chl 0.068 oftener
+   ain y 0.067 oftener
+   ar y 0.064 oftener
+   ar o 0.063 oftener
+   aiin y 0.062 oftener
+   ain aiin 0.061 rarer
+   ain ey 0.058 oftener
+   eor eol 0.052 oftener
+   y eedy 0.049 rarer
+   aiin eey 0.049 rarer
+   eeol eedy 0.047 oftener

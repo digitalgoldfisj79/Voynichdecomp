@@ -1,0 +1,15 @@
+endings | fronts, distance from the section itself; in brackets: is it the nearest of the three sections?
+own_012                herbalB 0.122 (0.003) [100%] | 0.145   stars 0.106 (0.002) [100%] | 0.127   bathing 0.143 (0.008) [100%] | 0.131   mean endings 0.124
+rank_000               herbalB 0.215 (0.010) [0%] | 0.216   stars 0.183 (0.002) [100%] | 0.138   bathing 0.276 (0.006) [0%] | 0.152   mean endings 0.224
+rank_012               herbalB 0.215 (0.007) [0%] | 0.216   stars 0.139 (0.004) [100%] | 0.142   bathing 0.217 (0.006) [0%] | 0.155   mean endings 0.191
+match_012              herbalB 0.203 (0.003) [0%] | 0.219   stars 0.141 (0.004) [100%] | 0.141   bathing 0.198 (0.004) [0%] | 0.149   mean endings 0.181
+match_021              herbalB 0.218 (0.004) [0%] | 0.221   stars 0.134 (0.002) [100%] | 0.144   bathing 0.204 (0.005) [0%] | 0.150   mean endings 0.185
+match_102              herbalB 0.161 (0.005) [60%] | 0.214   stars 0.177 (0.003) [100%] | 0.140   bathing 0.194 (0.010) [0%] | 0.149   mean endings 0.178
+match_120              herbalB 0.159 (0.009) [0%] | 0.216   stars 0.134 (0.003) [100%] | 0.144   bathing 0.247 (0.006) [0%] | 0.150   mean endings 0.180
+match_201              herbalB 0.160 (0.004) [80%] | 0.216   stars 0.183 (0.001) [100%] | 0.141   bathing 0.201 (0.007) [0%] | 0.151   mean endings 0.181
+match_210              herbalB 0.169 (0.007) [0%] | 0.217   stars 0.139 (0.004) [100%] | 0.141   bathing 0.244 (0.004) [0%] | 0.151   mean endings 0.184
+match_ownfronts_012    herbalB 0.207 (0.006) [0%] | 0.152   stars 0.142 (0.003) [100%] | 0.129   bathing 0.190 (0.004) [0%] | 0.131   mean endings 0.180
+list_strip_012         herbalB 0.190 (0.002) [0%] | 0.218   stars 0.159 (0.002) [100%] | 0.139   bathing 0.245 (0.002) [0%] | 0.152   mean endings 0.198
+list_ownfronts_012     herbalB 0.183 (0.004) [0%] | 0.153   stars 0.154 (0.004) [100%] | 0.126   bathing 0.246 (0.004) [0%] | 0.132   mean endings 0.194
+list_reorder_012       herbalB 0.179 (0.004) [0%] | 0.214   stars 0.151 (0.004) [100%] | 0.139   bathing 0.232 (0.004) [0%] | 0.151   mean endings 0.187
+list_own_012           herbalB 0.135 (0.007) [100%] | 0.146   stars 0.133 (0.002) [100%] | 0.126   bathing 0.203 (0.008) [100%] | 0.132   mean endings 0.157

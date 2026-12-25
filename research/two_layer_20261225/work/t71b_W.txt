@@ -1,0 +1,3 @@
+W  0.100 | planted  9.9% read back  90.1% | types   3921 once 50.5% top 1.19% top70 30.9% per1000 0.572 | H1 3.838 H2 2.005 typelen 0.018 | place 0.132 join 0.195 para 0.87 drift 0.041 long 0.622 | mean type length 5.67
+W  0.150 | planted 14.9% read back  85.1% | types   4187 once 50.0% top 1.09% top70 29.0% per1000 0.593 | H1 3.846 H2 2.041 typelen 0.020 | place 0.130 join 0.191 para 0.88 drift 0.040 long 0.626 | mean type length 5.69
+W  0.200 | planted 20.2% read back  79.8% | types   4370 once 47.7% top 1.02% top70 27.2% per1000 0.617 | H1 3.854 H2 2.078 typelen 0.024 | place 0.127 join 0.186 para 0.87 drift 0.040 long 0.611 | mean type length 5.72

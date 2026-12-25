@@ -1,0 +1,41 @@
+label section,role,recipe or comparison,AUC (0.5 = cannot tell apart),SD over draws,null SD,null 95% point
+zodiac,practice,R0 as text,0.7962,0.0136,0.0298,0.5542
+zodiac,practice,"R1 fixed start (after -n, -r)",0.803,0.0111,0.0298,0.5542
+zodiac,practice,R2 label start,0.7532,0.0181,0.0298,0.5542
+zodiac,practice,"R3 label start, no common signs",0.7976,0.0124,0.0298,0.5542
+zodiac,practice,"R4 label start, joined",0.7533,0.0156,0.0298,0.5542
+zodiac,practice,R5 other labels as they are,0.7865,0.0144,0.0298,0.5542
+zodiac,"bound, post hoc",as text,0.7946,0.0143,,
+zodiac,"bound, post hoc",b1 same first glyph,0.708,0.016,,
+zodiac,"bound, post hoc",b2 same first two,0.6633,0.0178,,
+zodiac,"bound, post hoc","b3 same first glyph, rare as likely",0.6668,0.024,,
+bathing,practice,R0 as text,0.8596,0.0177,0.0426,0.5576
+bathing,practice,"R1 fixed start (after -n, -r)",0.8648,0.0233,0.0426,0.5576
+bathing,practice,R2 label start,0.7345,0.0314,0.0426,0.5576
+bathing,practice,"R3 label start, no common signs",0.784,0.0271,0.0426,0.5576
+bathing,practice,"R4 label start, joined",0.7367,0.0306,0.0426,0.5576
+bathing,practice,R5 other labels as they are,0.7489,0.0296,0.0426,0.5576
+bathing,"bound, post hoc",as text,0.8625,0.0253,,
+bathing,"bound, post hoc",b1 same first glyph,0.7114,0.0387,,
+bathing,"bound, post hoc",b2 same first two,0.6398,0.0417,,
+bathing,"bound, post hoc","b3 same first glyph, rare as likely",0.6681,0.0303,,
+stars,practice,R0 as text,0.8488,0.0214,0.0729,0.601
+stars,practice,"R1 fixed start (after -n, -r)",0.8576,0.0241,0.0729,0.601
+stars,practice,R2 label start,0.7233,0.0481,0.0729,0.601
+stars,practice,"R3 label start, no common signs",0.7118,0.0416,0.0729,0.601
+stars,practice,"R4 label start, joined",0.6673,0.0563,0.0729,0.601
+stars,practice,R5 other labels as they are,0.6223,0.0408,0.0729,0.601
+stars,"bound, post hoc",as text,0.839,0.0196,,
+stars,"bound, post hoc",b1 same first glyph,0.7203,0.0453,,
+stars,"bound, post hoc",b2 same first two,0.6609,0.0444,,
+stars,"bound, post hoc","b3 same first glyph, rare as likely",0.5798,0.0679,,
+pharma,held out,R0 as text,0.8613,0.0124,0.0352,0.5513
+pharma,held out,"R1 fixed start (after -n, -r)",0.8654,0.0137,0.0352,0.5513
+pharma,held out,R2 label start,0.7739,0.0151,0.0352,0.5513
+pharma,held out,"R3 label start, no common signs",0.7371,0.0146,0.0352,0.5513
+pharma,held out,"R4 label start, joined",0.742,0.0215,0.0352,0.5513
+pharma,held out,R5 other labels as they are,0.6576,0.0204,0.0352,0.5513
+pharma,"bound, post hoc",as text,0.8589,0.0131,,
+pharma,"bound, post hoc",b1 same first glyph,0.7929,0.0194,,
+pharma,"bound, post hoc",b2 same first two,0.7527,0.0225,,
+pharma,"bound, post hoc","b3 same first glyph, rare as likely",0.6549,0.0281,,

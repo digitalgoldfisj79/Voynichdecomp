@@ -1,0 +1,1 @@
+k=10 m=0 n=60 rows=R4 frows=R4 cols=K3 nv=2 above=1 ashare=6 favq=3 fshare=6 ffr=1 usual=0 op=0 hr=1 cap=7 lastf=1 loc=60 grid=F sl=3 sa=5 rep=6 unit=side bare=1 jq=1 cal=0 nr=1

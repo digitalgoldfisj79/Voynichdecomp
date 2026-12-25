@@ -1,0 +1,28 @@
+
+== B herbal: 26 pages, 2910 vords
+manuscript                 sign: page +0.142 null SD 0.009; beyond leaf +0.021 null SD 0.007 | front: page +0.111 null SD 0.009; beyond leaf +0.023 null SD 0.006 | already on page 20.7%, over shuffle +3.2% (SD 0.4%)
+plain list, two columns    sign: page +0.295 (draws SD 0.025) null SD 0.012; beyond leaf +0.092 null SD 0.008 | front: page +0.084 (draws SD 0.010) null SD 0.008; beyond leaf +0.013 null SD 0.005 | already on page 17.6%, over shuffle +4.3% (SD 0.4%)
+plain list, -a column      sign: page +0.295 (draws SD 0.025) null SD 0.012; beyond leaf +0.092 null SD 0.008 | front: page +0.078 (draws SD 0.012) null SD 0.008; beyond leaf +0.015 null SD 0.006 | already on page 17.0%, over shuffle +4.1% (SD 0.4%)
+Naibbe Nat. Hist.          sign: page -0.009 null SD 0.009; beyond leaf +0.000 null SD 0.007 | front: page +0.008 null SD 0.010; beyond leaf -0.006 null SD 0.008 | already on page 15.4%, over shuffle -0.2% (SD 0.4%)
+Naibbe Caesar              sign: page -0.025 null SD 0.011; beyond leaf -0.018 null SD 0.006 | front: page -0.003 null SD 0.010; beyond leaf -0.003 null SD 0.007 | already on page 15.6%, over shuffle -0.4% (SD 0.4%)
+
+== herbal A: 95 pages, 7938 vords
+manuscript                 sign: page +0.207 null SD 0.006; beyond leaf +0.044 null SD 0.004 | front: page +0.154 null SD 0.007; beyond leaf +0.034 null SD 0.004 | already on page 19.5%, over shuffle +4.0% (SD 0.2%)
+plain list, two columns    sign: page +0.293 (draws SD 0.006) null SD 0.007; beyond leaf +0.101 null SD 0.005 | front: page +0.070 (draws SD 0.009) null SD 0.006; beyond leaf +0.017 null SD 0.004 | already on page 12.8%, over shuffle +3.6% (SD 0.3%)
+plain list, -a column      sign: page +0.293 (draws SD 0.006) null SD 0.008; beyond leaf +0.101 null SD 0.005 | front: page +0.063 (draws SD 0.006) null SD 0.006; beyond leaf +0.017 null SD 0.004 | already on page 14.8%, over shuffle +3.6% (SD 0.3%)
+Naibbe Nat. Hist.          sign: page -0.002 null SD 0.006; beyond leaf +0.003 null SD 0.005 | front: page -0.008 null SD 0.006; beyond leaf -0.007 null SD 0.005 | already on page 12.8%, over shuffle -0.0% (SD 0.2%)
+Naibbe Caesar              sign: page -0.012 null SD 0.006; beyond leaf -0.007 null SD 0.004 | front: page -0.015 null SD 0.007; beyond leaf -0.007 null SD 0.004 | already on page 13.3%, over shuffle -0.3% (SD 0.2%)
+
+== bathing: 19 pages, 6226 vords
+manuscript                 sign: page +0.106 null SD 0.004; beyond leaf +0.030 null SD 0.003 | front: page +0.100 null SD 0.006; beyond leaf +0.032 null SD 0.003 | already on page 45.8%, over shuffle +3.1% (SD 0.3%)
+plain list, two columns    sign: page +0.146 (draws SD 0.008) null SD 0.007; beyond leaf +0.063 null SD 0.005 | front: page +0.013 (draws SD 0.004) null SD 0.004; beyond leaf +0.007 null SD 0.003 | already on page 31.3%, over shuffle +2.5% (SD 0.3%)
+plain list, -a column      sign: page +0.145 (draws SD 0.008) null SD 0.007; beyond leaf +0.063 null SD 0.004 | front: page +0.014 (draws SD 0.005) null SD 0.004; beyond leaf +0.007 null SD 0.003 | already on page 31.1%, over shuffle +2.4% (SD 0.3%)
+Naibbe Nat. Hist.          sign: page -0.009 null SD 0.005; beyond leaf -0.004 null SD 0.004 | front: page -0.001 null SD 0.006; beyond leaf -0.003 null SD 0.004 | already on page 27.7%, over shuffle +0.0% (SD 0.2%)
+Naibbe Caesar              sign: page -0.012 null SD 0.005; beyond leaf -0.001 null SD 0.004 | front: page +0.003 null SD 0.006; beyond leaf +0.005 null SD 0.004 | already on page 29.3%, over shuffle +0.2% (SD 0.2%)
+
+== stars: 23 pages, 10808 vords
+manuscript                 sign: page +0.146 null SD 0.004; beyond leaf +0.019 null SD 0.003 | front: page +0.130 null SD 0.004; beyond leaf +0.026 null SD 0.003 | already on page 37.5%, over shuffle +3.6% (SD 0.2%)
+plain list, two columns    sign: page +0.111 (draws SD 0.006) null SD 0.004; beyond leaf +0.054 null SD 0.003 | front: page +0.010 (draws SD 0.002) null SD 0.003; beyond leaf +0.004 null SD 0.002 | already on page 39.7%, over shuffle +1.8% (SD 0.2%)
+plain list, -a column      sign: page +0.111 (draws SD 0.006) null SD 0.004; beyond leaf +0.054 null SD 0.003 | front: page +0.012 (draws SD 0.003) null SD 0.003; beyond leaf +0.005 null SD 0.002 | already on page 38.5%, over shuffle +1.8% (SD 0.2%)
+Naibbe Nat. Hist.          sign: page -0.013 null SD 0.004; beyond leaf -0.006 null SD 0.003 | front: page -0.000 null SD 0.005; beyond leaf +0.004 null SD 0.003 | already on page 32.9%, over shuffle -0.8% (SD 0.2%)
+Naibbe Caesar              sign: page -0.015 null SD 0.004; beyond leaf -0.002 null SD 0.003 | front: page -0.007 null SD 0.004; beyond leaf -0.000 null SD 0.003 | already on page 34.0%, over shuffle -0.3% (SD 0.2%)

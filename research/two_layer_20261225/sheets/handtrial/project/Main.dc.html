@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two tables, two dice: front</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#1a1a1a}a:hover{color:#444}
+h2{margin:0 0 5px;font-size:16px;line-height:20px;font-weight:700}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;line-height:18px}
+.t th,.t td{padding:2px 5px;text-align:left;white-space:nowrap;border-bottom:1px solid #cfcfcf}
+.t td{font-weight:600}
+.t thead th{border-bottom:2px solid #1a1a1a}
+.t .g th,.t .g td{background:#ececec}
+.list{display:grid;grid-auto-flow:column;grid-template-columns:repeat(4,minmax(0,1fr));font-size:13.5px;line-height:17px}
+.list div{white-space:nowrap}
+.list span{display:inline-block;width:88px}
+ol{margin:0;padding-left:20px}
+li{margin-bottom:4px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px; background: #ffffff; color: #1a1a1a; font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; line-height: 19px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1a1a1a; padding-bottom: 5px">
+<h1 style="margin: 0; font-size: 26px; line-height: 30px; font-weight: 700">Two tables, two dice</h1>
+<div style="font-size: 13px">Side 1 of 2. You need two dice, a pen, a clock and a blank sheet.</div>
+</div>
+<div>
+<h2>Writing one vord</h2>
+<ol>
+<li>Find the next word in <b>table 1</b>. Its bold letters are its <b>sign</b>.</li>
+<li><b>First vord of a line:</b> throw, add the dice, and read <b>table 2</b> (side 2) in the New line or New paragraph row.</li>
+<li><b>Any other vord:</b> throw and look at the dice.
+<div style="margin: 3px 0 0 4px">1-1, 2-2 or 3-3: use the same front as the last vord.<br>First die 5 or 6: use the item’s <b>usual front</b> in table 1, the “after y” column if the last vord ended in y, otherwise “after other”. Blank: read table 2.<br>1-6, 2-6 or 3-6: read table 2, then write the last front again after it.<br>Anything else: read table 2 on the total.</div></li>
+<li>Write front and sign together as one vord. A dash means no front.</li>
+</ol>
+</div>
+<div>
+<h2>Worked example, one line</h2>
+<table class="t">
+<thead><tr><th scope="col" style="width: 11%">Word</th><th scope="col" style="width: 10%">Dice</th><th scope="col" style="width: 47%">Why</th><th scope="col" style="width: 10%">Front</th><th scope="col" style="width: 9%">Sign</th><th scope="col" style="width: 13%">Write</th></tr></thead>
+<tbody><tr><th scope="row" style="font-weight: 400">root</th><td style="font-weight: 400">3 + 4</td><td style="font-weight: 400; white-space: normal">first vord: New line row, total 7</td><td>t</td><td>al</td><td>tal</td></tr><tr><th scope="row" style="font-weight: 400">cook</th><td style="font-weight: 400">5 + 2</td><td style="font-weight: 400; white-space: normal">first die 5: usual front (after other) blank, so table 2 at 7</td><td>d</td><td>aiin</td><td>daiin</td></tr><tr><th scope="row" style="font-weight: 400">drink</th><td style="font-weight: 400">1 + 6</td><td style="font-weight: 400; white-space: normal">1 and 6: table 2 at 7 gives ch, then last front d</td><td>chd</td><td>edy</td><td>chdedy</td></tr><tr><th scope="row" style="font-weight: 400">leaf</th><td style="font-weight: 400">2 + 2</td><td style="font-weight: 400; white-space: normal">low double: same front again</td><td>chd</td><td>y</td><td>chdy</td></tr><tr><th scope="row" style="font-weight: 400">heat</th><td style="font-weight: 400">6 + 3</td><td style="font-weight: 400; white-space: normal">first die 6: usual front, after y</td><td>qok</td><td>ol</td><td>qokol</td></tr><tr><th scope="row" style="font-weight: 400">seed</th><td style="font-weight: 400">4 + 1</td><td style="font-weight: 400; white-space: normal">table 2, row l, total 5</td><td>–</td><td>ar</td><td>ar</td></tr></tbody>
+</table>
+</div>
+<div style="display: grid; grid-template-columns: 290px minmax(0, 1fr); gap: 24px">
+<div>
+<h2>Table 1: the 20 commonest</h2>
+<table class="t">
+<thead><tr><th scope="col" style="width: 34%">Word</th><th scope="col" style="width: 22%">Sign</th><th scope="col" style="width: 22%">Usual after y</th><th scope="col" style="width: 22%">Usual after other</th></tr></thead>
+<tbody><tr><th scope="row" style="font-weight: 400">leaf</th><td>y</td><td>d</td><td>chckh</td></tr><tr><th scope="row" style="font-weight: 400">drink</th><td>edy</td><td>qok</td><td>ch</td></tr><tr><th scope="row" style="font-weight: 400">seed</th><td>ar</td><td>d</td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">cook</th><td>aiin</td><td>d</td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">mix</th><td>ey</td><td><br></td><td>ch</td></tr><tr><th scope="row" style="font-weight: 400">root</th><td>al</td><td>ok</td><td>ok</td></tr><tr><th scope="row" style="font-weight: 400">juice</th><td>or</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">heat</th><td>ol</td><td>qok</td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">grind</th><td>am</td><td>d</td><td>ot</td></tr><tr><th scope="row" style="font-weight: 400">head</th><td>eedy</td><td>qok</td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">pain</th><td>ain</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">apply</th><td>ody</td><td>ch</td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">herb</th><td>eey</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">flower</th><td>eody</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">take</th><td>air</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">eat</th><td>eol</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">poultice</th><td>o</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">cold</th><td>aly</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">abdomen</th><td>aldy</td><td><br></td><td><br></td></tr><tr><th scope="row" style="font-weight: 400">menses</th><td>oldy</td><td><br></td><td><br></td></tr></tbody>
+</table>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; padding-top: 25px">
+<div><b>The other 84 items</b> have no usual front. They are on side 2, under the passage.</div>
+<div><b>To read a vord back:</b> strike out everything up to its last k, t, p, f, ch or sh, then on to the next a, o, e or y. What is left is the sign.</div>
+<div><b>What to time:</b> each line of the passage on side 2. Line 5 is a plain copy of your own line 4, to show how much of the time is just the writing.</div>
+<div style="font-size: 13px; color: #444">Dealt from counts of the Herbal B pages to test whether a scribe can work this easily. Not a reading of the manuscript.</div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

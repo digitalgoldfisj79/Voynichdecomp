@@ -1,0 +1,9 @@
+const fs=require('fs'); const {ok}=require('./t123_rules.js'); eval(fs.readFileSync('/home/claude/sim/build10/engine.js','utf8')+';globalThis.E={rng,glyphs}');
+const T=JSON.parse(fs.readFileSync('t121_ms.json')).pages, X=JSON.parse(fs.readFileSync('t122_books.json')).D.slice(0,4), R=E.rng(9), G=E.glyphs;
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// what opens a vord, a little finer than one sign where his pairs need it
+const op=w=>/^qo[kt]/.test(w)?'qok/t':/^q/.test(w)?'q..':/^o[kt]/.test(w)?'ok/t':/^o[lr]/.test(w)?'ol/r':/^o/.test(w)?'o..':/^a[lrm]/.test(w)?'al/r':/^a/.test(w)?'ai':/^d/.test(w)?'d':G(w)[0]==='ch'?'ch':G(w)[0]==='sh'?'sh':/^[ktpf]/.test(w)||/^c[ktpf]h/.test(w)?'tall':w[0]==='l'?'l':w[0]==='r'?'r':w[0]==='s'?'s':w[0]==='y'?'y':'x';
+const cl=w=>{const c=w.at(-1);return 'ynlrsod'.includes(c)?c:'x'}, O=['qok/t','q..','ok/t','ol/r','o..','ai','al/r','d','ch','sh','s','y','l','r','tall'];
+function K(P){const c={},n={},t={};const L=P.flat().map(l=>l.filter(ok));for(const l of L)for(let i=1;i<l.length-1;i++){const k=cl(l[i-1]);t[k]=(t[k]||0)+1;c[k+op(l[i])]=(c[k+op(l[i])]||0)+1}for(let r=0;r<8;r++)for(const l0 of L){const l=[l0[0],...shuf(l0.slice(1,-1)),l0.at(-1)];if(l0.length<3)continue;for(let i=1;i<l.length-1;i++)n[cl(l[i-1])+op(l[i])]=(n[cl(l[i-1])+op(l[i])]||0)+1/8}return[c,n,t]}
+for(const [nm,P] of [['MANUSCRIPT',T],['BUILD D',X.flat()]]){const [c,n,t]=K(P);console.log(nm+': times chance (count)\nafter  '+O.map(o=>o.padStart(11)).join(''));for(const k of 'ynlrsodx')console.log((k==='x'?'other':k).padEnd(6),O.map(o=>`${((c[k+o]||0)/(n[k+o]||1)).toFixed(2)} (${c[k+o]||0})`.padStart(11)).join(''))}
+const s=P=>{const L=P.flat(2).filter(ok),c={};for(const w of L)c[op(w)]=(c[op(w)]||0)+1;return O.map(o=>(100*(c[o]||0)/L.length).toFixed(1).padStart(11)).join('')};console.log('share% ms',s(T));console.log('share% D ',s(X.flat()));

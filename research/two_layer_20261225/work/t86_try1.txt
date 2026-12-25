@@ -1,0 +1,132 @@
+contents list dropped: 321 words; text now starts: Die vortete diͤbſchs Er höchst hat geschaffen die ertznei von ꝺem ertrich
+
+## ortolf: 45980 words, 3640 concept words
+ 1 admin/eat                   331   7.2/1000 | speis:111 essen:99 kost:32 zeessen:21 esse:16 essens:15 geessen:13 zeesen:6 isset:5 speisz:5 essent:3 geest:2 zeisen:1 iset:1 speise:1
+ 2 admin/take                  309   6.7/1000 | nim:200 nemen:70 nem:11 nimt:10 genomen:4 neme:4 nimpt:3 nimet:2 genem:1 genemen:1 nement:1 nempt:1 eingenomen:1
+ 3 med/heat                    298   6.5/1000 | hitz:156 uarm:20 uarmem:19 uarmen:17 hitze:16 uarmes:11 uarms:7 heisser:6 zeheih:5 hitzig:5 heisz:5 beisser:5 uarme:5 zeuarm:4 heih:3 uarmer:3
+ 4 admin/drink                 278   6.0/1000 | trincken:69 tranck:52 zetrincken:27 kranck:25 trinck:23 trinckt:13 zettincken:9 trincke:6 getruncken:6 trincket:6 getranck:5 tanck:5 krancke:4 ktanck:4 kranckt:3 getrunck:2
+ 5 admin/give                  274   6.0/1000 | gib:160 geben:54 gibt:30 gibe:15 gibet:5 geb:4 gibs:3 gebent:2 gibst:1
+ 6 med/urine                   176   3.8/1000 | harnn:80 harn:48 harum:25 harnns:6 harns:4 harnnes:4 harnstein:3 harnes:1 harnus:1 harm:1 harnte:1 harnuind:1 harnnstein:1
+ 7 med/cold                    174   3.8/1000 | kelte:63 kalt:21 kelten:16 kalter:14 zekalt:13 kaltes:9 kalte:9 kalten:7 kaltem:5 kalts:5 erkalt:4 erkalte:3 keltem:2 zekalten:1 erkalten:1 kaltter:1
+ 8 med/head                    154   3.3/1000 | haubt:117 haubts:14 haubtes:4 haubtarer:3 haubtater:3 haubte:2 haubtacer:2 baubt:1 haubtas:1 haubet:1 haubtatern:1 haubtschuindel:1 haubtz:1 haubtdu:1 haubtaer:1 haubtaxr:1
+ 9 med/blood                   144   3.1/1000 | plut:88 plunt:16 pluts:11 plutes:4 plutet:3 pluttet:3 plutz:2 plunts:2 pluet:2 plutstein:2 plutt:2 plute:2 plutigen:1 geplunt:1 geplutet:1 pluter:1
+10 prep/Divide solids          144   3.1/1000 | stosz:45 puluer:31 stoh:21 stossen:14 gestossen:12 puluers:6 reib:3 stos:2 gepuluert:2 reibt:1 reiben:1 puluernim:1 reibe:1 stosset:1 stoz:1 zerstohe:1
+11 prep/Cook or decoct         130   2.8/1000 | seud:66 gesoten:27 gesotten:23 seute:5 sied:2 sotten:2 seut:1 uerseut:1 gesied:1 uersoten:1 gesot:1
+12 med/humour                   99   2.2/1000 | feuchte:48 feuchtikeit:21 feucht:15 feuchter:4 feuchten:2 feicht:2 feuchti:1 feuchtigheit:1 feuchtes:1 feuchtigkeit:1 feichtigkeit:1 feuchtnuss:1 feuchtent:1
+13 med/pain                     97   2.1/1000 | uee:87 ueetag:7 ue:2 ueetagen:1
+14 admin/apply                  92   2.0/1000 | leg:53 legen:14 legs:9 lege:4 gelegt:4 gelegen:3 geleget:2 leget:2 leitet:1
+15 med/stomach                  90   2.0/1000 | magen:89 magens:1
+16 med/digestion                72   1.6/1000 | unteuen:15 unteue:9 tauten:5 teuung:4 unteut:3 unuerteuet:3 ungeteut:2 tautten:2 geteuet:2 deuen:2 uerteuet:2 unuerteut:2 geunteuen:2 teuen:2 uerdeut:1 uerteut:1
+17 med/eye                      70   1.5/1000 | augen:68 auge:2
+18 med/wound                    67   1.5/1000 | uunten:42 uund:16 uunden:4 uunder:1 uunt:1 uundt:1 uuundt:1 uunte:1
+19 med/sleep                    64   1.4/1000 | schlaf:27 schlaffen:10 schlafen:9 schlaft:6 geschlafen:5 schlaff:4 geschlaffen:2 entschlaft:1
+20 prep/Combine ingredients     46   1.0/1000 | misch:28 gemischt:8 mischen:4 gemischet:3 mische:2 mischt:1
+21 part/juice                   44   1.0/1000 | saft:15 safft:9 safftes:6 safts:5 saff:4 saffts:2 saffes:1 saffe:1 saftes:1
+22 med/liver                    42   0.9/1000 | leber:22 lebern:20
+23 admin/smear                  41   0.9/1000 | bestreich:12 streich:12 bestreichen:4 schmirb:3 streichet:3 streit:1 streichen:1 streichs:1 schmirbe:1 bestrichen:1 bestreiche:1 streicht:1
+24 med/mouth                    39   0.8/1000 | mund:37 munt:1 munte:1
+25 admin/poultice               38   0.8/1000 | pflaster:34 pflastet:2 pflasters:2
+26 med/child                    37   0.8/1000 | kind:31 kinten:2 kinder:1 kintes:1 kinds:1 kinden:1
+27 med/female                   34   0.7/1000 | frauen:15 frau:8 ueibes:3 frauuen:2 ueip:2 frauue:1 frauu:1 ueib:1 uibe:1
+28 med/fever                    30   0.7/1000 | ritten:18 fieber:7 quartana:2 quartane:2 quartanam:1
+29 med/chest                    28   0.6/1000 | prust:28
+30 part/root                    28   0.6/1000 | uurtz:16 uurtzen:8 uurtzel:2 uurtzeln:2
+31 med/tooth                    23   0.5/1000 | zan:14 zanen:9
+32 med/bowel                    23   0.5/1000 | darm:13 gedarm:5 darmen:2 gedarmes:1 darmes:1 darme:1
+33 med/ulcer                    22   0.5/1000 | geschuer:17 geschuere:4 geschueren:1
+34 part/herb                    21   0.5/1000 | kraut:12 kreuter:4 krauts:3 kreutern:2
+35 admin/take (use)             20   0.4/1000 | nutzen:10 nutze:3 zenutzen:3 nutzt:2 genutzt:1 nuczet:1
+36 med/swelling                 19   0.4/1000 | geschuollen:10 geschuulst:7 geschuellen:1 geschuillt:1
+37 med/bile                     13   0.3/1000 | colera:3 gallen:3 galle:3 coleram:3 gall:1
+38 part/seed                    11   0.2/1000 | samen:7 leinsamen:3 linsam:1
+39 med/womb                      7   0.2/1000 | muter:4 matricis:3
+40 part/leaf                     4   0.1/1000 | pletter:3 laub:1
+41 med/phlegm                    4   0.1/1000 | flegma:2 flegmatico:1 flegmatici:1
+42 part/flower                   3   0.1/1000 | plumen:3
+
+## admont: 26235 words, 2519 concept words
+ 1 admin/take                  412  15.7/1000 | nim:293 nem:75 nemen:36 nempt:5 nimpt:2 neme:1
+ 2 prep/Divide solids          219   8.3/1000 | puluer:47 mull:33 gestossen:30 stos:27 stoss:18 reib:17 stossen:9 zerstossen:9 zerstoss:7 stozz:4 zerstos:4 zerreib:3 puluers:3 stoz:2 mullen:1 geriben:1
+ 3 admin/drink                 159   6.1/1000 | trinchk:74 trinchken:54 trinchkt:8 zetrinchken:6 tranchk:6 trinchket:3 kranchken:2 kranchk:2 getranchk:2 getrinchken:1 getrunchken:1
+ 4 prep/Cook or decoct         143   5.5/1000 | seud:55 sied:31 sieden:26 gesotten:13 gesoten:8 gesied:4 uersied:1 uersieden:1 gesieden:1 geseudet:1 seut:1 seudet:1
+ 5 admin/apply                 122   4.7/1000 | leg:94 legen:17 legt:7 legs:3 gelegt:1
+ 6 part/root                   110   4.2/1000 | uurczen:58 uurcz:50 uurcze:1 uurtzen:1
+ 7 med/blood                    93   3.5/1000 | pluet:66 plut:12 pluecz:8 pluetes:2 pluettent:2 plueten:2 pluetend:1
+ 8 med/female                   83   3.2/1000 | ueib:37 frauen:26 frau:9 ueiben:5 ueibs:3 ueibes:2 ueiber:1
+ 9 med/eye                      77   2.9/1000 | augen:77
+10 part/juice                   76   2.9/1000 | saft:74 safft:2
+11 admin/eat                    76   2.9/1000 | essen:31 ess:10 isst:10 geist:8 essens:6 speis:5 kost:3 gessen:2 geessen:1
+12 med/wound                    76   2.9/1000 | uunden:61 uuntten:5 uunt:5 uunten:4 uunter:1
+13 med/head                     75   2.9/1000 | haupt:73 hauppt:2
+14 med/heat                     64   2.4/1000 | uarm:23 hais:14 hicz:8 uarms:5 hiczig:4 hiczigen:3 haiser:2 haissen:1 hicze:1 hicziger:1 eruermt:1 eruarmt:1
+15 med/pain                     63   2.4/1000 | ue:43 uee:10 uetagen:7 smerczen:3
+16 admin/smear                  53   2.0/1000 | streich:21 bestreich:12 bestreicht:8 bestreichen:8 streicht:2 bestrichen:1 streichet:1
+17 admin/give                   53   2.0/1000 | gib:37 geben:10 geb:4 gibt:1 gibs:1
+18 part/herb                    51   1.9/1000 | kraut:24 chraut:17 krautt:5 chrautt:1 krautter:1 chrautter:1 krautern:1 krauter:1
+19 admin/poultice               48   1.8/1000 | pflaster:48
+20 med/urine                    46   1.8/1000 | harm:42 harms:4
+21 med/swelling                 45   1.7/1000 | gesuulst:33 gesuellent:4 gesuellen:3 gesuollen:2 gesuillet:2 gesuillt:1
+22 part/leaf                    37   1.4/1000 | pleter:27 laub:5 plat:4 plettern:1
+23 med/sleep                    33   1.3/1000 | geslaffen:8 slaff:8 slaffen:8 slaf:3 slaft:2 geslaff:1 slafft:1 entslaff:1 entslafft:1
+24 med/chest                    32   1.2/1000 | prust:30 prusten:2
+25 prep/Combine ingredients     31   1.2/1000 | misch:22 gemischt:4 mischen:3 gemuscht:1 uermuscht:1
+26 med/child                    30   1.1/1000 | chind:20 chinder:3 chindes:3 chinden:3 chinde:1
+27 med/fever                    29   1.1/1000 | fieber:24 fiebers:2 quartana:2 fiebern:1
+28 med/mouth                    26   1.0/1000 | mund:25 mundes:1
+29 med/stomach                  23   0.9/1000 | magen:23
+30 med/tooth                    19   0.7/1000 | zend:13 zand:4 zant:2
+31 med/cold                     17   0.6/1000 | chalten:4 chalt:4 chelten:3 chaltem:3 kalter:2 erchalt:1
+32 med/womb                     15   0.6/1000 | matrix:12 matrice:2 muter:1
+33 part/flower                  14   0.5/1000 | plued:12 plumen:2
+34 med/humour                   13   0.5/1000 | faucht:12 feuchtigung:1
+35 med/bile                     12   0.5/1000 | gall:8 colera:2 colerice:1 colerica:1
+36 med/liver                    12   0.5/1000 | leber:12
+37 admin/take (use)             12   0.5/1000 | nuczen:7 nuczt:2 nuczent:1 nucze:1 nuczet:1
+38 part/seed                    10   0.4/1000 | linsat:6 samen:4
+39 med/ulcer                     4   0.2/1000 | gesuer:3 gesuernt:1
+40 med/phlegm                    3   0.1/1000 | flemate:1 fleumen:1 flema:1
+41 med/digestion                 3   0.1/1000 | daut:1 uerdaut:1 undaut:1
+
+## breslau: 91627 words, 8556 concept words
+ 1 admin/take                  687   7.5/1000 | nim:372 nemen:186 nimt:53 neme:43 nimet:17 genomen:4 nimit:3 genimt:3 genemen:2 geneme:2 nement:1 genumen:1
+ 2 med/heat                    599   6.5/1000 | heiz:197 hitze:125 uarm:77 uarmem:39 heizer:36 heizen:34 heize:24 heizir:13 heizem:10 uarmen:9 heizeme:5 heizin:5 uarme:4 uermer:3 uarmin:3 uarmer:3
+ 3 prep/Divide solids          470   5.1/1000 | puluer:132 gestozen:128 stoz:38 mulle:25 gepuluert:24 stozen:18 gestozin:16 mullen:16 stozet:14 puluere:11 stoze:7 ribe:6 zestozen:6 gepuluerten:4 riben:3 gepuluerte:3
+ 4 prep/Cook or decoct         453   4.9/1000 | gesoten:200 sut:62 gesotin:57 sudet:53 sieden:33 sot:22 sode:8 gesiede:8 siede:6 uersoten:1 sotin:1 uersut:1 gesudet:1
+ 5 admin/give                  444   4.8/1000 | gip:213 geben:86 gibet:78 gibit:29 gebin:16 gib:9 gegeben:3 gebent:3 gebe:3 gibt:3 gebet:1
+ 6 med/humour                  356   3.9/1000 | uuchte:304 uuchten:10 uuchter:8 uuchtit:6 uuchtin:4 uuchtekeit:4 uucht:3 fuchter:3 uuchtet:2 uuchtic:2 uuchtecheit:2 uuchteme:1 uuchtunge:1 uuchtir:1 uuchtte:1 uuchto:1
+ 7 admin/eat                   326   3.6/1000 | spise:79 ezzen:62 gezzen:50 ezzene:40 izzet:22 ezze:22 ezzin:14 gezzin:10 zezzen:8 izzit:4 ezzens:4 geist:2 geset:2 spisen:1 izze:1 gezze:1
+ 8 med/head                    325   3.5/1000 | houbit:108 houbt:90 houbte:41 houbite:32 houbet:23 boubit:10 houbete:9 houbtes:7 houbetes:1 houbitc:1 houbites:1 houbtc:1 houbtea:1
+ 9 med/cold                    313   3.4/1000 | kalt:109 kelde:47 kalder:36 kalden:36 kalde:16 kelder:13 kaldin:8 kaldem:8 kaldir:7 kaldiz:6 kelden:5 kaldeme:5 kalter:5 kalte:4 kalten:3 erkalde:2
+10 admin/drink                 308   3.4/1000 | getrunken:96 trinken:65 trinke:39 trinket:30 trinkene:28 tranc:14 tranke:4 trinc:4 getranc:4 tunken:2 trunkene:2 trank:2 zutrinken:2 trunke:2 zetrinken:2 getrunkin:2
+11 med/blood                   273   3.0/1000 | blut:163 blute:69 blutes:16 blutet:6 bluten:6 blutende:5 bluet:3 blutis:1 pluet:1 blutigen:1 blutstein:1 blutuurtz:1
+12 part/juice                  263   2.9/1000 | saf:214 saffe:42 saffes:4 saft:2 safe:1
+13 admin/apply                 259   2.8/1000 | lege:147 geleit:65 legen:24 leget:17 geleget:2 legin:1 gelegen:1 gelegeten:1 leg:1
+14 admin/take (use)            219   2.4/1000 | genutzet:129 nutzet:37 nutze:27 nutzen:17 genutzit:4 nuze:1 nutzent:1 nutzest:1 genutzen:1 nutzit:1
+15 med/stomach                 210   2.3/1000 | magen:140 magin:70
+16 med/eye                     203   2.2/1000 | ougen:162 ougin:26 ouge:14 augen:1
+17 med/bile                    195   2.1/1000 | colera:127 coleram:45 galle:15 gallen:3 colericis:2 colerlcua:1 colerica:1 colerice:1
+18 med/female                  186   2.0/1000 | uip:64 uibe:38 uiben:28 uibes:25 urouen:23 uroue:6 urouuen:1 uib:1
+19 part/seed                   182   2.0/1000 | samen:90 same:57 samene:33 linsat:2
+20 part/root                   169   1.8/1000 | uurtz:52 uurzel:33 uurzele:24 uurze:15 uurzen:12 uurz:9 uurzeln:7 uurtze:7 uurzelen:7 uurtzen:2 uurcz:1
+21 med/phlegm                  159   1.7/1000 | fleuma:82 fleumate:62 fleumatis:4 fleumatico:3 fleumaticus:2 fleumaticis:2 fleumato:1 fleumatia:1 flegmaticis:1 flegmaticus:1
+22 admin/smear                 158   1.7/1000 | gestrichen:35 bestrichet:27 strich:22 bestrichen:19 strichet:14 bestriche:12 bestrich:11 strichen:11 striche:5 bestrichin:1 gestrichin:1
+23 med/urine                   142   1.5/1000 | harn:107 harne:20 harnstein:4 harnes:4 harnatein:2 harnd:1 harnet:1 harnsteine:1 harnuinden:1 harnuinde:1
+24 med/liver                   138   1.5/1000 | leber:95 lebere:28 lebern:10 leberen:5
+25 prep/Combine ingredients    133   1.5/1000 | mische:42 gemischet:17 gemenget:17 mischet:14 mischen:13 menge:9 gemischit:9 mischit:3 mischin:3 mengen:2 gemengit:1 misch:1 gemischin:1 gemengt:1
+26 part/herb                   120   1.3/1000 | krut:50 crut:40 krute:12 crute:7 krutes:7 crutes:4
+27 med/fever                   118   1.3/1000 | quartane:35 tertiane:21 terciane:17 biuer:15 cotidiane:8 riten:7 iiuer:5 quartana:3 tercianen:1 rite:1 quartan:1 cotidiano:1 quartano:1 tertianaa:1 quartanen:1
+28 med/pain                    113   1.2/1000 | ue:100 smerzen:4 smerze:3 smercen:2 uetagen:2 uetage:1 uee:1
+29 med/digestion               110   1.2/1000 | deuuet:22 deuue:18 deuet:14 deuuent:14 deue:6 deuuen:5 unuerdeuet:5 deuen:5 deuent:3 uerdeuet:3 unuerdeuuet:2 gedeuuet:2 uerdeuuet:2 uerdeuen:2 duuet:1 deuuot:1
+30 med/wound                   109   1.2/1000 | uunden:71 uunde:26 uunt:6 uunder:3 uundin:1 uunte:1 uunten:1
+31 med/ulcer                    89   1.0/1000 | gesuer:87 gesuere:1 gesuern:1
+32 med/chest                    84   0.9/1000 | brust:74 bruste:9 brusten:1
+33 admin/poultice               84   0.9/1000 | plaster:74 phlaster:4 plasters:3 plast:1 plastor:1 plastfr:1
+34 part/leaf                    81   0.9/1000 | bleter:21 loup:17 bletere:13 louber:10 bletern:7 loube:6 blat:3 loubes:2 bleteren:2
+35 med/swelling                 80   0.9/1000 | gesuulst:32 suulst:22 gesuollen:8 gesuillet:6 gesuellen:4 gesuollin:3 gesuellent:2 suollin:1 gesuolst:1 gesuellin:1
+36 med/child                    76   0.8/1000 | kint:38 kinde:16 kinden:10 kindes:8 kinder:4
+37 med/sleep                    74   0.8/1000 | slaf:27 slafe:17 slafen:12 geslafen:12 sleft:2 geslaffen:2 geslafe:1 slefet:1
+38 med/mouth                    67   0.7/1000 | munde:39 munt:27 mundes:1
+39 med/tooth                    60   0.7/1000 | zan:28 zene:22 zenen:9 zant:1
+40 med/bowel                    57   0.6/1000 | darmen:35 darme:17 darm:4 gederme:1
+41 med/womb                     34   0.4/1000 | muter:23 matrice:5 matrix:4 matricem:2
+42 part/flower                  30   0.3/1000 | blumen:20 blume:10

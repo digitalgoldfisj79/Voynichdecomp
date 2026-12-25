@@ -1,0 +1,23 @@
+measure,from,manuscript,ours_one_pair,SD,ours_pair_per_section_POSTHOC,SD,naibbe,SD,naibbe_later_script,verdict_registered(one pair),verdict_posthoc(per section)
+character entropy,his paper,3.859,3.794,0.002,3.811,0.0023,3.864,0.002,3.87,WORSE,WORSE
+conditional entropy,his paper,1.925,1.787,0.0033,1.894,0.0021,2.001,0.009,1.993,WORSE,BETTER
+token lengths misplaced,his paper,0,0.04448,0.0037,0.03616,0.0024,0.04704,0.0033,0.07626,LEVEL,BETTER
+type lengths misplaced,his paper,0,0.08931,0.0048,0.01921,0.0049,0.06337,0.0046,0.08129,WORSE,BETTER
+commonest vord,his paper,0.02185,0.0144,0.00061,0.01355,0.00065,0.02116,0.0013,0.02229,WORSE,WORSE
+70 commonest vords,his paper,0.4339,0.3691,0.0026,0.3492,0.0021,0.4331,0.0042,0.387,WORSE,WORSE
+"different per 1,000",his paper,0.4948,0.4977,0.0016,0.5088,0.0022,0.5595,0.0041,0.5323,BETTER,BETTER
+different vords in all,his paper,4401,2010,25,2906,24,4523,65,2186,WORSE,WORSE
+types seen once,his paper,0.6873,0.3078,0.0092,0.436,0.0078,0.497,0.0054,0.2256,WORSE,WORSE
+tokens found in manuscript,his paper,0.9957,0.9092,0.002,0.8706,0.0018,0.7351,0.0044,0.7038,BETTER,BETTER
+types found in manuscript,his paper,0.9818,0.6451,0.0049,0.5309,0.006,0.3631,0.0048,0.3571,BETTER,BETTER
+same vord twice running,his paper,0.00838,0.009822,0.00045,0.009663,0.00058,0.001591,0.00025,0.001912,BETTER,BETTER
+long-range slope,his list of failures,0.6948,0.5349,0.0088,0.6254,0.015,0.5395,0.018,0.4927,LEVEL,BETTER
+"place in line, first glyph",his list of failures,0.1349,0.1515,0.0035,0.1375,0.0041,4.95e-06,0.00022,1.495e-05,BETTER,BETTER
+"place in line, last glyph",his list of failures,0.05778,4.624e-05,0.0002,7.626e-05,0.00026,1.046e-05,0.00026,-6.425e-05,LEVEL,LEVEL
+paragraph opens with tall sign,his list of failures,0.8622,0.9377,0.013,0.8762,0.016,0.07252,0.015,0.08585,BETTER,BETTER
+page drift,his list of failures,0.1199,0.04504,0.0034,0.04631,0.0026,0.006074,0.0031,0.002826,BETTER,BETTER
+last glyph to next first,ours,0.2576,0.1873,0.0057,0.202,0.0054,0.0028,0.00096,0.007113,BETTER,BETTER
+"42-measure distance, target his EVA Basic (whole manuscript)",his paper,4.11 (real language B scores this),4.24,0.11,3.69,0.12,4.24,0.13,4.76,LEVEL,BETTER
+"42-measure distance, target his Currier B",his paper,2.06 (real language B scores this),3.48,0.24,3.25,0.23,3.3,0.19,3.59,LEVEL,LEVEL
+"42-measure distance, target ZL3b language B",his paper,0,3.28,0.19,3.18,0.13,3.8,0.19,4.15,LEVEL,BETTER
+"Ed's classifier, 120 vords",ours,0.5,0.963,0.006,0.924,0.009,0.997,0.001,0.999,BETTER,BETTER

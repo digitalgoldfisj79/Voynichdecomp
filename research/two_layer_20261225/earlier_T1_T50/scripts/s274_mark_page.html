@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pen dip marking</title>
+<meta name="claude:search" content="A tap-through marking test on photographs of handwriting in the Voynich manuscript. A person looks at 100 short strips, each with a gap in the middle, and says whether the pen was freshly dipped there: no dip, maybe or dipped. White page, grey band with the strip, three large buttons, progress bar, results and a code to copy at the end. Also: ink marking tool, annotation task, blind test, second pair of eyes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171b);--ink:light-dark(#17191d,#eceef1);--soft:light-dark(#5a606a,#a4abb6);--line:light-dark(#d4d8de,#383d46);--blue:light-dark(#1f56a3,#86b4f2);--on:light-dark(#ffffff,#10141b);--band:#c6c6c6}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.5 "Alegreya Sans","Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}h1{font-size:clamp(34px,8vw,48px)}h2{font-size:26px}
+p{margin:0;max-width:62ch}.in{width:min(760px,100%);margin-inline:auto;padding-inline:max(16px,3vw)}
+button{font:500 18px/1.2 "Alegreya Sans","Segoe UI",Roboto,sans-serif;color:var(--ink);background:transparent;border:2px solid var(--ink);border-radius:10px;min-height:56px;padding:10px 14px;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button.go{background:var(--blue);border-color:var(--blue);color:var(--on);font-weight:700}button.txt{border:0;min-height:44px;padding:8px 4px;color:var(--soft);text-decoration:underline;text-underline-offset:3px}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.band{background:var(--band)}canvas,img{display:block;max-width:100%}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<section id="intro">
+<style>
+#intro .in{display:grid;gap:18px;padding-block:28px 22px}#intro .band{padding-block:18px}#intro .ex{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));padding-block:0}
+#intro figure{margin:0}#intro figcaption{color:#17191d;margin-top:8px;font-size:17px}#intro small{color:var(--soft);font-size:15px}#intro .go{width:min(320px,100%)}
+</style>
+<div class="in"><h1>Where did he dip his pen?</h1>
+<p>You'll see 100 short strips of writing, each with a gap in the middle. Say whether the ink after the gap is fresher than the ink before it. A fresh dip shows as pale ink turning dark.</p></div>
+<div class="band"><div class="in ex">
+<figure><canvas id="ex1" role="img" aria-label="Pale brown writing before the gap, dark writing after it"></canvas><figcaption><b>Dipped.</b> Pale before the gap, dark after it.</figcaption></figure>
+<figure><canvas id="ex2" role="img" aria-label="Writing of the same darkness on both sides of the gap"></canvas><figcaption><b>No dip.</b> The same ink runs on.</figcaption></figure>
+</div></div>
+<div class="in"><p>Each gap hides a little of the writing on purpose, so it can't sway you. You'll see it all at the end. Judge only the line the dashes point to, and only the ink nearest the gap.</p>
+<button class="go" id="start">Start</button>
+<small id="kept">About ten minutes. You can stop and come back: your answers stay on this device.</small></div>
+</section>
+
+<section id="mark" hidden>
+<style>
+#mark .top{display:flex;align-items:center;gap:14px;padding-block:12px}#mark .bar{flex:1;height:8px;border-radius:4px;background:var(--line);overflow:hidden}#mark .bar i{display:block;height:100%;width:0;background:var(--blue)}
+#mark .n{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}#mark .band{padding-block:14px 12px}#mark .band .in{padding-inline:max(8px,2vw)}#close{margin-inline:auto}#wide{margin:12px auto 0}
+#mark .q{padding-block:16px 12px;font-size:19px;font-weight:500}#mark .b{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#mark .b button{min-height:72px;font-size:20px}#mark .b button.hit{background:var(--blue);border-color:var(--blue);color:var(--on)}
+#mark .low{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:8px 20px;color:var(--soft);font-size:15px}@media(max-width:560px){#mark .keys{display:none}}
+</style>
+<div class="in top"><span class="n" id="count">1 of 100</span><div class="bar" role="progressbar" aria-label="Strips done" aria-valuemin="0" aria-valuemax="100" id="bar"><i></i></div></div>
+<div class="band"><div class="in"><canvas id="close" role="img" aria-label="Close-up: writing on both sides of the gap"></canvas><canvas id="wide" role="img" aria-label="The same place with more of the line"></canvas></div></div>
+<div class="in"><p class="q" id="ask">Is the ink after the gap freshly dipped?</p>
+<div class="b"><button data-v="0" id="b0">No dip</button><button data-v="1" id="b1">Maybe</button><button data-v="2" id="b2">Dipped</button></div>
+<div class="low"><button class="txt" id="back">Go back one</button><span class="keys">Keys 1, 2, 3 work too. Backspace goes back.</span></div></div>
+</section>
+
+<section id="end" hidden>
+<style>
+#end .in{display:grid;gap:16px;padding-block:28px}#end textarea{width:100%;height:150px;font:16px/1.45 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:transparent;border:2px solid var(--line);border-radius:10px;padding:12px;resize:vertical;overflow-wrap:anywhere}
+#end .row{display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:4px 14px;align-items:center}#bars{display:grid;gap:10px}#end .tr{display:flex;height:30px;border-radius:6px;overflow:hidden;background:var(--line)}#end .tr i{display:block;height:100%}#end .y{background:var(--blue)}#end .m{background:var(--blue);opacity:.45}
+#end .big{font-size:20px;font-weight:500}#end .sub{color:var(--soft);font-size:15px}#end details{border-top:2px solid var(--line);padding-top:14px}#end summary{cursor:pointer;font-weight:700;font-size:19px;min-height:44px}
+#list{display:grid;gap:18px;padding-top:12px}#list figure{margin:0}#list img{background:var(--band);border-radius:4px}#list figcaption{font-size:15px;color:var(--soft);margin-top:4px}#list b{color:var(--ink)}
+</style>
+<div class="in"><h1>All 100 done</h1>
+<p>Copy this code and paste it into the chat. It holds your answers and nothing else.</p>
+<textarea id="code" readonly aria-label="Your answers as a code"></textarea>
+<button class="go" id="copy">Copy the code</button></div>
+<div class="in" style="padding-top:0"><h2>What the gaps were hiding</h2>
+<p>Half the vords after the gap begin with qo-, half with o-. They come in pairs: same page, same last letter before the gap, same tall letter after it. If q- comes in when he dips, you should have marked more dips before qo-.</p>
+<div id="bars"></div><p class="sub">Solid: dipped. Paler: maybe. 46 strips each.</p><p class="big" id="verdict"></p><p id="eye"></p><p class="sub">The pass mark was fixed before you started: to back the finding, dips before qo- must beat dips before o- by at least 15 points and by three standard errors. It fails if the whole likely range stays under 25 points. Neither counts unless at least 5 of the 8 repeats match and no more than one is reversed.</p>
+<details><summary>See every strip uncovered</summary><div id="list"></div></details>
+<button class="txt" id="again" style="justify-self:start">Clear my answers and start again</button></div>
+</section>
+
+<script id="data" type="application/json">/*DATA*/</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent), $ = i => document.getElementById(i), N = D.order.length, KEY = 'pen-dips-36', W = ['no dip', 'maybe', 'dipped'];
+let A = [], secs = 0, t0 = 0, busy = false;
+const imgs = {}, pic = k => imgs[k] || (imgs[k] = new Promise(r => { const m = new Image(); m.onload = () => r(m); m.src = 'data:image/jpeg;base64,' + (D.s[k] || D.ex[k.slice(1)]).b; }));
+const keep = () => { try { localStorage.setItem(KEY, JSON.stringify({ a: A, t: Math.round(secs) })); } catch (e) {} };
+const saved = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+/* two pieces of the photograph with a plain gap between them; n letters each side, or everything */
+async function strip(cv, k, s, n, maxLetter) {
+  const m = await pic(k), box = cv.parentElement.clientWidth - 2 * parseFloat(getComputedStyle(cv.parentElement).paddingLeft || 0), gap = 1.7 * s.cw, a = Math.min(s.cl, n * s.cw), b = Math.min(s.w - s.cr, n * s.cw), tot = a + gap + b, z = Math.min(box / tot, maxLetter / s.cw), dpr = Math.min(3, window.devicePixelRatio || 1);
+  cv.width = Math.round(tot * z * dpr); cv.height = Math.round(s.h * z * dpr); cv.style.width = tot * z + 'px'; cv.style.height = s.h * z + 'px';
+  const g = cv.getContext('2d'), q = z * dpr; g.imageSmoothingQuality = 'high'; g.fillStyle = '#c6c6c6'; g.fillRect(0, 0, cv.width, cv.height);
+  g.drawImage(m, s.cl - a, 0, a, s.h, 0, 0, a * q, s.h * q); g.drawImage(m, s.cr, 0, b, s.h, (a + gap) * q, 0, b * q, s.h * q);
+  for (const [y0, y1] of [[0, .21 * s.h * q], [s.h * q, .82 * s.h * q]]) { const f = g.createLinearGradient(0, y0, 0, y1); f.addColorStop(0, 'rgba(198,198,198,1)'); f.addColorStop(.35, 'rgba(198,198,198,.9)'); f.addColorStop(1, 'rgba(198,198,198,0)'); g.fillStyle = f; g.fillRect(0, Math.min(y0, y1), cv.width, Math.abs(y1 - y0)); }
+  g.strokeStyle = '#4a4f57'; g.lineWidth = 2 * dpr; g.setLineDash([5 * dpr, 5 * dpr]); g.beginPath(); g.moveTo((a + .3 * s.cw) * q, .57 * s.h * q); g.lineTo((a + gap - .3 * s.cw) * q, .57 * s.h * q); g.stroke();      /* which line to judge */
+}
+const cur = () => D.order[A.length];
+function draw() {
+  if (A.length >= N) return finish();
+  const k = cur(), s = D.s[k]; $('count').textContent = `${A.length + 1} of ${N}`; $('bar').firstElementChild.style.width = 100 * A.length / N + '%'; $('bar').setAttribute('aria-valuenow', A.length); $('back').style.visibility = A.length ? 'visible' : 'hidden';
+  strip($('close'), k, s, 5.6, 42); strip($('wide'), k, s, 99, 21); if (A.length + 1 < N) pic(D.order[A.length + 1]);
+}
+function show(id) { for (const x of ['intro', 'mark', 'end']) $(x).hidden = x !== id; scrollTo(0, 0); }
+function begin() { show('mark'); t0 = Date.now(); draw(); }
+function answer(v) {
+  if (busy || $('mark').hidden) return; busy = true; $('b' + v).classList.add('hit'); secs += Math.min(60, (Date.now() - t0) / 1000); t0 = Date.now(); A.push(v); keep();
+  setTimeout(() => { $('b' + v).classList.remove('hit'); busy = false; draw(); }, 170);
+}
+function back() { if (!busy && A.length && !$('mark').hidden) { A.pop(); keep(); t0 = Date.now(); draw(); } }
+const code = () => { const d = A.join(''), c = [...d].reduce((x, y, i) => (x + (i + 1) * (+y + 1)) % 9973, 0); return `PENDIPS36 ${d.replace(/(.{10})(?=.)/g, '$1 ')} T${Math.round(secs)} C${c}`; };
+function finish() {
+  show('end'); $('code').value = code(); const first = {}; let twice = 0, same = 0, flip = 0;
+  D.order.forEach((k, i) => { if (k in first) { twice++; same += first[k] === A[i]; flip += Math.abs(first[k] - A[i]) === 2; } else first[k] = A[i]; });
+  const K = Object.keys(first), of = c => K.filter(k => D.s[k].k === c).map(k => first[k]), qs = of('q'), os = of('o'), n = (x, v) => x.filter(y => y === v).length;
+  $('bars').innerHTML = [['qo-', qs], ['o-', os]].map(([t, x]) => `<div class="row"><span><b>${t}</b> ${n(x, 2)} dipped, ${n(x, 1)} maybe</span><span class="tr"><i class="y" style="width:${100 * n(x, 2) / x.length}%"></i><i class="m" style="width:${100 * n(x, 1) / x.length}%"></i></span></div>`).join('');
+  const P = {}; K.forEach(k => (P[D.s[k].p] = P[D.s[k].p] || {})[D.s[k].k] = first[k] / 2); const d = Object.values(P).map(x => x.q - x.o), mean = d.reduce((x, y) => x + y, 0) / d.length, se = Math.sqrt(d.reduce((x, y) => x + (y - mean) ** 2, 0) / (d.length - 1) / d.length) || 1e-9;
+  const pts = Math.round(100 * mean), er = Math.round(100 * se);
+  $('verdict').textContent = same < 5 || flip > 1 ? `The difference is ${pts} points (give or take ${er}), but your answers to the repeated strips vary too much for that to count.` : mean >= .15 && mean / se >= 3 ? `You marked ${pts} points more dipping before qo- (give or take ${er}). By the pass mark, your eye backs the finding.` : mean + 1.96 * se < .25 ? `The difference is ${pts} points (give or take ${er}). By the pass mark, your eye goes against the finding.` : `The difference is ${pts} points (give or take ${er}). That doesn't settle it either way.`;
+  let win = 0, all = 0; for (const a of K) if (first[a] === 2) for (const b of K) if (first[b] === 0) { all++; win += D.s[a].c > D.s[b].c ? 1 : D.s[a].c === D.s[b].c ? .5 : 0; }
+  $('eye').textContent = (all ? `Take any strip you called dipped and any you called no dip: the ink measurement picks the same one ${Math.round(100 * win / all)}% of the time (50% would be luck). ` : '') + `You gave the same answer to ${same} of the ${twice} strips you saw twice.`;
+  $('list').innerHTML = K.map(k => { const s = D.s[k]; return `<figure><img loading="lazy" width="${s.w}" height="${s.h}" style="height:auto" alt="The strip uncovered: ${s.L} then ${s.R}" src="data:image/jpeg;base64,${s.b}"><figcaption>${s.f}, line ${s.n}: <b>${s.L} ${s.R}</b>. You said ${W[first[k]]}; the measurement gave ${Math.round(100 * s.c)}%.</figcaption></figure>`; }).join('');
+}
+$('start').onclick = begin; $('back').onclick = back; for (const v of [0, 1, 2]) $('b' + v).onclick = () => answer(v);
+addEventListener('keydown', e => { if (e.metaKey || e.ctrlKey || e.altKey || $('mark').hidden) return; if ('123'.includes(e.key)) { e.preventDefault(); answer(+e.key - 1); } else if (e.key === 'Backspace') { e.preventDefault(); back(); } });
+$('copy').onclick = async () => { const c = $('code'); c.focus(); c.select(); let ok = false; try { await navigator.clipboard.writeText(c.value); ok = true; } catch (e) { try { ok = document.execCommand('copy'); } catch (e2) {} } $('copy').textContent = ok ? 'Copied' : 'Press and hold the code to copy it'; setTimeout(() => $('copy').textContent = 'Copy the code', 2600); };
+$('again').onclick = e => { const b = e.currentTarget; if (b.dataset.sure) { A = []; secs = 0; keep(); delete b.dataset.sure; b.textContent = 'Clear my answers and start again'; show('intro'); label(); examples(); } else { b.dataset.sure = 1; b.textContent = 'Tap again to clear all 100 answers'; } };
+const label = () => { $('start').textContent = A.length >= N ? 'See your results' : A.length ? `Carry on from strip ${A.length + 1}` : 'Start'; };
+const examples = () => { strip($('ex1'), 'x0', D.ex[0], 5.6, 34); strip($('ex2'), 'x1', D.ex[1], 5.6, 34); };
+let w = innerWidth; const ro = new ResizeObserver(() => { if (innerWidth === w) return; w = innerWidth; if (!$('intro').hidden) examples(); else if (!$('mark').hidden) draw(); }); ro.observe(document.documentElement);
+const boot = d => { const l = saved(), use = (d && d.a && d.a.length > (l.a || []).length) ? d : l; A = Array.isArray(use.a) ? use.a.filter(v => v === 0 || v === 1 || v === 2).slice(0, N) : []; secs = +use.t || 0; label(); examples(); };
+const hot = window.claude && window.claude.hot; if (hot && hot.snapshot) hot.snapshot(() => ({ a: A, t: Math.round(secs) })); if (hot && hot.ready) hot.ready(boot); else boot(hot && hot.data || {});
+}
+</script>
+</body>
+</html>

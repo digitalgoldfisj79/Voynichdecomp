@@ -1,0 +1,8 @@
+"""T32 Stage A for herbal A and hand 1 without the drawing breaks.   Usage: python3 s211_links_nodraw.py"""
+import sys; exec(compile(open('/home/claude/scripts/s191_links.py').read().rsplit("if __name__ ==", 1)[0], 's191', 'exec'), globals())
+if __name__ == '__main__':
+    ND = pickle.load(open('work/T33_marks_nodraw.pkl', 'rb')); R = pickle.load(open('work/s76_breaks.pkl', 'rb'))['rows']; nl = collections.Counter((r['f'], r['ln']) for r in R); OK = {p[0] for p in herbal_pairs()[0]}; az = lambda x: re.fullmatch('[a-z]+', x)
+    X = [r for r in R if 'P' in r['u'] and r['kind'] == 0 and ND.get((r['f'], r['ln'], r['i'])) == 1 and 0 < r['i'] < nl[(r['f'], r['ln'])] - 1 and az(r['L']) and az(r['R']) and r['H'] == '1' and r['Lang'] == 'A']; D = json.load(open('work/T32A_period.json')); G = {o['text']: o['group'] for o in json.load(open('work/T28_bounds.json'))}; prose = sorted(d['share'] for k, d in D.items() if G[k] == 'prose'); OUT = {}
+    for k, P in (('herbal A (ZL), no drawing breaks', [(r['f'], U(r['L']), U(r['R'])) for r in X if r['f'] in OK]), ('hand 1, all pages, no drawing breaks', [(r['f'], U(r['L']), U(r['R'])) for r in X])):
+        _, o, n, rd = one((k, P)); s = share(o); OUT[k] = dict(o, n=n, share=s); print(f"{k:38s} n {n:5d} | touch {o['touch'][0]:+.4f} ({o['touch'][1]:.4f}) | left-far {o['left'][0]:+.4f} ({o['left'][1]:.4f}) | right-far {o['right'][0]:+.4f} ({o['right'][1]:.4f}) | both-far {o['both'][0]:+.4f} ({o['both'][1]:.4f}) | share at the touch {s:.0%}, above {np.mean([s > x for x in prose]):.0%} of {len(prose)} prose texts", flush=True)
+    json.dump(OUT, open('work/nodraw_T32A_vms.json', 'w'), indent=1)

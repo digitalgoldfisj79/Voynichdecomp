@@ -1,0 +1,44 @@
+cut,section,windows,nearest family,nearest unit,distance,limit,verdict,second family,distance
+our endings,herbal A,5,word endings,ending from last vowel,0.186,0.131,NONE OF THESE,last letter,0.213
+our endings,pharma,1,word endings,ending from last vowel,0.158,0.131,NONE OF THESE,letters,0.215
+our endings,herbal B,2,word endings,ending from last vowel,0.14,0.131,NONE OF THESE,letters,0.208
+our endings,stars,7,word endings,ending from last vowel,0.156,0.131,NONE OF THESE,letters,0.206
+our endings,quire 13,4,letters,letters,0.157,0.067,NONE OF THESE,last letter,0.171
+last glyph,herbal A,5,last letter,last letter,0.184,0.109,NONE OF THESE,letters,0.402
+last glyph,pharma,1,last letter,last letter,0.222,0.109,NONE OF THESE,letters,0.437
+last glyph,herbal B,2,last letter,last letter,0.232,0.109,NONE OF THESE,letters,0.434
+last glyph,stars,7,last letter,last letter,0.253,0.109,NONE OF THESE,letters,0.465
+last glyph,quire 13,4,last letter,last letter,0.325,0.109,NONE OF THESE,letters,0.53
+last two glyphs,herbal A,5,word endings,ending from last vowel,0.166,0.131,NONE OF THESE,letters,0.198
+last two glyphs,pharma,1,last letter,last letter,0.125,0.109,NONE OF THESE,letters,0.244
+last two glyphs,herbal B,2,last letter,last letter,0.153,0.109,NONE OF THESE,word endings,0.236
+last two glyphs,stars,7,last letter,last letter,0.121,0.109,NONE OF THESE,letters,0.255
+last two glyphs,quire 13,4,last letter,last letter,0.13,0.109,NONE OF THESE,letters,0.285
+last three glyphs,herbal A,5,letters and pairs mixed,letters and pairs mixed,0.103,0.055,NONE OF THESE,"last three letters, letter pairs",0.129
+last three glyphs,pharma,1,word endings,ending from last vowel,0.101,0.131,RESEMBLES,letters and pairs mixed,0.121
+last three glyphs,herbal B,2,word endings,ending from last vowel,0.097,0.131,RESEMBLES,letters and pairs mixed,0.131
+last three glyphs,stars,7,word endings,ending from last vowel,0.119,0.131,RESEMBLES,letters and pairs mixed,0.204
+last three glyphs,quire 13,4,word endings,ending from last vowel,0.147,0.131,NONE OF THESE,"recipe properties, word openings",0.228
+fronts,herbal A,5,word endings,ending from last vowel,0.105,0.131,RESEMBLES,letters and pairs mixed,0.223
+fronts,pharma,1,word endings,ending from last vowel,0.204,0.131,NONE OF THESE,last letter,0.216
+fronts,herbal B,2,word endings,ending from last vowel,0.157,0.131,NONE OF THESE,letters,0.251
+fronts,stars,7,word endings,ending from last vowel,0.132,0.131,NONE OF THESE,letters and pairs mixed,0.24
+fronts,quire 13,4,word endings,ending from last vowel,0.143,0.131,NONE OF THESE,letters,0.226
+first glyph,herbal A,5,last letter,last letter,0.081,0.109,RESEMBLES,letters,0.215
+first glyph,pharma,1,last letter,last letter,0.085,0.109,RESEMBLES,letters,0.27
+first glyph,herbal B,2,last letter,last letter,0.08,0.109,RESEMBLES,letters,0.228
+first glyph,stars,7,last letter,last letter,0.07,0.109,RESEMBLES,letters,0.254
+first glyph,quire 13,4,last letter,last letter,0.082,0.109,RESEMBLES,letters,0.285
+whole vords,herbal A,5,"words (content, as spelled) and syllables",word as spelled,0.108,0.178,RESEMBLES,"every word, small ones as one",0.207
+whole vords,pharma,1,"words (content, as spelled) and syllables",word as spelled,0.087,0.178,RESEMBLES,"every word, small ones as one",0.193
+whole vords,herbal B,2,"words (content, as spelled) and syllables",word as spelled,0.116,0.178,RESEMBLES,"every word, small ones as one",0.224
+whole vords,stars,7,"words (content, as spelled) and syllables",word as spelled,0.13,0.178,RESEMBLES,"every word, small ones as one",0.238
+whole vords,quire 13,4,"words (content, as spelled) and syllables",word as spelled,0.058,0.178,RESEMBLES,"every word, small ones as one",0.114
+build own,herbal B,10,"recipe properties, word openings","recipe properties, medium",0.078,0.126,RESEMBLES,word endings,0.137
+build own,stars,10,"recipe properties, word openings","recipe properties, coarse",0.076,0.126,RESEMBLES,word endings,0.139
+build own,quire 13,10,"recipe properties, word openings","recipe properties, medium",0.089,0.126,RESEMBLES,word endings,0.151
+build fitted,herbal B,10,"recipe properties, word openings","recipe properties, coarse",0.106,0.126,RESEMBLES,word endings,0.166
+build fitted,stars,10,"recipe properties, word openings","recipe properties, coarse",0.095,0.126,RESEMBLES,word endings,0.151
+build fitted,quire 13,10,"recipe properties, word openings","recipe properties, medium",0.147,0.126,NONE OF THESE,word endings,0.208
+"election tables, bare answers",five rows,1,last letter,last letter,0.346,0.109,NONE OF THESE,letters,0.547
+"election tables, question with answer",five rows,1,letters,letters,0.173,0.067,NONE OF THESE,last letter,0.226

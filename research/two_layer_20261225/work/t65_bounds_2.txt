@@ -1,0 +1,4 @@
+== bathing | vords a leaf, median 616.5
+manuscript  front tie 0.100 repeats over shuffle +3.11% | first n vords of each leaf: 120: 0.120, 240: 0.107, 480: 0.092 | beyond leaf 32% | different vords 1390, signs 224, fronts 447; 20 commonest signs 90%, 10 commonest fronts 66% of 6226 vords
+as it was   front tie 0.014 repeats over shuffle +2.40% | first n vords of each leaf: 120: 0.015, 240: 0.018, 480: 0.009 | beyond leaf 51% | different vords 1247, signs 104, fronts 35; 20 commonest signs 61%, 10 commonest fronts 84% of 6260 vords
+S6 strict   front tie 0.052 repeats over shuffle +3.05% | first n vords of each leaf: 120: 0.127, 240: 0.085, 480: 0.052 | beyond leaf 20% | different vords 1202, signs 104, fronts 31; 20 commonest signs 61%, 10 commonest fronts 86% of 6260 vords

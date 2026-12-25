@@ -1,0 +1,13 @@
+"""T33 descriptive: what makes the vord before a drawing look like a line's last vord, and the vord after one like a line's first?  Same features, one at a time.  Usage: python3 s206_edges.py"""
+import sys; sys.argv = ['x', 'none']; exec(compile(open('/home/claude/scripts/s204_clean.py').read().split("\nif __name__ ==", 1)[0], 's204', 'exec'), globals())
+if __name__ == '__main__':
+    pages = herbal_pages(); X, w, e, nb, T, LS, LE, R, Lb = sets4(lambda r: r['f'] in pages, lambda r: r['w']); rg = np.random.default_rng(3206); D = after_before(pages); AP = [(p, b, i + 2) for p, a, b, i, lf, rl in D if not rl]; BP = [(p, a, 4) for p, a, b, i, lf, rl in D if not lf]; t = e >= np.quantile(e, .8); OUT = {}
+    print('weight towards a line start / a line end on each part of the vord alone (SE; planted 0 and 0.72 this many SD apart)')
+    for nm, S in SETS.items():
+        globals()['feats'] = only(S); a = take(R + AP, LS, np.r_[np.zeros(len(R), bool), np.ones(len(AP), bool)], rg, False, 60)[0][1]; b = take(Lb + BP, LE, np.r_[np.zeros(len(Lb), bool), np.ones(len(BP), bool)], rg, True, 60)[0][1]; c = take(R, LS, t, rg, False, 60)[0][1]; d = take(Lb, LE, t, rg, True, 60)[0][1]; OUT[nm] = [list(map(float, x)) for x in (a, b, c, d)]
+        print(f'   {nm:20s} after a drawing {a[0]:+.2f} ({a[1]:.2f}; {a[4]:.1f}) | after a wide space {c[0]:+.2f} ({c[1]:.2f}; {c[4]:.1f}) || before a drawing {b[0]:+.2f} ({b[1]:.2f}; {b[4]:.1f}) | before a wide space {d[0]:+.2f} ({d[1]:.2f}; {d[4]:.1f})', flush=True)
+    globals()['feats'] = FE
+    def tab(V): n = np.array([len(v[1]) for v in V]); return [f'{np.mean(n == k):.0%}' for k in (1, 2, 3, 4, 5)] + [f'{np.mean(n >= 6):.0%}']
+    for nm, V in (('inside the line', Lb), ('before a wide space', [v for v, z in zip(Lb, t) if z]), ('before a drawing', BP), ('line ends', LE)): z = collections.Counter(v[1][-1] for v in V); y2 = collections.Counter(v[1][-2] if len(v[1]) > 1 else '-' for v in V); n = len(V); print(f'   {nm:20s} n {n:4d} | 1, 2, 3, 4, 5, 6+ glyphs: ' + ' '.join(tab(V)) + f' | last glyph y {z["y"] / n:.0%} n {z["n"] / n:.0%} r {z["r"] / n:.0%} l {z["l"] / n:.0%} m/g {(z["m"] + z["g"]) / n:.1%} s {z["s"] / n:.0%} o {z["o"] / n:.0%} | last but one: o {y2["o"] / n:.0%} a {y2["a"] / n:.0%} i {y2["i"] / n:.0%} d {y2["d"] / n:.0%} e {y2["e"] / n:.0%} ch/sh {(y2["ch"] + y2["sh"]) / n:.0%} tall {sum(y2[q] for q in TALL) / n:.0%}')
+    for nm, V in (('inside the line', R), ('after a wide space', [v for v, z in zip(R, t) if z]), ('after a drawing', AP), ('line starts', LS)): print(f'   {nm:20s} n {len(V):4d} | 1, 2, 3, 4, 5, 6+ glyphs: ' + ' '.join(tab(V)))
+    json.dump(OUT, open('work/T33_edges.json', 'w'), indent=1)

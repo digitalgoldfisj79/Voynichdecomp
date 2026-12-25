@@ -1,0 +1,30 @@
+gart: gap old list 279, own lists 5 = 2% of it
+    gart+own - silvatico+own: 3684 (44) v 3700 (40) diff -16.5 SD 60 ratio 0.3
+    gart+own - verse+own: 3684 (44) v 3677 (32) diff +6.8 SD 55 ratio 0.1
+herbal1511: gap old list 612, own lists 200 = 33% of it
+    herbal1511+own - silvatico+own: 3488 (31) v 3700 (40) diff -212 SD 51 ratio 4.1
+    herbal1511+own - verse+own: 3488 (31) v 3677 (32) diff -188.7 SD 45 ratio 4.2
+
+42 ms 0 | latin+own - latin: 2.43 (0.19) v 2.38 (0.14) diff +0.05 SD 0.24 ratio 0.2
+different vords in all ms 4401 | latin+own - latin: 3662 (40) v 3492 (60) diff +170.3 SD 72 ratio 2.4
+types seen once ms 0.687 | latin+own - latin: 0.5475 (0.0066) v 0.5493 (0.006) diff -0.00186 SD 0.0089 ratio 0.2
+commonest vord ms 0.0218 | latin+own - latin: 0.0161 (0.00071) v 0.01875 (0.001) diff -0.002648 SD 0.0012 ratio 2.2
+70 commonest vords ms 0.434 | latin+own - latin: 0.3698 (0.0043) v 0.4009 (0.0087) diff -0.03106 SD 0.0097 ratio 3.2
+different per 1,000 ms 0.495 | latin+own - latin: 0.5233 (0.003) v 0.5021 (0.0066) diff +0.02123 SD 0.0072 ratio 3.0
+place in line, first glyph ms 0.135 | latin+own - latin: 0.1491 (0.0041) v 0.1479 (0.0043) diff +0.001107 SD 0.0059 ratio 0.2
+last glyph to next first ms 0.258 | latin+own - latin: 0.1984 (0.006) v 0.2026 (0.004) diff -0.00427 SD 0.0072 ratio 0.6
+paragraph opens with tall sign ms 0.86 | latin+own - latin: 0.8802 (0.013) v 0.8792 (0.017) diff +0.0009434 SD 0.021 ratio 0.0
+
+42 silvatico - latin: 2.52 (0.22) v 2.38 (0.14) diff +0.14 SD 0.26 ratio 0.5
+42 verse - latin: 1.89 (0.09) v 2.38 (0.14) diff -0.49 SD 0.17 ratio 2.9
+42 gart - latin: 3.07 (0.36) v 2.38 (0.14) diff +0.69 SD 0.39 ratio 1.8
+42 herbal1511 - latin: 2.04 (0.17) v 2.38 (0.14) diff -0.34 SD 0.22 ratio 1.5
+42 silvatico+own - latin+own: 2.46 (0.17) v 2.43 (0.19) diff +0.03 SD 0.25 ratio 0.1
+42 verse+own - latin+own: 2.21 (0.17) v 2.43 (0.19) diff -0.22 SD 0.25 ratio 0.9
+42 gart+own - latin+own: 2.77 (0.26) v 2.43 (0.19) diff +0.34 SD 0.32 ratio 1.1
+42 herbal1511+own - latin+own: 2.14 (0.19) v 2.43 (0.19) diff -0.29 SD 0.27 ratio 1.1
+different per 1,000 {'silvatico': 0.4973, 'verse': 0.5033, 'gart': 0.4738, 'herbal1511': 0.4328, 'latin': 0.5021, 'silvatico+own': 0.5276, 'verse+own': 0.5255, 'gart+own': 0.5273, 'herbal1511+own': 0.5035, 'latin+own': 0.5233}
+70 commonest vords {'silvatico': 0.3997, 'verse': 0.4089, 'gart': 0.4251, 'herbal1511': 0.4813, 'latin': 0.4009, 'silvatico+own': 0.3616, 'verse+own': 0.3842, 'gart+own': 0.361, 'herbal1511+own': 0.4045, 'latin+own': 0.3698}
+commonest vord {'silvatico': 0.0188, 'verse': 0.0235, 'gart': 0.0218, 'herbal1511': 0.025, 'latin': 0.0187, 'silvatico+own': 0.0166, 'verse+own': 0.0201, 'gart+own': 0.0181, 'herbal1511+own': 0.0199, 'latin+own': 0.0161}
+last glyph to next first {'silvatico': 0.2027, 'verse': 0.2131, 'gart': 0.2042, 'herbal1511': 0.2147, 'latin': 0.2026, 'silvatico+own': 0.1977, 'verse+own': 0.2051, 'gart+own': 0.1992, 'herbal1511+own': 0.206, 'latin+own': 0.1984}
+place in line, first glyph {'silvatico': 0.1445, 'verse': 0.1456, 'gart': 0.1473, 'herbal1511': 0.1447, 'latin': 0.1479, 'silvatico+own': 0.1463, 'verse+own': 0.1452, 'gart+own': 0.1488, 'herbal1511+own': 0.1456, 'latin+own': 0.1491}

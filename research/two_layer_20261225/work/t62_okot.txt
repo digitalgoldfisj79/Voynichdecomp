@@ -1,0 +1,38 @@
+zodiac   labels 291 on 12 pages: ok 26% ot 28% qok 0% qot 0% | text 910: ok 12% ot 23% qok 1% qot 0%
+         all four together: labels 54.0%, text 36.2%, difference +17.8% (SE 7.1%, ratio +2.5), times 1.5 | k share: labels 48%, text 35% (SD 4%, ratio +3.5)
+         ok/ot free? labels: 156 vords, 26 remainders seen twice or more, 19 after both; shuffled 17.7 (SD 2.1, ratio +0.6)
+         ok/ot free? text: 318 vords, 40 remainders seen twice or more, 28 after both; shuffled 29.4 (SD 2.4, ratio -0.6)
+bathing  labels 108 on 11 pages: ok 26% ot 20% qok 1% qot 2% | text 6081: ok 5% ot 4% qok 17% qot 4%
+         all four together: labels 49.1%, text 29.9%, difference +19.2% (SE 5.7%, ratio +3.3), times 1.6 | k share: labels 55%, text 72% (SD 6%, ratio -2.7)
+         ok/ot free? labels: 50 vords, 8 remainders seen twice or more, 7 after both; shuffled 5.2 (SD 1.3, ratio +1.4)
+         ok/ot free? text: 550 vords, 29 remainders seen twice or more, 26 after both; shuffled 24.7 (SD 1.6, ratio +0.8)
+stars    labels 71 on 4 pages: ok 18% ot 25% qok 0% qot 1% | text 7547: ok 4% ot 4% qok 4% qot 3%
+         all four together: labels 45.1%, text 15.3%, difference +29.7% (SE 5.0%, ratio +6.0), times 2.9 | k share: labels 41%, text 49% (SD 9%, ratio -1.0)
+         ok/ot free? labels: 31 vords, 0 remainders seen twice or more, 0 after both; shuffled 0.0 (SD 0.0, ratio +0.0)
+         ok/ot free? text: 634 vords, 60 remainders seen twice or more, 44 after both; shuffled 44.6 (SD 3.0, ratio -0.2)
+pharma   labels 224 on 15 pages: ok 17% ot 17% qok 0% qot 0% | text 2210: ok 9% ot 2% qok 8% qot 1%
+         all four together: labels 33.9%, text 20.2%, difference +13.7% (SE 3.6%, ratio +3.9), times 1.7 | k share: labels 49%, text 83% (SD 4%, ratio -7.9)
+         ok/ot free? labels: 76 vords, 11 remainders seen twice or more, 3 after both; shuffled 6.4 (SD 1.6, ratio -2.1)
+         ok/ot free? text: 247 vords, 29 remainders seen twice or more, 18 after both; shuffled 18.9 (SD 2.0, ratio -0.4)
+
+labels with ok-/ot- taken off, most common remainders:
+  zodiac: [('aly', 10), ('al', 8), ('y', 6), ('eey', 6), ('eody', 5), ('ar', 4), ('aldy', 3), ('eoly', 3), ('alar', 3), ('eos', 3), ('aiin', 3), ('am', 3), ('edy', 3), ('ody', 2)]
+  bathing: [('edy', 5), ('ol', 3), ('chdy', 3), ('ain', 3), ('oly', 2), ('al', 2), ('eey', 2), ('aly', 2), ('shy', 1), ('y', 1), ('ork', 1), ('olaiin', 1), ('olor', 1), ('alo', 1)]
+  stars: [('ar', 1), ('olor', 1), ('odar', 1), ('odaly', 1), ('cheody', 1), ('oaly', 1), ('shey', 1), ('ydy', 1), ('ear', 1), ('ys', 1), ('chdy', 1), ('ykchs', 1), ('ol', 1), ('or', 1)]
+  pharma: [('ol', 5), ('or', 3), ('oldy', 3), ('oky', 2), ('aly', 2), ('aldy', 2), ('ar', 2), ('aiin', 2), ('ory', 2), ('y', 2), ('eody', 2), ('orchety', 1), ('yda', 1), ('alyd', 1)]
+labels both forms in all sections: [('aly', 5, 9), ('al', 5, 6), ('ol', 6, 4), ('y', 6, 3), ('ar', 2, 6), ('eey', 5, 3), ('edy', 2, 6), ('eody', 5, 2), ('aldy', 3, 3), ('aiin', 4, 2), ('oly', 1, 4), ('ary', 4, 1), ('or', 2, 3), ('oldy', 2, 3), ('eoly', 3, 1), ('eos', 3, 1)]
+zodiac page: ok, ot, all [('f70v2', 8, 15, 29), ('f70v1', 3, 10, 15), ('f71r', 2, 12, 15), ('f71v', 2, 6, 15), ('f72r1', 2, 6, 15), ('f72r2', 16, 8, 29), ('f72r3', 1, 1, 28), ('f72v3', 10, 6, 29), ('f72v2', 7, 2, 30), ('f72v1', 8, 3, 27), ('f73r', 9, 8, 30), ('f73v', 7, 4, 29)]
+language A text
+   paragraph start  n   216: ok/ot 0.9%, qok/qot 3.7%
+   after other      n  3087: ok/ot 8.3%, qok/qot 4.8%
+   after -n or -r   n  2890: ok/ot 10.0%, qok/qot 5.1%
+   after -y         n  2721: ok/ot 10.0%, qok/qot 12.2%
+   line start       n  1276: ok/ot 9.2%, qok/qot 12.8%
+   after a drawing  n   494: ok/ot 13.8%, qok/qot 1.2%
+language B text
+   paragraph start  n   467: ok/ot 2.6%, qok/qot 1.9%
+   after -y         n  9075: ok/ot 13.0%, qok/qot 26.7%
+   after -n or -r   n  6441: ok/ot 17.0%, qok/qot 5.1%
+   after a drawing  n   208: ok/ot 23.1%, qok/qot 7.7%
+   after other      n  4316: ok/ot 9.5%, qok/qot 7.7%
+   line start       n  1902: ok/ot 4.9%, qok/qot 12.4%

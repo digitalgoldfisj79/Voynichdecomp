@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voynich scribe simulator</title>
+<meta name="claude:search" content="A working simulator of one possible way to write Voynich text: pick one of nine manuscript sections, give it period German, throw two dice and watch a quill write the vords from printed tables. You can read the page back into German, enter throws from real dice, and run a whole book to compare five statistics with the manuscript. Looks like a scribe's oak bench with parchment sheets.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+@font-face{font-family:Vhand;src:url(data:font/woff2;base64,{{VHAND}}) format("woff2")}
+@font-face{font-family:Bookhand;src:url(data:font/woff2;base64,{{BOOKHAND}}) format("woff2")}
+:root{color-scheme:light;--oak:#32261e;--skin:#e4d7c3;--skin2:#d6c6ac;--ink:#33241a;--soft:#6b5645;--green:#2f6b4c;--green2:#dfe9d8;--red:#9a3f28;--blue:#2c4a7c;--lit:#f2c94c;--pale:#f0e6d6}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{scroll-padding-top:16px}
+body{margin:0;color:var(--pale);font:17px/1.5 "EB Garamond",Georgia,serif;overflow-x:clip;background:var(--oak) url({{OAK}}) top center/max(100%,900px) auto}
+h1,h2,h3,p{margin:0}h2{text-wrap:balance;font:500 30px/1.1 "EB Garamond",Georgia,serif}h3{font:600 19px/1.25 "EB Garamond",Georgia,serif}
+.v{font-family:Vhand,monospace;font-weight:400;line-height:1.5}.sheet{background:var(--skin) url({{PARCH}}) center/cover;color:var(--ink);box-shadow:0 10px 28px #0008,0 1px 0 #fff5 inset;border-radius:3px}
+button,select,textarea{font:inherit;color:inherit}button{cursor:pointer;min-height:44px;border:1px solid #0000;border-radius:5px;padding:6px 14px;background:#0000}
+:focus-visible{outline:3px solid var(--lit);outline-offset:2px}.scroll{overflow-x:auto}.scroll>*{flex:none}
+.go{background:var(--green);color:#fff;font-weight:600}.go:hover{background:#275c41}.alt{border-color:#33241a66;background:#fff4}.alt:hover{background:#fff8}button:disabled{opacity:.45;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{max-width:1200px;margin:auto;padding:26px max(16px,3vw) 10px}h1{font:500 clamp(34px,6vw,50px)/1.02 "EB Garamond",Georgia,serif;letter-spacing:-.01em}header p{max-width:60ch;margin-top:8px;line-height:1.35}
+#secs{display:flex;gap:8px;max-width:1200px;margin:auto;padding:6px max(16px,3vw) 14px}#secs button{border-color:#f0e6d655;white-space:nowrap;background:#1d1510aa}#secs button[aria-pressed=true]{background:var(--skin);color:var(--ink);font-weight:600}
+</style>
+<header><h1>Voynich scribe simulator</h1><p>Give the scribe a German book, a sheet of tables and two dice, and watch him write. Nobody knows that it was done this way.</p></header>
+<nav id="secs" class="scroll" aria-label="Section of the manuscript"></nav>
+
+<style>
+.desk{max-width:1200px;margin:auto;padding:0 max(16px,3vw) 40px;display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}.desk .sheet{padding:14px 16px 16px}
+@media(min-width:700px){.desk{grid-template-columns:minmax(290px,5fr) minmax(0,7fr);align-items:start}.left,.right{display:grid;gap:16px}}@media(max-width:699px){.left,.right{display:contents}}
+#book .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap}#book select{flex:1 1 170px;min-height:44px;font-size:16px;border:1px solid #33241a55;border-radius:5px;background:#fff5;padding:0 8px}
+#text{font:21px/1.5 Bookhand,"EB Garamond",serif;margin-top:8px;max-height:98px;overflow-y:auto;position:relative}#text b{font-weight:400;border-bottom:2px solid #2f6b4c88}#text b.done{border-bottom-color:#33241a33;color:#7a6553}#text b.next{background:var(--lit);border-color:var(--ink);box-shadow:0 0 0 3px var(--lit)}
+#own textarea{width:100%;min-height:110px;margin:10px 0 8px;font-size:16px;border:1px solid #33241a66;border-radius:5px;background:#fff8;padding:8px}.note{font-size:15px;line-height:1.4;color:var(--soft);margin-top:6px}details summary{cursor:pointer;min-height:30px;display:inline-flex;align-items:center;font-size:15px;color:var(--soft);text-decoration:underline;text-underline-offset:3px}details summary::-webkit-details-marker{display:none}
+</style>
+<main class="desk"><div class="left">
+<section id="book" class="sheet" aria-label="The German book"><div class="top"><select id="passage" aria-label="Passage"></select><button id="mine" class="alt" type="button">Use my German</button></div>
+<form id="own" hidden><textarea id="mytext" aria-label="Your German text" spellcheck="false" maxlength="4000">Das kraut ist heiz und trocken in dem dritten grad. Nim das saft und die wurzel, seud es mit wein und trink es, so ist es gut.</textarea><button class="go" type="submit">Write this</button> <button class="alt" type="button" id="back2">Cancel</button></form>
+<div id="text" tabindex="0" aria-label="German text; the marked words are his notes"></div><p class="note" id="kept"></p><details id="en"><summary>In English</summary><p class="note"></p></details></section>
+
+<style>
+#bench{background:#17100cd9;border:1px solid #f0e6d62e;border-radius:6px;padding:0 16px 16px;overflow:hidden}.throw{display:flex;gap:20px;align-items:center;min-height:82px;padding-block:6px}.dice{display:flex;gap:22px;padding:4px 6px}
+.die{width:54px;height:54px;min-height:0;padding:0;perspective:320px;border:0;background:none}.cube{display:block;width:100%;height:100%;position:relative;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.face{position:absolute;inset:0;border-radius:8px;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:6px;background:linear-gradient(135deg,#f3e7c9,#d9c49a);box-shadow:inset 0 0 6px #7a5a2c88}.dark .face{background:linear-gradient(135deg,#6b3a22,#40200f);box-shadow:inset 0 0 6px #0009}
+.face i{width:9px;height:9px;border-radius:50%;place-self:center;background:#3a2413;box-shadow:0 0 0 2px #f3e7c9,0 0 0 3px #3a241399}.dark .face i{background:#f0dcb4;box-shadow:0 0 0 2px #5a2f1b,0 0 0 3px #f0dcb466}
+#say{flex:1;font-size:17px;line-height:1.35}#steps{display:grid;gap:10px;margin:14px 0 4px;min-height:214px;align-content:start}@media(max-width:699px){#steps{min-height:236px}}.step p{line-height:1.35}.step b{color:#fff}.cells{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:6px;border:1px solid #f0e6d640;border-radius:4px;overflow:hidden;background:var(--skin);color:var(--ink);max-width:420px}.cells.c3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:260px}.cells>span{text-align:center;padding:2px 1px 4px;border-left:1px solid #33241a22;font-size:15px;line-height:1.3}.cells>span:first-child{border:0}.cells small{display:block;font-size:13px;color:var(--soft)}.cells .v{font-size:19px;line-height:1.35;display:block}.cells .hit{background:var(--lit)}
+.act{display:flex;flex-wrap:wrap;gap:8px}.act .alt{background:#fff1;border-color:#f0e6d655}.act .alt:hover{background:#fff3}#throw{flex:1 1 100px;font-size:18px}.mode{margin-top:12px;display:flex;gap:8px;align-items:center;font-size:16px}input[type=checkbox]{width:22px;height:22px;accent-color:var(--green);flex:none}
+</style>
+<section id="bench" aria-label="Writing and dice"><div id="close"><canvas id="cu"></canvas><svg id="quill" viewBox="0 0 190 90" aria-hidden="true"><path d="M0 90 9 74 24 66 190 3 190 14 33 77 20 86Z" fill="#e9dcbc"/><path d="M0 90 9 74 24 66 34 62 40 74 33 77 20 86Z" fill="#6d4a2b"/><path d="M0 90 9 77 17 75 16 83Z" fill="#23160d"/><path d="M33 77 190 14 190 10 30 73Z" fill="#a98f63"/></svg><div id="eva"></div></div><div class="throw"><div class="dice" id="dice"></div><p id="say" aria-live="polite"></p></div>
+<div class="act"><button id="throw" class="go" type="button">Throw</button><button id="line" class="alt" type="button">One line</button><button id="page" class="alt" type="button">Whole page</button><button id="undo" class="alt" type="button">Undo</button><button id="again" class="alt" type="button">New page</button></div>
+<div class="act" id="closeq" hidden><button class="go" type="button" id="cy">Close up</button><button class="alt" type="button" id="cn">Leave the space</button><button class="alt" type="button" id="cr">Let chance decide</button></div>
+<div id="steps"></div>
+<label class="mode"><input type="checkbox" id="mydice"> I’ll throw my own dice and enter them</label></section>
+</div><div class="right">
+
+<style>
+#folio{padding:0!important;overflow:hidden}#close{position:relative;height:132px;margin:0 -16px;overflow:hidden;background:var(--skin) url({{PARCH}}) center/cover;color:var(--ink)}#close canvas{position:absolute;inset:0;width:100%;height:100%}#quill{position:absolute;left:0;top:0;width:190px;height:90px;overflow:visible;pointer-events:none;will-change:transform}#eva{position:absolute;left:16px;bottom:5px;font-size:16px;color:var(--soft)}#eva b{color:var(--ink);font-weight:600}
+#folwrap{overflow-x:auto}#folbox{position:relative}#folbox canvas{display:block}#lit{position:absolute;inset:0;pointer-events:none}#plant{position:relative;max-width:560px;margin:0 auto;aspect-ratio:700/782}#plant img{position:absolute;inset:0;width:100%;height:100%}#paint{opacity:0;transition:opacity 2.4s}.painted #paint{opacity:1}
+.bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;padding:8px 16px 14px;font-size:16px}.bar label{display:flex;gap:8px;align-items:center;min-height:44px}
+#read p.big{font-size:19px;line-height:1.55;margin-top:4px}#read i{color:var(--soft)}#read .ok{color:var(--green);font-weight:600}
+</style>
+<section id="folio" class="sheet" aria-label="The folio he is writing">
+<div id="folwrap"><div id="folbox"><canvas id="fol" role="img"></canvas><canvas id="lit"></canvas></div></div><div id="plant" hidden><img id="inkimg" alt="Line drawing of the plant on folio 26v" src="{{INK}}"><img id="paint" alt="" src="{{PAINT}}"></div>
+<div class="bar"><label><input type="checkbox" id="glow" checked> Light up the notes</label><button class="alt" type="button" id="copy">Copy the text</button><span id="count"></span></div></section>
+<section id="read" class="sheet"><h3>Read back from the page alone</h3><p class="big" id="got"></p><p class="note" id="gotn"></p><details id="every"><summary>Every throw on this page</summary><button class="alt" type="button" id="copyt">Copy as a table</button><div class="scroll"><table id="thr"></table></div></details></section>
+</div></main>
+
+<style>
+.band{background:var(--skin) url({{PARCH}}) center/cover;color:var(--ink);padding:clamp(30px,5vw,56px) max(16px,3vw)}.in{max-width:1120px;margin:auto}.band .lead{max-width:62ch;margin:8px 0 18px}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}.ctl select{min-height:44px;font-size:16px;border:1px solid #33241a55;border-radius:5px;background:#fff6;padding:0 8px}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:16px;padding:8px 0;border-bottom:2px solid var(--ink)}.key span{display:flex;gap:7px;align-items:center}.mk{width:13px;height:13px;display:inline-block;flex:none}.mk.g{border:2px solid var(--soft);background:var(--skin)}.mk.m{width:5px;height:20px;background:var(--ink)}.mk.r{border-radius:50%;background:var(--green)}.mk.w{border-radius:50%;border:2px solid var(--green)}
+.fig{display:grid;grid-template-columns:minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid #33241a44}@media(min-width:760px){.fig{grid-template-columns:minmax(0,4fr) minmax(0,6fr);align-items:center}}.fig h3 small{display:block;font:italic 400 16px/1.3 "EB Garamond",Georgia,serif;color:var(--soft)}
+.track{position:relative;height:30px;margin:2px 10px}.track::before{content:"";position:absolute;left:-10px;right:-10px;top:14px;height:2px;background:#33241a55}.track .mk{position:absolute;top:50%;transform:translate(-50%,-50%)}.track .r{width:17px;height:17px;transition:left .6s}.nums{display:grid;grid-template-columns:1fr 1fr 1fr minmax(0,1.2fr);font-size:17px}.nums b{font-weight:600}.nums .close{color:var(--green);font-weight:600}.nums .far{color:var(--red);font-weight:600}.nums span{display:flex;gap:6px;align-items:center;line-height:1.2}
+fieldset{border:0;padding:0;margin:20px 0 0}legend{font:600 19px/1.3 "EB Garamond",Georgia,serif;padding:0}.sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:2px 24px;margin-top:6px}.sw label{display:flex;gap:10px;align-items:center;min-height:44px;font-size:16px;line-height:1.3}
+</style>
+<section class="band" id="figs"><div class="in"><h2>How close does a whole book get?</h2><p class="lead">The page writes the running text of every folio, in all nine sections, by the same rules and with fresh throws. Labels and marginalia are left out. Then it counts five things. The rules were tuned on the manuscript itself, so this shows a fit. It proves nothing.</p>
+<div class="ctl"><button id="run" class="go" type="button">Write another book</button><select id="which" aria-label="Which sections to count"></select><span id="ran" aria-live="polite"></span></div>
+<div class="key"><span><i class="mk g"></i>Plain German</span><span><i class="mk m"></i>The manuscript</span><span><i class="mk r"></i>These rules</span><span id="kw" hidden><i class="mk w"></i>With every rule in</span></div><div id="rows"></div>
+<fieldset><legend>Leave a rule out and see what it was buying</legend><div class="sw" id="sw"></div></fieldset></div></section>
+
+<style>
+#tables{padding:clamp(30px,5vw,56px) max(16px,3vw)}#tables>div{max-width:1120px;margin:auto}#tables .lead{max-width:62ch;margin:8px 0 18px}#tables .sheet{padding:16px;margin-bottom:16px}
+.words{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr));gap:0 22px;margin-top:8px}.words div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:baseline;border-bottom:1px solid #33241a2b;padding:1px 4px}.words i{color:var(--soft);font-size:15px}.words .v{font-size:20px}.hit{background:var(--lit)!important}
+table{border-collapse:collapse;font-size:15px;margin-top:8px}th,td{border:1px solid #33241a2b;padding:1px 6px;text-align:center;white-space:nowrap}th{font-weight:600}td.v{font-size:19px;line-height:1.45}.name{position:sticky;left:0;background:#ddcfb7;text-align:left;font-weight:600}#thr td{font-size:15px;text-align:left}
+footer{padding:clamp(26px,4vw,48px) max(16px,3vw);background:var(--green);color:#fff}footer div{max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 36px}footer h3{margin-bottom:4px}
+</style>
+<section id="tables"><div><h2>The table sheet: <span id="tname"></span></h2><p class="lead" id="tlead"></p>
+<div class="sheet"><h3>Words and their endings</h3><div class="words" id="words"></div></div>
+<div class="sheet"><h3>Fillers</h3><p class="note">Light die 4: the first six. Light die 3: the last six. The dark die picks the place. A dash is a bare vord: throw again.</p><div class="scroll"><table id="ft"></table></div><p class="note">Bare vords, by the dark die:</p><div class="scroll"><table id="bare"></table></div></div>
+<div class="sheet"><h3>Fronts</h3><p class="note">The row is what stands before, then the first letter of the ending. Light die first, then dark. A dash means no front.</p><p class="note" id="nomiss" hidden>This section has no text in some places, so some rows are missing. There he reads the row “after anything else”.</p><div class="scroll"><table id="fr"></table></div></div></div></section>
+<footer><div><section><h3>What this is</h3><p>One set of rules that a scribe could follow with a book, a table sheet and two dice. German is a working assumption. No source says that any of this happened.</p></section><section><h3>What it cannot do</h3><p>Read the manuscript. Which ending stands for which word was made up for this, so the lists say nothing about a real folio.</p></section><section><h3>Where it comes from</h3><p>The fronts, endings and fillers were counted in the ZL3b transliteration, on half of each section, and used to write the other half. The script is traced from folios 26v and 31r (a few rare signs, such as z and v, are drawn as plain letters), and the plant is from 26v (Beinecke MS 408, Yale University Library). The German is from books of about 1300 to 1496, chosen by subject. Nobody knows the subject of the text folios or the Rosettes, so those choices are guesses.</p></section></div></footer>
+
+<script>
+{
+const DATA={{DATA}};
+const PEN={{PEN}};
+const FIG={{FIG}};
+
+/* ---------- the rules, the reader and the counting ---------- */
+{{ENGINE}}
+/* ---------- the pen ---------- */
+const $=id=>document.getElementById(id), el=(t,a={},...k)=>{ const e=document.createElement(t); for(const x in a) x==='class'?e.className=a[x]:x==='text'?e.textContent=a[x]:e.setAttribute(x,a[x]); e.append(...k); return e };
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches, NIB=.19, INK='#3b291b', GAP=1.15;
+const gauss=r=>Math.sqrt(-2*Math.log(1-r()))*Math.cos(6.2832*r());
+function smooth(P,n){ const Q=[[2*P[0][0]-P[1][0],2*P[0][1]-P[1][1]],...P,[2*P.at(-1)[0]-P.at(-2)[0],2*P.at(-1)[1]-P.at(-2)[1]]], out=[];
+  for(let i=1;i<Q.length-2;i++){ const [p0,p1,p2,p3]=[Q[i-1],Q[i],Q[i+1],Q[i+2]], d=(a,b)=>Math.max(Math.sqrt(Math.hypot(a[0]-b[0],a[1]-b[1])),1e-4), t1=d(p0,p1), t2=t1+d(p1,p2), t3=t2+d(p2,p3);
+    for(let j=0;j<n;j++){ const t=t1+(t2-t1)*j/n, m=(a,b,x,y)=>[0,1].map(k=>((y-t)*a[k]+(t-x)*b[k])/(y-x)), A1=m(p0,p1,0,t1), A2=m(p1,p2,t1,t2), A3=m(p2,p3,t2,t3); out.push(m(m(A1,A2,0,t2),m(A2,A3,t1,t3),t1,t2)) } }
+  out.push(P.at(-1)); return out }
+// strokes of a vord in small-letter units with the unevenness of a hand, where each sign starts, and the width
+function penVord(w,seed){ const r=rng(seed), g=()=>gauss(r), S=[], at=[]; let x=0; const T=glyphs(w); let ci=0;
+  T.forEach((t,i)=>{ const [st,adv]=PEN[t]||PEN.o, sx=1.1+.05*g(), sy=1+.05*g(), sl=.03*g(), dy=.035*g(); if(t==='o'&&T[i-1]==='q') x-=.06; for(let k=0;k<t.length;k++) at[ci++]=x;
+    for(const p of st) S.push(smooth(p.map(([a,b])=>[x+a*sx+sl*b+.012*g(),(b<1.2||'dlnrsmg'.includes(t)||t==='sh'?b:1.2+(b-1.2)*.86)*sy+dy+.012*g()]),9)); x+=adv*sx+.05*g()+('ktpf'.includes(t[0])?.12:.09) });
+  at.push(x); return {S,at,w:x} }
+const nx=Math.cos(.698)*NIB/2*.75, ny=Math.sin(.698)*NIB/2*.75;
+function ink(c,p,u,x,y,from=0,to=p.length-1){ if(to<=from) return; c.beginPath(); for(let i=from;i<to;i++){ const a=p[i], b=p[i+1], X=(v,s)=>x+(v[0]+s*nx)*u, Y=(v,s)=>y-(v[1]+s*ny)*u; const cr=(b[0]-a[0])*ny-(b[1]-a[1])*nx; if(cr>0){ c.moveTo(X(a,-1),Y(a,-1)); c.lineTo(X(a,1),Y(a,1)); c.lineTo(X(b,1),Y(b,1)); c.lineTo(X(b,-1),Y(b,-1)) } else { c.moveTo(X(a,-1),Y(a,-1)); c.lineTo(X(b,-1),Y(b,-1)); c.lineTo(X(b,1),Y(b,1)); c.lineTo(X(a,1),Y(a,1)) } c.closePath() } c.fill();
+  c.beginPath(); c.moveTo(x+p[from][0]*u,y-p[from][1]*u); for(let i=from+1;i<=to;i++) c.lineTo(x+p[i][0]*u,y-p[i][1]*u); c.stroke() }
+function pens(c,u){ c.fillStyle=c.strokeStyle=INK; c.lineWidth=Math.max(NIB*.5*u,.7); c.lineCap=c.lineJoin='round' }
+
+/* ---------- the sections ---------- */
+const SECS=[['herbalA','Herbal A'],['herbalB','Herbal B'],['astro','Astronomy'],['text','Text and marginalia'],['zodiac','Zodiac'],['baths','Baths'],['rosettes','Rosettes'],['pharma','Pharmaceutical'],['stars','Stars']], NAME=Object.fromEntries(SECS);
+for(const s in DATA.sec) for(const t of DATA.sec[s].t){ for(const k in t.ft) t.ft[k]=t.ft[k].split(' '); for(const k in t.fr) t.fr[k]=t.fr[k].split(' ') }
+const FORMS=new Map; for(const w in DATA.forms) for(const f of DATA.forms[w].split(' ')) if(!FORMS.has(f)) FORMS.set(f,w);
+const ROWS=[['para','First of a paragraph'],['line','First of a line'],['y','After a vord in y'],['other','After anything else']], RN={para:'first of a paragraph',line:'first of a line',y:'after a vord in y',other:'after anything else'};
+let store={}; try{ store=JSON.parse(localStorage.getItem('vsim2')||'{}') }catch(e){}
+const hot=self.claude?.hot; if(hot?.data?.sec) store=hot.data;
+const st={sec:DATA.sec[store.sec]?store.sec:'herbalB',pre:store.pre|0,own:store.own||''}; const save=()=>{ const o={sec:st.sec,pre:st.pre,own:st.own}; try{ localStorage.setItem('vsim2',JSON.stringify(o)) }catch(e){} return o }; hot?.snapshot?.(save);
+const S=()=>DATA.sec[st.sec], T=()=>S().t[0];
+
+/* ---------- one page being written ---------- */
+const rowOf=(row,k)=>T().miss.includes(k?row+'|'+k:row)?'other':row;
+let pg, items=[], busy=0, auto=null, faces=[5,2];
+function tokens(){ if(st.pre>=0) return S().pre[st.pre].tok; return st.own.split(/(\s+)/).filter(x=>x.trim()).map(w=>[w,S().words.indexOf(FORMS.get(w.toLowerCase().replace(/[^a-zäöüß]/g,''))||'')]) }
+function begin(film){
+  stop(); const P=st.pre>=0?S().pre[st.pre]:null, tok=tokens(), notes=[], where=[]; tok.forEach(([,n],i)=>{ if(n>=0){ notes.push(T().strip[n]); where.push(i) } });
+  const lay=P?P.lay:[], fill=lay.length?Math.round(lay.slice(0,-1).reduce((a,b)=>a+b,0)/Math.max(1,lay.length-1))||9:9, lines=[]; for(let i=0;i<90;i++) lines.push([i===0&&!P?.ring?1:0,lay[i]||fill]);
+  const F=film&&P?.film; pg={ring:!!P?.ring,tok,notes,where,lines,given:F?{own:F.own,ownf:F.ownf}:null,inputs:[],marks:[],film:!!F}; items=[]; $('folio').classList.remove('painted'); replay([]);
+  if(F){ const q=[]; for(const v of F.v){ q.push([v[0],v[1]]); q.push([v[2],v[3]]) } let k=0; while(k<q.length||pg.ask?.ask==='close') feed(pg.ask.ask==='close'?!!F.v[(k>>1)-1][4]:q[k++]); faces=q.at(-1) }
+  else if(!$('mydice').checked) while(pg.ask?.step==='own'||pg.ask?.step==='ownf') feed(roll());
+  drawBook(); show(); layout()
+}
+const roll=()=>[1+(Math.random()*6|0),1+(Math.random()*6|0)];
+function replay(inputs){ pg.gen=scribe(T(),pg.lines,pg.notes,ALLRULES,pg.given); pg.inputs=[]; pg.marks=[]; pg.vords=[]; pg.what=null; pg.set=[]; items=[]; pull(pg.gen.next()); for(const x of inputs) feed(x) }
+function pull(r){ for(;;){ const v=r.value; if(r.done){ pg.ask=null; return } if(v.ask){ pg.ask=v; if(v.step==='what'){ pg.marks.push(pg.inputs.length); if(v.i===0&&used()===pg.notes.length&&pg.vords.length){ pg.ask=null; pg.marks.pop() } } return }
+    if(v.say==='own'||v.say==='ownf') pg.set.push(v); if(v.say==='ready') pg.page=v; if(v.say==='what') pg.what=v; if(v.say==='vord'){ pg.vords.push(v); const p=penVord(v.part,pg.vords.length*7919+17); items.push({...p,v}) } r=pg.gen.next() } }
+function feed(x){ pg.inputs.push(x); pull(pg.gen.next(x)) }
+const used=()=>pg.vords.reduce((a,v)=>a+(v.note>=0),0);
+const lines=()=>{ const o=[]; for(const v of pg.vords){ (o[v.line]??=[]); v.closed?o[v.line][o[v.line].length-1]+=v.part:o[v.line].push(v.part) } return o };
+
+/* ---------- the book ---------- */
+function drawBook(){ const t=$('text'); t.replaceChildren(); pg.span=[]; pg.tok.forEach(([w,n],i)=>{ if(n>=0){ const b=el('b',{text:w.replace(/s(?=[a-z])/g,'ſ')}); pg.span.push(b); t.append(b,' ') } else t.append(w.replace(/s(?=[a-z])/g,'ſ')+' ') });
+  $('kept').textContent=`${pg.notes.length} of ${pg.tok.length} words are on his list. The rest is dropped.`; const P=st.pre>=0?S().pre[st.pre]:null; $('en').hidden=!P; if(P) $('en').querySelector('p').textContent=P.en }
+function markBook(){ const u=used(), t=$('text'); pg.span.forEach((b,i)=>{ b.className=i<u?'done':i===u&&pg.ask?'next':'' }); const b=pg.span[Math.min(u,pg.span.length-1)]; if(b) t.scrollTop=b.offsetTop-t.clientHeight/2+12 }
+
+/* ---------- dice ---------- */
+const PIP={1:[5],2:[1,9],3:[1,5,9],4:[1,3,7,9],5:[1,3,5,7,9],6:[1,3,4,6,7,9]}, POS={1:'',2:'rotateY(90deg)',3:'rotateX(90deg)',4:'rotateX(-90deg)',5:'rotateY(-90deg)',6:'rotateY(180deg)'}, TURN={1:[0,0],2:[0,-90],3:[-90,0],4:[90,0],5:[0,90],6:[0,180]}, spin=[[0,0],[0,0]];
+['light','dark'].forEach((n,d)=>{ const c=el('span',{class:'cube'}); for(let f=1;f<7;f++){ const e=el('span',{class:'face'}); e.style.transform=POS[f]+' translateZ(27px)'; for(const p of PIP[f]){ const i=el('i'); i.style.gridArea=`${(p-1)/3+1|0}/${(p-1)%3+1}`; e.append(i) } c.append(e) } const b=el('button',{class:'die '+n,type:'button'},c); b.onclick=()=>{ if(!$('mydice').checked||busy) return; faces=[...faces]; faces[d]=faces[d]%6+1; setDice(0); show() }; $('dice').append(b) });
+function setDice(tumble){ [...$('dice').children].forEach((b,d)=>{ const f=faces[d], c=b.firstChild; if(tumble){ spin[d][0]+=360*(1+(Math.random()*2|0)); spin[d][1]+=360*(d?-1:1) } c.style.transform=`rotateX(${spin[d][0]+TURN[f][0]-10}deg) rotateY(${spin[d][1]+TURN[f][1]+(f===3||f===4?0:12)}deg)`; b.setAttribute('aria-label',`${d?'Dark':'Light'} die: ${f}`); b.tabIndex=$('mydice').checked?0:-1 }) }
+
+/* ---------- saying what each throw means ---------- */
+const V=x=>el('span',{class:'v',text:x||'–'}), dash=x=>x&&x!=='-'?x:'–';
+function cells(list,hit,heads){ const g=el('div',{class:'cells'+(list.length===3?' c3':'')}); list.forEach((x,i)=>{ const c=el('span',{},el('small',{text:heads?heads[i]:i+1}),x&&x!=='-'?V(x):'–'); if(i===hit) c.classList.add('hit'); if(x.length>6) c.lastChild.style.fontSize='15px'; g.append(c) }); return g }
+function para(...k){ return el('p',{},...k) } const B=t=>el('b',{text:t});
+function sayWhat(w){ const d=el('div',{class:'step'}), n=`${w.a} and ${w.b}. `, t=T(); let f=w.forced==='end'?`The last vord of a line is always a filler, so ${w.a} counts as ${w.a===5?4:3}. `:w.forced==='out'?`The notes have run out, so ${w.a} counts as ${w.a===5?4:3}. `:'';
+  if(w.why==='note'){ const i=t.strip.indexOf(w.e); d.append(para(n,'The next note: ',B(S().words[i]),`, ${S().gloss[i]}. Its ending on the word list:`),one(w.e)) }
+  else if(w.why==='own') d.append(para(n+'One of this page’s own fillers, the '+['first','second','third'][(w.b-1)>>1]+' of three:'),cells(pg.page.own,(w.b-1)>>1,['1–2','3–4','5–6']));
+  else if(w.why==='above') d.append(para(n+'The ending of the vord right above is a filler. Take it again:'),one(w.e));
+  else{ const six=w.at<6?0:6; d.append(para(n+f+(w.i===0&&pg.lines[w.line][0]&&w.a<3?`On the first vord of a paragraph ${w.a} counts as ${w.a===1?3:4}. `:w.a===2&&!f?'Nothing to take from above, so it counts as 4. ':'')+(w.e==='-'?'A dash: he writes a bare vord. ':'A filler. ')+`Row “${RN[rowOf(w.row)]}”, ${six?'last':'first'} six:`),cells(t.ft[w.row].slice(six,six+6),w.at-six)) } return d }
+const one=(e,)=>{ const g=el('div',{class:'cells'}); g.style.cssText='width:max-content;grid-template-columns:auto'; const c=el('span',{class:'hit'},V(e)); c.style.padding='2px 14px 4px'; g.append(c); return g };
+function sayFront(v){ const d=el('div',{class:'step'}), n=`${v.A} and ${v.B}. `, t=T();
+  if(v.how==='bare') d.append(para(n+'The dark die picks the bare vord:'),cells(t.bare,v.B-1));
+  else if(v.how==='own') d.append(para(n+`That makes seven: this page’s own front for an ending in ${v.kind}:`),one(v.front||'-'));
+  else if(v.how==='same') d.append(para(n+'A double: the same front as the last vord:'),one(v.front||'-'));
+  else{ const s=Math.floor(v.col/6)*6; d.append(para(n+(v.how==='turned'?'Seven, on the first vord of a paragraph: turn the dark die over. ':'')+`The front. Row “${RN[rowOf(v.row,v.kind)]}”, ending in ${v.kind}, light die ${['1 or 2','3 or 4','5 or 6'][s/6]}:`),cells(t.fr[v.row+'|'+v.kind].slice(s,s+6),v.col-s)) }
+  if(v.closed) d.append(para('He leaves no space: the pair closes up.')); return d }
+let pick=null;
+function show(){
+  const a=pg.ask, mine=$('mydice').checked, box=$('steps'), last=pg.vords.at(-1), mid=a&&(a.step==='front'||a.step==='bare'), cq=a?.ask==='close';
+  setDice(0); box.replaceChildren(); const v=pick??last;
+  if(cq||mid){ box.append(sayWhat(pg.what)) } else if(a&&(a.step==='own'||a.step==='ownf')){ box.append(para(`So far: own fillers ${pg.set.filter(x=>x.say==='own').map(x=>x.got).join(', ')||'none'}; own fronts ${pg.set.filter(x=>x.say==='ownf').map(x=>x.kind+' '+(x.got||'–')).join(', ')||'none'}.`)) } else if(v){ box.append(sayWhat({...v,why:v.how==='bare'?'table':v.why,at:v.at}),sayFront(v)) }
+  else if(pg.page) box.append(para('Own fillers for this page:'),cells(pg.page.own,-1,['1–2','3–4','5–6']),para('Own fronts, for endings in a, e, o and y: ',...['a','e','o','y'].flatMap((k,i)=>[i?', ':'',V(dash(pg.page.ownf[k]))])));
+  const say=$('say'); if(!a) say.textContent=pg.notes.length?'The notes are all in. The folio is done.':'None of these words is on this section’s list. Try others, or another section.'; else if(cq) say.textContent='The last two fit together. Two times in three he leaves out the space.'; else say.textContent=a.step==='own'?`Before he starts: throw for this page’s own filler ${a.i+1} of 3.`:a.step==='ownf'?`Now this page’s own front for endings in ${a.kind}. A seven is thrown again.`:mid?(a.step==='bare'?'Second throw: which bare vord?':'Second throw: which front?'):`${pick?'Vord picked on the folio. ':''}Next, the first throw: what comes next?`; if(mine&&a&&!cq&&!pg.vords.length) say.textContent+=' Tap the dice until they match yours.';
+  $('throw').textContent=auto?'Pause':mine?'Use this throw':'Throw'; $('throw').disabled=!a||cq; for(const i of ['line','page']){ $(i).hidden=mine; $(i).disabled=!a||!pg.notes.length } $('undo').disabled=!pg.vords.length; $('closeq').hidden=!(cq&&mine);
+  document.querySelectorAll('#tables .hit').forEach(e=>e.classList.remove('hit')); const h=(cq||mid)?pg.what:v; if(h){ if(h.why==='note') $('w'+T().strip.indexOf(h.e))?.classList.add('hit'); else if(h.at>=0) $(`f-${rowOf(h.row)}-${h.at}`)?.classList.add('hit') } if(!mid&&!cq&&v){ if(v.how==='bare') $('b'+(v.B-1))?.classList.add('hit'); else if(v.col>=0) $(`r-${rowOf(v.row,v.kind)}-${v.kind}-${v.col}`)?.classList.add('hit') }
+  markBook(); readOut(); if(!a&&pg.vords.length){ $('folio').classList.add('painted'); setTimeout(()=>$('folwrap').scrollLeft=0,500) } else $('folio').classList.remove('painted')
+}
+function readOut(){ const L=lines(), r=readBack(T(),L), got=$('got'), w=r.map(x=>T().strip.indexOf(x.e)); got.replaceChildren(); if(!r.length) got.textContent='Nothing yet: only fillers so far.'; w.forEach((i,k)=>{ if(k) got.append(' · '); got.append(S().words[i]+' ',el('i',{text:S().gloss[i]})) });
+  const put=pg.notes.slice(0,used()), same=put.length===r.length&&put.every((e,i)=>e===r[i].e); $('gotn').replaceChildren(el('span',{class:same?'ok':'',text:same?`${r.length===1?'1 note':r.length+' notes'} written, ${r.length} read back, in order. `:`${put.length} written, ${r.length} read. `}),'The reader sees only the vords and the word list.'); const one=(n,w)=>`${n} ${w}${n===1?'':'s'}`; $('count').textContent=`${one(L.flat().length,'vord')}, ${one(L.length,pg.ring?'ring':'line')}`; $('fol').setAttribute('aria-label','Written so far: '+L.map(l=>l.join(' ')).join(' / ')); $('gotn').hidden=!put.length;
+  if($('every').open) throws() }
+const TH=['Line','Throw 1','What','Throw 2','Front','Ending','Written'], trow=v=>[v.line+1,`${v.a} ${v.b}`,v.how==='bare'?'bare':v.why==='note'?S().words[T().strip.indexOf(v.e)]:v.why==='own'?'own filler':v.why==='above'?'from above':'filler',`${v.A} ${v.B}`,v.front||'–',v.end||'–',(v.closed?'closed up: ':'')+v.w];
+function throws(){ $('thr').replaceChildren(el('tr',{},...TH.map(h=>el('th',{text:h}))),...pg.vords.map(v=>el('tr',{},...trow(v).map(x=>el('td',{text:x}))))) } $('every').ontoggle=()=>$('every').open&&throws();
+
+/* ---------- the folio and the close-up ---------- */
+let U=8; const dpr=Math.min(devicePixelRatio||1,2.5);
+function size(c,w,h){ c.width=Math.round(w*dpr); c.height=Math.round(h*dpr); c.style.width=w+'px'; c.style.height=h+'px'; const x=c.getContext('2d'); x.setTransform(dpr,0,0,dpr,0,0); return x }
+const on=(c,it,f)=>{ c.save(); c.translate(it.x,it.y); c.rotate(it.rot); f(it.lx,0); c.restore() };
+function layout(upto=items.length){ const W=$('folwrap').clientWidth, m=Math.max(16,W*.05), rows=[]; items.forEach(it=>{ const l=it.v.line, r=rows[l]??=0; it.ux=rows[l]+(rows[l]&&!it.v.closed?GAP:0); rows[l]=it.ux+it.w }); let c;
+  if(pg.ring){ // rings, the outer one first; letters stand outwards; written clockwise from the top
+    const D=Math.min(W,620), len=pg.lines.map(l=>l[1]*6.15), nl=Math.max(rows.length,(S().pre[st.pre]?.lay||[]).length); U=Math.min(9.5,(D/2-14)/(len[0]/6.2832+3.4)); let R=1e9; const rad=[]; for(let l=0;l<nl;l++){ R=Math.max(4*U,Math.min(R-6.4*U,len[l]*U/6.2832)); rad.push(R) }
+    c=size($('fol'),W,D); size($('lit'),W,D); $('folbox').style.width=W+'px'; c.strokeStyle='#5a402c66'; c.lineWidth=1; for(const q of rad) for(const e of [-1.9*U,3.2*U]){ c.beginPath(); c.arc(W/2,D/2,Math.max(1,q+e),0,6.2832); c.stroke() }
+    pens(c,U); for(const it of items){ const q=rad[it.v.line], full=6.2832*q/U, sq=Math.min(1,(full-.6)/rows[it.v.line]), t=(it.ux+it.w/2)*sq*U/q-1.5708+.03; it.x=W/2+q*Math.cos(t); it.y=D/2+q*Math.sin(t); it.rot=t+1.5708; it.lx=-it.w*U/2 } }
+  else{ const nl=Math.max(rows.length,1), plan=Math.max(...pg.lines.slice(0,Math.max(nl,3)).map(l=>l[1]))*6, most=Math.max(plan,...rows); U=Math.max(4.6,Math.min(10.5,(W-2*m)/most)); const pitch=5.5*U, cw=Math.max(W,most*U+2*m), h=pitch*Math.max(nl,4)+3.2*U+14; c=size($('fol'),cw,h); size($('lit'),cw,h); $('folbox').style.width=cw+'px'; pens(c,U);
+    for(const it of items){ it.x=m+it.ux*U; it.y=4.4*U+10+pitch*it.v.line+Math.sin(it.ux*.05+it.v.line)*.12*U; it.rot=0; it.lx=0 } }
+  items.forEach((it,i)=>{ if(i<upto) on(c,it,(x,y)=>{ for(const p of it.S) ink(c,p,U,x,y) }) }); glow(upto) }
+function glow(upto=items.length){ const c=$('lit').getContext('2d'); c.clearRect(0,0,1e4,1e4); c.globalCompositeOperation='multiply'; if($('glow').checked) items.slice(0,upto).forEach(it=>{ if(it.v.note>=0){ on(c,it,x=>{ const a=x+(it.at[it.v.front.length]-.12)*U, b=x+(it.w+.02)*U; c.fillStyle='#f2c94c88'; c.beginPath(); c.roundRect(a,-2.1*U,b-a,2.9*U,.6*U); c.fill() }) } }); if(pick){ const it=items[pg.vords.indexOf(pick)]; if(it){ c.strokeStyle='#2c4a7c'; c.lineWidth=2; on(c,it,x=>c.strokeRect(x-.4*U,-3*U,it.w*U+.8*U,4.7*U)) } } }
+$('fol').onclick=e=>{ const r=$('fol').getBoundingClientRect(), x=e.clientX-r.left, y=e.clientY-r.top, i=items.findIndex(it=>{ const dx=x-it.x, dy=y-it.y, C=Math.cos(it.rot), Z=Math.sin(it.rot), u=dx*C+dy*Z-it.lx, v=dy*C-dx*Z; return u>=-4&&u<=it.w*U+4&&v>=-3*U&&v<=1.7*U }); if(i<0||busy||auto) return; pick=pg.vords[i]===pg.vords.at(-1)?null:pg.vords[i]; show(); glow(); closeUp(i,1) };
+let cu; function closeUp(k,done){ const c$=$('close'), W=c$.clientWidth, H=132, it=items[k]; cu=size($('cu'),W,H); if(!it){ quill(W*.45,76); $('eva').textContent=''; return } const u=Math.min(21,(W*.62)/Math.max(it.w,4)), y=78, x=Math.max(20,Math.min(W*.36,W-it.w*u-70)); pens(cu,u);
+  for(let j=k-1;j>=0&&items[j].v.line===it.v.line;j--){ const ox=x-(it.ux-items[j].ux)*u; if(ox+items[j].w*u<-20) break; for(const p of items[j].S) ink(cu,p,u,ox,y) } it.cu={u,x,y}; const e=$('eva'); e.replaceChildren(); const v=it.v; if(v.how==='bare') e.append(B(v.part),' (bare)'); else e.append((v.front||'no front')+' + '+v.end+' = ',B(v.part)); if(done){ for(const p of it.S) ink(cu,p,u,x,y); const q=it.S.at(-1).at(-1); quill(x+q[0]*u+16,y-q[1]*u+8) } }
+function quill(x,y){ $('quill').style.transform=`translate(${x}px,${y-90}px)` }
+// write one vord stroke by stroke: ms = time for the whole vord
+function write(k,ms){ closeUp(k,!ms); const it=items[k], folc=$('fol').getContext('2d'); if(!ms){ on(folc,it,(X,Y)=>{ for(const p of it.S) ink(folc,p,U,X,Y) }); return Promise.resolve() }
+  const {u,x,y}=it.cu, seg=[]; let t=0, prev=null; for(const p of it.S){ if(prev) t+=.35+.25*Math.hypot(p[0][0]-prev[0],p[0][1]-prev[1]); let L=0; for(let i=1;i<p.length;i++) L+=Math.hypot(p[i][0]-p[i-1][0],p[i][1]-p[i-1][1]); seg.push([t,t+L,p]); t+=L; prev=p.at(-1) }
+  return new Promise(done=>{ const t0=performance.now(), at=seg.map(()=>0); const step=now=>{ const f=Math.min(1,(now-t0)/ms), s=f*t; pens(cu,u); pens(folc,U); let tip=null; seg.forEach(([a,b,p],i)=>{ if(s<=a) return; const to=Math.min(p.length-1,Math.round((s-a)/(b-a)*(p.length-1))); if(to>at[i]){ ink(cu,p,u,x,y,at[i],to); on(folc,it,(X,Y)=>ink(folc,p,U,X,Y,at[i],to)); at[i]=to } tip=[p[to],s>b?0:1,i] }); if(tip){ let q=tip[0], lift=tip[1]?0:7; const nxt=seg[tip[2]+1]; if(!tip[1]&&nxt){ const k=Math.min(1,(s-seg[tip[2]][1])/(nxt[0]-seg[tip[2]][1])); q=[q[0]+(nxt[2][0][0]-q[0])*k,q[1]+(nxt[2][0][1]-q[1])*k] } quill(x+q[0]*u+lift*.4,y-q[1]*u-lift) } if(f<1) requestAnimationFrame(step); else done() }; requestAnimationFrame(step) }) }
+
+/* ---------- driving it ---------- */
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+async function throwOnce(pace){ // pace: 1 = one throw at a time, .45 = a line, 0 = a page
+  if(!pg.ask||busy) return; busy=1; pick=null; const n=pg.vords.length, mine=$('mydice').checked; try{
+    if(pg.ask.ask==='close'){ feed(Math.random()<2/3) } else { if(!mine){ faces=roll(); if(pace&&!still){ setDice(1); await wait(pace*520) } } feed([...faces]); if(!mine&&pg.ask?.ask==='close') feed(Math.random()<2/3) }
+    await wrote(n,pace) } finally{ busy=0 } }
+async function wrote(n,pace){ show(); if(pg.vords.length>n){ const k=items.length-1; layout(k); const w=$('folwrap'); if(w.scrollWidth>w.clientWidth) w.scrollLeft=items[k].x-w.clientWidth*.6; await write(k,still?0:pace===1?1250:pace?560:0); glow() } }
+function stop(){ auto=null }
+async function run(what){ if(auto||busy) return; const me=auto={}, start=pg.vords.at(-1), line0=pg.ask?.line; show(); while(auto===me&&pg.ask){ await throwOnce(what==='line'?.45:0); if(auto!==me) break; if(what==='line'&&pg.ask?.step==='what'&&pg.ask.i===0&&pg.ask.line!==line0) break; await wait(what==='line'?60:28) } if(auto===me){ auto=null; show() } }
+$('throw').onclick=()=>{ if(auto){ stop(); show(); return } throwOnce(1) }; $('line').onclick=()=>run('line'); $('page').onclick=()=>run('page'); $('again').onclick=()=>{ if(busy&&!auto) return; stop(); setTimeout(()=>{ begin(false); closeUp(items.length-1,1) },busy?700:0) };
+$('undo').onclick=()=>{ stop(); if(busy) return; pick=null; const a=pg.ask, mid=a&&a.step!=='what'; const m=mid?pg.marks.at(-1):pg.marks.at(a?-2:-1); replay(pg.inputs.slice(0,m??0)); show(); layout(); closeUp(items.length-1,1) };
+for(const [i,f] of [['cy',()=>true],['cn',()=>false],['cr',()=>Math.random()<2/3]]) $(i).onclick=async()=>{ if(busy) return; busy=1; const n=pg.vords.length; feed(f()); await wrote(n,1); busy=0 };
+$('mydice').onchange=()=>{ stop(); if(!pg.vords.length) begin(false); else show() }; $('glow').onchange=()=>glow();
+async function copy(b,t){ const o=b.textContent; try{ await navigator.clipboard.writeText(t); b.textContent='Copied' }catch(e){ b.textContent='Copying is blocked here' } setTimeout(()=>b.textContent=o,1600) }
+$('copy').onclick=e=>copy(e.target,lines().map(l=>l.join('.')).join('\n')); $('copyt').onclick=e=>copy(e.target,[TH,...pg.vords.map(trow)].map(r=>r.join('\t')).join('\n'));
+
+/* ---------- choosing ---------- */
+const secs=$('secs'); for(const [k,n] of SECS){ const b=el('button',{type:'button',text:n}); b.dataset.k=k; b.onclick=()=>{ if(st.sec===k) return; st.sec=k; if(st.pre>=0) st.pre=0; section(true) }; secs.append(b) }
+function section(film){ for(const b of secs.children) b.setAttribute('aria-pressed',b.dataset.k===st.sec); const p=$('passage'); if(st.pre>=S().pre.length) st.pre=0; if(st.pre<0&&!st.own) st.pre=0; p.replaceChildren(...S().pre.map((x,i)=>el('option',{value:i,text:x.name})),...(st.own?[el('option',{value:-1,text:'My own German'})]:[])); p.value=st.pre; pick=null; $('plant').hidden=st.sec!=='herbalB'; tables(); begin(film); closeUp(items.length-1,1); save() }
+$('passage').onchange=e=>{ st.pre=+e.target.value; section(true) }; const openOwn=o=>{ $('own').hidden=!o; $('text').hidden=$('kept').hidden=o; $('en').hidden=o||st.pre<0; if(o){ if(st.own) $('mytext').value=st.own; $('mytext').focus() } }; $('mine').onclick=()=>openOwn($('own').hidden); $('back2').onclick=()=>openOwn(false); $('own').onsubmit=e=>{ e.preventDefault(); const t=$('mytext').value.trim(); if(!t) return; st.own=t; st.pre=-1; openOwn(false); section(false) };
+function tables(){ const s=S(), t=T(); $('tname').textContent=NAME[st.sec]; $('tlead').textContent=`${s.words.length} words, each with its own ending, and ${s.n} entries counted on ${s.c.toLocaleString('en-GB')} vords. ${s.c<800?'That is a thin count, so give this sheet less weight. ':''}Another section has another sheet; the rules stay the same. The cell he used last is lit.`; $('nomiss').hidden=!t.miss.length;
+  const o=s.words.map((w,i)=>[w,i]).sort((a,b)=>a[0].localeCompare(b[0],'de')); $('words').replaceChildren(...o.map(([w,i])=>el('div',{id:'w'+i},el('span',{},w+' ',el('i',{text:s.gloss[i]})),V(t.strip[i]))));
+  const hd=n=>el('tr',{},el('th',{class:'name',text:'Dark die'}),...Array.from({length:n},(_,i)=>el('th',{text:i%6+1}))), td=(x,id)=>{ const c=el('td',{id,text:x&&x!=='-'?x:'–'}); if(x&&x!=='-') c.className='v'; return c };
+  $('ft').replaceChildren(el('tr',{},el('th',{class:'name',text:'Light die'}),el('th',{colspan:6,text:'4'}),el('th',{colspan:6,text:'3'})),hd(12),...ROWS.filter(([r])=>!t.miss.includes(r)).map(([r,n])=>el('tr',{},el('th',{class:'name',text:n}),...t.ft[r].map((x,i)=>td(x,`f-${r}-${i}`))))); $('bare').replaceChildren(el('tr',{},...t.bare.map((_,i)=>el('th',{text:i+1}))),el('tr',{},...t.bare.map((x,i)=>td(x,'b'+i))));
+  $('fr').replaceChildren(el('tr',{},el('th',{class:'name',text:'Light die'}),...['1 or 2','3 or 4','5 or 6'].map(x=>el('th',{colspan:6,text:x}))),hd(18),...ROWS.flatMap(([r,n])=>['a','e','o','y'].filter(k=>!t.miss.includes(r+'|'+k)).map(k=>el('tr',{},el('th',{class:'name',text:`${n}: ${k}`}),...t.fr[r+'|'+k].map((x,i)=>td(x,`r-${r}-${k}-${i}`)))))) }
+
+/* ---------- a whole book ---------- */
+const FN=[['Guessing the next letter','entropy, in bits',2],['Common words and rare words','slope of the Zipf curve',2],['Words repeated from the line above','near repeats',-1],['Long words near long words','autocorrelation of word length',2],['Each line behaves as a unit','LAAFU, in bits',2]], RULE=[['own','This page’s own fillers'],['above','Taking the ending from the vord above'],['ownf','This page’s own fronts, on a seven'],['same','A double repeats the last front'],['close','Closing up two vords'],['place','A different row by place in the line']];
+$('sw').append(...RULE.map(([k,n])=>el('label',{},Object.assign(el('input',{type:'checkbox',id:'x-'+k}),{checked:true,onchange:()=>book()}),n))); const wh=$('which'); wh.append(el('option',{value:'all',text:'All nine sections'}),...SECS.map(([k,n])=>el('option',{value:k,text:n+' only'}))); let full=null, now=null, job=0;
+async function book(){ const id=++job, rules=Object.fromEntries(RULE.map(([k])=>[k,$('x-'+k).checked?1:0])), whole=RULE.every(([k])=>rules[k]), R=rng(Math.random()*4294967296>>>0), res={}; $('ran').textContent='Writing…'; await wait(30); let all=[];
+  for(const [s] of SECS){ if(id!==job) return; const X=DATA.sec[s], P=[]; X.pages.forEach((ps,h)=>ps.forEach(([g,ls])=>{ const L=ls.split(' ').map(x=>x[0]==='P'?[1,+x.slice(1)]:[0,+x]), need=L.reduce((a,l)=>a+l[1],0), ids=X.book[g], q=DATA.streams[ids[R()*ids.length|0]], a=R()*Math.max(1,q.length-need)|0; P.push(runPage(X.t[h],L,[...q.slice(a,a+need)].map(c=>X.t[h].strip[c.charCodeAt(0)-48]),R,rules).out) })); res[s]=five(P,R); all.push(...P); await wait(0) }
+  res.all=five(all,R); if(id!==job) return; now=res; if(whole) full=res; $('kw').hidden=whole||!full; const off=RULE.filter(([k])=>!rules[k]).length; $('ran').textContent=`${res.all.n.toLocaleString('en-GB')} vords written${off?`, ${off} rule${off>1?'s':''} left out`:''}.`; figures(!whole) }
+function verdict(x,m,g){ const gap=m-g, d=Math.abs(x-m), f=(x-g)/gap; return d<.25*Math.abs(gap)||Math.abs(gap)<.1*Math.abs(m)&&d<.1*Math.abs(m)?['close','close']:f>1?['past it','far']:f>.15?[`${Math.round(f*100)}% there`,'far']:['like German','far'] }
+function figures(ghost){ if(!now) return; const w=wh.value, F=FIG[w], box=$('rows'); const old=box.children.length===5; FN.forEach(([n,s,d],i)=>{ const g=F.de[i], m=F.ms[i], x=now[w].v[i], z=ghost&&full?full[w].v[i]:null, all=[g,m,x,...(z===null?[]:[z])], mid=(Math.min(...all)+Math.max(...all))/2, span=Math.max(Math.max(...all)-Math.min(...all),.45*Math.abs(m)), p=v=>50+100*(v-mid)/span, f=v=>d<0?(100*v).toFixed(1)+'%':v.toFixed(2).replace('-','−').replace('−0.00','0.00'), [t,c]=verdict(x,m,g); let r=box.children[i]; if(!old){ r=el('div',{class:'fig'},el('h3',{},n,el('small',{text:s})),el('div',{},el('div',{class:'track'}),el('div',{class:'nums'}))); box.append(r); r.querySelector('.track').append(...['g','m','w','r'].map(k=>el('i',{class:'mk '+k}))) } const [a,b,q,e]=r.querySelectorAll('.track i'); a.style.left=p(g)+'%'; b.style.left=p(m)+'%'; e.style.left=p(x)+'%'; q.hidden=z===null; q.style.display=z===null?'none':''; if(z!==null) q.style.left=p(z)+'%';
+    r.querySelector('.nums').replaceChildren(el('span',{},el('i',{class:'mk g'}),f(g)),el('span',{},el('i',{class:'mk m'}),B(f(m))),el('span',{},el('i',{class:'mk r'}),B(f(x))),el('span',{class:c,text:t})) }) }
+wh.onchange=()=>figures(!RULE.every(([k])=>$('x-'+k).checked)); $('run').onclick=()=>book();
+
+/* ---------- start ---------- */
+section(true); let wd=innerWidth; const ro=new ResizeObserver(()=>{ if(busy||auto||Math.abs(innerWidth-wd)<2) return; wd=innerWidth; layout(); closeUp(items.length-1,1) }); ro.observe(document.body); document.fonts?.ready.then(()=>markBook()); setTimeout(book,500);
+}
+</script></body></html>

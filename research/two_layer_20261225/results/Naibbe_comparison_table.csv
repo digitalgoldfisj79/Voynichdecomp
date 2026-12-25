@@ -1,0 +1,25 @@
+What,Us,Naibbe,Verdict for us,Source
+What it carries,"keywords from a list of 104: 8,327 of 56,118 source words (15%)","every letter of running Latin or Italian, in order",WORSE,"count on historical.json; paper s1, s2"
+One vord says,a whole term,1.5 letters on average,BETTER (labels),"paper s2.1.2, s4.4"
+Reading back,100% of what is written,recoverable; rare double readings,MATCH,"T60, T65; paper s2.7, S1 Table 3"
+Table cells,258,414,BETTER,"T60; paper Tables 1-3, naibbe_tables.csv"
+Work a vord,"1 throw, 1.9 look-ups","dice for spacing, 1.53 cards, 1.53 look-ups, shuffling, draft first advised",BETTER on count,T65; paper s2.1-2.7
+Done by hand,not yet,"yes, a passage of Caesar",WORSE,"paper Fig 5, s1.4"
+Outside testing,"none; one source set, one chat",peer review; 20 runs; 42 measures against 932 texts,WORSE,paper s3
+Last glyph to next first (x manuscript),0.74 to 1.45,0,BETTER,T60
+Place in the line (x manuscript),0.84 to 1.51,0,BETTER,T60; paper s4.3 says no mechanism
+Neighbouring vord lengths (x manuscript),0.50 to 0.81,-0.67 to -0.17,BETTER,T60
+Sign drift page to page (x manuscript),0.8 to 1.7,0,BETTER (partly the content),T64
+Front drift page to page (x manuscript),0.08 to 0.27,0,BOTH FAIL,T64
+Vord length (x manuscript),0.92 to 1.04,1.00 to 1.11,MATCH,T60
+"Different vords (x manuscript): B herbal, herbal A, bathing, stars","0.89, 0.74, 0.88, 0.48","1.10, 1.08, 1.57, 0.79",WORSE (2 of 4; better in 1),T60
+Vords used once (x manuscript),"0.78, 0.62, 0.57, 0.50","1.05, 0.96, 0.96, 0.46",WORSE (3 of 4),T60
+"Two-glyph mix, distance (lower is better)","0.21, 0.20, 0.26, 0.21","0.20, 0.30, 0.22, 0.11",WORSE (2 of 4; better in 1),T60
+Ed's classifier (0.5 = cannot tell),"0.73, 0.91, 0.96, 0.97","0.98, 1.00, 1.00, 1.00","BETTER, but both caught",T60
+Language A and B,"own tables for each section, 3 to 6 rows","one set, B by design; A only roughly","BETTER, at the price of more tables",T60; paper s4.5
+His 42-measure distance from the manuscript (lower is nearer),4.24 one pair of tables; 3.69 a pair per section (post hoc),4.24,MATCH,T69
+His other 12 measures,,,"WORSE on 7, BETTER on 4, MATCH on 1",T69
+Long-range slope (manuscript 0.69),0.53; 0.63 a pair per section (post hoc),0.54,"MATCH, both fail",T69
+Paragraphs open with a tall sign (manuscript 86%),94%,7%,BETTER,T69
+"Different vords over 20,000 (manuscript 4,401)","2,010; 2,906 a pair per section (post hoc)","4,523",WORSE,T69
+"Different vords per 1,000 (manuscript 495)",498,560,BETTER,T69

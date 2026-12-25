@@ -1,0 +1,1 @@
+herbalB  F_wide                 2.23 (0.14) in2 13 J 3.03 naive 3.05 len [ 0.1  0.2 -0.7] notes 33% cells 340 | fronts used:+11.0 endings used:+6.7 last glyph to next first:-4.2 letter given the one before:-3.1 one-offs:-2.9 lengths of different vords:+2.9 lean endings:+2.7 vord lengths:+2.6 front and back alike:-2.4 place, first glyph:-2.4

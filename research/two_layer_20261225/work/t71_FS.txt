@@ -1,0 +1,6 @@
+FS 0.000 | planted  0.0% read back 100.0% | types   2903 once 43.0% top 1.36% top70 34.7% per1000 0.512 | H1 3.813 H2 1.896 typelen 0.021 | place 0.137 join 0.201 para 0.89 drift 0.046 long 0.615
+FS 0.025 | planted  2.4% read back  97.6% | types   3346 once 51.6% top 1.31% top70 33.8% per1000 0.525 | H1 3.819 H2 1.941 typelen 0.054 | place 0.133 join 0.194 para 0.88 drift 0.048 long 0.632
+FS 0.050 | planted  5.1% read back  94.9% | types   3854 once 58.2% top 1.28% top70 33.1% per1000 0.545 | H1 3.828 H2 1.995 typelen 0.098 | place 0.129 join 0.187 para 0.86 drift 0.041 long 0.624
+FS 0.100 | planted  9.9% read back  90.1% | types   4703 once 65.4% top 1.24% top70 31.2% per1000 0.577 | H1 3.840 H2 2.069 typelen 0.159 | place 0.124 join 0.175 para 0.85 drift 0.041 long 0.623
+FS 0.150 | planted 15.1% read back  84.9% | types   5618 once 70.1% top 1.15% top70 29.3% per1000 0.613 | H1 3.848 H2 2.134 typelen 0.201 | place 0.115 join 0.166 para 0.84 drift 0.040 long 0.633
+FS 0.200 | planted 20.1% read back  79.9% | types   6420 once 73.4% top 1.13% top70 27.6% per1000 0.644 | H1 3.856 H2 2.188 typelen 0.233 | place 0.111 join 0.157 para 0.85 drift 0.038 long 0.627

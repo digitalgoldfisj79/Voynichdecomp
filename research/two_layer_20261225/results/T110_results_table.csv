@@ -1,0 +1,481 @@
+cut of the vord,section,German version,front distance,limit,ending distance,limit,tie (bits),German range,wholes,German range,checks passed
+our split,herbal A,every word | first letter | last letter,0.272,0.086,0.213,0.109,0.25,0.52-1.08,703,150-245,0
+our split,herbal A,every word | first letter | last two,0.272,0.086,0.223,0.105,0.25,1.05-1.71,703,287-445,0
+our split,herbal A,every word | first letter | from last vowel,0.272,0.086,0.192,0.135,0.25,1.03-1.82,703,252-497,0
+our split,herbal A,every word | first two | last letter,0.263,0.09,0.213,0.109,0.25,1.03-1.81,703,302-469,0
+our split,herbal A,every word | first two | last two,0.263,0.09,0.223,0.105,0.25,1.61-2.38,703,358-597,0
+our split,herbal A,every word | first two | from last vowel,0.263,0.09,0.192,0.135,0.25,1.52-2.42,703,368-597,0
+our split,herbal A,every word | before first vowel | last letter,0.236,0.117,0.213,0.109,0.25,0.40-0.95,703,165-294,0
+our split,herbal A,every word | before first vowel | last two,0.236,0.117,0.223,0.105,0.25,0.90-1.50,703,289-489,0
+our split,herbal A,every word | before first vowel | from last vowel,0.236,0.117,0.192,0.135,0.25,0.82-1.56,703,268-533,0
+our split,herbal A,every word | up to first vowel | last letter,0.195,0.106,0.213,0.109,0.25,0.92-1.60,703,316-517,0
+our split,herbal A,every word | up to first vowel | last two,0.195,0.106,0.223,0.105,0.25,1.50-2.19,703,378-622,0
+our split,herbal A,every word | up to first vowel | from last vowel,0.195,0.106,0.192,0.135,0.25,1.43-2.30,703,374-617,0
+our split,herbal A,content words | first letter | last letter,0.265,0.119,0.306,0.156,0.25,0.14-0.72,703,126-207,1
+our split,herbal A,content words | first letter | last two,0.265,0.119,0.204,0.139,0.25,0.45-1.66,703,226-446,0
+our split,herbal A,content words | first letter | from last vowel,0.265,0.119,0.186,0.23,0.25,0.35-1.77,703,219-543,1
+our split,herbal A,content words | first two | last letter,0.238,0.114,0.306,0.156,0.25,0.37-1.50,703,233-475,0
+our split,herbal A,content words | first two | last two,0.238,0.114,0.204,0.139,0.25,0.72-2.39,703,284-648,0
+our split,herbal A,content words | first two | from last vowel,0.238,0.114,0.186,0.23,0.25,0.61-2.45,703,296-678,1
+our split,herbal A,content words | before first vowel | last letter,0.195,0.125,0.306,0.156,0.25,0.20-0.85,703,162-320,1
+our split,herbal A,content words | before first vowel | last two,0.195,0.125,0.204,0.139,0.25,0.50-1.79,703,242-536,0
+our split,herbal A,content words | before first vowel | from last vowel,0.195,0.125,0.186,0.23,0.25,0.40-1.87,703,252-607,1
+our split,herbal A,content words | up to first vowel | last letter,0.232,0.148,0.306,0.156,0.25,0.41-1.59,703,264-577,0
+our split,herbal A,content words | up to first vowel | last two,0.232,0.148,0.204,0.139,0.25,0.74-2.48,703,300-698,0
+our split,herbal A,content words | up to first vowel | from last vowel,0.232,0.148,0.186,0.23,0.25,0.65-2.54,703,308-714,2
+our split,pharma,every word | first letter | last letter,0.249,0.086,0.298,0.109,0.4,0.52-1.08,686,150-245,0
+our split,pharma,every word | first letter | last two,0.249,0.086,0.161,0.105,0.4,1.05-1.71,686,287-445,0
+our split,pharma,every word | first letter | from last vowel,0.249,0.086,0.153,0.135,0.4,1.03-1.82,686,252-497,0
+our split,pharma,every word | first two | last letter,0.376,0.09,0.298,0.109,0.4,1.03-1.81,686,302-469,0
+our split,pharma,every word | first two | last two,0.376,0.09,0.161,0.105,0.4,1.61-2.38,686,358-597,0
+our split,pharma,every word | first two | from last vowel,0.376,0.09,0.153,0.135,0.4,1.52-2.42,686,368-597,0
+our split,pharma,every word | before first vowel | last letter,0.221,0.117,0.298,0.109,0.4,0.40-0.95,686,165-294,1
+our split,pharma,every word | before first vowel | last two,0.221,0.117,0.161,0.105,0.4,0.90-1.50,686,289-489,0
+our split,pharma,every word | before first vowel | from last vowel,0.221,0.117,0.153,0.135,0.4,0.82-1.56,686,268-533,0
+our split,pharma,every word | up to first vowel | last letter,0.297,0.106,0.298,0.109,0.4,0.92-1.60,686,316-517,0
+our split,pharma,every word | up to first vowel | last two,0.297,0.106,0.161,0.105,0.4,1.50-2.19,686,378-622,0
+our split,pharma,every word | up to first vowel | from last vowel,0.297,0.106,0.153,0.135,0.4,1.43-2.30,686,374-617,0
+our split,pharma,content words | first letter | last letter,0.231,0.119,0.434,0.156,0.4,0.14-0.72,686,126-207,1
+our split,pharma,content words | first letter | last two,0.231,0.119,0.198,0.139,0.4,0.45-1.66,686,226-446,0
+our split,pharma,content words | first letter | from last vowel,0.231,0.119,0.243,0.23,0.4,0.35-1.77,686,219-543,1
+our split,pharma,content words | first two | last letter,0.353,0.114,0.434,0.156,0.4,0.37-1.50,686,233-475,1
+our split,pharma,content words | first two | last two,0.353,0.114,0.198,0.139,0.4,0.72-2.39,686,284-648,0
+our split,pharma,content words | first two | from last vowel,0.353,0.114,0.243,0.23,0.4,0.61-2.45,686,296-678,0
+our split,pharma,content words | before first vowel | last letter,0.208,0.125,0.434,0.156,0.4,0.20-0.85,686,162-320,1
+our split,pharma,content words | before first vowel | last two,0.208,0.125,0.198,0.139,0.4,0.50-1.79,686,242-536,0
+our split,pharma,content words | before first vowel | from last vowel,0.208,0.125,0.243,0.23,0.4,0.40-1.87,686,252-607,0
+our split,pharma,content words | up to first vowel | last letter,0.341,0.148,0.434,0.156,0.4,0.41-1.59,686,264-577,0
+our split,pharma,content words | up to first vowel | last two,0.341,0.148,0.198,0.139,0.4,0.74-2.48,686,300-698,1
+our split,pharma,content words | up to first vowel | from last vowel,0.341,0.148,0.243,0.23,0.4,0.65-2.54,686,308-714,1
+our split,herbal B,every word | first letter | last letter,0.248,0.086,0.237,0.109,0.29,0.52-1.08,711,150-245,0
+our split,herbal B,every word | first letter | last two,0.248,0.086,0.174,0.105,0.29,1.05-1.71,711,287-445,0
+our split,herbal B,every word | first letter | from last vowel,0.248,0.086,0.145,0.135,0.29,1.03-1.82,711,252-497,0
+our split,herbal B,every word | first two | last letter,0.301,0.09,0.237,0.109,0.29,1.03-1.81,711,302-469,0
+our split,herbal B,every word | first two | last two,0.301,0.09,0.174,0.105,0.29,1.61-2.38,711,358-597,0
+our split,herbal B,every word | first two | from last vowel,0.301,0.09,0.145,0.135,0.29,1.52-2.42,711,368-597,0
+our split,herbal B,every word | before first vowel | last letter,0.215,0.117,0.237,0.109,0.29,0.40-0.95,711,165-294,0
+our split,herbal B,every word | before first vowel | last two,0.215,0.117,0.174,0.105,0.29,0.90-1.50,711,289-489,0
+our split,herbal B,every word | before first vowel | from last vowel,0.215,0.117,0.145,0.135,0.29,0.82-1.56,711,268-533,0
+our split,herbal B,every word | up to first vowel | last letter,0.216,0.106,0.237,0.109,0.29,0.92-1.60,711,316-517,0
+our split,herbal B,every word | up to first vowel | last two,0.216,0.106,0.174,0.105,0.29,1.50-2.19,711,378-622,0
+our split,herbal B,every word | up to first vowel | from last vowel,0.216,0.106,0.145,0.135,0.29,1.43-2.30,711,374-617,0
+our split,herbal B,content words | first letter | last letter,0.25,0.119,0.338,0.156,0.29,0.14-0.72,711,126-207,1
+our split,herbal B,content words | first letter | last two,0.25,0.119,0.169,0.139,0.29,0.45-1.66,711,226-446,0
+our split,herbal B,content words | first letter | from last vowel,0.25,0.119,0.185,0.23,0.29,0.35-1.77,711,219-543,1
+our split,herbal B,content words | first two | last letter,0.282,0.114,0.338,0.156,0.29,0.37-1.50,711,233-475,0
+our split,herbal B,content words | first two | last two,0.282,0.114,0.169,0.139,0.29,0.72-2.39,711,284-648,0
+our split,herbal B,content words | first two | from last vowel,0.282,0.114,0.185,0.23,0.29,0.61-2.45,711,296-678,1
+our split,herbal B,content words | before first vowel | last letter,0.188,0.125,0.338,0.156,0.29,0.20-0.85,711,162-320,1
+our split,herbal B,content words | before first vowel | last two,0.188,0.125,0.169,0.139,0.29,0.50-1.79,711,242-536,0
+our split,herbal B,content words | before first vowel | from last vowel,0.188,0.125,0.185,0.23,0.29,0.40-1.87,711,252-607,1
+our split,herbal B,content words | up to first vowel | last letter,0.276,0.148,0.338,0.156,0.29,0.41-1.59,711,264-577,0
+our split,herbal B,content words | up to first vowel | last two,0.276,0.148,0.169,0.139,0.29,0.74-2.48,711,300-698,0
+our split,herbal B,content words | up to first vowel | from last vowel,0.276,0.148,0.185,0.23,0.29,0.65-2.54,711,308-714,2
+our split,stars,every word | first letter | last letter,0.252,0.086,0.296,0.109,0.37,0.52-1.08,730,150-245,0
+our split,stars,every word | first letter | last two,0.252,0.086,0.165,0.105,0.37,1.05-1.71,730,287-445,0
+our split,stars,every word | first letter | from last vowel,0.252,0.086,0.152,0.135,0.37,1.03-1.82,730,252-497,0
+our split,stars,every word | first two | last letter,0.284,0.09,0.296,0.109,0.37,1.03-1.81,730,302-469,0
+our split,stars,every word | first two | last two,0.284,0.09,0.165,0.105,0.37,1.61-2.38,730,358-597,0
+our split,stars,every word | first two | from last vowel,0.284,0.09,0.152,0.135,0.37,1.52-2.42,730,368-597,0
+our split,stars,every word | before first vowel | last letter,0.232,0.117,0.296,0.109,0.37,0.40-0.95,730,165-294,0
+our split,stars,every word | before first vowel | last two,0.232,0.117,0.165,0.105,0.37,0.90-1.50,730,289-489,0
+our split,stars,every word | before first vowel | from last vowel,0.232,0.117,0.152,0.135,0.37,0.82-1.56,730,268-533,0
+our split,stars,every word | up to first vowel | last letter,0.202,0.106,0.296,0.109,0.37,0.92-1.60,730,316-517,0
+our split,stars,every word | up to first vowel | last two,0.202,0.106,0.165,0.105,0.37,1.50-2.19,730,378-622,0
+our split,stars,every word | up to first vowel | from last vowel,0.202,0.106,0.152,0.135,0.37,1.43-2.30,730,374-617,0
+our split,stars,content words | first letter | last letter,0.255,0.119,0.423,0.156,0.37,0.14-0.72,730,126-207,1
+our split,stars,content words | first letter | last two,0.255,0.119,0.209,0.139,0.37,0.45-1.66,730,226-446,0
+our split,stars,content words | first letter | from last vowel,0.255,0.119,0.238,0.23,0.37,0.35-1.77,730,219-543,1
+our split,stars,content words | first two | last letter,0.262,0.114,0.423,0.156,0.37,0.37-1.50,730,233-475,0
+our split,stars,content words | first two | last two,0.262,0.114,0.209,0.139,0.37,0.72-2.39,730,284-648,0
+our split,stars,content words | first two | from last vowel,0.262,0.114,0.238,0.23,0.37,0.61-2.45,730,296-678,0
+our split,stars,content words | before first vowel | last letter,0.186,0.125,0.423,0.156,0.37,0.20-0.85,730,162-320,1
+our split,stars,content words | before first vowel | last two,0.186,0.125,0.209,0.139,0.37,0.50-1.79,730,242-536,0
+our split,stars,content words | before first vowel | from last vowel,0.186,0.125,0.238,0.23,0.37,0.40-1.87,730,252-607,0
+our split,stars,content words | up to first vowel | last letter,0.256,0.148,0.423,0.156,0.37,0.41-1.59,730,264-577,0
+our split,stars,content words | up to first vowel | last two,0.256,0.148,0.209,0.139,0.37,0.74-2.48,730,300-698,0
+our split,stars,content words | up to first vowel | from last vowel,0.256,0.148,0.238,0.23,0.37,0.65-2.54,730,308-714,0
+our split,quire 13,every word | first letter | last letter,0.225,0.086,0.169,0.109,0.54,0.52-1.08,535,150-245,1
+our split,quire 13,every word | first letter | last two,0.225,0.086,0.272,0.105,0.54,1.05-1.71,535,287-445,0
+our split,quire 13,every word | first letter | from last vowel,0.225,0.086,0.265,0.135,0.54,1.03-1.82,535,252-497,0
+our split,quire 13,every word | first two | last letter,0.302,0.09,0.169,0.109,0.54,1.03-1.81,535,302-469,0
+our split,quire 13,every word | first two | last two,0.302,0.09,0.272,0.105,0.54,1.61-2.38,535,358-597,1
+our split,quire 13,every word | first two | from last vowel,0.302,0.09,0.265,0.135,0.54,1.52-2.42,535,368-597,1
+our split,quire 13,every word | before first vowel | last letter,0.191,0.117,0.169,0.109,0.54,0.40-0.95,535,165-294,1
+our split,quire 13,every word | before first vowel | last two,0.191,0.117,0.272,0.105,0.54,0.90-1.50,535,289-489,0
+our split,quire 13,every word | before first vowel | from last vowel,0.191,0.117,0.265,0.135,0.54,0.82-1.56,535,268-533,0
+our split,quire 13,every word | up to first vowel | last letter,0.219,0.106,0.169,0.109,0.54,0.92-1.60,535,316-517,0
+our split,quire 13,every word | up to first vowel | last two,0.219,0.106,0.272,0.105,0.54,1.50-2.19,535,378-622,1
+our split,quire 13,every word | up to first vowel | from last vowel,0.219,0.106,0.265,0.135,0.54,1.43-2.30,535,374-617,1
+our split,quire 13,content words | first letter | last letter,0.221,0.119,0.305,0.156,0.54,0.14-0.72,535,126-207,1
+our split,quire 13,content words | first letter | last two,0.221,0.119,0.245,0.139,0.54,0.45-1.66,535,226-446,1
+our split,quire 13,content words | first letter | from last vowel,0.221,0.119,0.268,0.23,0.54,0.35-1.77,535,219-543,2
+our split,quire 13,content words | first two | last letter,0.282,0.114,0.305,0.156,0.54,0.37-1.50,535,233-475,1
+our split,quire 13,content words | first two | last two,0.282,0.114,0.245,0.139,0.54,0.72-2.39,535,284-648,1
+our split,quire 13,content words | first two | from last vowel,0.282,0.114,0.268,0.23,0.54,0.61-2.45,535,296-678,1
+our split,quire 13,content words | before first vowel | last letter,0.166,0.125,0.305,0.156,0.54,0.20-0.85,535,162-320,1
+our split,quire 13,content words | before first vowel | last two,0.166,0.125,0.245,0.139,0.54,0.50-1.79,535,242-536,2
+our split,quire 13,content words | before first vowel | from last vowel,0.166,0.125,0.268,0.23,0.54,0.40-1.87,535,252-607,2
+our split,quire 13,content words | up to first vowel | last letter,0.282,0.148,0.305,0.156,0.54,0.41-1.59,535,264-577,2
+our split,quire 13,content words | up to first vowel | last two,0.282,0.148,0.245,0.139,0.54,0.74-2.48,535,300-698,1
+our split,quire 13,content words | up to first vowel | from last vowel,0.282,0.148,0.268,0.23,0.54,0.65-2.54,535,308-714,1
+last two glyphs / rest,herbal A,every word | first letter | last letter,0.416,0.086,0.193,0.109,0.69,0.52-1.08,703,150-245,1
+last two glyphs / rest,herbal A,every word | first letter | last two,0.416,0.086,0.187,0.105,0.69,1.05-1.71,703,287-445,0
+last two glyphs / rest,herbal A,every word | first letter | from last vowel,0.416,0.086,0.174,0.135,0.69,1.03-1.82,703,252-497,0
+last two glyphs / rest,herbal A,every word | first two | last letter,0.296,0.09,0.193,0.109,0.69,1.03-1.81,703,302-469,0
+last two glyphs / rest,herbal A,every word | first two | last two,0.296,0.09,0.187,0.105,0.69,1.61-2.38,703,358-597,0
+last two glyphs / rest,herbal A,every word | first two | from last vowel,0.296,0.09,0.174,0.135,0.69,1.52-2.42,703,368-597,0
+last two glyphs / rest,herbal A,every word | before first vowel | last letter,0.371,0.117,0.193,0.109,0.69,0.40-0.95,703,165-294,1
+last two glyphs / rest,herbal A,every word | before first vowel | last two,0.371,0.117,0.187,0.105,0.69,0.90-1.50,703,289-489,0
+last two glyphs / rest,herbal A,every word | before first vowel | from last vowel,0.371,0.117,0.174,0.135,0.69,0.82-1.56,703,268-533,0
+last two glyphs / rest,herbal A,every word | up to first vowel | last letter,0.24,0.106,0.193,0.109,0.69,0.92-1.60,703,316-517,0
+last two glyphs / rest,herbal A,every word | up to first vowel | last two,0.24,0.106,0.187,0.105,0.69,1.50-2.19,703,378-622,0
+last two glyphs / rest,herbal A,every word | up to first vowel | from last vowel,0.24,0.106,0.174,0.135,0.69,1.43-2.30,703,374-617,0
+last two glyphs / rest,herbal A,content words | first letter | last letter,0.416,0.119,0.308,0.156,0.69,0.14-0.72,703,126-207,1
+last two glyphs / rest,herbal A,content words | first letter | last two,0.416,0.119,0.175,0.139,0.69,0.45-1.66,703,226-446,1
+last two glyphs / rest,herbal A,content words | first letter | from last vowel,0.416,0.119,0.211,0.23,0.69,0.35-1.77,703,219-543,2
+last two glyphs / rest,herbal A,content words | first two | last letter,0.277,0.114,0.308,0.156,0.69,0.37-1.50,703,233-475,1
+last two glyphs / rest,herbal A,content words | first two | last two,0.277,0.114,0.175,0.139,0.69,0.72-2.39,703,284-648,0
+last two glyphs / rest,herbal A,content words | first two | from last vowel,0.277,0.114,0.211,0.23,0.69,0.61-2.45,703,296-678,2
+last two glyphs / rest,herbal A,content words | before first vowel | last letter,0.343,0.125,0.308,0.156,0.69,0.20-0.85,703,162-320,1
+last two glyphs / rest,herbal A,content words | before first vowel | last two,0.343,0.125,0.175,0.139,0.69,0.50-1.79,703,242-536,1
+last two glyphs / rest,herbal A,content words | before first vowel | from last vowel,0.343,0.125,0.211,0.23,0.69,0.40-1.87,703,252-607,2
+last two glyphs / rest,herbal A,content words | up to first vowel | last letter,0.228,0.148,0.308,0.156,0.69,0.41-1.59,703,264-577,1
+last two glyphs / rest,herbal A,content words | up to first vowel | last two,0.228,0.148,0.175,0.139,0.69,0.74-2.48,703,300-698,0
+last two glyphs / rest,herbal A,content words | up to first vowel | from last vowel,0.228,0.148,0.211,0.23,0.69,0.65-2.54,703,308-714,3
+last two glyphs / rest,pharma,every word | first letter | last letter,0.432,0.086,0.121,0.109,0.75,0.52-1.08,686,150-245,1
+last two glyphs / rest,pharma,every word | first letter | last two,0.432,0.086,0.29,0.105,0.75,1.05-1.71,686,287-445,0
+last two glyphs / rest,pharma,every word | first letter | from last vowel,0.432,0.086,0.272,0.135,0.75,1.03-1.82,686,252-497,0
+last two glyphs / rest,pharma,every word | first two | last letter,0.246,0.09,0.121,0.109,0.75,1.03-1.81,686,302-469,0
+last two glyphs / rest,pharma,every word | first two | last two,0.246,0.09,0.29,0.105,0.75,1.61-2.38,686,358-597,0
+last two glyphs / rest,pharma,every word | first two | from last vowel,0.246,0.09,0.272,0.135,0.75,1.52-2.42,686,368-597,0
+last two glyphs / rest,pharma,every word | before first vowel | last letter,0.392,0.117,0.121,0.109,0.75,0.40-0.95,686,165-294,1
+last two glyphs / rest,pharma,every word | before first vowel | last two,0.392,0.117,0.29,0.105,0.75,0.90-1.50,686,289-489,0
+last two glyphs / rest,pharma,every word | before first vowel | from last vowel,0.392,0.117,0.272,0.135,0.75,0.82-1.56,686,268-533,0
+last two glyphs / rest,pharma,every word | up to first vowel | last letter,0.188,0.106,0.121,0.109,0.75,0.92-1.60,686,316-517,0
+last two glyphs / rest,pharma,every word | up to first vowel | last two,0.188,0.106,0.29,0.105,0.75,1.50-2.19,686,378-622,0
+last two glyphs / rest,pharma,every word | up to first vowel | from last vowel,0.188,0.106,0.272,0.135,0.75,1.43-2.30,686,374-617,0
+last two glyphs / rest,pharma,content words | first letter | last letter,0.438,0.119,0.232,0.156,0.75,0.14-0.72,686,126-207,0
+last two glyphs / rest,pharma,content words | first letter | last two,0.438,0.119,0.228,0.139,0.75,0.45-1.66,686,226-446,1
+last two glyphs / rest,pharma,content words | first letter | from last vowel,0.438,0.119,0.214,0.23,0.75,0.35-1.77,686,219-543,2
+last two glyphs / rest,pharma,content words | first two | last letter,0.23,0.114,0.232,0.156,0.75,0.37-1.50,686,233-475,1
+last two glyphs / rest,pharma,content words | first two | last two,0.23,0.114,0.228,0.139,0.75,0.72-2.39,686,284-648,1
+last two glyphs / rest,pharma,content words | first two | from last vowel,0.23,0.114,0.214,0.23,0.75,0.61-2.45,686,296-678,2
+last two glyphs / rest,pharma,content words | before first vowel | last letter,0.359,0.125,0.232,0.156,0.75,0.20-0.85,686,162-320,1
+last two glyphs / rest,pharma,content words | before first vowel | last two,0.359,0.125,0.228,0.139,0.75,0.50-1.79,686,242-536,1
+last two glyphs / rest,pharma,content words | before first vowel | from last vowel,0.359,0.125,0.214,0.23,0.75,0.40-1.87,686,252-607,2
+last two glyphs / rest,pharma,content words | up to first vowel | last letter,0.192,0.148,0.232,0.156,0.75,0.41-1.59,686,264-577,1
+last two glyphs / rest,pharma,content words | up to first vowel | last two,0.192,0.148,0.228,0.139,0.75,0.74-2.48,686,300-698,2
+last two glyphs / rest,pharma,content words | up to first vowel | from last vowel,0.192,0.148,0.214,0.23,0.75,0.65-2.54,686,308-714,3
+last two glyphs / rest,herbal B,every word | first letter | last letter,0.472,0.086,0.162,0.109,0.63,0.52-1.08,711,150-245,1
+last two glyphs / rest,herbal B,every word | first letter | last two,0.472,0.086,0.257,0.105,0.63,1.05-1.71,711,287-445,0
+last two glyphs / rest,herbal B,every word | first letter | from last vowel,0.472,0.086,0.244,0.135,0.63,1.03-1.82,711,252-497,0
+last two glyphs / rest,herbal B,every word | first two | last letter,0.259,0.09,0.162,0.109,0.63,1.03-1.81,711,302-469,0
+last two glyphs / rest,herbal B,every word | first two | last two,0.259,0.09,0.257,0.105,0.63,1.61-2.38,711,358-597,0
+last two glyphs / rest,herbal B,every word | first two | from last vowel,0.259,0.09,0.244,0.135,0.63,1.52-2.42,711,368-597,0
+last two glyphs / rest,herbal B,every word | before first vowel | last letter,0.434,0.117,0.162,0.109,0.63,0.40-0.95,711,165-294,1
+last two glyphs / rest,herbal B,every word | before first vowel | last two,0.434,0.117,0.257,0.105,0.63,0.90-1.50,711,289-489,0
+last two glyphs / rest,herbal B,every word | before first vowel | from last vowel,0.434,0.117,0.244,0.135,0.63,0.82-1.56,711,268-533,0
+last two glyphs / rest,herbal B,every word | up to first vowel | last letter,0.22,0.106,0.162,0.109,0.63,0.92-1.60,711,316-517,0
+last two glyphs / rest,herbal B,every word | up to first vowel | last two,0.22,0.106,0.257,0.105,0.63,1.50-2.19,711,378-622,0
+last two glyphs / rest,herbal B,every word | up to first vowel | from last vowel,0.22,0.106,0.244,0.135,0.63,1.43-2.30,711,374-617,0
+last two glyphs / rest,herbal B,content words | first letter | last letter,0.48,0.119,0.209,0.156,0.63,0.14-0.72,711,126-207,1
+last two glyphs / rest,herbal B,content words | first letter | last two,0.48,0.119,0.166,0.139,0.63,0.45-1.66,711,226-446,1
+last two glyphs / rest,herbal B,content words | first letter | from last vowel,0.48,0.119,0.17,0.23,0.63,0.35-1.77,711,219-543,2
+last two glyphs / rest,herbal B,content words | first two | last letter,0.25,0.114,0.209,0.156,0.63,0.37-1.50,711,233-475,1
+last two glyphs / rest,herbal B,content words | first two | last two,0.25,0.114,0.166,0.139,0.63,0.72-2.39,711,284-648,0
+last two glyphs / rest,herbal B,content words | first two | from last vowel,0.25,0.114,0.17,0.23,0.63,0.61-2.45,711,296-678,2
+last two glyphs / rest,herbal B,content words | before first vowel | last letter,0.396,0.125,0.209,0.156,0.63,0.20-0.85,711,162-320,1
+last two glyphs / rest,herbal B,content words | before first vowel | last two,0.396,0.125,0.166,0.139,0.63,0.50-1.79,711,242-536,1
+last two glyphs / rest,herbal B,content words | before first vowel | from last vowel,0.396,0.125,0.17,0.23,0.63,0.40-1.87,711,252-607,2
+last two glyphs / rest,herbal B,content words | up to first vowel | last letter,0.186,0.148,0.209,0.156,0.63,0.41-1.59,711,264-577,1
+last two glyphs / rest,herbal B,content words | up to first vowel | last two,0.186,0.148,0.166,0.139,0.63,0.74-2.48,711,300-698,0
+last two glyphs / rest,herbal B,content words | up to first vowel | from last vowel,0.186,0.148,0.17,0.23,0.63,0.65-2.54,711,308-714,2
+last two glyphs / rest,stars,every word | first letter | last letter,0.53,0.086,0.12,0.109,0.67,0.52-1.08,730,150-245,1
+last two glyphs / rest,stars,every word | first letter | last two,0.53,0.086,0.318,0.105,0.67,1.05-1.71,730,287-445,0
+last two glyphs / rest,stars,every word | first letter | from last vowel,0.53,0.086,0.301,0.135,0.67,1.03-1.82,730,252-497,0
+last two glyphs / rest,stars,every word | first two | last letter,0.26,0.09,0.12,0.109,0.67,1.03-1.81,730,302-469,0
+last two glyphs / rest,stars,every word | first two | last two,0.26,0.09,0.318,0.105,0.67,1.61-2.38,730,358-597,0
+last two glyphs / rest,stars,every word | first two | from last vowel,0.26,0.09,0.301,0.135,0.67,1.52-2.42,730,368-597,0
+last two glyphs / rest,stars,every word | before first vowel | last letter,0.494,0.117,0.12,0.109,0.67,0.40-0.95,730,165-294,1
+last two glyphs / rest,stars,every word | before first vowel | last two,0.494,0.117,0.318,0.105,0.67,0.90-1.50,730,289-489,0
+last two glyphs / rest,stars,every word | before first vowel | from last vowel,0.494,0.117,0.301,0.135,0.67,0.82-1.56,730,268-533,0
+last two glyphs / rest,stars,every word | up to first vowel | last letter,0.219,0.106,0.12,0.109,0.67,0.92-1.60,730,316-517,0
+last two glyphs / rest,stars,every word | up to first vowel | last two,0.219,0.106,0.318,0.105,0.67,1.50-2.19,730,378-622,0
+last two glyphs / rest,stars,every word | up to first vowel | from last vowel,0.219,0.106,0.301,0.135,0.67,1.43-2.30,730,374-617,0
+last two glyphs / rest,stars,content words | first letter | last letter,0.538,0.119,0.191,0.156,0.67,0.14-0.72,730,126-207,1
+last two glyphs / rest,stars,content words | first letter | last two,0.538,0.119,0.247,0.139,0.67,0.45-1.66,730,226-446,1
+last two glyphs / rest,stars,content words | first letter | from last vowel,0.538,0.119,0.226,0.23,0.67,0.35-1.77,730,219-543,2
+last two glyphs / rest,stars,content words | first two | last letter,0.26,0.114,0.191,0.156,0.67,0.37-1.50,730,233-475,1
+last two glyphs / rest,stars,content words | first two | last two,0.26,0.114,0.247,0.139,0.67,0.72-2.39,730,284-648,0
+last two glyphs / rest,stars,content words | first two | from last vowel,0.26,0.114,0.226,0.23,0.67,0.61-2.45,730,296-678,2
+last two glyphs / rest,stars,content words | before first vowel | last letter,0.45,0.125,0.191,0.156,0.67,0.20-0.85,730,162-320,1
+last two glyphs / rest,stars,content words | before first vowel | last two,0.45,0.125,0.247,0.139,0.67,0.50-1.79,730,242-536,1
+last two glyphs / rest,stars,content words | before first vowel | from last vowel,0.45,0.125,0.226,0.23,0.67,0.40-1.87,730,252-607,2
+last two glyphs / rest,stars,content words | up to first vowel | last letter,0.186,0.148,0.191,0.156,0.67,0.41-1.59,730,264-577,1
+last two glyphs / rest,stars,content words | up to first vowel | last two,0.186,0.148,0.247,0.139,0.67,0.74-2.48,730,300-698,0
+last two glyphs / rest,stars,content words | up to first vowel | from last vowel,0.186,0.148,0.226,0.23,0.67,0.65-2.54,730,308-714,2
+last two glyphs / rest,quire 13,every word | first letter | last letter,0.421,0.086,0.136,0.109,0.93,0.52-1.08,535,150-245,1
+last two glyphs / rest,quire 13,every word | first letter | last two,0.421,0.086,0.369,0.105,0.93,1.05-1.71,535,287-445,0
+last two glyphs / rest,quire 13,every word | first letter | from last vowel,0.421,0.086,0.351,0.135,0.93,1.03-1.82,535,252-497,0
+last two glyphs / rest,quire 13,every word | first two | last letter,0.172,0.09,0.136,0.109,0.93,1.03-1.81,535,302-469,0
+last two glyphs / rest,quire 13,every word | first two | last two,0.172,0.09,0.369,0.105,0.93,1.61-2.38,535,358-597,1
+last two glyphs / rest,quire 13,every word | first two | from last vowel,0.172,0.09,0.351,0.135,0.93,1.52-2.42,535,368-597,1
+last two glyphs / rest,quire 13,every word | before first vowel | last letter,0.397,0.117,0.136,0.109,0.93,0.40-0.95,535,165-294,1
+last two glyphs / rest,quire 13,every word | before first vowel | last two,0.397,0.117,0.369,0.105,0.93,0.90-1.50,535,289-489,1
+last two glyphs / rest,quire 13,every word | before first vowel | from last vowel,0.397,0.117,0.351,0.135,0.93,0.82-1.56,535,268-533,1
+last two glyphs / rest,quire 13,every word | up to first vowel | last letter,0.118,0.106,0.136,0.109,0.93,0.92-1.60,535,316-517,1
+last two glyphs / rest,quire 13,every word | up to first vowel | last two,0.118,0.106,0.369,0.105,0.93,1.50-2.19,535,378-622,1
+last two glyphs / rest,quire 13,every word | up to first vowel | from last vowel,0.118,0.106,0.351,0.135,0.93,1.43-2.30,535,374-617,1
+last two glyphs / rest,quire 13,content words | first letter | last letter,0.433,0.119,0.164,0.156,0.93,0.14-0.72,535,126-207,0
+last two glyphs / rest,quire 13,content words | first letter | last two,0.433,0.119,0.279,0.139,0.93,0.45-1.66,535,226-446,1
+last two glyphs / rest,quire 13,content words | first letter | from last vowel,0.433,0.119,0.259,0.23,0.93,0.35-1.77,535,219-543,2
+last two glyphs / rest,quire 13,content words | first two | last letter,0.168,0.114,0.164,0.156,0.93,0.37-1.50,535,233-475,1
+last two glyphs / rest,quire 13,content words | first two | last two,0.168,0.114,0.279,0.139,0.93,0.72-2.39,535,284-648,2
+last two glyphs / rest,quire 13,content words | first two | from last vowel,0.168,0.114,0.259,0.23,0.93,0.61-2.45,535,296-678,2
+last two glyphs / rest,quire 13,content words | before first vowel | last letter,0.337,0.125,0.164,0.156,0.93,0.20-0.85,535,162-320,0
+last two glyphs / rest,quire 13,content words | before first vowel | last two,0.337,0.125,0.279,0.139,0.93,0.50-1.79,535,242-536,2
+last two glyphs / rest,quire 13,content words | before first vowel | from last vowel,0.337,0.125,0.259,0.23,0.93,0.40-1.87,535,252-607,2
+last two glyphs / rest,quire 13,content words | up to first vowel | last letter,0.137,0.148,0.164,0.156,0.93,0.41-1.59,535,264-577,3
+last two glyphs / rest,quire 13,content words | up to first vowel | last two,0.137,0.148,0.279,0.139,0.93,0.74-2.48,535,300-698,3
+last two glyphs / rest,quire 13,content words | up to first vowel | from last vowel,0.137,0.148,0.259,0.23,0.93,0.65-2.54,535,308-714,3
+last three glyphs / rest,herbal A,every word | first letter | last letter,0.463,0.086,0.51,0.109,0.53,0.52-1.08,703,150-245,1
+last three glyphs / rest,herbal A,every word | first letter | last two,0.463,0.086,0.203,0.105,0.53,1.05-1.71,703,287-445,0
+last three glyphs / rest,herbal A,every word | first letter | from last vowel,0.463,0.086,0.178,0.135,0.53,1.03-1.82,703,252-497,0
+last three glyphs / rest,herbal A,every word | first two | last letter,0.407,0.09,0.51,0.109,0.53,1.03-1.81,703,302-469,0
+last three glyphs / rest,herbal A,every word | first two | last two,0.407,0.09,0.203,0.105,0.53,1.61-2.38,703,358-597,0
+last three glyphs / rest,herbal A,every word | first two | from last vowel,0.407,0.09,0.178,0.135,0.53,1.52-2.42,703,368-597,0
+last three glyphs / rest,herbal A,every word | before first vowel | last letter,0.318,0.117,0.51,0.109,0.53,0.40-0.95,703,165-294,1
+last three glyphs / rest,herbal A,every word | before first vowel | last two,0.318,0.117,0.203,0.105,0.53,0.90-1.50,703,289-489,0
+last three glyphs / rest,herbal A,every word | before first vowel | from last vowel,0.318,0.117,0.178,0.135,0.53,0.82-1.56,703,268-533,0
+last three glyphs / rest,herbal A,every word | up to first vowel | last letter,0.364,0.106,0.51,0.109,0.53,0.92-1.60,703,316-517,0
+last three glyphs / rest,herbal A,every word | up to first vowel | last two,0.364,0.106,0.203,0.105,0.53,1.50-2.19,703,378-622,0
+last three glyphs / rest,herbal A,every word | up to first vowel | from last vowel,0.364,0.106,0.178,0.135,0.53,1.43-2.30,703,374-617,0
+last three glyphs / rest,herbal A,content words | first letter | last letter,0.448,0.119,0.562,0.156,0.53,0.14-0.72,703,126-207,1
+last three glyphs / rest,herbal A,content words | first letter | last two,0.448,0.119,0.254,0.139,0.53,0.45-1.66,703,226-446,1
+last three glyphs / rest,herbal A,content words | first letter | from last vowel,0.448,0.119,0.241,0.23,0.53,0.35-1.77,703,219-543,1
+last three glyphs / rest,herbal A,content words | first two | last letter,0.388,0.114,0.562,0.156,0.53,0.37-1.50,703,233-475,1
+last three glyphs / rest,herbal A,content words | first two | last two,0.388,0.114,0.254,0.139,0.53,0.72-2.39,703,284-648,0
+last three glyphs / rest,herbal A,content words | first two | from last vowel,0.388,0.114,0.241,0.23,0.53,0.61-2.45,703,296-678,0
+last three glyphs / rest,herbal A,content words | before first vowel | last letter,0.408,0.125,0.562,0.156,0.53,0.20-0.85,703,162-320,1
+last three glyphs / rest,herbal A,content words | before first vowel | last two,0.408,0.125,0.254,0.139,0.53,0.50-1.79,703,242-536,1
+last three glyphs / rest,herbal A,content words | before first vowel | from last vowel,0.408,0.125,0.241,0.23,0.53,0.40-1.87,703,252-607,1
+last three glyphs / rest,herbal A,content words | up to first vowel | last letter,0.358,0.148,0.562,0.156,0.53,0.41-1.59,703,264-577,1
+last three glyphs / rest,herbal A,content words | up to first vowel | last two,0.358,0.148,0.254,0.139,0.53,0.74-2.48,703,300-698,0
+last three glyphs / rest,herbal A,content words | up to first vowel | from last vowel,0.358,0.148,0.241,0.23,0.53,0.65-2.54,703,308-714,1
+last three glyphs / rest,pharma,every word | first letter | last letter,0.368,0.086,0.417,0.109,0.78,0.52-1.08,686,150-245,1
+last three glyphs / rest,pharma,every word | first letter | last two,0.368,0.086,0.12,0.105,0.78,1.05-1.71,686,287-445,0
+last three glyphs / rest,pharma,every word | first letter | from last vowel,0.368,0.086,0.093,0.135,0.78,1.03-1.82,686,252-497,1
+last three glyphs / rest,pharma,every word | first two | last letter,0.313,0.09,0.417,0.109,0.78,1.03-1.81,686,302-469,0
+last three glyphs / rest,pharma,every word | first two | last two,0.313,0.09,0.12,0.105,0.78,1.61-2.38,686,358-597,0
+last three glyphs / rest,pharma,every word | first two | from last vowel,0.313,0.09,0.093,0.135,0.78,1.52-2.42,686,368-597,1
+last three glyphs / rest,pharma,every word | before first vowel | last letter,0.226,0.117,0.417,0.109,0.78,0.40-0.95,686,165-294,1
+last three glyphs / rest,pharma,every word | before first vowel | last two,0.226,0.117,0.12,0.105,0.78,0.90-1.50,686,289-489,0
+last three glyphs / rest,pharma,every word | before first vowel | from last vowel,0.226,0.117,0.093,0.135,0.78,0.82-1.56,686,268-533,1
+last three glyphs / rest,pharma,every word | up to first vowel | last letter,0.247,0.106,0.417,0.109,0.78,0.92-1.60,686,316-517,0
+last three glyphs / rest,pharma,every word | up to first vowel | last two,0.247,0.106,0.12,0.105,0.78,1.50-2.19,686,378-622,0
+last three glyphs / rest,pharma,every word | up to first vowel | from last vowel,0.247,0.106,0.093,0.135,0.78,1.43-2.30,686,374-617,1
+last three glyphs / rest,pharma,content words | first letter | last letter,0.355,0.119,0.48,0.156,0.78,0.14-0.72,686,126-207,0
+last three glyphs / rest,pharma,content words | first letter | last two,0.355,0.119,0.187,0.139,0.78,0.45-1.66,686,226-446,1
+last three glyphs / rest,pharma,content words | first letter | from last vowel,0.355,0.119,0.181,0.23,0.78,0.35-1.77,686,219-543,2
+last three glyphs / rest,pharma,content words | first two | last letter,0.291,0.114,0.48,0.156,0.78,0.37-1.50,686,233-475,1
+last three glyphs / rest,pharma,content words | first two | last two,0.291,0.114,0.187,0.139,0.78,0.72-2.39,686,284-648,1
+last three glyphs / rest,pharma,content words | first two | from last vowel,0.291,0.114,0.181,0.23,0.78,0.61-2.45,686,296-678,2
+last three glyphs / rest,pharma,content words | before first vowel | last letter,0.306,0.125,0.48,0.156,0.78,0.20-0.85,686,162-320,1
+last three glyphs / rest,pharma,content words | before first vowel | last two,0.306,0.125,0.187,0.139,0.78,0.50-1.79,686,242-536,1
+last three glyphs / rest,pharma,content words | before first vowel | from last vowel,0.306,0.125,0.181,0.23,0.78,0.40-1.87,686,252-607,2
+last three glyphs / rest,pharma,content words | up to first vowel | last letter,0.278,0.148,0.48,0.156,0.78,0.41-1.59,686,264-577,1
+last three glyphs / rest,pharma,content words | up to first vowel | last two,0.278,0.148,0.187,0.139,0.78,0.74-2.48,686,300-698,2
+last three glyphs / rest,pharma,content words | up to first vowel | from last vowel,0.278,0.148,0.181,0.23,0.78,0.65-2.54,686,308-714,3
+last three glyphs / rest,herbal B,every word | first letter | last letter,0.407,0.086,0.418,0.109,0.57,0.52-1.08,711,150-245,1
+last three glyphs / rest,herbal B,every word | first letter | last two,0.407,0.086,0.15,0.105,0.57,1.05-1.71,711,287-445,0
+last three glyphs / rest,herbal B,every word | first letter | from last vowel,0.407,0.086,0.095,0.135,0.57,1.03-1.82,711,252-497,1
+last three glyphs / rest,herbal B,every word | first two | last letter,0.324,0.09,0.418,0.109,0.57,1.03-1.81,711,302-469,0
+last three glyphs / rest,herbal B,every word | first two | last two,0.324,0.09,0.15,0.105,0.57,1.61-2.38,711,358-597,0
+last three glyphs / rest,herbal B,every word | first two | from last vowel,0.324,0.09,0.095,0.135,0.57,1.52-2.42,711,368-597,1
+last three glyphs / rest,herbal B,every word | before first vowel | last letter,0.272,0.117,0.418,0.109,0.57,0.40-0.95,711,165-294,1
+last three glyphs / rest,herbal B,every word | before first vowel | last two,0.272,0.117,0.15,0.105,0.57,0.90-1.50,711,289-489,0
+last three glyphs / rest,herbal B,every word | before first vowel | from last vowel,0.272,0.117,0.095,0.135,0.57,0.82-1.56,711,268-533,1
+last three glyphs / rest,herbal B,every word | up to first vowel | last letter,0.271,0.106,0.418,0.109,0.57,0.92-1.60,711,316-517,0
+last three glyphs / rest,herbal B,every word | up to first vowel | last two,0.271,0.106,0.15,0.105,0.57,1.50-2.19,711,378-622,0
+last three glyphs / rest,herbal B,every word | up to first vowel | from last vowel,0.271,0.106,0.095,0.135,0.57,1.43-2.30,711,374-617,1
+last three glyphs / rest,herbal B,content words | first letter | last letter,0.395,0.119,0.476,0.156,0.57,0.14-0.72,711,126-207,1
+last three glyphs / rest,herbal B,content words | first letter | last two,0.395,0.119,0.194,0.139,0.57,0.45-1.66,711,226-446,1
+last three glyphs / rest,herbal B,content words | first letter | from last vowel,0.395,0.119,0.163,0.23,0.57,0.35-1.77,711,219-543,2
+last three glyphs / rest,herbal B,content words | first two | last letter,0.3,0.114,0.476,0.156,0.57,0.37-1.50,711,233-475,1
+last three glyphs / rest,herbal B,content words | first two | last two,0.3,0.114,0.194,0.139,0.57,0.72-2.39,711,284-648,0
+last three glyphs / rest,herbal B,content words | first two | from last vowel,0.3,0.114,0.163,0.23,0.57,0.61-2.45,711,296-678,1
+last three glyphs / rest,herbal B,content words | before first vowel | last letter,0.34,0.125,0.476,0.156,0.57,0.20-0.85,711,162-320,1
+last three glyphs / rest,herbal B,content words | before first vowel | last two,0.34,0.125,0.194,0.139,0.57,0.50-1.79,711,242-536,1
+last three glyphs / rest,herbal B,content words | before first vowel | from last vowel,0.34,0.125,0.163,0.23,0.57,0.40-1.87,711,252-607,2
+last three glyphs / rest,herbal B,content words | up to first vowel | last letter,0.269,0.148,0.476,0.156,0.57,0.41-1.59,711,264-577,1
+last three glyphs / rest,herbal B,content words | up to first vowel | last two,0.269,0.148,0.194,0.139,0.57,0.74-2.48,711,300-698,0
+last three glyphs / rest,herbal B,content words | up to first vowel | from last vowel,0.269,0.148,0.163,0.23,0.57,0.65-2.54,711,308-714,2
+last three glyphs / rest,stars,every word | first letter | last letter,0.391,0.086,0.358,0.109,0.6,0.52-1.08,730,150-245,1
+last three glyphs / rest,stars,every word | first letter | last two,0.391,0.086,0.182,0.105,0.6,1.05-1.71,730,287-445,0
+last three glyphs / rest,stars,every word | first letter | from last vowel,0.391,0.086,0.121,0.135,0.6,1.03-1.82,730,252-497,1
+last three glyphs / rest,stars,every word | first two | last letter,0.268,0.09,0.358,0.109,0.6,1.03-1.81,730,302-469,0
+last three glyphs / rest,stars,every word | first two | last two,0.268,0.09,0.182,0.105,0.6,1.61-2.38,730,358-597,0
+last three glyphs / rest,stars,every word | first two | from last vowel,0.268,0.09,0.121,0.135,0.6,1.52-2.42,730,368-597,1
+last three glyphs / rest,stars,every word | before first vowel | last letter,0.308,0.117,0.358,0.109,0.6,0.40-0.95,730,165-294,1
+last three glyphs / rest,stars,every word | before first vowel | last two,0.308,0.117,0.182,0.105,0.6,0.90-1.50,730,289-489,0
+last three glyphs / rest,stars,every word | before first vowel | from last vowel,0.308,0.117,0.121,0.135,0.6,0.82-1.56,730,268-533,1
+last three glyphs / rest,stars,every word | up to first vowel | last letter,0.215,0.106,0.358,0.109,0.6,0.92-1.60,730,316-517,0
+last three glyphs / rest,stars,every word | up to first vowel | last two,0.215,0.106,0.182,0.105,0.6,1.50-2.19,730,378-622,0
+last three glyphs / rest,stars,every word | up to first vowel | from last vowel,0.215,0.106,0.121,0.135,0.6,1.43-2.30,730,374-617,1
+last three glyphs / rest,stars,content words | first letter | last letter,0.379,0.119,0.411,0.156,0.6,0.14-0.72,730,126-207,1
+last three glyphs / rest,stars,content words | first letter | last two,0.379,0.119,0.19,0.139,0.6,0.45-1.66,730,226-446,1
+last three glyphs / rest,stars,content words | first letter | from last vowel,0.379,0.119,0.127,0.23,0.6,0.35-1.77,730,219-543,2
+last three glyphs / rest,stars,content words | first two | last letter,0.252,0.114,0.411,0.156,0.6,0.37-1.50,730,233-475,1
+last three glyphs / rest,stars,content words | first two | last two,0.252,0.114,0.19,0.139,0.6,0.72-2.39,730,284-648,0
+last three glyphs / rest,stars,content words | first two | from last vowel,0.252,0.114,0.127,0.23,0.6,0.61-2.45,730,296-678,1
+last three glyphs / rest,stars,content words | before first vowel | last letter,0.32,0.125,0.411,0.156,0.6,0.20-0.85,730,162-320,1
+last three glyphs / rest,stars,content words | before first vowel | last two,0.32,0.125,0.19,0.139,0.6,0.50-1.79,730,242-536,1
+last three glyphs / rest,stars,content words | before first vowel | from last vowel,0.32,0.125,0.127,0.23,0.6,0.40-1.87,730,252-607,2
+last three glyphs / rest,stars,content words | up to first vowel | last letter,0.218,0.148,0.411,0.156,0.6,0.41-1.59,730,264-577,1
+last three glyphs / rest,stars,content words | up to first vowel | last two,0.218,0.148,0.19,0.139,0.6,0.74-2.48,730,300-698,0
+last three glyphs / rest,stars,content words | up to first vowel | from last vowel,0.218,0.148,0.127,0.23,0.6,0.65-2.54,730,308-714,1
+last three glyphs / rest,quire 13,every word | first letter | last letter,0.337,0.086,0.36,0.109,0.82,0.52-1.08,535,150-245,1
+last three glyphs / rest,quire 13,every word | first letter | last two,0.337,0.086,0.187,0.105,0.82,1.05-1.71,535,287-445,0
+last three glyphs / rest,quire 13,every word | first letter | from last vowel,0.337,0.086,0.15,0.135,0.82,1.03-1.82,535,252-497,0
+last three glyphs / rest,quire 13,every word | first two | last letter,0.309,0.09,0.36,0.109,0.82,1.03-1.81,535,302-469,0
+last three glyphs / rest,quire 13,every word | first two | last two,0.309,0.09,0.187,0.105,0.82,1.61-2.38,535,358-597,1
+last three glyphs / rest,quire 13,every word | first two | from last vowel,0.309,0.09,0.15,0.135,0.82,1.52-2.42,535,368-597,1
+last three glyphs / rest,quire 13,every word | before first vowel | last letter,0.208,0.117,0.36,0.109,0.82,0.40-0.95,535,165-294,1
+last three glyphs / rest,quire 13,every word | before first vowel | last two,0.208,0.117,0.187,0.105,0.82,0.90-1.50,535,289-489,0
+last three glyphs / rest,quire 13,every word | before first vowel | from last vowel,0.208,0.117,0.15,0.135,0.82,0.82-1.56,535,268-533,0
+last three glyphs / rest,quire 13,every word | up to first vowel | last letter,0.235,0.106,0.36,0.109,0.82,0.92-1.60,535,316-517,0
+last three glyphs / rest,quire 13,every word | up to first vowel | last two,0.235,0.106,0.187,0.105,0.82,1.50-2.19,535,378-622,1
+last three glyphs / rest,quire 13,every word | up to first vowel | from last vowel,0.235,0.106,0.15,0.135,0.82,1.43-2.30,535,374-617,1
+last three glyphs / rest,quire 13,content words | first letter | last letter,0.325,0.119,0.37,0.156,0.82,0.14-0.72,535,126-207,0
+last three glyphs / rest,quire 13,content words | first letter | last two,0.325,0.119,0.132,0.139,0.82,0.45-1.66,535,226-446,2
+last three glyphs / rest,quire 13,content words | first letter | from last vowel,0.325,0.119,0.108,0.23,0.82,0.35-1.77,535,219-543,3
+last three glyphs / rest,quire 13,content words | first two | last letter,0.285,0.114,0.37,0.156,0.82,0.37-1.50,535,233-475,1
+last three glyphs / rest,quire 13,content words | first two | last two,0.285,0.114,0.132,0.139,0.82,0.72-2.39,535,284-648,3
+last three glyphs / rest,quire 13,content words | first two | from last vowel,0.285,0.114,0.108,0.23,0.82,0.61-2.45,535,296-678,3
+last three glyphs / rest,quire 13,content words | before first vowel | last letter,0.265,0.125,0.37,0.156,0.82,0.20-0.85,535,162-320,1
+last three glyphs / rest,quire 13,content words | before first vowel | last two,0.265,0.125,0.132,0.139,0.82,0.50-1.79,535,242-536,3
+last three glyphs / rest,quire 13,content words | before first vowel | from last vowel,0.265,0.125,0.108,0.23,0.82,0.40-1.87,535,252-607,3
+last three glyphs / rest,quire 13,content words | up to first vowel | last letter,0.267,0.148,0.37,0.156,0.82,0.41-1.59,535,264-577,2
+last three glyphs / rest,quire 13,content words | up to first vowel | last two,0.267,0.148,0.132,0.139,0.82,0.74-2.48,535,300-698,3
+last three glyphs / rest,quire 13,content words | up to first vowel | from last vowel,0.267,0.148,0.108,0.23,0.82,0.65-2.54,535,308-714,3
+first two glyphs / last two,herbal A,every word | first letter | last letter,0.291,0.086,0.193,0.109,0.96,0.52-1.08,518,150-245,1
+first two glyphs / last two,herbal A,every word | first letter | last two,0.291,0.086,0.187,0.105,0.96,1.05-1.71,518,287-445,0
+first two glyphs / last two,herbal A,every word | first letter | from last vowel,0.291,0.086,0.174,0.135,0.96,1.03-1.82,518,252-497,0
+first two glyphs / last two,herbal A,every word | first two | last letter,0.161,0.09,0.193,0.109,0.96,1.03-1.81,518,302-469,0
+first two glyphs / last two,herbal A,every word | first two | last two,0.161,0.09,0.187,0.105,0.96,1.61-2.38,518,358-597,1
+first two glyphs / last two,herbal A,every word | first two | from last vowel,0.161,0.09,0.174,0.135,0.96,1.52-2.42,518,368-597,1
+first two glyphs / last two,herbal A,every word | before first vowel | last letter,0.284,0.117,0.193,0.109,0.96,0.40-0.95,518,165-294,0
+first two glyphs / last two,herbal A,every word | before first vowel | last two,0.284,0.117,0.187,0.105,0.96,0.90-1.50,518,289-489,1
+first two glyphs / last two,herbal A,every word | before first vowel | from last vowel,0.284,0.117,0.174,0.135,0.96,0.82-1.56,518,268-533,2
+first two glyphs / last two,herbal A,every word | up to first vowel | last letter,0.112,0.106,0.193,0.109,0.96,0.92-1.60,518,316-517,1
+first two glyphs / last two,herbal A,every word | up to first vowel | last two,0.112,0.106,0.187,0.105,0.96,1.50-2.19,518,378-622,1
+first two glyphs / last two,herbal A,every word | up to first vowel | from last vowel,0.112,0.106,0.174,0.135,0.96,1.43-2.30,518,374-617,1
+first two glyphs / last two,herbal A,content words | first letter | last letter,0.302,0.119,0.308,0.156,0.96,0.14-0.72,518,126-207,0
+first two glyphs / last two,herbal A,content words | first letter | last two,0.302,0.119,0.175,0.139,0.96,0.45-1.66,518,226-446,1
+first two glyphs / last two,herbal A,content words | first letter | from last vowel,0.302,0.119,0.211,0.23,0.96,0.35-1.77,518,219-543,3
+first two glyphs / last two,herbal A,content words | first two | last letter,0.134,0.114,0.308,0.156,0.96,0.37-1.50,518,233-475,1
+first two glyphs / last two,herbal A,content words | first two | last two,0.134,0.114,0.175,0.139,0.96,0.72-2.39,518,284-648,2
+first two glyphs / last two,herbal A,content words | first two | from last vowel,0.134,0.114,0.211,0.23,0.96,0.61-2.45,518,296-678,3
+first two glyphs / last two,herbal A,content words | before first vowel | last letter,0.207,0.125,0.308,0.156,0.96,0.20-0.85,518,162-320,0
+first two glyphs / last two,herbal A,content words | before first vowel | last two,0.207,0.125,0.175,0.139,0.96,0.50-1.79,518,242-536,2
+first two glyphs / last two,herbal A,content words | before first vowel | from last vowel,0.207,0.125,0.211,0.23,0.96,0.40-1.87,518,252-607,3
+first two glyphs / last two,herbal A,content words | up to first vowel | last letter,0.177,0.148,0.308,0.156,0.96,0.41-1.59,518,264-577,2
+first two glyphs / last two,herbal A,content words | up to first vowel | last two,0.177,0.148,0.175,0.139,0.96,0.74-2.48,518,300-698,2
+first two glyphs / last two,herbal A,content words | up to first vowel | from last vowel,0.177,0.148,0.211,0.23,0.96,0.65-2.54,518,308-714,3
+first two glyphs / last two,pharma,every word | first letter | last letter,0.219,0.086,0.121,0.109,0.66,0.52-1.08,448,150-245,1
+first two glyphs / last two,pharma,every word | first letter | last two,0.219,0.086,0.29,0.105,0.66,1.05-1.71,448,287-445,0
+first two glyphs / last two,pharma,every word | first letter | from last vowel,0.219,0.086,0.272,0.135,0.66,1.03-1.82,448,252-497,1
+first two glyphs / last two,pharma,every word | first two | last letter,0.285,0.09,0.121,0.109,0.66,1.03-1.81,448,302-469,1
+first two glyphs / last two,pharma,every word | first two | last two,0.285,0.09,0.29,0.105,0.66,1.61-2.38,448,358-597,1
+first two glyphs / last two,pharma,every word | first two | from last vowel,0.285,0.09,0.272,0.135,0.66,1.52-2.42,448,368-597,1
+first two glyphs / last two,pharma,every word | before first vowel | last letter,0.213,0.117,0.121,0.109,0.66,0.40-0.95,448,165-294,1
+first two glyphs / last two,pharma,every word | before first vowel | last two,0.213,0.117,0.29,0.105,0.66,0.90-1.50,448,289-489,1
+first two glyphs / last two,pharma,every word | before first vowel | from last vowel,0.213,0.117,0.272,0.135,0.66,0.82-1.56,448,268-533,1
+first two glyphs / last two,pharma,every word | up to first vowel | last letter,0.231,0.106,0.121,0.109,0.66,0.92-1.60,448,316-517,1
+first two glyphs / last two,pharma,every word | up to first vowel | last two,0.231,0.106,0.29,0.105,0.66,1.50-2.19,448,378-622,1
+first two glyphs / last two,pharma,every word | up to first vowel | from last vowel,0.231,0.106,0.272,0.135,0.66,1.43-2.30,448,374-617,1
+first two glyphs / last two,pharma,content words | first letter | last letter,0.214,0.119,0.232,0.156,0.66,0.14-0.72,448,126-207,1
+first two glyphs / last two,pharma,content words | first letter | last two,0.214,0.119,0.228,0.139,0.66,0.45-1.66,448,226-446,1
+first two glyphs / last two,pharma,content words | first letter | from last vowel,0.214,0.119,0.214,0.23,0.66,0.35-1.77,448,219-543,3
+first two glyphs / last two,pharma,content words | first two | last letter,0.254,0.114,0.232,0.156,0.66,0.37-1.50,448,233-475,2
+first two glyphs / last two,pharma,content words | first two | last two,0.254,0.114,0.228,0.139,0.66,0.72-2.39,448,284-648,1
+first two glyphs / last two,pharma,content words | first two | from last vowel,0.254,0.114,0.214,0.23,0.66,0.61-2.45,448,296-678,3
+first two glyphs / last two,pharma,content words | before first vowel | last letter,0.16,0.125,0.232,0.156,0.66,0.20-0.85,448,162-320,1
+first two glyphs / last two,pharma,content words | before first vowel | last two,0.16,0.125,0.228,0.139,0.66,0.50-1.79,448,242-536,2
+first two glyphs / last two,pharma,content words | before first vowel | from last vowel,0.16,0.125,0.214,0.23,0.66,0.40-1.87,448,252-607,3
+first two glyphs / last two,pharma,content words | up to first vowel | last letter,0.299,0.148,0.232,0.156,0.66,0.41-1.59,448,264-577,2
+first two glyphs / last two,pharma,content words | up to first vowel | last two,0.299,0.148,0.228,0.139,0.66,0.74-2.48,448,300-698,1
+first two glyphs / last two,pharma,content words | up to first vowel | from last vowel,0.299,0.148,0.214,0.23,0.66,0.65-2.54,448,308-714,3
+first two glyphs / last two,herbal B,every word | first letter | last letter,0.253,0.086,0.162,0.109,0.75,0.52-1.08,466,150-245,1
+first two glyphs / last two,herbal B,every word | first letter | last two,0.253,0.086,0.257,0.105,0.75,1.05-1.71,466,287-445,0
+first two glyphs / last two,herbal B,every word | first letter | from last vowel,0.253,0.086,0.244,0.135,0.75,1.03-1.82,466,252-497,1
+first two glyphs / last two,herbal B,every word | first two | last letter,0.184,0.09,0.162,0.109,0.75,1.03-1.81,466,302-469,1
+first two glyphs / last two,herbal B,every word | first two | last two,0.184,0.09,0.257,0.105,0.75,1.61-2.38,466,358-597,1
+first two glyphs / last two,herbal B,every word | first two | from last vowel,0.184,0.09,0.244,0.135,0.75,1.52-2.42,466,368-597,1
+first two glyphs / last two,herbal B,every word | before first vowel | last letter,0.266,0.117,0.162,0.109,0.75,0.40-0.95,466,165-294,1
+first two glyphs / last two,herbal B,every word | before first vowel | last two,0.266,0.117,0.257,0.105,0.75,0.90-1.50,466,289-489,1
+first two glyphs / last two,herbal B,every word | before first vowel | from last vowel,0.266,0.117,0.244,0.135,0.75,0.82-1.56,466,268-533,1
+first two glyphs / last two,herbal B,every word | up to first vowel | last letter,0.129,0.106,0.162,0.109,0.75,0.92-1.60,466,316-517,1
+first two glyphs / last two,herbal B,every word | up to first vowel | last two,0.129,0.106,0.257,0.105,0.75,1.50-2.19,466,378-622,1
+first two glyphs / last two,herbal B,every word | up to first vowel | from last vowel,0.129,0.106,0.244,0.135,0.75,1.43-2.30,466,374-617,1
+first two glyphs / last two,herbal B,content words | first letter | last letter,0.266,0.119,0.209,0.156,0.75,0.14-0.72,466,126-207,0
+first two glyphs / last two,herbal B,content words | first letter | last two,0.266,0.119,0.166,0.139,0.75,0.45-1.66,466,226-446,1
+first two glyphs / last two,herbal B,content words | first letter | from last vowel,0.266,0.119,0.17,0.23,0.75,0.35-1.77,466,219-543,3
+first two glyphs / last two,herbal B,content words | first two | last letter,0.164,0.114,0.209,0.156,0.75,0.37-1.50,466,233-475,2
+first two glyphs / last two,herbal B,content words | first two | last two,0.164,0.114,0.166,0.139,0.75,0.72-2.39,466,284-648,2
+first two glyphs / last two,herbal B,content words | first two | from last vowel,0.164,0.114,0.17,0.23,0.75,0.61-2.45,466,296-678,3
+first two glyphs / last two,herbal B,content words | before first vowel | last letter,0.169,0.125,0.209,0.156,0.75,0.20-0.85,466,162-320,1
+first two glyphs / last two,herbal B,content words | before first vowel | last two,0.169,0.125,0.166,0.139,0.75,0.50-1.79,466,242-536,2
+first two glyphs / last two,herbal B,content words | before first vowel | from last vowel,0.169,0.125,0.17,0.23,0.75,0.40-1.87,466,252-607,3
+first two glyphs / last two,herbal B,content words | up to first vowel | last letter,0.218,0.148,0.209,0.156,0.75,0.41-1.59,466,264-577,2
+first two glyphs / last two,herbal B,content words | up to first vowel | last two,0.218,0.148,0.166,0.139,0.75,0.74-2.48,466,300-698,2
+first two glyphs / last two,herbal B,content words | up to first vowel | from last vowel,0.218,0.148,0.17,0.23,0.75,0.65-2.54,466,308-714,3
+first two glyphs / last two,stars,every word | first letter | last letter,0.235,0.086,0.12,0.109,0.6,0.52-1.08,440,150-245,1
+first two glyphs / last two,stars,every word | first letter | last two,0.235,0.086,0.318,0.105,0.6,1.05-1.71,440,287-445,1
+first two glyphs / last two,stars,every word | first letter | from last vowel,0.235,0.086,0.301,0.135,0.6,1.03-1.82,440,252-497,1
+first two glyphs / last two,stars,every word | first two | last letter,0.244,0.09,0.12,0.109,0.6,1.03-1.81,440,302-469,1
+first two glyphs / last two,stars,every word | first two | last two,0.244,0.09,0.318,0.105,0.6,1.61-2.38,440,358-597,1
+first two glyphs / last two,stars,every word | first two | from last vowel,0.244,0.09,0.301,0.135,0.6,1.52-2.42,440,368-597,1
+first two glyphs / last two,stars,every word | before first vowel | last letter,0.205,0.117,0.12,0.109,0.6,0.40-0.95,440,165-294,1
+first two glyphs / last two,stars,every word | before first vowel | last two,0.205,0.117,0.318,0.105,0.6,0.90-1.50,440,289-489,1
+first two glyphs / last two,stars,every word | before first vowel | from last vowel,0.205,0.117,0.301,0.135,0.6,0.82-1.56,440,268-533,1
+first two glyphs / last two,stars,every word | up to first vowel | last letter,0.189,0.106,0.12,0.109,0.6,0.92-1.60,440,316-517,1
+first two glyphs / last two,stars,every word | up to first vowel | last two,0.189,0.106,0.318,0.105,0.6,1.50-2.19,440,378-622,1
+first two glyphs / last two,stars,every word | up to first vowel | from last vowel,0.189,0.106,0.301,0.135,0.6,1.43-2.30,440,374-617,1
+first two glyphs / last two,stars,content words | first letter | last letter,0.232,0.119,0.191,0.156,0.6,0.14-0.72,440,126-207,1
+first two glyphs / last two,stars,content words | first letter | last two,0.232,0.119,0.247,0.139,0.6,0.45-1.66,440,226-446,2
+first two glyphs / last two,stars,content words | first letter | from last vowel,0.232,0.119,0.226,0.23,0.6,0.35-1.77,440,219-543,3
+first two glyphs / last two,stars,content words | first two | last letter,0.214,0.114,0.191,0.156,0.6,0.37-1.50,440,233-475,2
+first two glyphs / last two,stars,content words | first two | last two,0.214,0.114,0.247,0.139,0.6,0.72-2.39,440,284-648,1
+first two glyphs / last two,stars,content words | first two | from last vowel,0.214,0.114,0.226,0.23,0.6,0.61-2.45,440,296-678,2
+first two glyphs / last two,stars,content words | before first vowel | last letter,0.159,0.125,0.191,0.156,0.6,0.20-0.85,440,162-320,1
+first two glyphs / last two,stars,content words | before first vowel | last two,0.159,0.125,0.247,0.139,0.6,0.50-1.79,440,242-536,2
+first two glyphs / last two,stars,content words | before first vowel | from last vowel,0.159,0.125,0.226,0.23,0.6,0.40-1.87,440,252-607,3
+first two glyphs / last two,stars,content words | up to first vowel | last letter,0.256,0.148,0.191,0.156,0.6,0.41-1.59,440,264-577,2
+first two glyphs / last two,stars,content words | up to first vowel | last two,0.256,0.148,0.247,0.139,0.6,0.74-2.48,440,300-698,1
+first two glyphs / last two,stars,content words | up to first vowel | from last vowel,0.256,0.148,0.226,0.23,0.6,0.65-2.54,440,308-714,2
+first two glyphs / last two,quire 13,every word | first letter | last letter,0.273,0.086,0.136,0.109,0.65,0.52-1.08,347,150-245,1
+first two glyphs / last two,quire 13,every word | first letter | last two,0.273,0.086,0.369,0.105,0.65,1.05-1.71,347,287-445,1
+first two glyphs / last two,quire 13,every word | first letter | from last vowel,0.273,0.086,0.351,0.135,0.65,1.03-1.82,347,252-497,1
+first two glyphs / last two,quire 13,every word | first two | last letter,0.34,0.09,0.136,0.109,0.65,1.03-1.81,347,302-469,1
+first two glyphs / last two,quire 13,every word | first two | last two,0.34,0.09,0.369,0.105,0.65,1.61-2.38,347,358-597,0
+first two glyphs / last two,quire 13,every word | first two | from last vowel,0.34,0.09,0.351,0.135,0.65,1.52-2.42,347,368-597,0
+first two glyphs / last two,quire 13,every word | before first vowel | last letter,0.156,0.117,0.136,0.109,0.65,0.40-0.95,347,165-294,1
+first two glyphs / last two,quire 13,every word | before first vowel | last two,0.156,0.117,0.369,0.105,0.65,0.90-1.50,347,289-489,1
+first two glyphs / last two,quire 13,every word | before first vowel | from last vowel,0.156,0.117,0.351,0.135,0.65,0.82-1.56,347,268-533,1
+first two glyphs / last two,quire 13,every word | up to first vowel | last letter,0.285,0.106,0.136,0.109,0.65,0.92-1.60,347,316-517,1
+first two glyphs / last two,quire 13,every word | up to first vowel | last two,0.285,0.106,0.369,0.105,0.65,1.50-2.19,347,378-622,0
+first two glyphs / last two,quire 13,every word | up to first vowel | from last vowel,0.285,0.106,0.351,0.135,0.65,1.43-2.30,347,374-617,0
+first two glyphs / last two,quire 13,content words | first letter | last letter,0.252,0.119,0.164,0.156,0.65,0.14-0.72,347,126-207,1
+first two glyphs / last two,quire 13,content words | first letter | last two,0.252,0.119,0.279,0.139,0.65,0.45-1.66,347,226-446,2
+first two glyphs / last two,quire 13,content words | first letter | from last vowel,0.252,0.119,0.259,0.23,0.65,0.35-1.77,347,219-543,2
+first two glyphs / last two,quire 13,content words | first two | last letter,0.306,0.114,0.164,0.156,0.65,0.37-1.50,347,233-475,2
+first two glyphs / last two,quire 13,content words | first two | last two,0.306,0.114,0.279,0.139,0.65,0.72-2.39,347,284-648,1
+first two glyphs / last two,quire 13,content words | first two | from last vowel,0.306,0.114,0.259,0.23,0.65,0.61-2.45,347,296-678,2
+first two glyphs / last two,quire 13,content words | before first vowel | last letter,0.21,0.125,0.164,0.156,0.65,0.20-0.85,347,162-320,1
+first two glyphs / last two,quire 13,content words | before first vowel | last two,0.21,0.125,0.279,0.139,0.65,0.50-1.79,347,242-536,2
+first two glyphs / last two,quire 13,content words | before first vowel | from last vowel,0.21,0.125,0.259,0.23,0.65,0.40-1.87,347,252-607,2
+first two glyphs / last two,quire 13,content words | up to first vowel | last letter,0.337,0.148,0.164,0.156,0.65,0.41-1.59,347,264-577,2
+first two glyphs / last two,quire 13,content words | up to first vowel | last two,0.337,0.148,0.279,0.139,0.65,0.74-2.48,347,300-698,1
+first two glyphs / last two,quire 13,content words | up to first vowel | from last vowel,0.337,0.148,0.259,0.23,0.65,0.65-2.54,347,308-714,2

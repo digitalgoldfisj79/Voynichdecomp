@@ -1,0 +1,11 @@
+half B pages ['f26r', 'f26v', 'f31r', 'f31v', 'f34r', 'f34v', 'f39r', 'f39v', 'f57r', 'f66v'] 
+manuscript: sign tie 0.177 | front tie 0.089 (null SD 0.014), half of it 0.045 | already on page 20.3%, over shuffle +2.620% (SD 0.563%) LIMIT +3.746%
+none kind reused   0% | front tie 0.017 (draws 0.012) | sign tie 0.213 | repeats 17.1%, over shuffle +2.873% | rows 6 out [] [0.74, 1.14, 0.88, 0.78, 0.98, 0.79] | classifier 60 0.528 (0.129) | cells 258 | read-back 23200/23200
+D3   kind reused   8% | front tie 0.034 (draws 0.024) | sign tie 0.213 | repeats 17.5%, over shuffle +3.058% | rows 6 out [] [0.61, 0.96, 0.86, 0.77, 0.97, 0.75] | classifier 60 0.592 (0.086) | cells 258 | read-back 23200/23200
+D3   both reused   8% | front tie 0.038 (draws 0.013) | sign tie 0.213 | repeats 17.4%, over shuffle +2.672% | rows 6 out [] [0.76, 1.19, 0.85, 0.76, 0.97, 0.72] | classifier 60 0.583 (0.094) | cells 258 | read-back 23200/23200
+T6   kind reused  17% | front tie 0.065 (draws 0.018) | sign tie 0.212 | repeats 17.5%, over shuffle +3.334% | rows 5 out ['join'] [0.48, 0.75, 0.87, 0.76, 0.98, 0.8] | classifier 60 0.561 (0.100) | cells 230 | read-back 23200/23200
+T6   both reused  16% | front tie 0.052 (draws 0.026) | sign tie 0.212 | repeats 17.7%, over shuffle +3.845% | rows 6 out [] [0.72, 1.05, 0.86, 0.75, 0.98, 0.73] | classifier 60 0.543 (0.095) | cells 230 | read-back 23200/23200
+S6   kind reused  30% | front tie 0.140 (draws 0.027) | sign tie 0.212 | repeats 19.0%, over shuffle +4.457% | rows 5 out ['join'] [0.27, 0.61, 0.86, 0.77, 0.98, 0.69] | classifier 60 0.546 (0.114) | cells 216 | read-back 23200/23200
+S6   both reused  28% | front tie 0.094 (draws 0.018) | sign tie 0.213 | repeats 19.3%, over shuffle +4.311% | rows 6 out [] [0.6, 1.32, 0.84, 0.75, 0.97, 0.78] | classifier 60 0.601 (0.128) | cells 216 | read-back 23200/23200
+H    kind reused  50% | front tie 0.332 (draws 0.052) | sign tie 0.213 | repeats 21.0%, over shuffle +7.047% | rows 4 out ['join', 'line'] [0.15, 0.34, 0.86, 0.75, 0.99, 0.79] | classifier 60 0.560 (0.106) | cells 202 | read-back 23200/23200
+H    both reused  47% | front tie 0.167 (draws 0.039) | sign tie 0.213 | repeats 21.2%, over shuffle +5.795% | rows 5 out ['one-offs'] [0.81, 1.41, 0.83, 0.73, 0.97, 0.78] | classifier 60 0.688 (0.101) | cells 202 | read-back 23200/23200

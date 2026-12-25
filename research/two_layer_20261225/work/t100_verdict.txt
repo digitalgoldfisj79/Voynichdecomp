@@ -1,0 +1,6 @@
+own endings, own fronts      mean 2.30 | herbalA 2.00 (0.06)  | pharma 2.11 (0.04)  | herbalB 2.08 (0.15)  | bathing 3.22 (0.09)  | stars 2.10 (0.15)  | worse by 2 SD in 0
+shared endings, own fronts   mean 2.55 | herbalA 2.27 (0.13) +1.9 SD | pharma 2.49 (0.13) +2.8 SD | herbalB 2.27 (0.23) +0.7 SD | bathing 3.31 (0.10) +0.7 SD | stars 2.40 (0.14) +1.5 SD | worse by 2 SD in 1
+own endings, shared fronts   mean 2.54 | herbalA 2.33 (0.12) +2.4 SD | pharma 2.31 (0.32) +0.6 SD | herbalB 2.78 (0.12) +3.7 SD | bathing 3.21 (0.29) -0.0 SD | stars 2.08 (0.17) -0.1 SD | worse by 2 SD in 2
+both shared (language)       mean 2.59 | herbalA 2.12 (0.05) +1.6 SD | pharma 2.31 (0.23) +0.9 SD | herbalB 2.48 (0.13) +2.1 SD | bathing 3.76 (0.23) +2.2 SD | stars 2.31 (0.23) +0.8 SD | worse by 2 SD in 2
+both shared (whole book)     mean 2.90 | herbalA 2.37 (0.06) +4.3 SD | pharma 2.67 (0.18) +3.0 SD | herbalB 2.84 (0.13) +3.9 SD | bathing 3.56 (0.12) +2.3 SD | stars 3.06 (0.07) +5.9 SD | worse by 2 SD in 5
+nearer Naibbe {'herbalA': np.float64(2.92), 'pharma': np.float64(2.88), 'herbalB': np.float64(2.69), 'bathing': np.float64(5.07), 'stars': np.float64(2.75)} {'herbalA': 5, 'pharma': 5, 'herbalB': 5, 'stars': 5, 'bathing': 5}

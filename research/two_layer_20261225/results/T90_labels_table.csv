@@ -1,0 +1,51 @@
+group,labels,arm,AUC (0.5 = same as the real vords),SD over 40 draws,null SD,opens ok or ot,opens o,opens q,glyphs,different vords per vord,different endings
+zodiac,291,LABELS ours as it stands,0.859,0.009,0.038,0.311,0.348,0.0,4.649,0.672,76.625
+zodiac,291,LABELS ours with a label row,0.784,0.013,0.038,0.484,0.634,0.0,4.915,0.708,78.225
+zodiac,291,LABELS Naibbe his own,0.891,0.012,0.038,0.117,0.252,0.181,4.852,0.742,85.25
+zodiac,291,LABELS Naibbe refitted,0.811,0.013,0.038,0.208,0.358,0.056,4.815,0.771,83.4
+zodiac,291,LABELS real text of the same pages,0.795,0.014,0.038,0.352,0.418,0.014,4.897,0.734,88.15
+zodiac,291,TEXT ours,0.607,0.029,0.038,0.298,0.399,0.027,4.561,0.721,82.725
+zodiac,291,TEXT Naibbe his own,0.79,0.016,0.038,0.113,0.254,0.185,4.863,0.734,86.3
+zodiac,291,TEXT Naibbe refitted,0.613,0.03,0.038,0.207,0.36,0.056,4.818,0.777,84.975
+zodiac,291,real labels,,,,0.536,0.763,0.003,5.722,0.835,145.0
+zodiac,291,real text,,,,0.346,0.41,0.012,4.922,0.74,91.1
+bathing,108,LABELS ours as it stands,0.902,0.019,0.062,0.049,0.077,0.292,4.846,0.822,50.55
+bathing,108,LABELS ours with a label row,0.734,0.031,0.062,0.482,0.656,0.0,4.95,0.857,50.9
+bathing,108,LABELS Naibbe his own,0.838,0.027,0.062,0.119,0.259,0.187,4.871,0.851,46.4
+bathing,108,LABELS Naibbe refitted,0.834,0.026,0.062,0.103,0.225,0.212,4.893,0.855,40.325
+bathing,108,LABELS real text of the same pages,0.859,0.024,0.062,0.091,0.221,0.252,4.619,0.747,26.35
+bathing,108,TEXT ours,0.639,0.045,0.062,0.114,0.212,0.25,4.74,0.846,51.575
+bathing,108,TEXT Naibbe his own,0.634,0.041,0.062,0.115,0.253,0.189,4.873,0.855,46.05
+bathing,108,TEXT Naibbe refitted,0.568,0.052,0.062,0.091,0.212,0.213,4.939,0.868,41.125
+bathing,108,real labels,,,,0.463,0.639,0.028,5.269,0.907,48.0
+bathing,108,real text,,,,0.079,0.224,0.249,4.61,0.734,25.85
+stars,71,LABELS ours as it stands,0.771,0.033,0.067,0.297,0.34,0.0,4.619,0.887,40.05
+stars,71,LABELS ours with a label row,0.658,0.045,0.067,0.454,0.636,0.011,4.933,0.902,40.625
+stars,71,LABELS Naibbe his own,0.822,0.028,0.067,0.118,0.255,0.193,4.833,0.89,34.875
+stars,71,LABELS Naibbe refitted,0.711,0.035,0.067,0.199,0.356,0.048,4.782,0.91,37.7
+stars,71,LABELS real text of the same pages,0.744,0.04,0.067,0.182,0.276,0.044,4.811,0.922,37.55
+stars,71,TEXT ours,0.582,0.072,0.067,0.304,0.409,0.032,4.59,0.888,41.025
+stars,71,TEXT Naibbe his own,0.67,0.062,0.067,0.119,0.256,0.182,4.88,0.895,36.475
+stars,71,TEXT Naibbe refitted,0.555,0.07,0.067,0.206,0.357,0.058,4.83,0.913,38.65
+stars,71,real labels,,,,0.437,0.662,0.014,5.493,0.986,45.0
+stars,71,real text,,,,0.181,0.278,0.051,4.765,0.937,38.4
+cosmology,154,LABELS ours as it stands,0.787,0.018,0.053,0.309,0.349,0.0,4.641,0.788,60.75
+cosmology,154,LABELS ours with a label row,0.674,0.029,0.053,0.428,0.573,0.0,4.832,0.813,60.45
+cosmology,154,LABELS Naibbe his own,0.822,0.023,0.053,0.11,0.239,0.185,4.827,0.817,57.025
+cosmology,154,LABELS Naibbe refitted,0.744,0.026,0.053,0.209,0.359,0.06,4.767,0.837,60.75
+cosmology,154,LABELS real text of the same pages,0.744,0.027,0.053,0.203,0.356,0.066,4.551,0.828,58.525
+cosmology,154,TEXT ours,0.56,0.038,0.053,0.304,0.397,0.029,4.61,0.813,63.9
+cosmology,154,TEXT Naibbe his own,0.638,0.041,0.053,0.122,0.264,0.179,4.852,0.825,58.575
+cosmology,154,TEXT Naibbe refitted,0.541,0.05,0.053,0.2,0.351,0.053,4.767,0.832,59.0
+cosmology,154,real labels,,,,0.351,0.636,0.006,5.396,0.903,82.0
+cosmology,154,real text,,,,0.216,0.348,0.066,4.513,0.825,58.6
+pharma,224,LABELS ours as it stands,0.912,0.008,0.041,0.03,0.08,0.093,4.688,0.686,69.375
+pharma,224,LABELS ours with a label row,0.783,0.017,0.041,0.456,0.631,0.0,5.027,0.72,69.75
+pharma,224,LABELS Naibbe his own,0.857,0.013,0.041,0.122,0.258,0.143,4.867,0.741,78.525
+pharma,224,LABELS Naibbe refitted,0.834,0.013,0.041,0.093,0.201,0.124,4.926,0.794,76.35
+pharma,224,LABELS real text of the same pages,0.857,0.013,0.041,0.115,0.223,0.134,4.575,0.73,62.85
+pharma,224,TEXT ours,0.59,0.038,0.041,0.131,0.215,0.122,4.713,0.738,72.55
+pharma,224,TEXT Naibbe his own,0.738,0.025,0.041,0.132,0.266,0.146,4.842,0.736,78.075
+pharma,224,TEXT Naibbe refitted,0.546,0.038,0.041,0.093,0.207,0.128,4.886,0.788,75.975
+pharma,224,real labels,,,,0.339,0.536,0.004,5.656,0.933,126.0
+pharma,224,real text,,,,0.115,0.216,0.14,4.571,0.728,62.7

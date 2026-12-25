@@ -1,0 +1,16 @@
+"""T15: re-read every reported figure from the result files; write the summary table and the recovery pickle.  Usage: python3 -I s98_join_tables.py"""
+import json, csv, pickle, os
+r = json.load(open('work/s97_real.json')); pw = json.load(open('work/s97_power.json')); dv = json.load(open('work/s97_dev_v3.json')); hd = json.load(open('work/s97_heldout.json')); mc = json.load(open('work/s97_machinery.json')); os.makedirs('out/joins', exist_ok=True)
+print('raw', r['raw, nothing taken into account']); rows = []
+def line(nm, o):
+    l, c, v = o['layout step'], o['pair step'], o['with the reversed-order label']
+    print(f"{nm}: n {o['breaks']} joined {o['joined_elsewhere']} | layout {l['b']:+.3f} (SE {l['se']:.3f}), surrogates {l['surrogate_mean']:+.3f}, excess {l['excess']:+.3f} ({l['ratio']} SE), tight {l['tight_excess']:+.3f} ({l['tight_ratio']}) {l['reading']} | pair {c['b']:+.3f} (SE {c['se']:.3f}), surrogates {c['surrogate_mean']:+.3f}, excess {c['excess']:+.3f} ({c['ratio']}), tight {c['tight_excess']:+.3f} ({c['tight_ratio']}) {c['reading']} | order: J {v['b']:+.3f} reversed {v['b_reversed']:+.3f} (SE {v['se_reversed']:.3f}) contrast excess {v['excess']:+.3f} (SE {v['se_difference']:.3f}, {v['ratio']})")
+    rows.append([nm, o['breaks'], o['joined_elsewhere'], l['b'], l['se'], l['surrogate_mean'], l['excess'], l['ratio'], l['tight_excess'], l['tight_ratio'], l['reading'], c['b'], c['se'], c['surrogate_mean'], c['excess'], c['ratio'], c['tight_excess'], c['tight_ratio'], c['reading'], v['b'], v['b_reversed'], v['se_reversed'], v['excess'], v['se_difference'], v['ratio']])
+line('MAIN, all 65 pages', r['main'])
+for k, o in r['bounds'].items(): line(k, o)
+o = r['outcome: ZL doubtful mark (share points)']; print('doubtful mark as outcome: layout excess', o['layout step']['excess'], 'SE', o['layout step']['se'], '| pair excess', o['pair step']['excess'], 'SE', o['pair step']['se'])
+print('dose', r['dose: joined tokens elsewhere (pair step controls)']); print('share slope', r['dose: joined share, pairs seen three times or more elsewhere (frequency controls)']); print('pairs', r['commonest joinable pairs (breaks, median ink gap)']); print('power', pw['power: share of 100 draws read MARKED in the pair step'])
+m = r['main']; c = m['pair step']; print('pair step two-SE bound on the excess:', round(abs(c['excess']) + 2 * c['se'], 3), '| tight:', round(abs(c['tight_excess']) + 2 * c['se_tight'], 3), '| layout bound:', round(abs(m['layout step']['excess']) + 2 * m['layout step']['se'], 3), round(abs(m['layout step']['tight_excess']) + 2 * m['layout step']['se_tight'], 3))
+with open('out/joins/T15_summary.csv', 'w', newline='') as fh:
+    w = csv.writer(fh); w.writerow(['run', 'breaks', 'with a joined form elsewhere', 'layout step b', 'SE', 'surrogate mean', 'excess', 'excess in SEs', 'tight-share excess', 'in SEs', 'reading', 'pair step b', 'SE', 'surrogate mean', 'excess', 'excess in SEs', 'tight-share excess', 'in SEs', 'reading', 'J beside reversed label: J', 'reversed', 'SE reversed', 'contrast excess', 'SE', 'in SEs']); w.writerows(rows)
+pickle.dump(dict(real=r, power=pw, phase1_dev=dv, phase1_heldout=hd, machinery=mc), open('work/T15_results.pkl', 'wb'))

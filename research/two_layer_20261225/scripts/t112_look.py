@@ -1,0 +1,4 @@
+import os,sys; ARGV=list(sys.argv); sec=ARGV[1]; os.environ['SECN']=sec
+src=open('/home/claude/fresh_20261223/scripts/t112_gen.py').read().split("\nif __name__")[0].replace("ARGV=list(sys.argv)","ARGV=['x','%s']"%sec); exec(src)
+F=cnt(C.m['_F']); n=sum(F.values()); print(sec,'fronts',len(F),[(k or '-',round(100*v/n,1)) for k,v in F.most_common(45)]); o=parse([]); W,st=build(o,1); r=raw(C.names,W,C.paras); B=cnt(r['_F']); m=sum(B.values()); print('build fronts',len(B),[(k or '-',round(100*v/m,1)) for k,v in B.most_common(30)]); print('JS raw',round(JS(F,B),3),'unit',C.u['fronts used'],'endings JS',round(JS(cnt(C.m['_E']),cnt(r['_E'])),3))
+k_=lambda c:sum(v for v in c.values() if v==1)/sum(c.values()); print('once fronts share',round(k_(F),3),round(k_(B),3)); print({k:(round(C.m[k],3),round(r[k],3),round(C.u[k],4)) for k in SCAL})

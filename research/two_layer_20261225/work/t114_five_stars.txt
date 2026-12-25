@@ -1,0 +1,1 @@
+stars    F_wide                 2.61 (0.08) in2 12 J 3.50 naive 3.06 len [ 0.3  0.2 -1.3] notes 32% cells 340 | last glyph to next first:-15.6 fronts used:+7.4 one-offs:-5.4 endings used:+4.0 front and back alike:-3.7 b.common fronts:+3.4 same ending, line above:+3.1 lengths of different vords:+3.0 lean endings:+2.6 letter given the one before:-2.6

@@ -1,0 +1,10 @@
+left out herbalA  chosen on the rest: medium78_h5t6_single_f1_w2       scores 1.95 (0.17) v T90 his 2.92 (0.11): gap +0.97, SD 0.20, ratio 4.8 AHEAD | best possible there 1.87 by medium78_h5t6_single_f0_w2
+left out bathing  chosen on the rest: medium104_h5t6_single_f3_w2      scores 3.67 (0.22) v T90 refit 5.07 (0.25): gap +1.40, SD 0.33, ratio 4.2 AHEAD | best possible there 2.99 by medium78_h5t6_single_f1_w2
+left out herbalB  chosen on the rest: medium78_h5t6_single_f1_w2       scores 1.84 (0.19) v T90 refit 2.69 (0.20): gap +0.85, SD 0.28, ratio 3.1 AHEAD | best possible there 1.84 by medium78_h5t6_single_f1_w2
+left out stars    chosen on the rest: medium78_h5t6_single_f1_w2       scores 2.12 (0.16) v T90 refit 2.75 (0.20): gap +0.63, SD 0.26, ratio 2.4 AHEAD | best possible there 1.76 by medium78_h5t6_single_f4_w2
+left out pharma   chosen on the rest: medium78_h5t6_single_f1_w2       scores 2.14 (0.28) v T90 his 2.88 (0.26): gap +0.74, SD 0.38, ratio 2.0 LEVEL | best possible there 1.88 by medium104_h5t6_single_f0_w2
+
+stars, written from recipe books
+  medium104_h5t6_single_f5_w2_recipes          2.21 (0.12)
+  medium104_h5t6_single_f0_w2_recipes          2.41 (0.42)
+  medium104_h5t6_single_f3_w2_recipes          2.20 (0.08)

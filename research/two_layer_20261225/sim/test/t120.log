@@ -1,0 +1,31 @@
+A. whole manuscript, 37425 vords
+manuscript                          2.1242 (0.0000)    1.0320 (0.0000)    0.0704 (0.0000)    0.1499 (0.0000)    0.1480 (0.0000)
+the rules                           2.0901 (0.0063)    0.9615 (0.0063)    0.0775 (0.0015)    0.0784 (0.0045)    0.0787 (0.0021)
+none of the six rules               1.9825 (0.0033)    1.1108 (0.0058)    0.1080 (0.0019)    0.0162 (0.0047)    0.0113 (0.0006)
+BAG, real vords at random           2.1235 (0.0037)    1.0044 (0.0060)    0.0540 (0.0015)    0.0113 (0.0041)    0.0007 (0.0004)
+BAG BY PLACE                        2.1211 (0.0036)    1.0038 (0.0062)    0.0549 (0.0016)    0.0397 (0.0046)    0.0911 (0.0019)
+Naibbe                              2.0729 (0.0094)    0.9305 (0.0031)    0.0401 (0.0017)   -0.0321 (0.0052)    0.0001 (0.0002)
+plain German, same lines (Gart)     3.1119 (0.0000)    1.0746 (0.0000)    0.1079 (0.0000)   -0.0692 (-0.0000)   -0.0002 (-0.0000)
+
+B. how sure is the manuscript figure
+   SD, folios redrawn [0.0095 0.0086 0.0031 0.0097 0.0049] | SD, folios left out [0.0182 0.0162 0.0054 0.0097 0.01  ]
+   misses in SDs of (manuscript + rules): {'entropy': -1.8, 'zipf': -4.1, 'near repeats': 1.3, 'autocorrelation': -6.7, 'line': -6.8}
+   nearer than BAG BY PLACE by, in SDs: {'entropy': -4.3, 'zipf': -4.8, 'near repeats': 3.9, 'autocorrelation': 6.0, 'line': -4.3}
+   nearer than Naibbe by, in SDs: {'entropy': 1.5, 'zipf': 4.4, 'near repeats': 10.2, 'autocorrelation': 16.1, 'line': 37.1}
+
+C. vords shuffled inside each side
+manuscript, shuffled in the side    2.1242 (0.0000)    1.0320 (0.0000)    0.0626 (0.0012)    0.0380 (0.0061)    0.0011 (0.0005)
+the rules, shuffled in the side     2.0910 (0.0071)    0.9592 (0.0053)    0.0663 (0.0016)    0.0133 (0.0048)    0.0007 (0.0004)
+
+D. the unseen sides
+   3072 vords, 9 sides
+unseen: manuscript                  2.1111 (0.0000)    0.8011 (0.0000)    0.0614 (0.0000)    0.1382 (0.0000)    0.1529 (0.0000)
+unseen: the rules                   2.0689 (0.0239)    0.8095 (0.0060)    0.0793 (0.0089)    0.0882 (0.0232)    0.0605 (0.0090)
+unseen: BAG                         2.1232 (0.0120)    0.8085 (0.0063)    0.0574 (0.0038)    0.0013 (0.0182)   -0.0002 (0.0030)
+unseen: BAG BY PLACE                2.1252 (0.0096)    0.8100 (0.0053)    0.0608 (0.0048)    0.0357 (0.0183)    0.0613 (0.0052)
+unseen: Naibbe                      2.0716 (0.0209)    0.7705 (0.0045)    0.0405 (0.0047)   -0.0337 (0.0207)   -0.0006 (0.0029)
+unseen: plain German                3.0348 (0.0332)    0.8778 (0.0436)    0.1322 (0.0267)   -0.1019 (0.0396)    0.0016 (0.0027)
+   nearer the manuscript than naibbe: 4 of 5 | {'entropy': -0.1, 'zipf': 3.0, 'near repeats': 0.3, 'autocorrelation': 3.9, 'line': 6.5}
+   nearer the manuscript than place: 2 of 5 | {'entropy': -1.1, 'zipf': 0.1, 'near repeats': -1.7, 'autocorrelation': 1.8, 'line': -0.1}
+   nearer the manuscript than bag: 2 of 5 | {'entropy': -1.1, 'zipf': -0.1, 'near repeats': -1.5, 'autocorrelation': 3.0, 'line': 6.4}
+   nearer the manuscript than german: 5 of 5 | {'entropy': 21.6, 'zipf': 1.6, 'near repeats': 1.9, 'autocorrelation': 4.1, 'line': 6.3}

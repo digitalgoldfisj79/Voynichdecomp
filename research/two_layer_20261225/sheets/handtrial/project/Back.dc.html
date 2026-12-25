@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Two tables, two dice: back</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#1a1a1a}a:hover{color:#444}
+h2{margin:0 0 5px;font-size:16px;line-height:20px;font-weight:700}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px;line-height:18px}
+.t th,.t td{padding:2px 5px;text-align:left;white-space:nowrap;border-bottom:1px solid #cfcfcf}
+.t td{font-weight:600}
+.t thead th{border-bottom:2px solid #1a1a1a}
+.t .g th,.t .g td{background:#ececec}
+.list{display:grid;grid-auto-flow:column;grid-template-columns:repeat(4,minmax(0,1fr));font-size:13.5px;line-height:17px}
+.list div{white-space:nowrap}
+.list span{display:inline-block;width:88px}
+ol{margin:0;padding-left:20px}
+li{margin-bottom:4px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 44px 48px; background: #ffffff; color: #1a1a1a; font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; line-height: 19px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1a1a1a; padding-bottom: 5px">
+<h1 style="margin: 0; font-size: 26px; line-height: 30px; font-weight: 700">Two tables, two dice</h1>
+<div style="font-size: 13px">Side 2 of 2</div>
+</div>
+<div>
+<h2>Table 2: the fronts. Row for the last letter of the last vord; upper line if the sign starts with e. Read across to the total.</h2>
+<table class="t" style="font-size: 13.5px">
+<thead><tr><th scope="col" style="width: 15%">Last vord ended</th><th scope="col" style="width: 9%">Sign starts</th><th scope="col" style="width: 6.9%">2</th><th scope="col" style="width: 6.9%">3</th><th scope="col" style="width: 6.9%">4</th><th scope="col" style="width: 6.9%">5</th><th scope="col" style="width: 6.9%">6</th><th scope="col" style="width: 6.9%">7</th><th scope="col" style="width: 6.9%">8</th><th scope="col" style="width: 6.9%">9</th><th scope="col" style="width: 6.9%">10</th><th scope="col" style="width: 6.9%">11</th><th scope="col" style="width: 6.9%">12</th></tr></thead>
+<tbody><tr class="g"><th scope="row">in y</th><th scope="row">with e</th><td>qok</td><td>yk</td><td>k</td><td>qok</td><td>ok</td><td>ch</td><td>ot</td><td>sh</td><td>qot</td><td>qok</td><td>qok</td></tr><tr class="g"><th scope="row"><br></th><th scope="row">other</th><td>d</td><td>chd</td><td>k</td><td>d</td><td>ok</td><td>–</td><td>qok</td><td>ot</td><td>ch</td><td>d</td><td>d</td></tr><tr><th scope="row">in n</th><th scope="row">with e</th><td>sh</td><td>qok</td><td>sheok</td><td>sh</td><td>ok</td><td>ch</td><td>ot</td><td>yk</td><td>yt</td><td>sh</td><td>sh</td></tr><tr><th scope="row"><br></th><th scope="row">other</th><td>–</td><td>–</td><td>sh</td><td>–</td><td>ot</td><td>ok</td><td>d</td><td>chckh</td><td>yk</td><td>–</td><td>–</td></tr><tr class="g"><th scope="row">in r</th><th scope="row">with e</th><td>ch</td><td>yt</td><td>ot</td><td>ch</td><td>ok</td><td>sh</td><td>ch</td><td>olk</td><td>chckh</td><td>ch</td><td>ch</td></tr><tr class="g"><th scope="row"><br></th><th scope="row">other</th><td>–</td><td>ot</td><td>ch</td><td>–</td><td>–</td><td>–</td><td>ok</td><td>d</td><td>sh</td><td>–</td><td>–</td></tr><tr><th scope="row">in l</th><th scope="row">with e</th><td>ch</td><td>ok</td><td>yk</td><td>ch</td><td>k</td><td>sh</td><td>ot</td><td>yt</td><td>lk</td><td>ch</td><td>ch</td></tr><tr><th scope="row"><br></th><th scope="row">other</th><td>–</td><td>ot</td><td>chd</td><td>–</td><td>qok</td><td>d</td><td>k</td><td>ch</td><td>ok</td><td>–</td><td>–</td></tr><tr class="g"><th scope="row">in anything else</th><th scope="row">with e</th><td>ch</td><td>ot</td><td>sh</td><td>ch</td><td>ok</td><td>k</td><td>yt</td><td>–</td><td>lch</td><td>ch</td><td>ch</td></tr><tr class="g"><th scope="row"><br></th><th scope="row">other</th><td>–</td><td>–</td><td>qok</td><td>–</td><td>d</td><td>–</td><td>ot</td><td>yk</td><td>chd</td><td>–</td><td>–</td></tr><tr><th scope="row">New line</th><th scope="row">with e</th><td>yk</td><td>dch</td><td>qok</td><td>yk</td><td>yt</td><td>dsh</td><td>ytch</td><td>sh</td><td>ot</td><td>yk</td><td>yk</td></tr><tr><th scope="row"><br></th><th scope="row">other</th><td>d</td><td>yk</td><td>l</td><td>d</td><td>–</td><td>t</td><td>s</td><td>qok</td><td>sh</td><td>d</td><td>d</td></tr><tr class="g"><th scope="row">New paragraph</th><th scope="row">with e</th><td>pch</td><td>p</td><td>pshd</td><td>pch</td><td>psh</td><td>t</td><td>tshd</td><td>tch</td><td>kcheedchd</td><td>pch</td><td>pch</td></tr><tr class="g"><th scope="row"><br></th><th scope="row">other</th><td>t</td><td>kcheedchd</td><td>otchealk</td><td>t</td><td>p</td><td>tshd</td><td>pshd</td><td>pchd</td><td>pcheocph</td><td>t</td><td>t</td></tr></tbody>
+</table>
+</div>
+<div>
+<h2>The passage: Rose, from a medieval verse herbal. Time each line.</h2>
+<table class="t">
+<thead><tr><th scope="col" style="width: 6%">Line</th><th scope="col" style="width: 79%">Words, in order (line 1 starts a new paragraph)</th><th scope="col" style="width: 15%">Min : sec</th></tr></thead>
+<tbody><tr><th scope="row">1</th><td style="font-weight: 400">flower, flower, cold, grind, apply, stomach, womb, juice, grind</td><td><br></td></tr><tr><th scope="row">2</th><td style="font-weight: 400">mouth, mix, heat, mix, grind, grind, drink, drink, abdomen</td><td><br></td></tr><tr><th scope="row">3</th><td style="font-weight: 400">stomach, heat, foment, pain, heat, head, mix, wound, burn</td><td><br></td></tr><tr><th scope="row">4</th><td style="font-weight: 400">mouth, tooth, pain, apply, itch, jaundice, leaf, take, mix</td><td><br></td></tr><tr><th scope="row">5</th><td style="font-weight: 400">No dice: just copy out your own line 4 again</td><td><br></td></tr></tbody>
+</table>
+</div>
+<div>
+<h2>Table 1: the other 84 items (no usual fronts)</h2>
+<div class="list" style="grid-template-rows: repeat(17, auto); grid-template-columns: repeat(5, minmax(0, 1fr)); line-height: 16px"><div><span>abortion</span><b>a</b></div><div><span>abscess</span><b>es</b></div><div><span>afterbirth</span><b>arood</b></div><div><span>anus</span><b>alosam</b></div><div><span>asthma</span><b>alos</b></div><div><span>bile</span><b>ols</b></div><div><span>bite</span><b>ee</b></div><div><span>bladder</span><b>ariin</b></div><div><span>blood</span><b>olaiin</b></div><div><span>bowel</span><b>oaiin</b></div><div><span>branch</span><b>oy</b></div><div><span>breast</span><b>arol</b></div><div><span>burn</span><b>oain</b></div><div><span>chest</span><b>eeo</b></div><div><span>chew</span><b>oraiin</b></div><div><span>child</span><b>eodar</b></div><div><span>cough</span><b>aiir</b></div><div><span>coughs blood</span><b>arar</b></div><div><span>digestion</span><b>edain</b></div><div><span>dog</span><b>an</b></div><div><span>dropsy</span><b>oiiin</b></div><div><span>drunkenness</span><b>arodaiin</b></div><div><span>dry</span><b>as</b></div><div><span>ear</span><b>edal</b></div><div><span>epilepsy</span><b>arody</b></div><div><span>eye</span><b>e</b></div><div><span>face</span><b>eoly</b></div><div><span>female</span><b>adaiin</b></div><div><span>fever</span><b>eos</b></div><div><span>foment</span><b>ear</b></div><div><span>foot</span><b>arin</b></div><div><span>fruit</span><b>alain</b></div><div><span>fumigate</span><b>aiiny</b></div><div><span>give</span><b>ary</b></div><div><span>gout</span><b>old</b></div><div><span>griping</span><b>aros</b></div><div><span>hair</span><b>odar</b></div><div><span>heart</span><b>adoldy</b></div><div><span>humour</span><b>edar</b></div><div><span>insert</span><b>alam</b></div><div><span>itch</span><b>als</b></div><div><span>jaundice</span><b>airam</b></div><div><span>joint</span><b>arodl</b></div><div><span>kidney</span><b>ag</b></div><div><span>leprosy</span><b>alody</b></div><div><span>liver</span><b>aiiin</b></div><div><span>lung</span><b>eeol</b></div><div><span>mouth</span><b>ardam</b></div><div><span>nausea</span><b>arag</b></div><div><span>nerves</span><b>aral</b></div><div><span>nose</span><b>araiin</b></div><div><span>phlegm</span><b>orain</b></div><div><span>poison</span><b>eeody</b></div><div><span>pustule</span><b>arl</b></div><div><span>scabies</span><b>aldydy</b></div><div><span>scar</span><b>alorain</b></div><div><span>sciatica</span><b>aim</b></div><div><span>scrofula</span><b>aimy</b></div><div><span>shoot</span><b>eeedy</b></div><div><span>sight</span><b>aldar</b></div><div><span>skin</span><b>ald</b></div><div><span>sleep</span><b>alor</b></div><div><span>smear</span><b>eor</b></div><div><span>smell</span><b>eeor</b></div><div><span>snake</span><b>eeod</b></div><div><span>soak</span><b>olor</b></div><div><span>spleen</span><b>odain</b></div><div><span>spots</span><b>aldiin</b></div><div><span>stalk</span><b>ees</b></div><div><span>sting</span><b>arod</b></div><div><span>stomach</span><b>eo</b></div><div><span>stone</span><b>eodaiin</b></div><div><span>swelling</span><b>eeey</b></div><div><span>tongue</span><b>alol</b></div><div><span>tooth</span><b>eed</b></div><div><span>ulcer</span><b>ed</b></div><div><span>urine</span><b>odaiin</b></div><div><span>voice</span><b>amam</b></div><div><span>vomiting</span><b>airy</b></div><div><span>vulva</span><b>aram</b></div><div><span>wind</span><b>aig</b></div><div><span>womb</span><b>oly</b></div><div><span>worms</span><b>os</b></div><div><span>wound</span><b>eod</b></div></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+cells filled from his own strings (unigram, prefix, suffix): {'herbalB 0': (0, 0, 0), 'herbalB 1': (0, 0, 0)}
+vords readable two ways: {'naibbe refitted': '0.00%', 'naibbe his tables': '0.00%'}
+herbalB vords 3461 pages 32 {'his': (np.float64(0.0222), 1525), 'refit': (np.float64(0.0202), 1627)}
+cells filled from his own strings (unigram, prefix, suffix): {'herbalA 0': (0, 0, 0), 'herbalA 1': (0, 0, 0)}
+vords readable two ways: {'naibbe refitted': '0.00%', 'naibbe his tables': '0.00%'}
+herbalA vords 7999 pages 95 {'his': (np.float64(0.0297), 2317), 'refit': (np.float64(0.0205), 2948)}
+cells filled from his own strings (unigram, prefix, suffix): {'bathing 0': (0, 0, 17), 'bathing 1': (0, 0, 0)}
+vords readable two ways: {'naibbe refitted': '0.00%', 'naibbe his tables': '0.00%'}
+bathing vords 6246 pages 19 {'his': (np.float64(0.0215), 2289), 'refit': (np.float64(0.0201), 2504)}
+cells filled from his own strings (unigram, prefix, suffix): {'textB 0': (0, 0, 24), 'textB 1': (0, 15, 46)}
+vords readable two ways: {'naibbe refitted': '0.00%', 'naibbe his tables': '0.00%'}
+textB vords 2081 pages 5 {'his': (np.float64(0.0232), 1032), 'refit': (np.float64(0.0215), 1107)}
+cells filled from his own strings (unigram, prefix, suffix): {'stars 0': (0, 0, 0), 'stars 1': (0, 0, 0)}
+vords readable two ways: {'naibbe refitted': '0.00%', 'naibbe his tables': '0.00%'}
+stars vords 10876 pages 23 {'his': (np.float64(0.021), 3242), 'refit': (np.float64(0.0208), 3565)}
+cells filled from his own strings (unigram, prefix, suffix): {'pharma 0': (0, 0, 0), 'pharma 1': (0, 0, 23)}
+vords readable two ways: {'naibbe refitted': '0.00%', 'naibbe his tables': '0.00%'}
+pharma vords 2335 pages 16 {'his': (np.float64(0.0307), 1036), 'refit': (np.float64(0.0223), 1211)}
+cells filled from his own strings (unigram, prefix, suffix): {'sky 0': (0, 0, 0), 'sky 1': (0, 0, 0)}
+vords readable two ways: {'naibbe refitted': '0.00%', 'naibbe his tables': '0.00%'}
+sky vords 3720 pages 31 {'his': (np.float64(0.0219), 1607), 'refit': (np.float64(0.0214), 1738)}

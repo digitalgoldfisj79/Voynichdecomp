@@ -1,0 +1,4 @@
+rerun_h5_t6      2.08 (SD 0.22, n 5)
+rerun_h5_t7      2.82 (SD 0.50, n 5)
+rerun_h7_t7      3.15 (SD 0.10, n 5)
+rerun_h7_t6      3.56 (SD 0.18, n 5)

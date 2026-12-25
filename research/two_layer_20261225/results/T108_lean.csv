@@ -1,0 +1,35 @@
+text,commonest,two,four,ten (share of what 78 lines cover)
+manuscript herbalB,20.2,32.1,51.3,72.4
+manuscript stars,10.5,20.9,38.4,71.1
+manuscript bathing,19.8,32.7,49.6,84.1
+build own herbalB,15.6,21.2,29.4,45.7
+build own stars,10.5,19.4,27.3,41.8
+build own bathing,15.4,19.6,27.4,43.9
+build fitted herbalB,13.7,17.9,24.9,39.8
+build fitted stars,14.5,19.0,25.8,40.3
+build fitted bathing,14.5,17.4,22.5,35.0
+"GART 1487 full, content words",5.5,10.8,17.5,34.2
+"GART 1487 full, every word",18.7,29.0,40.7,56.2
+"Breslau, content words",5.6,11.1,17.3,32.5
+"Breslau, every word",12.5,23.3,34.7,54.6
+"Health 1443, content words",4.7,9.2,16.8,32.8
+"Health 1443, every word",16.7,28.2,39.9,55.6
+"Ortolf, content words",5.6,10.9,18.1,31.2
+"Ortolf, every word",13.2,24.0,35.2,56.6
+"Mainau c1400, content words",6.2,12.4,22.0,41.8
+"Mainau c1400, every word",22.3,28.9,38.7,52.5
+"Breslau, single letters",16.5,26.7,41.5,73.8,26
+"Breslau, letter pairs",6.3,11.3,19.9,34.3,78
+"Breslau, last two letters of a word",11.3,19.6,32.6,51.9,78
+"Breslau, word ending from last vowel",21.6,32.8,44.8,63.0,78
+"Breslau, syllables (rough cut)",7.1,11.6,19.6,35.2,78
+"Health 1443, single letters",14.5,25.9,41.4,74.0,26
+"Health 1443, letter pairs",6.4,12.1,21.1,34.7,78
+"Health 1443, last two letters of a word",14.0,23.7,36.6,56.3,78
+"Health 1443, word ending from last vowel",14.2,25.8,45.1,65.0,78
+"Health 1443, syllables (rough cut)",6.1,10.5,18.9,35.1,78
+"Mainau c1400, single letters",16.9,28.5,45.1,77.0,26
+"Mainau c1400, letter pairs",5.5,10.5,19.6,35.3,78
+"Mainau c1400, last two letters of a word",10.8,20.2,28.6,50.8,78
+"Mainau c1400, word ending from last vowel",15.2,25.9,44.2,63.6,78
+"Mainau c1400, syllables (rough cut)",5.6,9.9,17.8,33.7,78

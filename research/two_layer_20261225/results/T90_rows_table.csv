@@ -1,0 +1,209 @@
+section,row,manuscript,ours,SD,Naibbe his own,SD,Naibbe refitted,SD,judged against,ours is
+herbalA,commonest vord,0.0483,0.0598,0.0016,0.0297,0.0019,0.0205,0.001,his,BETTER
+herbalA,70 commonest vords,0.4292,0.4149,0.0053,0.4557,0.0063,0.4112,0.0057,his,LEVEL
+herbalA,"different per 1,000",0.5208,0.5214,0.0038,0.5417,0.0053,0.5956,0.0064,his,BETTER
+herbalA,different vords in all,2477.0,1917.2,29.8842,2316.9,59.2742,2948.0,57.9713,his,WORSE
+herbalA,types seen once,0.7,0.5279,0.0112,0.5677,0.0115,0.6717,0.0097,his,WORSE
+herbalA,same vord twice running,0.0091,0.0118,0.0013,0.0017,0.0005,0.0014,0.0005,his,BETTER
+herbalA,character entropy,3.8241,3.802,0.0032,3.8453,0.0029,3.8295,0.0049,his,LEVEL
+herbalA,conditional entropy,2.0919,1.9499,0.0114,2.0264,0.0101,2.1781,0.0095,his,WORSE
+herbalA,token lengths misplaced,0.0,0.0527,0.005,0.2099,0.0066,0.0496,0.0054,his,BETTER
+herbalA,type lengths misplaced,0.0,0.0287,0.0041,0.0893,0.0068,0.0357,0.0053,his,BETTER
+herbalA,long-range slope,0.619,0.5023,0.0178,0.4603,0.0213,0.4854,0.0381,his,LEVEL
+herbalA,"place in line, first glyph",0.0917,0.1393,0.0084,-0.0001,0.0006,0.0005,0.0008,his,BETTER
+herbalA,last glyph to next first,0.1426,0.114,0.0065,0.002,0.0024,0.0006,0.003,his,BETTER
+herbalA,paragraph opens with tall sign,0.8659,0.8911,0.015,0.0447,0.0121,0.1045,0.0183,his,BETTER
+herbalA,page drift,0.1961,0.0552,0.0074,-0.0053,0.0051,0.0057,0.007,his,BETTER
+herbalA,commonest vord,0.0483,0.0598,0.0016,0.0297,0.0019,0.0205,0.001,refit,BETTER
+herbalA,70 commonest vords,0.4292,0.4149,0.0053,0.4557,0.0063,0.4112,0.0057,refit,LEVEL
+herbalA,"different per 1,000",0.5208,0.5214,0.0038,0.5417,0.0053,0.5956,0.0064,refit,BETTER
+herbalA,different vords in all,2477.0,1917.2,29.8842,2316.9,59.2742,2948.0,57.9713,refit,LEVEL
+herbalA,types seen once,0.7,0.5279,0.0112,0.5677,0.0115,0.6717,0.0097,refit,WORSE
+herbalA,same vord twice running,0.0091,0.0118,0.0013,0.0017,0.0005,0.0014,0.0005,refit,BETTER
+herbalA,character entropy,3.8241,3.802,0.0032,3.8453,0.0029,3.8295,0.0049,refit,WORSE
+herbalA,conditional entropy,2.0919,1.9499,0.0114,2.0264,0.0101,2.1781,0.0095,refit,WORSE
+herbalA,token lengths misplaced,0.0,0.0527,0.005,0.2099,0.0066,0.0496,0.0054,refit,LEVEL
+herbalA,type lengths misplaced,0.0,0.0287,0.0041,0.0893,0.0068,0.0357,0.0053,refit,LEVEL
+herbalA,long-range slope,0.619,0.5023,0.0178,0.4603,0.0213,0.4854,0.0381,refit,LEVEL
+herbalA,"place in line, first glyph",0.0917,0.1393,0.0084,-0.0001,0.0006,0.0005,0.0008,refit,BETTER
+herbalA,last glyph to next first,0.1426,0.114,0.0065,0.002,0.0024,0.0006,0.003,refit,BETTER
+herbalA,paragraph opens with tall sign,0.8659,0.8911,0.015,0.0447,0.0121,0.1045,0.0183,refit,BETTER
+herbalA,page drift,0.1961,0.0552,0.0074,-0.0053,0.0051,0.0057,0.007,refit,BETTER
+pharma,commonest vord,0.0411,0.0583,0.0047,0.0307,0.0032,0.0223,0.003,his,LEVEL
+pharma,70 commonest vords,0.4638,0.4389,0.0088,0.462,0.0079,0.4006,0.0097,his,LEVEL
+pharma,"different per 1,000",0.5164,0.5046,0.0114,0.5444,0.006,0.6077,0.0092,his,LEVEL
+pharma,different vords in all,969.0,891.8,14.8159,1035.5,21.0779,1210.7,21.6027,his,LEVEL
+pharma,types seen once,0.7265,0.6189,0.0099,0.727,0.0154,0.797,0.0101,his,WORSE
+pharma,same vord twice running,0.0077,0.0136,0.0026,0.0016,0.0008,0.0015,0.0005,his,LEVEL
+pharma,character entropy,3.7889,3.7733,0.0072,3.8478,0.005,3.806,0.0091,his,BETTER
+pharma,conditional entropy,2.0462,1.9503,0.0203,2.0126,0.011,2.1616,0.0182,his,WORSE
+pharma,token lengths misplaced,0.0,0.0605,0.0106,0.1143,0.0085,0.0839,0.0091,his,BETTER
+pharma,type lengths misplaced,0.0,0.0697,0.0112,0.0631,0.008,0.0994,0.0081,his,LEVEL
+pharma,long-range slope,0.6123,0.402,0.0521,0.3949,0.0377,0.3914,0.037,his,LEVEL
+pharma,"place in line, first glyph",0.1041,0.1186,0.0092,-0.001,0.0026,0.0015,0.0025,his,BETTER
+pharma,last glyph to next first,0.1686,0.1132,0.0158,0.0016,0.0042,-0.0016,0.004,his,BETTER
+pharma,paragraph opens with tall sign,0.6744,0.7068,0.0629,0.05,0.0352,0.0682,0.0339,his,BETTER
+pharma,page drift,0.0947,0.0625,0.011,-0.0026,0.0101,0.0327,0.0089,his,BETTER
+pharma,commonest vord,0.0411,0.0583,0.0047,0.0307,0.0032,0.0223,0.003,refit,LEVEL
+pharma,70 commonest vords,0.4638,0.4389,0.0088,0.462,0.0079,0.4006,0.0097,refit,BETTER
+pharma,"different per 1,000",0.5164,0.5046,0.0114,0.5444,0.006,0.6077,0.0092,refit,BETTER
+pharma,different vords in all,969.0,891.8,14.8159,1035.5,21.0779,1210.7,21.6027,refit,BETTER
+pharma,types seen once,0.7265,0.6189,0.0099,0.727,0.0154,0.797,0.0101,refit,WORSE
+pharma,same vord twice running,0.0077,0.0136,0.0026,0.0016,0.0008,0.0015,0.0005,refit,LEVEL
+pharma,character entropy,3.7889,3.7733,0.0072,3.8478,0.005,3.806,0.0091,refit,LEVEL
+pharma,conditional entropy,2.0462,1.9503,0.0203,2.0126,0.011,2.1616,0.0182,refit,LEVEL
+pharma,token lengths misplaced,0.0,0.0605,0.0106,0.1143,0.0085,0.0839,0.0091,refit,LEVEL
+pharma,type lengths misplaced,0.0,0.0697,0.0112,0.0631,0.008,0.0994,0.0081,refit,BETTER
+pharma,long-range slope,0.6123,0.402,0.0521,0.3949,0.0377,0.3914,0.037,refit,LEVEL
+pharma,"place in line, first glyph",0.1041,0.1186,0.0092,-0.001,0.0026,0.0015,0.0025,refit,BETTER
+pharma,last glyph to next first,0.1686,0.1132,0.0158,0.0016,0.0042,-0.0016,0.004,refit,BETTER
+pharma,paragraph opens with tall sign,0.6744,0.7068,0.0629,0.05,0.0352,0.0682,0.0339,refit,BETTER
+pharma,page drift,0.0947,0.0625,0.011,-0.0026,0.0101,0.0327,0.0089,refit,BETTER
+herbalB,commonest vord,0.0208,0.0186,0.0013,0.0222,0.0023,0.0202,0.0015,his,LEVEL
+herbalB,70 commonest vords,0.434,0.3936,0.0086,0.4264,0.0068,0.407,0.007,his,WORSE
+herbalB,"different per 1,000",0.5284,0.5257,0.0081,0.5805,0.0086,0.6022,0.0084,his,BETTER
+herbalB,different vords in all,1329.0,1172.3,23.6223,1524.8,33.075,1626.8,30.1544,his,LEVEL
+herbalB,types seen once,0.7163,0.5733,0.0151,0.7346,0.0136,0.7668,0.0119,his,WORSE
+herbalB,same vord twice running,0.0064,0.0122,0.0017,0.0009,0.0005,0.0013,0.0003,his,LEVEL
+herbalB,character entropy,3.8674,3.8044,0.0038,3.8719,0.0048,3.8895,0.0064,his,WORSE
+herbalB,conditional entropy,2.0309,1.9368,0.0137,2.0012,0.0086,2.1332,0.0168,his,WORSE
+herbalB,token lengths misplaced,0.0,0.062,0.0069,0.1135,0.0088,0.0655,0.0066,his,BETTER
+herbalB,type lengths misplaced,0.0,0.0832,0.0085,0.0383,0.0041,0.0867,0.0089,his,WORSE
+herbalB,long-range slope,0.5343,0.4676,0.0431,0.446,0.0294,0.4329,0.0427,his,LEVEL
+herbalB,"place in line, first glyph",0.1325,0.1773,0.0085,0.0001,0.0015,-0.0003,0.0022,his,BETTER
+herbalB,last glyph to next first,0.2242,0.1216,0.0072,0.0008,0.005,-0.0011,0.0041,his,BETTER
+herbalB,paragraph opens with tall sign,0.9231,0.9273,0.0433,0.0742,0.0208,0.1242,0.0548,his,BETTER
+herbalB,page drift,0.1373,0.0532,0.0068,-0.0041,0.0127,0.0167,0.0112,his,BETTER
+herbalB,commonest vord,0.0208,0.0186,0.0013,0.0222,0.0023,0.0202,0.0015,refit,LEVEL
+herbalB,70 commonest vords,0.434,0.3936,0.0086,0.4264,0.0068,0.407,0.007,refit,LEVEL
+herbalB,"different per 1,000",0.5284,0.5257,0.0081,0.5805,0.0086,0.6022,0.0084,refit,BETTER
+herbalB,different vords in all,1329.0,1172.3,23.6223,1524.8,33.075,1626.8,30.1544,refit,BETTER
+herbalB,types seen once,0.7163,0.5733,0.0151,0.7346,0.0136,0.7668,0.0119,refit,WORSE
+herbalB,same vord twice running,0.0064,0.0122,0.0017,0.0009,0.0005,0.0013,0.0003,refit,LEVEL
+herbalB,character entropy,3.8674,3.8044,0.0038,3.8719,0.0048,3.8895,0.0064,refit,WORSE
+herbalB,conditional entropy,2.0309,1.9368,0.0137,2.0012,0.0086,2.1332,0.0168,refit,LEVEL
+herbalB,token lengths misplaced,0.0,0.062,0.0069,0.1135,0.0088,0.0655,0.0066,refit,LEVEL
+herbalB,type lengths misplaced,0.0,0.0832,0.0085,0.0383,0.0041,0.0867,0.0089,refit,LEVEL
+herbalB,long-range slope,0.5343,0.4676,0.0431,0.446,0.0294,0.4329,0.0427,refit,LEVEL
+herbalB,"place in line, first glyph",0.1325,0.1773,0.0085,0.0001,0.0015,-0.0003,0.0022,refit,BETTER
+herbalB,last glyph to next first,0.2242,0.1216,0.0072,0.0008,0.005,-0.0011,0.0041,refit,BETTER
+herbalB,paragraph opens with tall sign,0.9231,0.9273,0.0433,0.0742,0.0208,0.1242,0.0548,refit,BETTER
+herbalB,page drift,0.1373,0.0532,0.0068,-0.0041,0.0127,0.0167,0.0112,refit,BETTER
+bathing,commonest vord,0.0352,0.0198,0.0014,0.0215,0.0016,0.0201,0.0019,his,LEVEL
+bathing,70 commonest vords,0.554,0.4186,0.0068,0.4248,0.0046,0.4115,0.0046,his,LEVEL
+bathing,"different per 1,000",0.408,0.5081,0.0049,0.5777,0.0064,0.5948,0.0051,his,BETTER
+bathing,different vords in all,1409.0,1620.0,26.4113,2289.1,47.2098,2504.3,30.8907,his,BETTER
+bathing,types seen once,0.6664,0.5558,0.016,0.6608,0.0097,0.7089,0.0053,his,WORSE
+bathing,same vord twice running,0.011,0.0142,0.0012,0.001,0.0005,0.0013,0.0004,his,BETTER
+bathing,character entropy,3.8058,3.8011,0.0047,3.8713,0.0025,3.8661,0.0042,his,BETTER
+bathing,conditional entropy,1.7259,1.8873,0.0108,2.0051,0.0056,2.0481,0.0121,his,BETTER
+bathing,token lengths misplaced,0.0,0.0486,0.0036,0.0801,0.005,0.0713,0.0065,his,BETTER
+bathing,type lengths misplaced,0.0,0.0963,0.0073,0.0551,0.0056,0.0623,0.0085,his,WORSE
+bathing,long-range slope,0.704,0.5369,0.0375,0.4845,0.0298,0.4526,0.0302,his,LEVEL
+bathing,"place in line, first glyph",0.1288,0.1159,0.0082,0.0004,0.0012,-0.0001,0.0009,his,BETTER
+bathing,last glyph to next first,0.2931,0.2354,0.0085,0.0013,0.0021,0.0014,0.0025,his,BETTER
+bathing,paragraph opens with tall sign,0.7674,0.7733,0.0418,0.0733,0.03,0.0849,0.031,his,BETTER
+bathing,page drift,0.0996,0.0532,0.0075,0.0014,0.0071,0.03,0.0064,his,BETTER
+bathing,commonest vord,0.0352,0.0198,0.0014,0.0215,0.0016,0.0201,0.0019,refit,LEVEL
+bathing,70 commonest vords,0.554,0.4186,0.0068,0.4248,0.0046,0.4115,0.0046,refit,LEVEL
+bathing,"different per 1,000",0.408,0.5081,0.0049,0.5777,0.0064,0.5948,0.0051,refit,BETTER
+bathing,different vords in all,1409.0,1620.0,26.4113,2289.1,47.2098,2504.3,30.8907,refit,BETTER
+bathing,types seen once,0.6664,0.5558,0.016,0.6608,0.0097,0.7089,0.0053,refit,WORSE
+bathing,same vord twice running,0.011,0.0142,0.0012,0.001,0.0005,0.0013,0.0004,refit,BETTER
+bathing,character entropy,3.8058,3.8011,0.0047,3.8713,0.0025,3.8661,0.0042,refit,BETTER
+bathing,conditional entropy,1.7259,1.8873,0.0108,2.0051,0.0056,2.0481,0.0121,refit,BETTER
+bathing,token lengths misplaced,0.0,0.0486,0.0036,0.0801,0.005,0.0713,0.0065,refit,BETTER
+bathing,type lengths misplaced,0.0,0.0963,0.0073,0.0551,0.0056,0.0623,0.0085,refit,WORSE
+bathing,long-range slope,0.704,0.5369,0.0375,0.4845,0.0298,0.4526,0.0302,refit,LEVEL
+bathing,"place in line, first glyph",0.1288,0.1159,0.0082,0.0004,0.0012,-0.0001,0.0009,refit,BETTER
+bathing,last glyph to next first,0.2931,0.2354,0.0085,0.0013,0.0021,0.0014,0.0025,refit,BETTER
+bathing,paragraph opens with tall sign,0.7674,0.7733,0.0418,0.0733,0.03,0.0849,0.031,refit,BETTER
+bathing,page drift,0.0996,0.0532,0.0075,0.0014,0.0071,0.03,0.0064,refit,BETTER
+stars,commonest vord,0.0188,0.0243,0.0011,0.021,0.0013,0.0208,0.0022,his,LEVEL
+stars,70 commonest vords,0.4052,0.4132,0.0036,0.4224,0.0048,0.4093,0.0059,his,LEVEL
+stars,"different per 1,000",0.5436,0.5139,0.0037,0.579,0.0048,0.593,0.0064,his,LEVEL
+stars,different vords in all,3095.0,2216.9,27.8705,3242.1,62.0814,3564.7,64.5137,his,WORSE
+stars,types seen once,0.6921,0.5225,0.0046,0.5807,0.0093,0.6178,0.0056,his,WORSE
+stars,same vord twice running,0.0074,0.0146,0.0014,0.0013,0.0005,0.0012,0.0004,his,LEVEL
+stars,character entropy,3.8632,3.7975,0.0025,3.8704,0.0019,3.8522,0.0027,his,WORSE
+stars,conditional entropy,1.9359,1.7975,0.0073,2.0065,0.0081,1.9784,0.0081,his,WORSE
+stars,token lengths misplaced,0.0,0.0511,0.0042,0.0418,0.003,0.0272,0.0038,his,LEVEL
+stars,type lengths misplaced,0.0,0.056,0.0064,0.0731,0.0041,0.0281,0.0045,his,BETTER
+stars,long-range slope,0.6396,0.5276,0.0298,0.4882,0.0208,0.5076,0.035,his,LEVEL
+stars,"place in line, first glyph",0.1604,0.1919,0.0051,-0.0002,0.0004,-0.0,0.0005,his,BETTER
+stars,last glyph to next first,0.2596,0.2431,0.0062,0.002,0.0018,0.0017,0.0013,his,BETTER
+stars,paragraph opens with tall sign,0.8799,0.8905,0.0186,0.067,0.0106,0.0933,0.0166,his,BETTER
+stars,page drift,0.1262,0.0465,0.0063,-0.0004,0.0037,0.0278,0.0034,his,BETTER
+stars,commonest vord,0.0188,0.0243,0.0011,0.021,0.0013,0.0208,0.0022,refit,LEVEL
+stars,70 commonest vords,0.4052,0.4132,0.0036,0.4224,0.0048,0.4093,0.0059,refit,LEVEL
+stars,"different per 1,000",0.5436,0.5139,0.0037,0.579,0.0048,0.593,0.0064,refit,BETTER
+stars,different vords in all,3095.0,2216.9,27.8705,3242.1,62.0814,3564.7,64.5137,refit,WORSE
+stars,types seen once,0.6921,0.5225,0.0046,0.5807,0.0093,0.6178,0.0056,refit,WORSE
+stars,same vord twice running,0.0074,0.0146,0.0014,0.0013,0.0005,0.0012,0.0004,refit,LEVEL
+stars,character entropy,3.8632,3.7975,0.0025,3.8704,0.0019,3.8522,0.0027,refit,WORSE
+stars,conditional entropy,1.9359,1.7975,0.0073,2.0065,0.0081,1.9784,0.0081,refit,WORSE
+stars,token lengths misplaced,0.0,0.0511,0.0042,0.0418,0.003,0.0272,0.0038,refit,WORSE
+stars,type lengths misplaced,0.0,0.056,0.0064,0.0731,0.0041,0.0281,0.0045,refit,WORSE
+stars,long-range slope,0.6396,0.5276,0.0298,0.4882,0.0208,0.5076,0.035,refit,LEVEL
+stars,"place in line, first glyph",0.1604,0.1919,0.0051,-0.0002,0.0004,-0.0,0.0005,refit,BETTER
+stars,last glyph to next first,0.2596,0.2431,0.0062,0.002,0.0018,0.0017,0.0013,refit,BETTER
+stars,paragraph opens with tall sign,0.8799,0.8905,0.0186,0.067,0.0106,0.0933,0.0166,refit,BETTER
+stars,page drift,0.1262,0.0465,0.0063,-0.0004,0.0037,0.0278,0.0034,refit,BETTER
+textB,commonest vord,0.0207,0.02,0.0017,0.0232,0.0032,0.0215,0.0027,his,LEVEL
+textB,70 commonest vords,0.4459,0.3651,0.0064,0.4315,0.0094,0.3918,0.0094,his,WORSE
+textB,"different per 1,000",0.4897,0.5804,0.009,0.5789,0.0101,0.6152,0.0103,his,LEVEL
+textB,different vords in all,854.0,970.9,15.7864,1032.5,17.4817,1106.7,15.3771,his,BETTER
+textB,types seen once,0.6967,0.6632,0.0117,0.7734,0.0101,0.7908,0.009,his,BETTER
+textB,same vord twice running,0.0072,0.0119,0.0023,0.0009,0.0008,0.0011,0.0006,his,LEVEL
+textB,character entropy,3.9019,3.8338,0.0081,3.8724,0.0064,3.9017,0.0061,his,WORSE
+textB,conditional entropy,1.9644,1.9835,0.0174,1.9934,0.0153,2.13,0.0174,his,LEVEL
+textB,token lengths misplaced,0.0,0.1027,0.0093,0.1037,0.0143,0.1051,0.0126,his,LEVEL
+textB,type lengths misplaced,0.0,0.1439,0.0133,0.0395,0.0125,0.1411,0.0148,his,WORSE
+textB,long-range slope,0.3943,0.4866,0.0482,0.3772,0.0373,0.4092,0.0528,his,LEVEL
+textB,"place in line, first glyph",0.1015,0.139,0.0111,-0.0009,0.0032,-0.0014,0.0013,his,BETTER
+textB,last glyph to next first,0.2168,0.1949,0.0126,0.0019,0.0053,0.0007,0.0039,his,BETTER
+textB,paragraph opens with tall sign,0.9259,1.0,0.0,0.0556,0.0559,0.0852,0.0351,his,BETTER
+textB,page drift,0.1427,0.1042,0.0133,0.0005,0.0105,0.0706,0.0087,his,BETTER
+textB,commonest vord,0.0207,0.02,0.0017,0.0232,0.0032,0.0215,0.0027,refit,LEVEL
+textB,70 commonest vords,0.4459,0.3651,0.0064,0.4315,0.0094,0.3918,0.0094,refit,WORSE
+textB,"different per 1,000",0.4897,0.5804,0.009,0.5789,0.0101,0.6152,0.0103,refit,BETTER
+textB,different vords in all,854.0,970.9,15.7864,1032.5,17.4817,1106.7,15.3771,refit,BETTER
+textB,types seen once,0.6967,0.6632,0.0117,0.7734,0.0101,0.7908,0.009,refit,BETTER
+textB,same vord twice running,0.0072,0.0119,0.0023,0.0009,0.0008,0.0011,0.0006,refit,LEVEL
+textB,character entropy,3.9019,3.8338,0.0081,3.8724,0.0064,3.9017,0.0061,refit,WORSE
+textB,conditional entropy,1.9644,1.9835,0.0174,1.9934,0.0153,2.13,0.0174,refit,BETTER
+textB,token lengths misplaced,0.0,0.1027,0.0093,0.1037,0.0143,0.1051,0.0126,refit,LEVEL
+textB,type lengths misplaced,0.0,0.1439,0.0133,0.0395,0.0125,0.1411,0.0148,refit,LEVEL
+textB,long-range slope,0.3943,0.4866,0.0482,0.3772,0.0373,0.4092,0.0528,refit,LEVEL
+textB,"place in line, first glyph",0.1015,0.139,0.0111,-0.0009,0.0032,-0.0014,0.0013,refit,BETTER
+textB,last glyph to next first,0.2168,0.1949,0.0126,0.0019,0.0053,0.0007,0.0039,refit,BETTER
+textB,paragraph opens with tall sign,0.9259,1.0,0.0,0.0556,0.0559,0.0852,0.0351,refit,BETTER
+textB,page drift,0.1427,0.1042,0.0133,0.0005,0.0105,0.0706,0.0087,refit,BETTER
+sky,commonest vord,0.0226,0.024,0.0024,0.0219,0.0018,0.0214,0.0018,his,LEVEL
+sky,70 commonest vords,0.3699,0.4296,0.0051,0.4255,0.0075,0.3903,0.0072,his,LEVEL
+sky,"different per 1,000",0.5877,0.494,0.0048,0.5792,0.0078,0.606,0.0085,his,WORSE
+sky,different vords in all,1662.0,1160.1,20.968,1607.0,30.5687,1737.5,28.8954,his,WORSE
+sky,types seen once,0.7497,0.5805,0.0131,0.7264,0.0106,0.7603,0.0063,his,WORSE
+sky,same vord twice running,0.0078,0.0141,0.0023,0.0008,0.0005,0.0014,0.0008,his,LEVEL
+sky,character entropy,3.8227,3.6909,0.0072,3.8713,0.0045,3.8163,0.0051,his,WORSE
+sky,conditional entropy,2.2587,2.0185,0.0104,2.0023,0.0076,2.2424,0.0111,his,LEVEL
+sky,token lengths misplaced,0.0,0.0552,0.0046,0.1229,0.004,0.0285,0.007,his,BETTER
+sky,type lengths misplaced,0.0,0.0319,0.0065,0.0809,0.0095,0.0426,0.0076,his,BETTER
+sky,long-range slope,0.6199,0.5043,0.0261,0.4433,0.0252,0.4388,0.0413,his,LEVEL
+sky,"place in line, first glyph",0.0425,0.0341,0.0044,0.0001,0.0016,0.0002,0.0019,his,BETTER
+sky,last glyph to next first,0.2103,0.1143,0.0096,0.0016,0.0027,0.0024,0.004,his,BETTER
+sky,page drift,0.2944,0.092,0.0169,0.0022,0.0083,0.0445,0.0144,his,BETTER
+sky,commonest vord,0.0226,0.024,0.0024,0.0219,0.0018,0.0214,0.0018,refit,LEVEL
+sky,70 commonest vords,0.3699,0.4296,0.0051,0.4255,0.0075,0.3903,0.0072,refit,WORSE
+sky,"different per 1,000",0.5877,0.494,0.0048,0.5792,0.0078,0.606,0.0085,refit,WORSE
+sky,different vords in all,1662.0,1160.1,20.968,1607.0,30.5687,1737.5,28.8954,refit,WORSE
+sky,types seen once,0.7497,0.5805,0.0131,0.7264,0.0106,0.7603,0.0063,refit,WORSE
+sky,same vord twice running,0.0078,0.0141,0.0023,0.0008,0.0005,0.0014,0.0008,refit,LEVEL
+sky,character entropy,3.8227,3.6909,0.0072,3.8713,0.0045,3.8163,0.0051,refit,WORSE
+sky,conditional entropy,2.2587,2.0185,0.0104,2.0023,0.0076,2.2424,0.0111,refit,WORSE
+sky,token lengths misplaced,0.0,0.0552,0.0046,0.1229,0.004,0.0285,0.007,refit,WORSE
+sky,type lengths misplaced,0.0,0.0319,0.0065,0.0809,0.0095,0.0426,0.0076,refit,LEVEL
+sky,long-range slope,0.6199,0.5043,0.0261,0.4433,0.0252,0.4388,0.0413,refit,LEVEL
+sky,"place in line, first glyph",0.0425,0.0341,0.0044,0.0001,0.0016,0.0002,0.0019,refit,BETTER
+sky,last glyph to next first,0.2103,0.1143,0.0096,0.0016,0.0027,0.0024,0.004,refit,BETTER
+sky,page drift,0.2944,0.092,0.0169,0.0022,0.0083,0.0445,0.0144,refit,BETTER

@@ -1,0 +1,6 @@
+B fixed 1: read back 100.0% cells 313 fixed share 5.1% | types 3482 once 54.4% top 3.75% top70 41.4% per1000 0.493 | place 0.137 join 0.181 para 0.82 twice 2.03%
+B fixed 3: read back 100.0% cells 315 fixed share 14.8% | types 3317 once 53.8% top 3.61% top70 45.0% per1000 0.467 | place 0.120 join 0.152 para 0.75 twice 2.55%
+A fixed 0: read back 100.0% cells 289 fixed share 0.0% | types 1964 once 53.3% top 2.03% top70 39.3% per1000 0.535 | place 0.162 join 0.117 para 0.95 twice 1.11%
+A fixed 1: read back 100.0% cells 290 fixed share 5.0% | types 1898 once 53.0% top 5.03% top70 41.9% per1000 0.516 | place 0.156 join 0.117 para 0.91 twice 1.86%
+B fixed 0: read back 100.0% cells 312 fixed share 0.0% | types 3583 once 54.7% top 1.80% top70 39.3% per1000 0.508 | place 0.146 join 0.200 para 0.88 twice 1.27%
+A fixed 3: read back 100.0% cells 292 fixed share 14.4% | types 1828 once 52.9% top 5.07% top70 45.1% per1000 0.495 | place 0.133 join 0.115 para 0.82 twice 2.27%

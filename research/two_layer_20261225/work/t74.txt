@@ -1,0 +1,4 @@
+two_both  | head 17.3% tail  6.0% cells 312 read back 100.0% | types  3565 once 55.0% top 1.81% top70 39.3% per1000 0.505 | H2 1.903 typelen 5.90 | place 0.150 join 0.201 para 0.88 long 0.652
+two_head  | head 17.4% tail  0.0% cells 312 read back 100.0% | types  2624 once 41.3% top 1.87% top70 41.3% per1000 0.468 | H2 1.835 typelen 5.54 | place 0.149 join 0.203 para 0.87 long 0.659
+base      | head  0.0% tail  0.0% cells 258 read back 100.0% | types  2877 once 42.8% top 1.40% top70 34.9% per1000 0.509 | H2 1.888 typelen 5.58 | place 0.133 join 0.193 para 0.88 long 0.630
+t73_both  | head 20.2% tail  5.9% cells 299 read back 100.0% | types  3522 once 55.2% top 1.95% top70 41.1% per1000 0.495 | H2 1.890 typelen 5.91 | place 0.146 join 0.114 para 0.87 long 0.669

@@ -1,0 +1,4 @@
+== stars | vords a leaf, median 895.0
+manuscript  front tie 0.130 repeats over shuffle +3.65% | first n vords of each leaf: 120: 0.119, 240: 0.112, 480: 0.118 | beyond leaf 20% | different vords 3032, signs 551, fronts 701; 20 commonest signs 77%, 10 commonest fronts 63% of 10808 vords
+as it was   front tie 0.009 repeats over shuffle +1.89% | first n vords of each leaf: 120: 0.021, 240: 0.012, 480: 0.009 | beyond leaf 35% | different vords 1484, signs 104, fronts 40; 20 commonest signs 61%, 10 commonest fronts 85% of 10893 vords
+S6 strict   front tie 0.040 repeats over shuffle +2.44% | first n vords of each leaf: 120: 0.128, 240: 0.081, 480: 0.053 | beyond leaf 17% | different vords 1357, signs 104, fronts 31; 20 commonest signs 61%, 10 commonest fronts 88% of 10893 vords

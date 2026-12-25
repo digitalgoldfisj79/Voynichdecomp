@@ -1,0 +1,8 @@
+"""T28: the clause-cut texts as the scribe wrote them, exactly the same leaves (H6), and Georgenberg by section.  Usage: python3 s168_same_text.py"""
+import pickle, re, os, sys, json, numpy as np
+os.chdir('/home/claude'); sys.path.insert(0, 'scripts'); import s155_slope_lib as Q
+D = pickle.load(open('work/T28_texts.pkl', 'rb')); T, GR = D['T'], D['GEO_RAW']; CL = pickle.load(open('work/T28_clauses.pkl', 'rb')); src = open('scripts/s153_texts.py').read(); ns = {}; exec("import re, unicodedata\n" + src[src.index('SPECIAL ='):src.index('T = {}')] + src[src.index('def g_line'):src.index('def g_page')], ns); g_line = ns['g_line']; OUT = {}
+def lines(pages): return [g_line(m.group(2)) for _, ls in pages for l in ls[:next((i for i, x in enumerate(ls) if x.startswith('Notes:')), len(ls))] for m in [re.match(r'(\d+) (.*)$', l)] if m and g_line(m.group(2))]
+for k, L in (('GEO treatise with recipes 1432', lines(GR['treatise'])), ('GEO recipes, Latin', lines(GR['recipes']))) + tuple((k, [l for b in T[k]['blocks'] for l in b]) for k in ('ReM M539', 'ReF F116', 'ReM M302', 'ReM M017', 'ReF F088', 'ReF F137')):
+    a = Q.slope(Q.encode(L, lambda w: w[0]), nsh=2000, seed=5); c = Q.slope(Q.encode([l for l in CL[k]['lines'] if len(l) <= 16], lambda w: w[0]), nsh=2000, seed=6); OUT[k] = dict(as_written=a, clauses=c, lines=len(L)); print(f"{k:32s} as written {a['effect']:+.4f} ({a['null_sd']:.4f}; {a['z']:.1f} SD; {sum(len(l) >= 5 for l in L)} lines of 5+) | one clause a line {c['effect']:+.4f} ({c['null_sd']:.4f}; {c['z']:.1f} SD; {CL[k]['usable']} clauses)")
+json.dump(OUT, open('work/T28_same_text.json', 'w'), indent=1)

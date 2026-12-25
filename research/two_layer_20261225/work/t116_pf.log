@@ -1,0 +1,24 @@
+pharma n 60 strips [60, 60] missing blocks [[], []] first of row y ['ey', 'ol']
+herbalA n 60 strips [60, 60] missing blocks [[], []] first of row y ['ol', 'y']
+pharma page fronts off any J 1.948 2.046  card 1.894 naive 1.358
+pharma page fronts off other J 1.932 2.024  card 1.864 naive 1.341
+herbalA page fronts off any J 4.032 4.000  card 3.392 naive 4.167
+pharma page fronts off y J 2.164 2.198  card 1.991 naive 1.583
+herbalB n 60 strips [60, 60] missing blocks [[], []] first of row y ['y', 'y']
+herbalB page fronts off any J 2.538 2.490  card 2.352 naive 1.983
+herbalA page fronts off other J 4.029 4.099  card 3.444 naive 4.176
+herbalB page fronts off other J 2.569 2.662  card 2.361 naive 2.136
+herbalB page fronts off y J 2.627 2.611  card 2.332 naive 2.154
+stars n 60 strips [60, 60] missing blocks [[], []] first of row y ['y', 'edy']
+herbalA page fronts off y J 4.184 4.205  card 3.506 naive 4.414
+bathing n 54 strips [54, 54] missing blocks [[], []] first of row y ['edy', 'edy']
+bathing page fronts off any J 3.262 3.285  card 2.842 naive 3.125
+stars page fronts off any J 3.235 3.219  card 3.140 naive 2.257
+bathing page fronts off other J 3.373 3.362  card 2.812 naive 3.317
+bathing page fronts off y J 3.291 3.250  card 2.902 naive 3.145
+sky n 60 strips [60, 60] missing blocks [[], []] first of row y ['y', 'y']
+sky page fronts off any J 2.342 2.303  card 1.698 naive 1.446
+stars page fronts off other J 3.338 3.208  card 3.018 naive 2.418
+sky page fronts off other J 2.281 2.429  card 1.690 naive 1.546
+sky page fronts off y J 2.338 2.365  card 1.751 naive 1.454
+stars page fronts off y J 3.248 3.267  card 3.143 naive 2.380

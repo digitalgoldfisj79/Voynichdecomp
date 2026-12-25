@@ -1,0 +1,16 @@
+medium78_h5t6_single_f1_w2             mean 2.21 (SD 0.09) | herbalA 1.95 (0.17) bathing 2.99 (0.20) herbalB 1.84 (0.19) stars 2.12 (0.16) pharma 2.14 (0.28) | cells 287 read 100%
+medium78_h5t6_single_f3_w2             mean 2.28 (SD 0.10) | herbalA 1.94 (0.06) bathing 3.50 (0.34) herbalB 2.10 (0.12) stars 1.93 (0.19) pharma 1.95 (0.26) | cells 287 read 100%
+medium104_h5t6_single_f3_w2            mean 2.29 (SD 0.08) | herbalA 1.99 (0.16) bathing 3.67 (0.22) herbalB 1.96 (0.21) stars 1.79 (0.18) pharma 2.05 (0.17) | cells 313 read 100%
+medium104_h5t6_single_f1_w2            mean 2.30 (SD 0.11) | herbalA 2.11 (0.15) bathing 3.30 (0.25) herbalB 1.95 (0.18) stars 2.01 (0.12) pharma 2.14 (0.38) | cells 313 read 100%
+medium78_h4t6_single_f3_w2             mean 2.33 (SD 0.09) | herbalA 1.97 (0.06) bathing 3.06 (0.12) herbalB 2.09 (0.25) stars 2.34 (0.06) pharma 2.18 (0.34) | cells 287 read 100%
+medium78_h5t6_single_f4_w2             mean 2.37 (SD 0.09) | herbalA 1.95 (0.08) bathing 3.97 (0.35) herbalB 2.22 (0.18) stars 1.76 (0.12) pharma 1.96 (0.20) | cells 287 read 100%
+medium78_h4t6_single_f0_w2             mean 2.43 (SD 0.08) | herbalA 1.91 (0.14) bathing 3.68 (0.24) herbalB 2.32 (0.27) stars 2.19 (0.06) pharma 2.07 (0.13) | cells 286 read 100%
+medium78_h5t6_single_f5_w2             mean 2.47 (SD 0.09) | herbalA 1.97 (0.10) bathing 4.32 (0.21) herbalB 2.18 (0.17) stars 2.00 (0.08) pharma 1.90 (0.31) | cells 287 read 100%
+medium78_h5t6_single_f0_w2             mean 2.48 (SD 0.13) | herbalA 1.87 (0.08) bathing 4.35 (0.21) herbalB 2.36 (0.13) stars 1.81 (0.12) pharma 2.03 (0.59) | cells 286 read 100%
+medium104_h5t6_single_f4_w2            mean 2.51 (SD 0.08) | herbalA 2.06 (0.08) bathing 4.39 (0.12) herbalB 2.30 (0.15) stars 1.80 (0.06) pharma 1.99 (0.34) | cells 313 read 100%
+medium78_h4t6_single_f5_w2             mean 2.54 (SD 0.11) | herbalA 1.97 (0.07) bathing 4.20 (0.24) herbalB 2.28 (0.22) stars 2.17 (0.12) pharma 2.08 (0.42) | cells 287 read 100%
+T90 ours                               mean 2.60 (SD 0.13) | herbalA 1.95 (0.12) bathing 4.12 (0.23) herbalB 2.54 (0.31) stars 2.16 (0.24) pharma 2.25 (0.47) | 
+medium104_h5t6_single_f5_w2            mean 2.62 (SD 0.06) | herbalA 2.19 (0.11) bathing 4.68 (0.22) herbalB 2.39 (0.07) stars 1.85 (0.11) pharma 1.97 (0.13) | cells 313 read 100%
+medium104_h5t6_single_f0_w2            mean 2.65 (SD 0.09) | herbalA 2.11 (0.10) bathing 4.74 (0.25) herbalB 2.70 (0.23) stars 1.81 (0.11) pharma 1.88 (0.21) | cells 312 read 100%
+T90 refit                              mean 3.35 (SD 0.10) | herbalA 3.02 (0.12) bathing 5.07 (0.25) herbalB 2.69 (0.20) stars 2.75 (0.20) pharma 3.21 (0.28) | 
+T90 his                                mean 3.58 (SD 0.11) | herbalA 2.92 (0.11) bathing 5.17 (0.20) herbalB 3.24 (0.35) stars 3.69 (0.22) pharma 2.88 (0.26) | 

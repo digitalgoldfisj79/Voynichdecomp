@@ -1,0 +1,25 @@
+herbalA: MANUSCRIPT -0.016 bits (null SD 0.013, ratio -1.2); same ending twice left out -0.011 (-0.9); halves -0.016 -0.034
+   build            +0.222 (SD 0.013) | twice left out +0.180 | its own vords shuffled inside lines +0.001
+   Naibbe his       +0.028 (SD 0.015) | twice left out +0.023 | its own vords shuffled inside lines +0.000
+   Naibbe refitted  +0.007 (SD 0.013) | twice left out +0.002 | its own vords shuffled inside lines -0.002
+   build with only part of the lines in German order: {0: -0.01, 0.1: 0.012, 0.25: 0.037, 0.5: 0.064, 1: 0.217}
+bathing: MANUSCRIPT -0.019 bits (null SD 0.011, ratio -1.7); same ending twice left out -0.016 (-1.5); halves -0.023 -0.043
+   build            +0.195 (SD 0.017) | twice left out +0.145 | its own vords shuffled inside lines -0.008
+   Naibbe his       +0.020 (SD 0.014) | twice left out +0.006 | its own vords shuffled inside lines -0.009
+   Naibbe refitted  -0.011 (SD 0.017) | twice left out -0.012 | its own vords shuffled inside lines +0.004
+   build with only part of the lines in German order: {0: 0.008, 0.1: 0.011, 0.25: 0.028, 0.5: 0.068, 1: 0.195}
+herbalB: MANUSCRIPT -0.035 bits (null SD 0.019, ratio -1.8); same ending twice left out -0.028 (-1.6); halves -0.008 -0.075
+   build            +0.167 (SD 0.024) | twice left out +0.113 | its own vords shuffled inside lines +0.005
+   Naibbe his       +0.024 (SD 0.028) | twice left out +0.012 | its own vords shuffled inside lines -0.014
+   Naibbe refitted  +0.015 (SD 0.012) | twice left out +0.020 | its own vords shuffled inside lines +0.000
+   build with only part of the lines in German order: {0: -0.009, 0.1: 0.0, 0.25: 0.03, 0.5: 0.044, 1: 0.164}
+stars: MANUSCRIPT -0.038 bits (null SD 0.012, ratio -3.1); same ending twice left out -0.029 (-3.2); halves -0.054 -0.056
+   build            +0.230 (SD 0.012) | twice left out +0.206 | its own vords shuffled inside lines -0.007
+   Naibbe his       +0.023 (SD 0.012) | twice left out +0.013 | its own vords shuffled inside lines +0.003
+   Naibbe refitted  +0.010 (SD 0.008) | twice left out +0.010 | its own vords shuffled inside lines +0.003
+   build with only part of the lines in German order: {0: -0.004, 0.1: 0.019, 0.25: 0.034, 0.5: 0.075, 1: 0.228}
+pharma: MANUSCRIPT -0.067 bits (null SD 0.022, ratio -3.0); same ending twice left out -0.051 (-2.3); halves -0.051 -0.067
+   build            +0.169 (SD 0.016) | twice left out +0.099 | its own vords shuffled inside lines -0.003
+   Naibbe his       +0.027 (SD 0.016) | twice left out +0.016 | its own vords shuffled inside lines +0.020
+   Naibbe refitted  -0.013 (SD 0.024) | twice left out -0.017 | its own vords shuffled inside lines +0.009
+   build with only part of the lines in German order: {0: -0.003, 0.1: 0.009, 0.25: 0.009, 0.5: 0.07, 1: 0.171}

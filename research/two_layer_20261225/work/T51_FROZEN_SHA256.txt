@@ -1,0 +1,2 @@
+a76af9a58ce4b5ef  scripts/t51_pairing.py
+2988157d2042fb92  scripts/t51_data.py

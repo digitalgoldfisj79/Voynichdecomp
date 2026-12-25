@@ -1,0 +1,14 @@
+one-letter N cells set to daiin: 6
+commonest vords [('dar', 243), ('daiin', 193), ('otedy', 188), ('sheey', 137), ('chdy', 129), ('shol', 128)] manuscript [('daiin', 386), ('chol', 217), ('chor', 149), ('s', 145), ('dy', 106), ('shol', 102)]
+two readings 0.0
+different vords in all           ms 2477 | A recipe 2306 (43)
+types seen once                  ms 0.7 | A recipe 0.5663 (0.0067)
+commonest vord                   ms 0.04826 | A recipe 0.03046 (0.0017)
+70 commonest vords               ms 0.4292 | A recipe 0.4571 (0.0049)
+different per 1,000              ms 0.5208 | A recipe 0.5389 (0.0052)
+conditional entropy              ms 2.092 | A recipe 2.022 (0.011)
+place in line, first glyph       ms 0.09158 | A recipe -7.515e-05 (0.00058)
+last glyph to next first         ms 0.1423 | A recipe 0.002421 (0.0024)
+paragraph opens with tall sign   ms 0.8659 | A recipe 0.04525 (0.01)
+long-range slope                 ms 0.619 | A recipe 0.4826 (0.025)
+page drift                       ms 0.1976 | A recipe -0.001544 (0.0064)

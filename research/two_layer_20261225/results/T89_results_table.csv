@@ -1,0 +1,25 @@
+manuscript version,build,42 measures,SD,gain over no s,combined SD,ratio
+ms_join_all,a,2.514,0.21,0.0,0.298,0.0
+ms_join_all,b,2.469,0.182,0.045,0.278,0.161
+ms_join_all,c,1.846,0.214,0.668,0.3,2.223
+ms_join_all,d,2.013,0.282,0.501,0.352,1.426
+ms_join_all,latin_full_leaf,2.26,0.162,0.254,0.265,0.957
+ms_join_all,latin_cut_leaf,2.574,0.124,-0.06,0.244,-0.244
+ms_join_all,gart_take,2.631,0.279,-0.116,0.349,-0.333
+ms_join_all,h1511_take,2.502,0.163,0.012,0.266,0.046
+ms_join_known,a,2.632,0.199,0.0,0.282,0.0
+ms_join_known,b,2.575,0.178,0.057,0.267,0.213
+ms_join_known,c,1.971,0.231,0.661,0.305,2.167
+ms_join_known,d,2.146,0.3,0.486,0.361,1.347
+ms_join_known,latin_full_leaf,2.34,0.155,0.292,0.252,1.158
+ms_join_known,latin_cut_leaf,2.649,0.127,-0.017,0.236,-0.071
+ms_join_known,gart_take,2.772,0.285,-0.14,0.347,-0.402
+ms_join_known,h1511_take,2.592,0.157,0.04,0.254,0.158
+ms_asis,a,2.728,0.205,0.0,0.289,0.0
+ms_asis,b,2.709,0.175,0.019,0.269,0.069
+ms_asis,c,2.011,0.21,0.717,0.294,2.443
+ms_asis,d,2.118,0.271,0.61,0.339,1.797
+ms_asis,latin_full_leaf,2.522,0.158,0.206,0.259,0.797
+ms_asis,latin_cut_leaf,2.799,0.114,-0.071,0.234,-0.305
+ms_asis,gart_take,2.88,0.265,-0.152,0.335,-0.453
+ms_asis,h1511_take,2.69,0.161,0.038,0.261,0.147

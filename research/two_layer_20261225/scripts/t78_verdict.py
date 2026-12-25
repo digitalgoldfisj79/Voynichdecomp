@@ -1,0 +1,16 @@
+"""T78 verdict: registered comparisons, then the source-to-page link (post hoc)."""
+import pickle, re, collections, itertools, numpy as np, sys
+B = '/home/claude/fresh_20261223/'; A = 'latin silvatico verse gart herbal1511 latin_s gart_s ulm pfalzpaint surgery health nature'.split()
+R = {k: pickle.load(open(B + f'work/t78_{k}.pkl', 'rb')) for k in A}; D = {m[0]: (float(m[1]), float(m[2])) for m in re.findall(r'(\S+)\s+([\d.]+) \(SD ([\d.]+)', open(B + 'work/t78_distance.txt').read())}
+f = lambda k, r: (np.mean([x[r] for x in R[k]]), np.std([x[r] for x in R[k]], ddof=1)); rat = lambda a, b: (b[0] - a[0], (a[1] ** 2 + b[1] ** 2) ** .5)
+for r in ('different vords in all', 'different per 1,000', 'commonest vord', '70 commonest vords', 'types seen once', 'place in line, first glyph', 'last glyph to next first'):
+    print('\n' + r, {k: f"{f(k, r)[0]:.4g} ({f(k, r)[1]:.2g})" for k in A[:5]})
+    for a, b in (('silvatico', 'gart'), ('verse', 'gart'), ('silvatico', 'herbal1511'), ('verse', 'herbal1511'), ('gart', 'herbal1511'), ('silvatico', 'verse'), ('latin', 'herbal1511')): d, s = rat(f(a, r), f(b, r)); print(f"   {b} - {a}: {d:+.4g}, SD {s:.2g}, ratio {abs(d)/s:.1f}")
+print('\n42 measures', D); [print(f"   {b} - {a}: {rat(D[a], D[b])[0]:+.2f} SD {rat(D[a], D[b])[1]:.2f} ratio {abs(rat(D[a], D[b])[0])/rat(D[a], D[b])[1]:.1f}") for a, b in (('latin', 'gart'), ('latin', 'herbal1511'), ('latin', 'silvatico'), ('latin', 'verse'))]
+import importlib.util; sp = importlib.util.spec_from_file_location('t', B + 'scripts/t78_tags.py'); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
+LA = T.G.latin(); S = dict(latin=LA, latin_s=LA, silvatico=[x for x in LA if x[0] == 'silvatico'], verse=[x for x in LA if x[0] == 'verse'], gart=T.entries('F205'), herbal1511=T.entries('F167'), ulm=T.entries('F120'), pfalzpaint=T.entries('F292'), surgery=T.entries('F073'), health=T.entries('F116'), nature=T.entries('F001')); S['gart_s'] = S['gart']
+def src(E): c = collections.Counter(x for *_, e in E for x in e); N = sum(c.values()); return 1 / sum((v / N) ** 2 for v in c.values()), sum(a == b for *_, e in E for a, b in zip(e, e[1:])) / N, len(c), np.exp(-sum(v / N * np.log(v / N) for v in c.values()))
+X = {k: src(S[k]) for k in A}; rk = lambda v: np.argsort(np.argsort(v)); small = A[5:]; books = ['silvatico', 'verse', 'gart', 'herbal1511', 'ulm', 'pfalzpaint', 'surgery', 'health', 'nature']
+print('\nrepeat rate against 42-measure distance, seven small arms: rank correlation', round(np.corrcoef(rk([X[k][1] for k in small]), rk([D[k][0] for k in small]))[0, 1], 2)); [print(f"   {k:12s} repeats {X[k][1]:.1%} evenness {X[k][0]:.1f} spread {X[k][3]:.1f} concepts {X[k][2]} distance {D[k][0]:.2f} different vords {f(k, 'different vords in all')[0]:.0f}") for k in A]
+y = [f(k, 'different vords in all')[0] for k in books]; x = [X[k][3] for k in books]; print('post hoc, nine books: spread of concepts against different vords, r', round(np.corrcoef(x, y)[0, 1], 3), 'rank', round(np.corrcoef(rk(x), rk(y))[0, 1], 2))
+c = np.polyfit(np.log(x), np.log(y), 1); res = np.log(y) - np.polyval(c, np.log(x)); print('left over after that line, %', {k: round(float(v) * 100, 1) for k, v in zip(books, res)})

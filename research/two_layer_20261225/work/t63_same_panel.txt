@@ -1,0 +1,11 @@
+labels against other writing on the same panel, matched for length in glyphs; panels with 5 or more labels
+cosmology  2 panels on 2 sheets, 22 labels: ok/ot labels 32% other 21% excess +10.5% (SE 13.6%, ratio +0.8; 2 of 2 panels positive) | with q- forms +6.5% (SE 14.1%, ratio +0.5) | by sheet ['+39%', '+2%']
+             [('f67v2', 5, '60% v 21%', {'La': 5}), ('f69r', 17, '24% v 21%', {'L0': 17})]
+T          1 panels on 1 sheets, 17 labels: ok/ot labels 6% other 9% excess -3.5% (SE nan%, ratio +nan; 0 of 1 panels positive) | with q- forms -2.9% (SE nan%, ratio +nan) | by sheet ['-4%']
+astronomy  5 panels on 1 sheets, 103 labels: ok/ot labels 32% other 19% excess +12.7% (SE 5.6%, ratio +2.2; 3 of 5 panels positive) | with q- forms +7.9% (SE 7.2%, ratio +1.1) | by sheet ['+13%']
+             [('f67r2', 35, '17% v 7%', {'L0': 24, 'Ls': 11}), ('f67v1', 12, '17% v 20%', {'L0': 12}), ('f68r1', 28, '54% v 27%', {'Ls': 28}), ('f68r2', 18, '28% v 30%', {'Ls': 23}), ('f68r3', 10, '50% v 23%', {'Ls': 9, 'La': 1})]
+zodiac     12 panels on 3 sheets, 288 labels: ok/ot labels 54% other 42% excess +11.4% (SE 7.5%, ratio +1.5; 8 of 12 panels positive) | with q- forms +10.2% (SE 7.3%, ratio +1.4) | by sheet ['+41%', '+1%', '+23%']
+bathing    8 panels on 4 sheets, 99 labels: ok/ot labels 46% other 9% excess +37.4% (SE 7.9%, ratio +4.7; 8 of 8 panels positive) | with q- forms +12.2% (SE 3.6%, ratio +3.3) | by sheet ['+18%', '+51%', '+53%', '+47%']
+Rosettes   1 panels on 1 sheets, 125 labels: ok/ot labels 35% other 37% excess -2.0% (SE nan%, ratio +nan; 0 of 1 panels positive) | with q- forms -4.5% (SE nan%, ratio +nan) | by sheet ['-2%']
+             [('fRos', 125, '35% v 37%', {'L0': 125})]
+pharma     13 panels on 3 sheets, 209 labels: ok/ot labels 33% other 14% excess +19.7% (SE 3.5%, ratio +5.6; 12 of 13 panels positive) | with q- forms +5.7% (SE 3.1%, ratio +1.9) | by sheet ['+31%', '+14%', '+11%']

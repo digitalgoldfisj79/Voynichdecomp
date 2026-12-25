@@ -1,0 +1,2 @@
+4ded8e26d5696806f28485a6d686d4659e51fd688b5a1aa86ad3f091e6ed4c68  scripts/t80_longlist.py
+9c531063081c39c11fcba2792adaeee0d372241c8c9ec9a5d1d92cf5850b339d  scripts/t79_lists.py

@@ -1,0 +1,6 @@
+arm,42_same_pages,SD,head share,tail share,rethrows,cells,read back,different vords in all,types seen once,commonest vord,70 commonest vords,"different per 1,000",character entropy,conditional entropy,mean type length,"place in line, first glyph",last glyph to next first,paragraph opens with tall sign,page drift,long-range slope
+new_both,2.15,0.20,0.2012,0.05706,0,299,1,3483,0.5493,0.01883,0.4115,0.4928,3.812,1.889,5.873,0.1458,0.1125,0.8788,0.05848,0.6663
+new_head,2.35,0.09,0.2031,0,0,299,1,2597,0.4138,0.02003,0.4282,0.4589,3.804,1.815,5.52,0.1508,0.1182,0.8811,0.05214,0.6686
+new_tail,3.45,0.06,0,0.06129,0,258,1,3753,0.534,0.01269,0.322,0.5513,3.821,1.956,5.881,0.1332,0.184,0.891,0.05403,0.6383
+base,3.09,0.14,0,0,0,258,1,2877,0.4283,0.01405,0.3491,0.5094,3.814,1.888,5.58,0.1333,0.1933,0.8849,0.05069,0.6296
+old_both,2.33,0.21,0.229,0.07677,0.03239,257,1,3509,0.5496,0.02062,0.4267,0.4868,3.807,1.879,5.917,0.09192,0.09314,0.6693,0.06366,0.6621

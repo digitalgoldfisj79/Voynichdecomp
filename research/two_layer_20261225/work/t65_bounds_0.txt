@@ -1,0 +1,4 @@
+== B herbal | vords a leaf, median 209.0
+manuscript  front tie 0.105 repeats over shuffle +2.76% | first n vords of each leaf: 120: 0.117, 240: -, 480: - | beyond leaf 23% | different vords 1387, signs 322, fronts 440; 20 commonest signs 81%, 10 commonest fronts 63% of 2910 vords
+as it was   front tie 0.023 repeats over shuffle +3.20% | first n vords of each leaf: 120: 0.019, 240: -, 480: - | beyond leaf 58% | different vords 1250, signs 199, fronts 83; 20 commonest signs 63%, 10 commonest fronts 84% of 2935 vords
+S6 strict   front tie 0.094 repeats over shuffle +4.48% | first n vords of each leaf: 120: 0.120, 240: -, 480: - | beyond leaf 20% | different vords 1198, signs 199, fronts 59; 20 commonest signs 63%, 10 commonest fronts 85% of 2935 vords

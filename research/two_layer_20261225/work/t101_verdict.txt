@@ -1,0 +1,17 @@
+own_012                mean 2.34 SD 0.09 | herbalB 2.17 (0.14) +0.0 | stars 2.41 (0.13) +0.0 | bathing 2.42 (0.19) +0.0 | n 5
+rank_000               mean 2.73 SD 0.09 | herbalB 2.37 (0.10) +1.2 | stars 2.41 (0.09) -0.0 | bathing 3.42 (0.23) +3.3 | n 5
+rank_012               mean 2.58 SD 0.10 | herbalB 2.40 (0.18) +1.0 | stars 2.66 (0.08) +1.6 | bathing 2.68 (0.24) +0.8 | n 5
+match_012              mean 2.44 SD 0.10 | herbalB 2.38 (0.16) +1.0 | stars 2.47 (0.20) +0.2 | bathing 2.48 (0.18) +0.2 | n 5
+match_021              mean 2.85 SD 0.15 | herbalB 2.37 (0.15) +1.0 | stars 3.45 (0.40) +2.4 | bathing 2.73 (0.13) +1.3 | n 5
+match_102              mean 2.56 SD 0.11 | herbalB 2.50 (0.20) +1.4 | stars 2.53 (0.23) +0.4 | bathing 2.64 (0.12) +0.9 | n 5
+match_120              mean 2.96 SD 0.06 | herbalB 2.47 (0.05) +2.1 | stars 3.05 (0.11) +3.6 | bathing 3.35 (0.13) +4.0 | n 5
+match_201              mean 2.70 SD 0.11 | herbalB 3.23 (0.25) +3.7 | stars 2.22 (0.17) -0.9 | bathing 2.63 (0.10) +1.0 | n 5
+match_210              mean 3.07 SD 0.18 | herbalB 3.36 (0.51) +2.2 | stars 2.60 (0.06) +1.2 | bathing 3.25 (0.13) +3.6 | n 5
+match_ownfronts_012    mean 2.26 SD 0.09 | herbalB 2.11 (0.18) -0.3 | stars 2.42 (0.13) +0.1 | bathing 2.25 (0.15) -0.7 | n 5
+list_strip_012         mean 2.62 SD 0.11 | herbalB 2.45 (0.12) +1.5 | stars 2.44 (0.12) +0.1 | bathing 2.99 (0.28) +1.7 | n 5
+list_ownfronts_012     mean 2.48 SD 0.14 | herbalB 2.26 (0.36) +0.2 | stars 2.22 (0.14) -1.0 | bathing 2.97 (0.18) +2.1 | n 5
+list_reorder_012       mean 2.60 SD 0.16 | herbalB 2.43 (0.29) +0.8 | stars 2.26 (0.29) -0.5 | bathing 3.10 (0.23) +2.3 | n 5
+list_own_012           mean 2.35 SD 0.14 | herbalB 1.98 (0.32) -0.5 | stars 2.08 (0.16) -1.6 | bathing 3.01 (0.23) +1.9 | n 5
+right topics 2.44 (SD 0.10) v wrong 2.83 (SD over the five 0.20, [np.float64(2.85), np.float64(2.56), np.float64(2.96), np.float64(2.7), np.float64(3.07)]): gap +0.38, combined SD 0.23, ratio 1.7
+endings only: right 0.181 wrong [np.float64(0.185), np.float64(0.178), np.float64(0.18), np.float64(0.181), np.float64(0.184)]
+nearer Naibbe {'herbalB': np.float64(2.69), 'stars': np.float64(2.75), 'bathing': np.float64(5.07)}

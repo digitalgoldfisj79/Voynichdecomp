@@ -1,0 +1,4 @@
+lines 78 finder words 86 filler {'s': 'y', 'y': 'd', 'o': 'ch', 'whole': False} passage [9, 9, 9, 9]
+worked 500 times by the printed sheet; read back 20909 of 20909 | {'first': '9.6%', 'vords': '100.0%', 'filler': '13.9%', 'whole': '3.2%', 'moved down': '28.0%', 'table 2': '57.9%', 'usual': '15.8%', 'double': '6.5%', 'repeat': '7.0%', 'thrown again': '0.2%'}
+worked example reads back True
+printed sheet against the frozen program on the same dice: 18000 of 18000 vords identical

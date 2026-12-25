@@ -1,0 +1,43 @@
+row,first die,second die 1,second die 2,second die 3,second die 4,second die 5,second die 6
+paragraph start,1,pch,t,pch,t,psh,tshd
+paragraph start,2,pch,t,psh,tshd,p,pshd
+paragraph start,3,tch,pch,t,psh,tshd,p
+paragraph start,4,pshd,tch,kcheedchd,ksh,otchealk,pchd
+paragraph start,5,pcheocph,pcheodch,pds,sh,tarch,tolkchd
+paragraph start,6,pch,t,psh,tshd,p,pshd
+line start,1,d,t,yk,d,t,(none)
+line start,2,yk,d,s,t,qok,sh
+line start,3,yt,(none),dsh,tch,ytch,yk
+line start,4,d,dch,l,ok,tsh,s
+line start,5,t,ch,lch,ot,qokch,tchd
+line start,6,ych,ysh,ytchd,ytsh,qok,sh
+after -y,1,d,d,qok,ok,d,(none)
+after -y,2,qok,ok,ch,d,ot,k
+after -y,3,(none),yk,qok,sh,ok,t
+after -y,4,ch,chd,d,qot,ot,yt
+after -y,5,k,chek,chckh,chk,qokchd,(none)
+after -y,6,kchd,l,q,ypch,chet,kch
+after -n,1,(none),ok,(none),ok,(none),ok
+after -n,2,(none),ok,sh,(none),ok,ot
+after -n,3,ch,sh,d,(none),ok,ot
+after -n,4,yk,ch,chckh,sh,d,(none)
+after -n,5,ok,chek,qok,ot,chef,chd
+after -n,6,chk,ckh,cth,otchd,q,qot
+after -r,1,(none),(none),(none),(none),(none),(none)
+after -r,2,(none),(none),(none),(none),(none),ok
+after -r,3,(none),ch,ok,(none),sh,ch
+after -r,4,ok,(none),ot,sh,ch,chckh
+after -r,5,d,qok,ok,(none),chd,chek
+after -r,6,olk,yt,ot,k,yk,chckhd
+after -l,1,(none),ch,(none),d,k,ch
+after -l,2,(none),ot,qok,sh,d,k
+after -l,3,ch,(none),ok,ot,chd,yk
+after -l,4,qok,sh,d,k,ch,(none)
+after -l,5,chckh,qot,yt,ok,ot,cth
+after -l,6,kch,lk,otchd,shd,alk,chcthd
+after anything else,1,(none),(none),(none),(none),(none),(none)
+after anything else,2,(none),(none),(none),(none),d,ot
+after anything else,3,k,ch,ok,yt,(none),yk
+after anything else,4,d,ot,qok,k,chd,sh
+after anything else,5,ch,l,lch,lk,s,ok
+after anything else,6,yt,(none),alsh,cfhd,chckh,chcth

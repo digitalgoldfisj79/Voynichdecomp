@@ -1,0 +1,1 @@
+0a0c93e13148bbfb3b5736c65e9bdbf2f6686765ceeb648e540b7a2d7563edcd  scripts/t69_naibbe_ruler.py

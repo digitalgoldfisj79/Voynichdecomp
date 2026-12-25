@@ -1,0 +1,76 @@
+kind,a,b,same topic,shared of 78,distance
+single words,GART 1487 full,Herbal 1511,True,48,0.286
+single words,GART 1487 full,Ortolf,False,32,0.583
+single words,GART 1487 full,Admont,False,35,0.518
+single words,GART 1487 full,Breslau,False,38,0.5
+single words,GART 1487 full,Health 1443,False,31,0.587
+single words,GART 1487 full,Ulm wounds,False,28,0.604
+single words,GART 1487 full,Pfalzpaint,False,28,0.64
+single words,GART 1487 full,Surgery 1497,False,22,0.705
+single words,Herbal 1511,Ortolf,False,28,0.624
+single words,Herbal 1511,Admont,False,32,0.503
+single words,Herbal 1511,Breslau,False,31,0.574
+single words,Herbal 1511,Health 1443,False,23,0.673
+single words,Herbal 1511,Ulm wounds,False,32,0.529
+single words,Herbal 1511,Pfalzpaint,False,25,0.661
+single words,Herbal 1511,Surgery 1497,False,25,0.691
+single words,Ortolf,Admont,True,39,0.443
+single words,Ortolf,Breslau,True,41,0.444
+single words,Ortolf,Health 1443,False,34,0.51
+single words,Ortolf,Ulm wounds,False,36,0.481
+single words,Ortolf,Pfalzpaint,False,26,0.616
+single words,Ortolf,Surgery 1497,False,22,0.679
+single words,Admont,Breslau,True,40,0.426
+single words,Admont,Health 1443,False,25,0.63
+single words,Admont,Ulm wounds,False,38,0.378
+single words,Admont,Pfalzpaint,False,29,0.534
+single words,Admont,Surgery 1497,False,26,0.61
+single words,Breslau,Health 1443,False,31,0.568
+single words,Breslau,Ulm wounds,False,33,0.517
+single words,Breslau,Pfalzpaint,False,30,0.547
+single words,Breslau,Surgery 1497,False,24,0.677
+single words,Health 1443,Ulm wounds,False,24,0.631
+single words,Health 1443,Pfalzpaint,False,30,0.625
+single words,Health 1443,Surgery 1497,False,23,0.654
+single words,Ulm wounds,Pfalzpaint,True,36,0.48
+single words,Ulm wounds,Surgery 1497,True,30,0.561
+single words,Pfalzpaint,Surgery 1497,True,34,0.46
+grouped properties,GART 1487 full,Herbal 1511,True,60,0.112
+grouped properties,GART 1487 full,Ortolf,False,54,0.284
+grouped properties,GART 1487 full,Admont,False,51,0.281
+grouped properties,GART 1487 full,Breslau,False,51,0.255
+grouped properties,GART 1487 full,Health 1443,False,49,0.418
+grouped properties,GART 1487 full,Ulm wounds,False,52,0.297
+grouped properties,GART 1487 full,Pfalzpaint,False,55,0.352
+grouped properties,GART 1487 full,Surgery 1497,False,51,0.439
+grouped properties,Herbal 1511,Ortolf,False,54,0.284
+grouped properties,Herbal 1511,Admont,False,53,0.252
+grouped properties,Herbal 1511,Breslau,False,56,0.229
+grouped properties,Herbal 1511,Health 1443,False,49,0.422
+grouped properties,Herbal 1511,Ulm wounds,False,57,0.253
+grouped properties,Herbal 1511,Pfalzpaint,False,53,0.346
+grouped properties,Herbal 1511,Surgery 1497,False,55,0.408
+grouped properties,Ortolf,Admont,True,63,0.178
+grouped properties,Ortolf,Breslau,True,60,0.204
+grouped properties,Ortolf,Health 1443,False,53,0.302
+grouped properties,Ortolf,Ulm wounds,False,58,0.202
+grouped properties,Ortolf,Pfalzpaint,False,53,0.334
+grouped properties,Ortolf,Surgery 1497,False,51,0.435
+grouped properties,Admont,Breslau,True,60,0.183
+grouped properties,Admont,Health 1443,False,47,0.412
+grouped properties,Admont,Ulm wounds,False,63,0.147
+grouped properties,Admont,Pfalzpaint,False,58,0.239
+grouped properties,Admont,Surgery 1497,False,52,0.369
+grouped properties,Breslau,Health 1443,False,48,0.389
+grouped properties,Breslau,Ulm wounds,False,57,0.21
+grouped properties,Breslau,Pfalzpaint,False,52,0.322
+grouped properties,Breslau,Surgery 1497,False,51,0.437
+grouped properties,Health 1443,Ulm wounds,False,50,0.393
+grouped properties,Health 1443,Pfalzpaint,False,50,0.391
+grouped properties,Health 1443,Surgery 1497,False,57,0.368
+grouped properties,Ulm wounds,Pfalzpaint,True,58,0.238
+grouped properties,Ulm wounds,Surgery 1497,True,57,0.355
+grouped properties,Pfalzpaint,Surgery 1497,True,61,0.229
+endings,herbalB,stars,,58,0.082
+endings,herbalB,bathing,,48,0.133
+endings,stars,bathing,,49,0.108

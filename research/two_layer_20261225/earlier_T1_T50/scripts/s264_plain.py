@@ -1,0 +1,10 @@
+"""T35 plain counts for the reply: line-start openings after a dip; the qo- share after -y and after -n/-r/-s with the new reading; the chart's figures."""
+import sys, math; sys.argv = ['x', 'none']; exec(compile(open('/home/claude/scripts/s257_linestart.py').read().rsplit("if __name__ ==", 1)[0].replace("MODEL = sys.argv[1]; ", ''), 's257', 'exec'), globals())
+X, S = rows(); CH = pickle.load(open('work/T35/chance.pkl', 'rb')); O = np.array([x['R'][0] for x in X]); pg = np.array([x['pg'] for x in X], dtype=object); l = [x['L'][-1] for x in X]; cell = thirds(np.array([x['e'] for x in X])); rg = np.random.default_rng(3640); M = ('s', 'd', 'y', 't'); OUT = {}
+def share(m, y): u = sorted(set(pg[m])); a = np.array([[(y & m & (pg == p)).sum(), (m & (pg == p)).sum()] for p in u]); s = a[rg.integers(0, len(u), (2000, len(u)))].sum(1); return float(a[:, 0].sum() / a[:, 1].sum()), float((s[:, 0] / s[:, 1]).std()), int(m.sum())
+y = np.isin(O, M); print(f's-, d-, y-, t- together: at line starts {np.mean([o in M for _, o in S]):.0%} of {len(S)}; inside lines {y.mean():.1%}')
+for nm in ('T34', 'new'):
+    p = np.array([CH[nm].get(x['id'], np.nan) for x in X]); p = np.where(np.isfinite(p), p, np.nanmean(p)); hi, lo = p >= np.quantile(p, .9), p < np.quantile(p, .7); a, b = share(hi, y), share(lo, y); s, se = est(y.astype(float), p, list(pg), l, cell); OUT[nm] = [a, b, s, se]; print(f'   {nm}: likely dips {a[0]:.1%} (SE {a[1]:.1%}, n {a[2]}, mean chance {p[hi].mean():.2f}); no dip {b[0]:.1%} (SE {b[1]:.1%}, n {b[2]}, mean chance {p[lo].mean():.2f}); change at a certain dip {s:+.1%} (SE {se:.1%})')
+    oq = np.array([x['R'][0] == 'o' or x['R'][:2] == ['q', 'o'] for x in X]); q = O == 'q'; L1 = np.array(l)
+    for en in (('y',), ('n', 'r', 's'), ('l',)): m = oq & np.isin(L1, en); a, b = share(m & hi, q), share(m & lo, q); OUT[f'{nm} qo after {"".join(en)}'] = [a, b]; print(f'      qo- share after -{"/-".join(en)}: likely dips {a[0]:.0%} (SE {a[1]:.0%}, {a[2]}), no dip {b[0]:.0%} (SE {b[1]:.0%}, {b[2]})')
+json.dump(OUT, open('work/T35/plain.json', 'w'), indent=1)

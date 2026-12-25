@@ -1,0 +1,15 @@
+('none',)          order +0.296 (SD 0.013) | commonest ending 6.0% ten commonest 36%
+('columns', 2)     order +0.223 (SD 0.011) | commonest ending 4.8% ten commonest 36%
+('columns', 3)     order +0.174 (SD 0.012) | commonest ending 5.0% ten commonest 36%
+('columns', 4)     order +0.144 (SD 0.006) | commonest ending 4.9% ten commonest 36%
+('strip', 2)       order +0.216 (SD 0.012) | commonest ending 5.2% ten commonest 35%
+('strip', 3)       order +0.171 (SD 0.012) | commonest ending 4.6% ten commonest 34%
+('strip', 4)       order +0.150 (SD 0.011) | commonest ending 4.1% ten commonest 33%
+('strip', 6)       order +0.119 (SD 0.010) | commonest ending 4.0% ten commonest 32%
+('tallcol',)       order +0.167 (SD 0.010) | commonest ending 4.9% ten commonest 36%
+('tallstrip', 1)   order +0.124 (SD 0.003) | commonest ending 5.1% ten commonest 35%
+('tallstrip', 3)   order +0.133 (SD 0.008) | commonest ending 4.6% ten commonest 33%
+('both', 3, 3)     order +0.081 (SD 0.004) | commonest ending 4.2% ten commonest 33%
+('both', 4, 4)     order +0.076 (SD 0.008) | commonest ending 4.0% ten commonest 32%
+('down', 10)       order +0.014 (SD 0.005) | commonest ending 6.0% ten commonest 36%
+('down', 25)       order -0.001 (SD 0.009) | commonest ending 6.0% ten commonest 36%

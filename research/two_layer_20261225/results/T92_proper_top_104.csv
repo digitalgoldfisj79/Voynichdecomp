@@ -1,0 +1,105 @@
+rank,German word,English,full Gart 1487 count,herbal 1511 count,"per 1000 words, both weighted equally",share of what the 104 would write,on the current sheet?
+1,gut,good,1253,231,10.3,5.1%,NO
+2,machen,make,781,158,6.76,3.3%,NO
+3,sieden,boil,594,165,6.22,3.1%,as Cook or decoct
+4,wurzel,root,536,163,5.95,2.9%,as root
+5,kraut,herb,800,114,5.77,2.8%,as herb
+6,benehmen,take away (a pain),636,139,5.75,2.8%,NO
+7,nutzen,use,628,129,5.48,2.7%,as take
+8,trinken,drink,473,151,5.43,2.7%,as drink
+9,wein,wine,499,144,5.36,2.6%,as wine
+10,sprechen,says,1300,14,5.25,2.6%,NO
+11,legen,lay on,495,125,4.88,2.4%,as apply
+12,nennen,"call, name",676,81,4.51,2.2%,NO
+13,wasser,water,458,86,3.8,1.9%,as water
+14,nehmen,take,460,83,3.74,1.8%,as take
+15,saft,juice,448,77,3.55,1.7%,as juice
+16,mengen,mix (1511 word),34,138,3.45,1.7%,as Combine ingredients
+17,mensch,person,329,79,3.15,1.5%,NO
+18,blatt,leaf,397,62,2.99,1.5%,as leaf
+19,grad,degree,334,71,2.97,1.5%,NO
+20,meister,master,731,3,2.83,1.4%,NO
+21,trocken,dry,328,62,2.73,1.3%,NO
+22,heisz,hot,317,62,2.69,1.3%,as heat
+23,capitel,chapter,680,4,2.67,1.3%,NO
+24,same,seed,398,47,2.64,1.3%,as seed
+25,natur,nature,333,53,2.54,1.2%,NO
+26,frau,woman,233,65,2.45,1.2%,as female
+27,essen,eat,284,54,2.37,1.2%,as eat
+28,leib,body,302,50,2.35,1.2%,as body
+29,blume,flower,228,57,2.23,1.1%,as flower
+30,stoszen,pound,229,53,2.14,1.1%,as Divide solids
+31,kalt,cold,231,48,2.03,1.0%,as cold
+32,buch,book,462,9,1.96,1.0%,NO
+33,böse,bad,242,41,1.9,0.9%,NO
+34,weisz,white,228,43,1.9,0.9%,NO
+35,lassen,let,300,27,1.78,0.9%,NO
+36,heilen,heal,163,45,1.7,0.8%,NO
+37,honig,honey,194,40,1.7,0.8%,as honey
+38,mischen,mix (Gart word),422,1,1.62,0.8%,as Combine ingredients
+39,bringen,bring,225,30,1.57,0.8%,NO
+40,essich,vinegar,187,34,1.53,0.8%,as vinegar
+41,magen,stomach,191,32,1.49,0.7%,as stomach
+42,öl,oil,208,29,1.48,0.7%,as oil
+43,glied,limb,127,40,1.44,0.7%,as limb
+44,stein,stone,128,39,1.42,0.7%,as stone
+45,pulvern,to powder,119,39,1.39,0.7%,as Divide solids
+46,wachsen,grow,212,23,1.36,0.7%,NO
+47,grosz,big,229,20,1.35,0.7%,NO
+48,helfen,help,151,32,1.34,0.7%,NO
+49,waschen,wash,106,39,1.34,0.7%,as wash
+50,pulver,powder,134,34,1.33,0.7%,as Divide solids
+51,geschwür,ulcer,164,29,1.32,0.6%,as ulcer
+52,hitze,heat,162,27,1.26,0.6%,as heat
+53,kommen,come,192,22,1.26,0.6%,NO
+54,vertreiben,drive out,105,35,1.24,0.6%,NO
+55,pflaster,plaster,136,28,1.19,0.6%,as poultice
+56,beschreiben,describe,310,0,1.17,0.6%,NO
+57,reinigen,cleanse,128,28,1.16,0.6%,NO
+58,treiben,drive,124,28,1.14,0.6%,NO
+59,wunde,wound,127,27,1.13,0.6%,as wound
+60,schmieren,smear,105,29,1.1,0.5%,as smear
+61,auge,eye,136,24,1.09,0.5%,as eye
+62,arznei,medicine,159,20,1.08,0.5%,NO
+63,gehen,go,170,18,1.08,0.5%,NO
+64,warm,warm,127,24,1.06,0.5%,as heat
+65,farbe,colour,130,23,1.05,0.5%,NO
+66,weh,ache,147,20,1.04,0.5%,as pain
+67,milz,spleen,105,25,1.0,0.5%,as spleen
+68,haupt,head,119,22,0.98,0.5%,as head
+69,loth,lot (weight),101,24,0.96,0.5%,NO
+70,feuchtigkeit,moisture,79,26,0.92,0.5%,as humour
+71,zeit,time,116,20,0.92,0.5%,NO
+72,dienen,serve,124,18,0.9,0.4%,NO
+73,klein,small,110,20,0.9,0.4%,NO
+74,bauch,belly,135,16,0.9,0.4%,as abdomen
+75,genesen,recover,58,28,0.89,0.4%,NO
+76,ziehen,draw,99,21,0.88,0.4%,NO
+77,haut,skin,90,22,0.87,0.4%,as skin
+78,frucht,fruit,163,10,0.86,0.4%,as fruit
+79,streichen,spread,114,17,0.84,0.4%,as smear
+80,zucker,sugar,80,22,0.83,0.4%,as sugar
+81,schaden,harm,111,17,0.83,0.4%,NO
+82,kind,child,85,21,0.83,0.4%,as child
+83,thun,do,151,10,0.81,0.4%,NO
+84,schwarz,black,87,20,0.81,0.4%,NO
+85,stärken,strengthen,110,16,0.8,0.4%,NO
+86,sucht,sickness,97,18,0.8,0.4%,NO
+87,leber,liver,109,16,0.8,0.4%,as liver
+88,feucht,moist,123,13,0.78,0.4%,NO
+89,feuchtung,humour,113,14,0.76,0.4%,as humour
+90,alt,old,86,18,0.76,0.4%,NO
+91,rot,red,108,14,0.75,0.4%,NO
+92,krankheit,illness,80,18,0.74,0.4%,NO
+93,baum,tree,156,6,0.73,0.4%,NO
+94,heiszen,be called,142,8,0.73,0.4%,NO
+95,fleisch,flesh,78,18,0.73,0.4%,NO
+96,mund,mouth,106,13,0.71,0.4%,as mouth
+97,lang,long,27,25,0.7,0.3%,NO
+98,stehen,stand,88,15,0.69,0.3%,NO
+99,wind,wind,27,24,0.68,0.3%,as wind
+100,statt,place,97,13,0.68,0.3%,NO
+101,vergift,poison,38,22,0.67,0.3%,as poison
+102,vermengen,mix in,139,6,0.67,0.3%,as Combine ingredients
+103,rinde,bark,87,13,0.64,0.3%,as bark
+104,tugend,"virtue, power",169,0,0.64,0.3%,NO

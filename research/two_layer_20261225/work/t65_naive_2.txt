@@ -1,0 +1,3 @@
+bathing | first glyph: manuscript: pages 0.075 (null SD 0.003), first 120 of a leaf 0.091 | as it was: pages 0.006, first 120 of a leaf 0.012 | S6 strict: pages 0.027, first 120 of a leaf 0.074
+bathing | first two: manuscript: pages 0.099 (null SD 0.005), first 120 of a leaf 0.095 | as it was: pages 0.023, first 120 of a leaf 0.028 | S6 strict: pages 0.064, first 120 of a leaf 0.132
+bathing | last glyph: manuscript: pages 0.023 (null SD 0.002), first 120 of a leaf 0.019 | as it was: pages 0.017, first 120 of a leaf 0.033 | S6 strict: pages 0.017, first 120 of a leaf 0.033

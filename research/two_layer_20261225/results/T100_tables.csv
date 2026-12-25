@@ -1,0 +1,26 @@
+tables,section,42 measures,SD,further than own/own by,combined SD,ratio,nearer Naibbe
+"own endings, own fronts",herbalA,1.998,0.059,0.0,0.083,0.0,2.917
+"own endings, own fronts",pharma,2.109,0.04,0.0,0.057,0.0,2.883
+"own endings, own fronts",herbalB,2.075,0.148,0.0,0.21,0.0,2.693
+"own endings, own fronts",bathing,3.217,0.09,0.0,0.127,0.0,5.068
+"own endings, own fronts",stars,2.095,0.146,0.0,0.207,0.0,2.748
+"shared endings, own fronts",herbalA,2.275,0.131,0.276,0.144,1.924,2.917
+"shared endings, own fronts",pharma,2.492,0.133,0.383,0.139,2.754,2.883
+"shared endings, own fronts",herbalB,2.271,0.23,0.196,0.273,0.717,2.693
+"shared endings, own fronts",bathing,3.315,0.096,0.098,0.131,0.745,5.068
+"shared endings, own fronts",stars,2.398,0.142,0.303,0.204,1.489,2.748
+"own endings, shared fronts",herbalA,2.327,0.121,0.329,0.135,2.443,2.917
+"own endings, shared fronts",pharma,2.307,0.319,0.198,0.322,0.616,2.883
+"own endings, shared fronts",herbalB,2.779,0.117,0.704,0.189,3.723,2.693
+"own endings, shared fronts",bathing,3.212,0.294,-0.005,0.307,-0.016,5.068
+"own endings, shared fronts",stars,2.083,0.168,-0.012,0.223,-0.056,2.748
+both shared (language),herbalA,2.122,0.053,0.124,0.079,1.561,2.917
+both shared (language),pharma,2.305,0.225,0.197,0.229,0.86,2.883
+both shared (language),herbalB,2.48,0.129,0.404,0.197,2.053,2.693
+both shared (language),bathing,3.756,0.231,0.54,0.248,2.174,5.068
+both shared (language),stars,2.307,0.234,0.212,0.276,0.767,2.748
+both shared (whole book),herbalA,2.373,0.063,0.375,0.087,4.32,2.917
+both shared (whole book),pharma,2.671,0.181,0.563,0.185,3.038,2.883
+both shared (whole book),herbalB,2.844,0.128,0.769,0.196,3.923,2.693
+both shared (whole book),bathing,3.562,0.122,0.345,0.152,2.278,5.068
+both shared (whole book),stars,3.058,0.075,0.963,0.165,5.851,2.748

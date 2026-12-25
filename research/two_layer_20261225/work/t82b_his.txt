@@ -1,0 +1,11 @@
+HERBAL A {'candidate': (np.float64(2.82), np.float64(0.17), 10), 'best': (np.float64(2.98), np.float64(0.19), 10), 'naibbe_refitted': (np.float64(3.11), np.float64(0.12), 10), 'plain': (np.float64(4.26), np.float64(0.18), 10), 'naibbe_his_tables': (np.float64(3.88), np.float64(0.26), 10)}
+LANGUAGE B {'ours_sections': (np.float64(3.15), np.float64(0.16), 10), 'naibbe_refitted': (np.float64(3.34), np.float64(0.16), 10), 'naibbe_his_tables': (np.float64(3.78), np.float64(0.24), 10)}
+different vords in all ms 2477.0 {'naibbe his tables': (2692.2, 48.849), 'naibbe refitted': (2948.0, 57.971)}
+types seen once ms 0.7 {'naibbe his tables': (0.626, 0.009), 'naibbe refitted': (0.672, 0.01)}
+commonest vord ms 0.048 {'naibbe his tables': (0.021, 0.002), 'naibbe refitted': (0.021, 0.001)}
+70 commonest vords ms 0.429 {'naibbe his tables': (0.423, 0.005), 'naibbe refitted': (0.411, 0.006)}
+different per 1,000 ms 0.521 {'naibbe his tables': (0.579, 0.005), 'naibbe refitted': (0.596, 0.006)}
+token lengths misplaced ms 0.0 {'naibbe his tables': (0.2, 0.005), 'naibbe refitted': (0.05, 0.005)}
+type lengths misplaced ms 0.0 {'naibbe his tables': (0.057, 0.005), 'naibbe refitted': (0.036, 0.005)}
+tokens found in manuscript ms 0.993 {'naibbe his tables': (0.726, 0.005), 'naibbe refitted': (0.712, 0.006)}
+conditional entropy ms 2.092 {'naibbe his tables': (2.006, 0.007), 'naibbe refitted': (2.178, 0.009)}

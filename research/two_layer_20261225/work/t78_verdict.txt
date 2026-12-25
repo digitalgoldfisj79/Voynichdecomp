@@ -1,0 +1,85 @@
+
+different vords in all {'latin': '3515 (64)', 'silvatico': '3488 (46)', 'verse': '3491 (28)', 'gart': '3197 (46)', 'herbal1511': '2840 (58)'}
+   gart - silvatico: -291.1, SD 65, ratio 4.5
+   gart - verse: -293.8, SD 54, ratio 5.5
+   herbal1511 - silvatico: -648.3, SD 74, ratio 8.8
+   herbal1511 - verse: -651, SD 64, ratio 10.2
+   herbal1511 - gart: -357.2, SD 74, ratio 4.9
+   verse - silvatico: +2.7, SD 54, ratio 0.1
+   herbal1511 - latin: -675.1, SD 86, ratio 7.8
+
+different per 1,000 {'latin': '0.5083 (0.0069)', 'silvatico': '0.5026 (0.0051)', 'verse': '0.5049 (0.0023)', 'gart': '0.4728 (0.0032)', 'herbal1511': '0.4318 (0.0035)'}
+   gart - silvatico: -0.02977, SD 0.006, ratio 5.0
+   gart - verse: -0.03212, SD 0.004, ratio 8.1
+   herbal1511 - silvatico: -0.07078, SD 0.0062, ratio 11.5
+   herbal1511 - verse: -0.07313, SD 0.0042, ratio 17.5
+   herbal1511 - gart: -0.04102, SD 0.0048, ratio 8.6
+   verse - silvatico: +0.002347, SD 0.0055, ratio 0.4
+   herbal1511 - latin: -0.07649, SD 0.0078, ratio 9.8
+
+commonest vord {'latin': '0.01805 (0.00093)', 'silvatico': '0.01825 (0.0009)', 'verse': '0.02335 (0.00092)', 'gart': '0.02194 (0.00051)', 'herbal1511': '0.02536 (0.00098)'}
+   gart - silvatico: +0.003689, SD 0.001, ratio 3.6
+   gart - verse: -0.001404, SD 0.001, ratio 1.3
+   herbal1511 - silvatico: +0.007104, SD 0.0013, ratio 5.4
+   herbal1511 - verse: +0.002011, SD 0.0013, ratio 1.5
+   herbal1511 - gart: +0.003415, SD 0.0011, ratio 3.1
+   verse - silvatico: +0.005093, SD 0.0013, ratio 4.0
+   herbal1511 - latin: +0.007313, SD 0.0013, ratio 5.4
+
+70 commonest vords {'latin': '0.3919 (0.0086)', 'silvatico': '0.3931 (0.0081)', 'verse': '0.4079 (0.0032)', 'gart': '0.4267 (0.0032)', 'herbal1511': '0.482 (0.0031)'}
+   gart - silvatico: +0.03358, SD 0.0087, ratio 3.9
+   gart - verse: +0.01877, SD 0.0045, ratio 4.2
+   herbal1511 - silvatico: +0.08892, SD 0.0087, ratio 10.3
+   herbal1511 - verse: +0.07412, SD 0.0044, ratio 16.7
+   herbal1511 - gart: +0.05535, SD 0.0045, ratio 12.4
+   verse - silvatico: +0.0148, SD 0.0087, ratio 1.7
+   herbal1511 - latin: +0.09009, SD 0.0091, ratio 9.9
+
+types seen once {'latin': '0.5436 (0.0099)', 'silvatico': '0.5435 (0.0063)', 'verse': '0.5429 (0.0059)', 'gart': '0.5525 (0.0073)', 'herbal1511': '0.5445 (0.0081)'}
+   gart - silvatico: +0.008973, SD 0.0096, ratio 0.9
+   gart - verse: +0.009597, SD 0.0094, ratio 1.0
+   herbal1511 - silvatico: +0.0009304, SD 0.01, ratio 0.1
+   herbal1511 - verse: +0.001554, SD 0.01, ratio 0.2
+   herbal1511 - gart: -0.008043, SD 0.011, ratio 0.7
+   verse - silvatico: -0.0006233, SD 0.0086, ratio 0.1
+   herbal1511 - latin: +0.0009074, SD 0.013, ratio 0.1
+
+place in line, first glyph {'latin': '0.1503 (0.0044)', 'silvatico': '0.1483 (0.0042)', 'verse': '0.1432 (0.003)', 'gart': '0.1462 (0.0042)', 'herbal1511': '0.1464 (0.0022)'}
+   gart - silvatico: -0.002152, SD 0.0059, ratio 0.4
+   gart - verse: +0.002955, SD 0.0052, ratio 0.6
+   herbal1511 - silvatico: -0.001899, SD 0.0047, ratio 0.4
+   herbal1511 - verse: +0.003209, SD 0.0038, ratio 0.9
+   herbal1511 - gart: +0.0002538, SD 0.0047, ratio 0.1
+   verse - silvatico: -0.005108, SD 0.0052, ratio 1.0
+   herbal1511 - latin: -0.003847, SD 0.0049, ratio 0.8
+
+last glyph to next first {'latin': '0.2047 (0.0052)', 'silvatico': '0.2038 (0.006)', 'verse': '0.2126 (0.0041)', 'gart': '0.2056 (0.0083)', 'herbal1511': '0.2112 (0.0027)'}
+   gart - silvatico: +0.001878, SD 0.01, ratio 0.2
+   gart - verse: -0.006945, SD 0.0093, ratio 0.7
+   herbal1511 - silvatico: +0.007414, SD 0.0066, ratio 1.1
+   herbal1511 - verse: -0.001409, SD 0.0049, ratio 0.3
+   herbal1511 - gart: +0.005536, SD 0.0088, ratio 0.6
+   verse - silvatico: +0.008823, SD 0.0073, ratio 1.2
+   herbal1511 - latin: +0.006494, SD 0.0058, ratio 1.1
+
+42 measures {'verse': (1.84, 0.15), 'herbal1511': (2.17, 0.13), 'latin': (2.24, 0.18), 'latin_s': (2.28, 0.28), 'silvatico': (2.45, 0.26), 'gart': (3.04, 0.32), 'gart_s': (3.38, 0.52), 'health': (6.61, 0.78), 'ulm': (8.1, 1.23), 'pfalzpaint': (10.78, 1.19), 'nature': (12.71, 1.18), 'surgery': (30.17, 2.97)}
+   gart - latin: +0.80 SD 0.37 ratio 2.2
+   herbal1511 - latin: -0.07 SD 0.22 ratio 0.3
+   silvatico - latin: +0.21 SD 0.32 ratio 0.7
+   verse - latin: -0.40 SD 0.23 ratio 1.7
+
+repeat rate against 42-measure distance, seven small arms: rank correlation 0.96
+   latin        repeats 5.2% evenness 41.2 spread 59.9 concepts 104 distance 2.24 different vords 3515
+   silvatico    repeats 5.8% evenness 41.1 spread 59.2 concepts 102 distance 2.45 different vords 3488
+   verse        repeats 3.7% evenness 34.5 spread 55.1 concepts 100 distance 1.84 different vords 3491
+   gart         repeats 8.0% evenness 34.3 spread 49.8 concepts 95 distance 3.04 different vords 3197
+   herbal1511   repeats 6.0% evenness 26.5 spread 39.2 concepts 82 distance 2.17 different vords 2840
+   latin_s      repeats 5.2% evenness 41.2 spread 59.9 concepts 104 distance 2.28 different vords 3332
+   gart_s       repeats 8.0% evenness 34.3 spread 49.8 concepts 95 distance 3.38 different vords 3104
+   ulm          repeats 13.9% evenness 12.9 spread 25.1 concepts 68 distance 8.10 different vords 2326
+   pfalzpaint   repeats 19.4% evenness 13.8 spread 20.8 concepts 54 distance 10.78 different vords 2003
+   surgery      repeats 28.5% evenness 5.1 spread 14.5 concepts 56 distance 30.17 different vords 2052
+   health       repeats 15.1% evenness 21.4 spread 32.4 concepts 67 distance 6.61 different vords 2523
+   nature       repeats 21.5% evenness 28.9 spread 36.6 concepts 60 distance 12.71 different vords 2545
+post hoc, nine books: spread of concepts against different vords, r 0.984 rank 0.97
+left over after that line, % {'silvatico': 2.8, 'verse': 5.9, 'gart': 1.5, 'herbal1511': -0.1, 'ulm': -0.8, 'pfalzpaint': -7.7, 'surgery': 10.1, 'health': -3.7, 'nature': -8.1}

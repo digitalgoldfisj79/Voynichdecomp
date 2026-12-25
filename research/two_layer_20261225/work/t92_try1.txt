@@ -1,0 +1,33 @@
+
+## GART 1487 full: 138412 words | function 52%, ? 17%, noun 14%, verb 10%, adj 4%, name 2%, number 1%, latin 1% | spelling not in dictionary 16.6%:  [('latine', 345), ('gesoten', 273), ('grece', 243), ('arabice', 178), ('capitulum', 145), ('aggregatoris', 95), ('ster', 76), ('instans', 72), ('circa', 71), ('ten', 65), ('ausswendig', 56), ('wachsst', 52)]
+  sprechen 1278 | gut 1245 | machen 760 | kraut 729 | meister 700 | nennen 688 | capitel 670 | benehmen 611 | nutzen 603 | wurzel 511 | wein 496 | nehmen 481 | buch 462 | wasser 458 | trinken 425 | saft 409 | mischen 397 | same 390 | blatt 364 | natur 327 | mensch 327 | trocken 318 | pflegen 310 | lassen 303 | leib 300 | austrinken 299 | beschreiben 272 | sieden 267 | kalt 264 | böse 241 | frau 233 | essen 231 | grosz 229 | weisz 228 | bringen 223 | blume 213 | kommen 193 | legen 190 | honig 188 | essich 187 | magen 186 | tugend 169 | hitze 162 | heilen 162 | frucht 159
+
+## Gart 1485 sample: 25130 words | function 53%, noun 18%, verb 12%, latin 7%, adj 6%, ? 2%, name 1%, number 1% | spelling not in dictionary 1.8%:  [('mulberen', 8), ('dauwe', 8), ('melonen', 8), ('bysum', 7), ('alrun', 5), ('byngelkrut', 5), ('gaselle', 5), ('mele', 5), ('bynahe', 4), ('brüe', 4), ('benen', 4), ('schnyden', 3)]
+  sprechen 284 | gut 226 | machen 173 | nutzen 163 | nennen 141 | benehmen 141 | buch 132 | capitel 131 | meister 130 | kraut 120 | mischen 101 | sieden 88 | trinken 86 | natur 84 | mensch 83 | wurzel 80 | wein 79 | trocken 77 | legen 77 | same 75 | blatt 75 | grosz 73 | beschreiben 67 | essen 65 | heisz 63 | wachsen 62 | wasser 61 | grad 59 | leib 59 | kalt 58 | frucht 58 | blume 58 | böse 57 | magen 57 | bringen 56 | meist 52 | nehmen 51 | honig 50 | frau 47 | viel 47 | baum 47 | arzenei 45 | saft 45 | land 42 | lassen 41
+
+## Herbal 1511: 20774 words | function 50%, ? 14%, noun 14%, verb 10%, latin 6%, adj 5%, number 1%, name 0% | spelling not in dictionary 14.3%:  [('beninpt', 81), ('hoynich', 40), ('natuyr', 38), ('lyue', 38), ('graidt', 34), ('eyssich', 33), ('benynpt', 29), ('gelagt', 28), ('dryuet', 25), ('farue', 23), ('plaester', 22), ('darvyß', 21)]
+  gut 228 | sieden 158 | wein 144 | wurzel 141 | trinken 136 | nutzen 122 | kraut 114 | mengen 113 | wasser 86 | machen 82 | nennen 80 | mensch 79 | saft 77 | frau 65 | nehmen 63 | heisz 62 | macht 60 | trocken 54 | stoszen 53 | blume 52 | austrinken 50 | viel 49 | kalt 46 | waschen 46 | heilen 45 | weisz 42 | böse 41 | glied 40 | stein 39 | pulvern 39 | legen 37 | pulver 34 | helfen 32 | magen 32 | grad 31 | bringen 30 | benehmen 29 | reinigen 28 | hitze 27 | bleider 27 | milz 25 | lang 25 | warm 24 | schmieren 24 | loth 24
+
+## Ortolf: 33552 words | function 56%, ? 16%, noun 12%, verb 8%, adj 4%, name 1%, number 1%, latin 1% | spelling not in dictionary 16.4%:  [('tes', 91), ('harnn', 77), ('ees', 73), ('te', 63), ('eem', 53), ('ten', 48), ('sto', 44), ('soltu', 39), ('quintein', 38), ('cvon', 37), ('beteut', 34), ('zestul', 32)]
+  mensch 286 | nehmen 273 | geben 218 | kommen 139 | hitze 132 | ehre 105 | wasser 102 | sucht 102 | thun 96 | gehen 96 | lassen 96 | loth 93 | leib 92 | wein 88
+
+## Admont: 26235 words | function 61%, noun 15%, ? 10%, verb 10%, adj 3%, number 1%, name 0%, latin 0% | spelling not in dictionary 9.7%:  [('trinchk', 74), ('trinchken', 54), ('esseich', 47), ('harm', 42), ('temper', 37), ('dichk', 22), ('truchken', 18), ('vierdung', 18), ('chraut', 17), ('geirs', 16), ('matrix', 12), ('salua', 12)]
+  nehmen 419 | wein 164 | mensch 160 | gut 148 | wasser 137 | legen 118 | wurz 109 | machen 104 | thun 88 | lassen 88 | öl 84 | blut 78 | auge 77 | saft 76
+
+## Breslau: 88509 words | function 56%, ? 20%, noun 11%, verb 7%, adj 4%, number 1%, name 1%, latin 0% | spelling not in dictionary 20.4%:  [('vuchte', 303), ('gip', 213), ('sichtum', 200), ('gesoten', 196), ('saltu', 140), ('colera', 127), ('gestozen', 123), ('dragme', 116), ('uertribet', 101), ('ezzige', 90), ('uertribit', 86), ('fleuma', 81)]
+  gut 686 | nehmen 675 | machen 395 | wasser 361 | wein 328 | öl 317 | voll 276 | legen 259 | haupt 228 | trinken 223 | helfen 221 | heiszen 218 | heisz 216 | saft 212
+
+## Ulm wounds: 20523 words | function 57%, ? 13%, noun 11%, verb 9%, adj 4%, latin 3%, number 1%, name 1% | spelling not in dictionary 11.6%:  [('Lauß', 56), ('buluer', 48), ('yedz', 47), ('bulur', 34), ('vertribt', 28), ('gloriet', 21), ('perflaster', 21), ('kompert', 21), ('süde', 19), ('perfannen', 19), ('grin', 18), ('perflasteer', 17)]
+  nehmen 348 | thun 158 | gut 155 | loth 141 | salben 103 | machen 73 | wasser 67 | harn 66 | legen 65 | auge 63 | stoszen 60 | mensch 59 | sieden 54 | tag 52
+
+## Pfalzpaint: 25539 words | function 66%, noun 10%, verb 10%, ? 8%, adj 4%, number 1%, latin 1%, name 0% | spelling not in dictionary 6.0%:  [('wundttranck', 18), ('filtz', 16), ('bindt', 15), ('beynpflaster', 15), ('tampff', 14), ('glidwasser', 13), ('schneyde', 12), ('cerat', 12), ('kulpflaster', 11), ('tiff', 11), ('leys', 10), ('geschigt', 10)]
+  gut 164 | nehmen 155 | wunde 153 | lassen 126 | pflaster 119 | machen 116 | thun 113 | tag 100 | salben 98 | bein 87 | grosz 74 | legen 71 | binden 68 | schade 66
+
+## Surgery 1497: 21058 words | function 62%, noun 14%, verb 9%, ? 8%, adj 4%, latin 2%, number 1%, name 0% | spelling not in dictionary 7.8%:  [('gebein', 24), ('eytter', 18), ('nerui', 15), ('klotz', 13), ('sniden', 11), ('gelidt', 10), ('roßoely', 10), ('ysin', 10), ('tractatz', 9), ('instrumenten', 9), ('halp', 9), ('zenglin', 8)]
+  wunde 347 | grosz 119 | klein 83 | geschehen 81 | fleisch 65 | glied 62 | hand 60 | gut 57 | machen 57 | weg 45 | ader 44 | blutrunse 42 | abthun 42 | blut 42
+
+## Health 1443: 23333 words | function 61%, noun 15%, ? 11%, verb 6%, adj 4%, number 1%, name 1%, latin 1% | spelling not in dictionary 8.2%:  [('antluts', 28), ('Auecena', 22), ('möne', 21), ('regnieret', 21), ('fuchtikait', 20), ('groussen', 19), ('grousse', 14), ('schwaiszs', 13), ('digke', 12), ('rout', 11), ('gewyenet', 11), ('bainen', 11)]
+  gut 164 | mensch 160 | zeichen 142 | haut 124 | natur 113 | tag 98 | blut 96 | machen 83 | ader 83 | böse 82 | leib 80 | zeit 76 | kalt 75 | thun 73
+
+## Nature c1350: 17108 words | function 62%, noun 19%, verb 9%, adj 6%, ? 2%, name 1%, number 1%, latin 1% | spelling not in dictionary 2.1%:  [('chrebs', 6), ('goltwoll', 3), ('gevahen', 3), ('crebs', 3), ('regenzeit', 2), ('widerzaem', 2), ('zivh', 2), ('spizz', 2), ('haering', 2), ('zevht', 2), ('diemuetichait', 2), ('olt', 2)]
+  mensch 143 | sprechen 132 | thier 115 | heiszen 109 | leute 62 | grosz 61 | wasser 57 | fisch 53 | herz 51 | kraft 46 | machen 46 | leib 45 | haupt 45 | frau 45

@@ -1,0 +1,22 @@
+read-back ours 200880 of 200880 | vords in layout 20088 | pages 68 | texts {'manuscript': 1, 'ours': 10, 'naibbe': 20, 'naibbe later script': 5} | shortest Naibbe text 20845 | later script lengths [33122, 33122, 33122, 33122, 33122]
+manuscript half against half: ['H1 3.863 / 3.855', 'H2 1.922 / 1.920', 'hurst 0.661 / 0.686']
+measure                          manuscript |     ours     SD |   Naibbe     SD |    later | ours is (gap ours, gap Naibbe)
+character entropy                     3.859 |    3.794  0.002 |    3.864  0.002 |    3.870 | WORSE (0.065, 0.005) lands: ours True, Naibbe True
+conditional entropy                   1.925 |    1.787  0.003 |    2.001  0.009 |    1.993 | WORSE (0.138, 0.077) lands: ours True, Naibbe True
+token lengths misplaced               0.000 |    0.044  0.004 |    0.047  0.003 |    0.076 | LEVEL (0.044, 0.047)
+type lengths misplaced                0.000 |    0.089  0.005 |    0.063  0.005 |    0.081 | WORSE (0.089, 0.063)
+commonest vord                        0.022 |    0.014  0.001 |    0.021  0.001 |    0.022 | WORSE (0.007, 0.001) lands: ours False, Naibbe True
+70 commonest vords                    0.434 |    0.369  0.003 |    0.433  0.004 |    0.387 | WORSE (0.065, 0.001) lands: ours False, Naibbe True
+different per 1,000                   0.495 |    0.498  0.002 |    0.560  0.004 |    0.532 | BETTER (0.003, 0.065) lands: ours True, Naibbe False
+different vords in all             4401.000 | 2009.700 24.540 | 4522.650 64.517 | 2185.600 | WORSE (2391.300, 121.650) lands: ours False, Naibbe True
+types seen once                       0.687 |    0.308  0.009 |    0.497  0.005 |    0.226 | WORSE (0.380, 0.190) lands: ours False, Naibbe False
+tokens found in manuscript            0.996 |    0.909  0.002 |    0.735  0.004 |    0.704 | BETTER (0.086, 0.261) lands: ours True, Naibbe False
+types found in manuscript             0.982 |    0.645  0.005 |    0.363  0.005 |    0.357 | BETTER (0.337, 0.619) lands: ours False, Naibbe False
+same vord twice running               0.008 |    0.010  0.000 |    0.002  0.000 |    0.002 | BETTER (0.001, 0.007) lands: ours False, Naibbe False
+long-range slope                      0.695 |    0.535  0.009 |    0.540  0.018 |    0.493 | LEVEL (0.160, 0.155) lands: ours False, Naibbe False
+place in line, first glyph            0.135 |    0.151  0.003 |    0.000  0.000 |    0.000 | BETTER (0.017, 0.135) lands: ours False, Naibbe False
+place in line, last glyph             0.058 |    0.000  0.000 |    0.000  0.000 |   -0.000 | LEVEL (0.058, 0.058) lands: ours False, Naibbe False
+paragraph opens with tall sign        0.862 |    0.938  0.013 |    0.073  0.015 |    0.086 | BETTER (0.076, 0.790) lands: ours True, Naibbe False
+page drift                            0.120 |    0.045  0.003 |    0.006  0.003 |    0.003 | BETTER (0.075, 0.114) lands: ours False, Naibbe False
+last glyph to next first              0.258 |    0.187  0.006 |    0.003  0.001 |    0.007 | BETTER (0.070, 0.255) lands: ours False, Naibbe False
+classifier 120: {'ours': (0.963, 0.006), 'naibbe': (0.997, 0.001), 'naibbe later script': (0.999, 0.0)}

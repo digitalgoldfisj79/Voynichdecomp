@@ -1,0 +1,4 @@
+grid h6 t7 | head 11.3% tail  0.0% (skipped 0.0%) rethrow 1.2% cells 271 read back 100.0% | types  2808 once 42.9% top 1.76% top70 39.0% per1000 0.486 | H1 3.803 H2 1.862 typelen 5.58 | place 0.113 join 0.155 para 0.77 drift 0.049 long 0.651
+grid h6 t6 | head 11.3% tail  7.3% (skipped 0.0%) rethrow 1.2% cells 271 read back 100.0% | types  3672 once 54.7% top 1.74% top70 36.8% per1000 0.524 | H1 3.812 H2 1.912 typelen 5.95 | place 0.107 join 0.124 para 0.75 drift 0.060 long 0.637
+grid h6 t5 | head 11.4% tail 15.1% (skipped 0.0%) rethrow 1.2% cells 271 read back 100.0% | types  4537 once 60.3% top 1.53% top70 34.3% per1000 0.565 | H1 3.822 H2 1.956 typelen 6.24 | place 0.102 join 0.094 para 0.78 drift 0.078 long 0.657
+grid h6 t4 | head 11.4% tail 22.6% (skipped 0.0%) rethrow 1.3% cells 271 read back 100.0% | types  5321 once 63.7% top 1.33% top70 31.0% per1000 0.609 | H1 3.827 H2 1.984 typelen 6.48 | place 0.090 join 0.075 para 0.78 drift 0.099 long 0.649

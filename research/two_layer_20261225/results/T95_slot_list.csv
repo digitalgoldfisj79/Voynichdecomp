@@ -1,0 +1,170 @@
+question,coarse,property,German words,per 1000 words,rank
+giving,take,take,"nehmen, einvornehmen, nutzen, genutz, nützen, brauchen, gebrauchen, geben",11.03,1
+effect,removes,removes,"benehmen, vertreiben, treiben",8.14,2
+making,boil,boil,"sieden, kochen",6.28,3
+part,root,root,"wurzel, wurz",6.17,4
+giving,drink,drink,"trinken, trank, trunk, getränk, drunk",6.16,5
+making,mix,mix,"mischen, vermischen, mengen, vermengen, temperieren",6.02,6
+part,herb,herb,"kraut, kräuter",5.79,7
+quality,hot,hot,"heisz, hitze, hitzig, warm, erwärmen",5.53,8
+carrier,wine,wine,wein,5.36,9
+giving,layon,lay on,legen,4.88,10
+making,pound,pound,"stoszen, pulvern, pulver",4.86,11
+effect,heals,heals,"heilen, genesen, gesund, gesundheit, helfen, hilfe",4.26,12
+carrier,water,water,"wasser, regenwasser",3.87,13
+who,person,person,"mensch, mann, mannlich, leute",3.66,14
+part,juice,juice,saft,3.55,15
+quality,dry,dry,"trocken, trocknen, dorren, dürr",3.03,16
+part,leaf,leaf,blatt,2.99,17
+part,seed,seed,"same, korn, kern",2.99,18
+quality,degree,degree,grad,2.97,19
+quality,cold,cold,"kalt, kälte, erkalten, kühlen, kuhlen",2.94,20
+giving,smear,smear,"schmieren, salben, salbe, streichen, bestreichen",2.9,21
+body,limb,limb,"glied, gliegen, arm, bein, fusz, hand, finger",2.88,22
+quality,moist,moist,"feucht, feuchtung, feuchtigkeit, naessen, nätzen",2.67,23
+giving,eat,eat,"essen, speise, kost",2.6,24
+who,woman,woman,frau,2.45,25
+ailment,illness,bad matter,"böse, faul, materie",2.44,26
+body,body,body,leib,2.35,27
+part,flower,flower,blume,2.23,28
+look,big,big,"grosz, lang, breit, hoch",2.23,29
+effect,strengthens,strengthens,"stärken, stark, kraft, kräftigen",2.1,30
+carrier,honey,honey,"honig, met, hoynichwasser",1.99,31
+ailment,illness,illness,"krankheit, krank, sucht, siech, gebrest",1.98,32
+carrier,oil,oil,"öl, baumöl, dillöl",1.97,33
+ailment,ulcer,ulcer,"geschwür, apostem, blatter, beule, fistel, krebs",1.95,34
+amount,weight,weight,"loth, quintin, quintlein, pfund, handvoll",1.94,35
+look,white,white,weisz,1.9,36
+giving,wash,wash,"waschen, getzwagen, baden, bad",1.69,37
+ailment,pain,pain,"weh, wehen, schmerz, pein, stechen",1.68,38
+effect,brings,brings on,"bringen, beibringen",1.62,39
+look,colour,colour,"farbe, gestalt",1.56,40
+carrier,vinegar,vinegar,essich,1.53,41
+body,stomach,stomach,magen,1.49,42
+ailment,stone,stone,stein,1.42,43
+effect,cleanses,cleanses,"reinigen, rein, laxieren",1.38,44
+body,belly,belly,"bauch, darm, gedärm, nabel",1.36,45
+body,eye,eye,"auge, gesicht",1.33,46
+carrier,honey,sugar,"zucker, tzucker, syropel, sirup, latwerge",1.3,47
+ailment,poison,poison,"vergift, vergiftig, vergiften, gift, giftig",1.28,48
+ailment,wound,wound,"wunde, wunden",1.22,49
+giving,smell,smell,"rauch, geruch, riechen",1.2,50
+giving,layon,plaster,pflaster,1.19,51
+giving,bind,bind,"binden, hängen, tuch, tüchlein",1.17,52
+ailment,urine,urine,"harn, harnen, seichen, seich",1.14,53
+effect,harms,harms,"schaden, schädlich",1.12,54
+who,beast,beast,"tier, hund, wolf, schlange",1.1,55
+part,stalk,stalk,"stengel, stamm, ast, dorn",1.04,56
+look,small,small,"klein, subtil, kurz",1.01,57
+body,spleen,spleen,milz,1.0,58
+body,head,head,haupt,0.98,59
+body,skin,skin,"haut, fell",0.97,60
+part,fruit,fruit,"frucht, apfel",0.96,61
+who,child,child,"kind, jung",0.96,62
+part,stalk,wood,"holz, baum",0.95,63
+body,blood,blood,"blut, geblüt, bluten, geblut",0.91,64
+effect,stops,stops,"stopfen, verstopfen, verstopfung, bestopfen, stillen",0.91,65
+ailment,ulcer,swelling,"geschwulst, schwellen, zerschwellen, erswollen",0.88,66
+effect,draws,draws out,"ziehen, ausziehen",0.88,67
+effect,softens,softens,"erweichen, weichen, weich, sänftigen, sanft",0.86,68
+ailment,birth,womb,"mutter, menstruum, fräulich",0.86,69
+carrier,flour,flour,"mehl, brot, gerste",0.85,70
+body,mouth,mouth,"mund, zunge",0.82,71
+look,black,black,schwarz,0.81,72
+body,liver,liver,leber,0.8,73
+look,green,green,"grün, frisch",0.76,74
+who,person,old,alt,0.76,75
+look,red,red,rot,0.75,76
+ailment,flux,flux,"flusz, laufen",0.74,77
+body,skin,flesh,fleisch,0.73,78
+making,burn,burn,"brennen, asche, braten",0.71,79
+ailment,worms,worms,"wurm, würmlein",0.69,80
+time,day,night,"nacht, abend",0.69,81
+ailment,gout,gout,"gicht, gegicht, lahm",0.65,82
+part,bark,bark,rinde,0.64,83
+time,day,morning,"morgen, nüchtern",0.63,84
+time,season,year,jahr,0.62,85
+body,loins,loins,lende,0.59,86
+plant,plant,garlic,"knoblauch, zwiebel, lauch",0.59,87
+body,heart,heart,herz,0.59,88
+part,resin,resin,gummi,0.58,89
+plant,plant,rose,rose,0.57,90
+place,place,land,"land, berg, feld",0.56,91
+time,day,day,tag,0.56,92
+ailment,illness,death,"tod, sterben, todt",0.56,93
+body,throat,throat,"hals, kehle",0.56,94
+body,head,brain,"hirn, bregen, gebregen",0.55,95
+carrier,milk,milk,milch,0.55,96
+plant,plant,wormwood,wermut,0.53,97
+effect,draws,consumes,"verzehren, vertzehren",0.51,98
+carrier,salt,salt,"salz, alaun",0.5,99
+look,taste,sweet,süsz,0.48,100
+body,ear,ear,ohr,0.48,101
+ailment,leprosy,scab,"grind, fleck, unrein, jucken",0.48,102
+place,place,earth,"erde, erdreich",0.47,103
+body,blood,vein,ader,0.46,104
+look,yellow,yellow,gelb,0.45,105
+ailment,cough,cough,"husten, keichen, athem",0.44,106
+time,season,season,"mai, sommer, winter",0.43,107
+ailment,dropsy,dropsy,"wassersucht, wassersüchtig",0.43,108
+place,place,sun,sonne,0.42,109
+carrier,flour,egg,"ei, henne",0.42,110
+plant,plant,southernwood,stabwurz,0.41,111
+plant,plant,fennel,fenchel,0.41,112
+ailment,birth,birth,"geburt, gebären",0.39,113
+ailment,jaundice,jaundice,gelbsucht,0.38,114
+plant,plant,rue,raute,0.38,115
+making,squeeze,squeeze,"drücken, seihen",0.38,116
+ailment,sleep,sleep,"schlafen, schlaf",0.34,117
+carrier,oil,fat,"schmalz, wachs, butter",0.34,118
+ailment,sweat,sweat,"schwitzen, schweisz",0.33,119
+effect,harms,kills,"töten, tödten",0.32,120
+body,breast,breast,brust,0.32,121
+look,big,thick,"dick, grob",0.32,122
+plant,plant,mugwort,beifusz,0.31,123
+making,gather,gather,"sammeln, schneiden",0.3,124
+effect,opens,opens,"öffnen, aufthun",0.3,125
+body,bladder,bladder,blase,0.3,126
+body,breast,lung,lunge,0.3,127
+body,head,hair,haar,0.29,128
+body,nose,nose,nase,0.28,129
+place,place,sea,meer,0.28,130
+look,taste,sharp,scharf,0.28,131
+ailment,fever,fever,fieber,0.28,132
+effect,digests,digests,verdauen,0.27,133
+look,green,wild,wild,0.27,134
+ailment,fever,plague,pestilenz,0.26,135
+ailment,stool,stool,"stuhlgang, stuhl, stoelgang",0.25,136
+plant,plant,myrrh,myrrhe,0.25,137
+ailment,poison,bite,beiszen,0.24,138
+effect,brings,increases,"mehren, gewinnen",0.24,139
+plant,plant,fig,feige,0.22,140
+look,taste,bitter,bitter,0.21,141
+ailment,humour,phlegm,schleim,0.21,142
+look,big,hard,hart,0.21,143
+ailment,humour,melancholy,melancholie,0.21,144
+plant,plant,saffron,safran,0.2,145
+ailment,leprosy,leprosy,aussatz,0.2,146
+body,head,face,"antlitz, stirn",0.18,147
+time,day,hour,stunde,0.18,148
+plant,plant,lily,lilie,0.17,149
+plant,plant,bean,"bohne, linse",0.17,150
+body,loins,privates,"gemächt, scham",0.16,151
+body,mouth,tooth,zahn,0.16,152
+plant,plant,violet,viole,0.14,153
+plant,plant,coriander,koriander,0.14,154
+plant,plant,balsam,balsam,0.14,155
+plant,plant,pepper,pfeffer,0.13,156
+making,boil,distil,destillieren,0.13,157
+plant,plant,almond,mandel,0.12,158
+ailment,humour,gall,galle,0.11,159
+plant,plant,nut,nusz,0.11,160
+ailment,stool,vomit,speien,0.1,161
+ailment,birth,lust,unkeuschheit,0.09,162
+ailment,fever,thirst,durst,0.09,163
+plant,plant,cumin,kümmel,0.08,164
+body,bladder,kidney,niere,0.07,165
+plant,plant,liquorice,süszholz,0.06,166
+plant,plant,nettle,nessel,0.06,167
+plant,plant,mustard,senf,0.06,168
+plant,plant,plantain,wegerich,0.06,169

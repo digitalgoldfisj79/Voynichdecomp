@@ -1,0 +1,70 @@
+
+herbalA: old ours 1.95 (0.12) | his 2.92 (0.11) | refitted 3.02 (0.12)
+  WINNER 52: 2.85 (0.15) | v T90 his: ahead 0.07, SD 0.19, ratio 0.4 LEVEL | v T90 ours: behind 0.90, SD 0.19, ratio 4.7 BEHIND | cells 238 read 100% filler 13% look-ups in table 2 a vord 0.39
+      rows v his {'BETTER': 8, 'WORSE': 6, 'LEVEL': 1} | v refitted {'BETTER': 6, 'WORSE': 7, 'LEVEL': 2} worse: ['70 commonest vords', 'different per 1,000', 'different vords in all', 'types seen once', 'character entropy', 'conditional entropy', 'type lengths misplaced']
+  runner-up 78: 2.24 (0.14) | v T90 his: ahead 0.67, SD 0.18, ratio 3.8 AHEAD | v T90 ours: behind 0.29, SD 0.18, ratio 1.6 LEVEL | cells 264 read 100% filler 13% look-ups in table 2 a vord 0.39
+      rows v his {'BETTER': 8, 'WORSE': 6, 'LEVEL': 1} | v refitted {'BETTER': 6, 'WORSE': 5, 'LEVEL': 4} worse: ['70 commonest vords', 'different vords in all', 'types seen once', 'character entropy', 'conditional entropy']
+       commonest vord             0.0483 0.0598 0.056 0.002 0.0492 0.003 0.0297 0.0019 0.0205 0.001
+       70 commonest vords         0.4292 0.4149 0.5295 0.0055 0.479 0.0061 0.4557 0.0063 0.4112 0.0057
+       different vords in all     2477.0 1917.2 1241.8 23.6352 1535.0 22.0656 2316.9 59.2742 2948.0 57.9713
+       types seen once            0.7 0.5279 0.45 0.0139 0.4764 0.009 0.5677 0.0115 0.6717 0.0097
+       same vord twice running    0.0091 0.0118 0.0076 0.0012 0.0064 0.0007 0.0017 0.0005 0.0014 0.0005
+       conditional entropy        2.0919 1.9499 1.7946 0.006 1.8662 0.0099 2.0264 0.0101 2.1781 0.0095
+       last glyph to next first   0.1426 0.114 0.12 0.0069 0.1234 0.0055 0.002 0.0024 0.0006 0.003
+       page drift                 0.1961 0.0552 0.0665 0.0142 0.0723 0.0081 -0.0053 0.0051 0.0057 0.007
+
+bathing: old ours 4.12 (0.23) | his 5.17 (0.20) | refitted 5.07 (0.25)
+  WINNER 52: 1.83 (0.17) | v T90 refit: ahead 3.23, SD 0.30, ratio 10.8 AHEAD | v T90 ours: ahead 2.28, SD 0.28, ratio 8.1 AHEAD | cells 237 read 100% filler 14% look-ups in table 2 a vord 0.42
+      rows v his {'WORSE': 3, 'BETTER': 11, 'LEVEL': 1} | v refitted {'LEVEL': 4, 'BETTER': 10, 'WORSE': 1} worse: ['types seen once']
+  runner-up 78: 2.49 (0.17) | v T90 refit: ahead 2.58, SD 0.30, ratio 8.5 AHEAD | v T90 ours: ahead 1.63, SD 0.28, ratio 5.7 AHEAD | cells 263 read 100% filler 14% look-ups in table 2 a vord 0.42
+      rows v his {'WORSE': 3, 'BETTER': 10, 'LEVEL': 2} | v refitted {'WORSE': 3, 'BETTER': 11, 'LEVEL': 1} worse: ['commonest vord', 'types seen once', 'type lengths misplaced']
+       commonest vord             0.0352 0.0198 0.056 0.0029 0.0578 0.0031 0.0215 0.0016 0.0201 0.0019
+       70 commonest vords         0.554 0.4186 0.5046 0.0087 0.4547 0.0068 0.4248 0.0046 0.4115 0.0046
+       different vords in all     1409.0 1620.0 1169.0 24.8775 1435.7 22.6669 2289.1 47.2098 2504.3 30.8907
+       types seen once            0.6664 0.5558 0.4992 0.0104 0.5191 0.0076 0.6608 0.0097 0.7089 0.0053
+       same vord twice running    0.011 0.0142 0.0074 0.0008 0.0061 0.0008 0.001 0.0005 0.0013 0.0004
+       conditional entropy        1.7259 1.8873 1.7189 0.0104 1.7997 0.0111 2.0051 0.0056 2.0481 0.0121
+       last glyph to next first   0.2931 0.2354 0.3129 0.0067 0.3025 0.0098 0.0013 0.0021 0.0014 0.0025
+       page drift                 0.0996 0.0532 0.0455 0.0065 0.0462 0.0043 0.0014 0.0071 0.03 0.0064
+
+herbalB (KEPT BACK): old ours 2.54 (0.31) | his 3.24 (0.35) | refitted 2.69 (0.20)
+  WINNER 52: 2.80 (0.25) | v T90 refit: behind 0.11, SD 0.32, ratio 0.3 LEVEL | v T90 ours: behind 0.26, SD 0.40, ratio 0.6 LEVEL | cells 231 read 100% filler 14% look-ups in table 2 a vord 0.42
+      rows v his {'WORSE': 7, 'BETTER': 5, 'LEVEL': 3} | v refitted {'WORSE': 7, 'LEVEL': 2, 'BETTER': 6} worse: ['commonest vord', '70 commonest vords', 'different vords in all', 'types seen once', 'character entropy', 'conditional entropy', 'token lengths misplaced']
+  runner-up 78: 2.35 (0.22) | v T90 refit: ahead 0.34, SD 0.29, ratio 1.2 LEVEL | v T90 ours: ahead 0.19, SD 0.38, ratio 0.5 LEVEL | cells 257 read 100% filler 14% look-ups in table 2 a vord 0.42
+      rows v his {'WORSE': 6, 'LEVEL': 4, 'BETTER': 5} | v refitted {'WORSE': 5, 'LEVEL': 4, 'BETTER': 6} worse: ['commonest vord', 'types seen once', 'character entropy', 'conditional entropy', 'token lengths misplaced']
+       commonest vord             0.0208 0.0186 0.0561 0.0045 0.0556 0.0024 0.0222 0.0023 0.0202 0.0015
+       70 commonest vords         0.434 0.3936 0.4914 0.0099 0.4461 0.0096 0.4264 0.0068 0.407 0.007
+       different vords in all     1329.0 1172.3 893.6 15.4431 1045.4 23.801 1524.8 33.075 1626.8 30.1544
+       types seen once            0.7163 0.5733 0.5186 0.0149 0.553 0.0167 0.7346 0.0136 0.7668 0.0119
+       same vord twice running    0.0064 0.0122 0.0067 0.0016 0.0066 0.0014 0.0009 0.0005 0.0013 0.0003
+       conditional entropy        2.0309 1.9368 1.824 0.0155 1.8779 0.0183 2.0012 0.0086 2.1332 0.0168
+       last glyph to next first   0.2242 0.1216 0.1503 0.0086 0.1486 0.0142 0.0008 0.005 -0.0011 0.0041
+       page drift                 0.1373 0.0532 0.0592 0.0098 0.0494 0.0115 -0.0041 0.0127 0.0167 0.0112
+
+stars (KEPT BACK): old ours 2.16 (0.24) | his 3.69 (0.22) | refitted 2.75 (0.20)
+  WINNER 52: 3.75 (0.10) | v T90 refit: behind 1.00, SD 0.22, ratio 4.5 BEHIND | v T90 ours: behind 1.59, SD 0.26, ratio 6.0 BEHIND | cells 260 read 100% filler 14% look-ups in table 2 a vord 0.41
+      rows v his {'WORSE': 8, 'BETTER': 5, 'LEVEL': 2} | v refitted {'WORSE': 9, 'BETTER': 5, 'LEVEL': 1} worse: ['commonest vord', '70 commonest vords', 'different per 1,000', 'different vords in all', 'types seen once', 'character entropy', 'conditional entropy', 'token lengths misplaced', 'type lengths misplaced']
+  runner-up 78: 3.06 (0.22) | v T90 refit: behind 0.32, SD 0.30, ratio 1.1 LEVEL | v T90 ours: behind 0.91, SD 0.33, ratio 2.7 BEHIND | cells 287 read 100% filler 14% look-ups in table 2 a vord 0.42
+      rows v his {'WORSE': 8, 'BETTER': 6, 'LEVEL': 1} | v refitted {'WORSE': 9, 'BETTER': 5, 'LEVEL': 1} worse: ['commonest vord', '70 commonest vords', 'different per 1,000', 'different vords in all', 'types seen once', 'character entropy', 'conditional entropy', 'token lengths misplaced', 'type lengths misplaced']
+       commonest vord             0.0188 0.0243 0.0543 0.0012 0.0534 0.0023 0.021 0.0013 0.0208 0.0022
+       70 commonest vords         0.4052 0.4132 0.5437 0.0042 0.4895 0.0068 0.4224 0.0048 0.4093 0.0059
+       different vords in all     3095.0 2216.9 1475.5 20.0236 1816.0 35.609 3242.1 62.0814 3564.7 64.5137
+       types seen once            0.6921 0.5225 0.4921 0.0066 0.507 0.007 0.5807 0.0093 0.6178 0.0056
+       same vord twice running    0.0074 0.0146 0.0098 0.0009 0.0082 0.0007 0.0013 0.0005 0.0012 0.0004
+       conditional entropy        1.9359 1.7975 1.6175 0.006 1.6837 0.0061 2.0065 0.0081 1.9784 0.0081
+       last glyph to next first   0.2596 0.2431 0.2426 0.0083 0.231 0.008 0.002 0.0018 0.0017 0.0013
+       page drift                 0.1262 0.0465 0.0408 0.0048 0.0454 0.0037 -0.0004 0.0037 0.0278 0.0034
+
+pharma (KEPT BACK): old ours 2.25 (0.47) | his 2.88 (0.26) | refitted 3.21 (0.28)
+  WINNER 52: 3.24 (0.60) | v T90 his: behind 0.36, SD 0.65, ratio 0.6 LEVEL | v T90 ours: behind 0.99, SD 0.76, ratio 1.3 LEVEL | cells 230 read 100% filler 13% look-ups in table 2 a vord 0.38
+      rows v his {'LEVEL': 4, 'WORSE': 5, 'BETTER': 6} | v refitted {'LEVEL': 7, 'WORSE': 3, 'BETTER': 5} worse: ['types seen once', 'character entropy', 'conditional entropy']
+  runner-up 78: 2.64 (0.30) | v T90 his: ahead 0.24, SD 0.39, ratio 0.6 LEVEL | v T90 ours: behind 0.39, SD 0.55, ratio 0.7 LEVEL | cells 256 read 100% filler 13% look-ups in table 2 a vord 0.39
+      rows v his {'LEVEL': 4, 'WORSE': 5, 'BETTER': 6} | v refitted {'LEVEL': 7, 'WORSE': 2, 'BETTER': 6} worse: ['types seen once', 'character entropy']
+       commonest vord             0.0411 0.0583 0.0559 0.0058 0.0501 0.0043 0.0307 0.0032 0.0223 0.003
+       70 commonest vords         0.4638 0.4389 0.5389 0.0111 0.5007 0.0121 0.462 0.0079 0.4006 0.0097
+       different vords in all     969.0 891.8 674.3 15.4923 791.5 30.7797 1035.5 21.0779 1210.7 21.6027
+       types seen once            0.7265 0.6189 0.5498 0.0169 0.5955 0.0176 0.727 0.0154 0.797 0.0101
+       same vord twice running    0.0077 0.0136 0.0086 0.0018 0.0078 0.002 0.0016 0.0008 0.0015 0.0005
+       conditional entropy        2.0462 1.9503 1.8342 0.0166 1.9037 0.0243 2.0126 0.011 2.1616 0.0182
+       last glyph to next first   0.1686 0.1132 0.1256 0.0147 0.127 0.0134 0.0016 0.0042 -0.0016 0.004
+       page drift                 0.0947 0.0625 0.0772 0.0125 0.071 0.0152 -0.0026 0.0101 0.0327 0.0089

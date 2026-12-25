@@ -1,0 +1,120 @@
+book | words | tags | share | units | concepts used | evenness (equal concepts) | same twice running | rank agreement with all Latin | no dictionary form (not Latin words)
+LATIN silvatico             34898  4724  13.5%   42  102  41.1   5.8% 0.967   0.0%  [('leaf', 5.7), ('seed', 5.4), ('Cook or d', 4.6), ('root', 4.2), ('heat', 3.9), ('drink', 3.9), ('juice', 3.7)]
+LATIN verse                 11604  2381  20.5%   57  100  34.5   3.7% 0.844   0.0%  [('drink', 7.5), ('Combine i', 7.2), ('Divide so', 6.0), ('Cook or d', 5.2), ('take', 4.3), ('juice', 3.9), ('pain', 3.1)]
+Gart 1485                   25130  2740  10.9%   80   95  34.3   8.0% 0.714   2.4%  [('take', 8.3), ('heat', 5.2), ('Combine i', 4.8), ('herb', 4.7), ('Divide so', 3.9), ('drink', 3.8), ('Cook or d', 3.5)]
+herbal 1511                 20774  2654  12.8%   79   82  26.5   6.0% 0.719  17.2%  [('drink', 8.5), ('take', 7.6), ('Cook or d', 6.3), ('root', 6.0), ('heat', 5.4), ('Divide so', 4.8), ('herb', 4.5)]
+Ulm wounds                  20523  1624   7.9%  198   68  12.9  13.9% 0.614  13.9%  [('take', 21.7), ('Divide so', 11.1), ('Cook or d', 5.2), ('urine', 4.7), ('heat', 4.5), ('apply', 4.0), ('drink', 3.7)]
+Pfalzpaint wounds           25539  1405   5.5%   57   54  13.8  19.4% 0.484   7.2%  [('wound', 12.9), ('poultice', 12.2), ('take', 11.2), ('heat', 9.0), ('Divide so', 8.7), ('apply', 6.7), ('drink', 5.1)]
+surgery 1497                21058  1110   5.3%   33   56   5.1  28.5% 0.516  10.3%  [('wound', 42.6), ('blood', 5.3), ('Divide so', 5.0), ('bite', 3.8), ('poison', 3.2), ('apply', 3.1), ('skin', 2.7)]
+health and stars 1443       23333  1095   4.7%   33   67  21.4  15.1% 0.436  11.1%  [('heat', 10.8), ('blood', 8.9), ('eat', 8.3), ('cold', 7.9), ('take', 4.2), ('head', 3.7), ('drink', 3.7)]
+Book of Nature c.1350-75    17108   786   4.6%   24   60  28.9  21.5% 0.250   2.3%  [('female', 7.0), ('heart', 6.5), ('head', 5.6), ('eat', 5.5), ('heat', 4.5), ('voice', 4.5), ('eye', 4.2)]
+
+ herbal 1511
+   fruit | an dem kruͦt Dyſ [frucht] is geſtalt wy
+   child | milch· ind fallent dye [kynder] darna ín groyſſe
+   Cook or decoct | Jtem edera mit oley [geſoyden] ind ín dye
+   heat | ind is uā natuyr [hytzigen] Jnd is ſched=lich
+   menses | brenget den frauwē yr [tzijt·] Jtē ſwertzelē wurtzel
+   juice | hoȳnich adˢ zucker Der [ſaff] uā wermuͦt is
+   heat | ſanat Allyū knofflouch is [heyß] índ druych indē
+   pain | genutz benīpt er das [wethum] tuyſchen den ſchoylderen
+   humour | Jnd tzuyet vil buͦyſſer [fuchticheit] uan dē mȳſchen
+   flower | erde· ind hain wyß [bloemē] Dyt krut gebrucht
+   heat | dye frucht benȳpt vnnaturliche [hytz] jnd is ſunder=lich
+   drink | wer uā terra ſigillata [dryncket·] jnd darnae ī
+   drink | myt eichwaſ=ſer ind alſo [gedrūcken] Itē byfuyſß myt
+   drink | by dye heyſſe geſweyr [gelegt] tzucht groyſſe hijtz
+   Divide solids | muͦ̄ds ind tzantfleyſch Hoylwurtzel [geſtoyſſen] ind mit diptan
+   Cook or decoct | ī wyn adˢ waſß [geſoydē·] ind alſo gedrūcken
+   root | der ſaem uā der [wurtzel·] ind gemēget mit
+   Divide solids | uā dyſſen tzāt geſchauet [puluer] puluer ind das
+   sight | guͦt tzo ſtarckē dat [geſicht] Una verſa doelwurtzel
+   Cook or decoct | hefdē darff; Dy ryndē [geſoydē] ī wyn· ind
+   take | geſchumpten hoynich gemenget· dauā [genutz·] benȳpt der kortzē
+   drink | gariophilata ī wȳ ind [drȳcke] dē Jtē dyt
+   root | fuygen Jtem wa dy [wurtzel] ín dem huyß
+   humour | gut widdˢ das miltz [feuchtūg] ind widdˢ des
+   drink | ander gemēget ind des [gedrūckē] benympt dar vil
+
+ Ulm wounds
+   heat | zu kalt noch zu [haíſ‍z] ſy Das pluͦt
+   take | In díe ſalb vnd [nym] blýglett. íj̲· lb⑩
+   apply | Das nít geſchech̄ ſo [Leg] aín ander neẃ
+   take | brun ꝑflaſteˢ mach alſo [Nym.] j. lb⑩ glett·
+   tooth | das bulueˢ ín Den [zan] ſo fellet er
+   eat | vff den ſchadn̄ ſo [iſſet] es hínweg Dit‍z
+   poultice | glích vnd mach aín [ꝑflaſtˢ] thuͦ Darzuͦ íj
+   dog | hunds itm̄ für die [hunds] odˢ wolffsbýt‍z Nym
+   Divide solids | vnd ſtaínfarn vn̄ hoͤnerdaͤrm [ſtoß] das zuſamē vnd
+   give | temꝑír es vnderaínandeˢ vnd [gíb] ims ims alſo
+   Divide solids | hillffet vaſt wol ain [buluˢ] trücknet ITem wilt
+   pustule | den harnſtaín ín der [blauttˢ] Iſt aber der
+   Divide solids | lot Dz ſol zu [bulueˢ] geſtoßē ſin vnd
+   eye | antlüt‍z vnd vnder den [Ougen] So Dír ſchwíndelt
+   take | hoden geſchwolln̄ ſínD Der [Nym] aín krut haiſſet
+   juice | die vnd trínck Dz [ſafft] ſo fert Der
+   cold | nit doͤwē Von Der [keltín] ſiner natur vnd
+   blood | Melancoliꝰ der haut dz [bluͦt‍z] alſo uíl Das
+   take | Durch aín tuͦch Darna͗ch [nym] aloe vnd ſalmoníax
+   urine | guͦt iſt aber aín [harn] Da͗ Du aín
+   fumigate | es den̄ wolgeſtoſſn̄ den [wýro͗ch] vnd maſtíx Das
+   swelling | legs legs ẃber aín [geſchwulſt] für die Ruͦr
+   herb | ſalb So ným aín [krut] das hayſſet wín=troͤpff
+   Cook or decoct | aín gluͦt bis es [ſíed] Darna͗ch tuͦ Das
+   Divide solids | waſchet Odˢ ným garwē. [ſtoß] die In hennēſchmalt‍z
+
+ Pfalzpaint wounds
+   Divide solids | ſo lang biß das [pulu͗er] au͗ß kompt/ haſtu
+   wound | lege das Jn die [wu͗nden/] das er dy
+   juice | man opinū vnd den [ſafft] von alraw͗nenplettern vnd
+   heat | abe allweg mit an=dern [warmen] tuchern alſo lang
+   apply | breiter ye beſſer/ vnd [leg] das auff alle
+   Divide solids | die wu͗nden gantz vol [puluers/] alß gu͗t ers
+   blood | Jm mit kopffen das [blu͗t] herfu͗re zeu͗geſt So
+   Soak or extract | vnkrefftig ſo bald vnd [netz] ein durch vnd
+   drink | zwibel mit waſſer vnd [drinck] das/ tru͗ck vor
+   take | au͗ß wu͗nden zu brengen [Nym] fraw͗enmilch vnd zigenmilch/
+   smear | das wider auß vnd [ſchmir] den bruch mit
+   apply | breche/ mit ſolchem/ Auch [lege] Jm keyn dempffepflaſter
+   foot | ſo ſetz Jm den [fuß] alßbalde Jn das
+   wound | domit du alle erſten [wu͗nden] bindeſt/ mit dem
+   take | pflaſter Von der naßen [nemen] wilt/ ſo heb
+   Divide solids | bindens halben mit rw͗e [geſtoſ=ſen.] vnd deſtu deſtu
+   poultice | mit dem roten ſtarcken [beynpflaſter] oder mit meiſter
+   Divide solids | Jn ein lau͗gentopff/ vnd [ſtoß] ſie bede vol
+   apply | boloſermenes wol kleyn/ den [lege] auff das pflaſter/
+   take | kanſtu nicht baß/ vnd [nym] auch baw͗möll/ oder
+   poultice | blibe vil an dem [pflaſter] kleben/ vnd doran
+   Divide solids | einen eyßen au͗ß/ oder [ſtoß] dasſelb eyßen mit
+   drink | gib Jm wu͗ndtranck zu [drincken] Eyn ſalben fu͗r
+   Cook or decoct | der beyfuß Jn wein [geſotten/] treybt Jm das
+   apply | Jn einer butten vnd [legt] ſein ſtarck beynpflaſter
+
+ surgery 1497
+   take | ſitzen dan ſoltu ſoltu [nützen] vnd b‍ruchen das
+   wound | in der tieffe der [wunden] ge=rüret oder geſtopfet
+   wound | den glider verlierunge der [wunden] vnd bluͦtranſen. die
+   head | gehowē vnd in dz [hobt] nit gerürt das
+   wound | Aber in warheit ein [wund] vberzwerch des fuͦß
+   wound | wiſſeſt in ſoͤlchen holen [wundē] zuͦ richtē vff
+   wound | wunden/ das dü die [wunden] allen tag binden
+   wound | ro‍r iſt die engē [wundē] in dem vßziehē.
+   wound | habē wil ob er [wūd] odˢ pluͦtrūß iſt.
+   wound | vmb den munt der [wunden] anhā=gen anhā=gen dem
+   nerves | Jtem ſo nun der [neruus] were geſtupfet odˢ
+   root | werd alſo gemacht. Nim [walwurtz] lot. Harſtranck lot.
+   poison | ziehvn̄ ziehvn̄ ker die [vˢgifftigen] mater vn̄ der
+   wound | man die vo‍rgenanten vo‍rgenanten [wunden] binden vnd heilen
+   apply | fuͦß oder hant nit [leg] dahin dahin das
+   wound | heilenn als ein andere [wund.] Ob aber ſach
+   wound | geſchleht vn̄ geſtalt der [wunden/] wie wol ſie
+   wound | des fuͦß. würt eī [vˢwundūg] vberzwerch vßwenig vff
+   Divide solids | es noch darin. Das [puluer] auch etwā darin.
+   wound | die aderen mit der [wunden] wol gehabenn magſt/
+   wound | an dem munt der [wundenn] vn̄ ſnideſt die
+   wound | einem ſoͤlchē hund/ die [wund] geheilt wart. Vnd
+   burn | verb‍rinne wann es bald [verb‍rant] iſt. vnd ſo
+   bite | alſo fürkumet fürkumet der [gebiſſen] iſt wie ich
+   wound | eī groß odˢ cleī [wundē/] desgelichen große odˢ
+
+still untagged and without form: [('beninpt', 81), ('c', 77), ('saff', 72), ('lauß', 67), ('yedz', 53), ('buluer', 49), ('saem', 46), ('hoynich', 40), ('', 39), ('natuyr', 38), ('lyue', 38), ('bomoel', 38), ('bulur', 35), ('graidt', 34), ('eyssich', 33), ('boesse', 33), ('benynpt', 29), ('gelagt', 28), ('vertribt', 28), ('dryuet', 25), ('farue', 23), ('plaester', 22), ('gloriet', 22), ('wundttranck', 22), ('darvyß', 21), ('geyssen', 21), ('perflaster', 21), ('kompert', 21), ('süde', 20), ('perfannen', 19), ('eyssen', 18), ('grin', 18), ('terpentin', 18), ('tampff', 18), ('borstz', 17), ('wethun', 17), ('gluot', 17), ('perflasteer', 17), ('leynöll', 17), ('darüber', 16), ('bindt', 16), ('beynpflaster', 16), ('filtz', 16), ('vyswendich', 15), ('lausz', 15), ('fücht', 15), ('füchtin', 14), ('roßenöll', 14), ('starcket', 13), ('verdryfft', 13), ('ayrclar', 13), ('glidwasser', 13), ('drynck', 12), ('boesser', 12), ('schmer', 12), ('schneyde', 12), ('cerat', 12), ('buoych', 11), ('ouyghen', 11), ('huoyt', 11), ('moyß', 11), ('kulpflaster', 11), ('hirnach', 11), ('geschigt', 11), ('tiff', 11), ('wurme', 10), ('wilcher', 10), ('lyues', 10), ('eppich', 10), ('fynchel', 10), ('hylft', 10), ('gestrygen', 10), ('gumi', 10), ('lützel', 10), ('vnschlyt', 10), ('blywiß', 10), ('rosoel', 10), ('oleun', 10), ('audren', 10), ('bulueer', 10), ('leys', 10), ('bires', 10), ('oyren', 9), ('fuchtung', 9), ('nuchteren', 9), ('schayden', 9), ('fluyß', 9), ('beckin', 9), ('winstain', 9), ('güß', 9), ('gesott{3}', 9), ('biefer', 9), ('kömpt', 9), ('wundtranck', 9), ('bawmöll', 9), ('bedarffest', 9), ('duch', 9), ('bir', 9), ('beyfus', 9), ('forn', 9), ('rosamaryn', 8), ('guyden', 8), ('beesser', 8), ('artzedien', 8), ('genoemen', 8), ('feuchticheit', 8), ('ancken', 8), ('bainbrichen', 8), ('vnderainandeer', 8), ('glettin', 8), ('ybschen', 8), ('hopert', 8), ('durchainander', 8), ('nat{12}', 8), ('vndan', 8), ('farwe', 8), ('gelebert', 8), ('bedarfest', 8), ('wetage', 8), ('zeugk', 8), ('sewdt', 8), ('stoppen', 7), ('gesweyr', 7), ('ruyten', 7), ('dartzo', 7), ('knofflouch', 7), ('salue', 7), ('lays', 7), ('klee', 7), ('nützen', 7), ('mayenancken', 7), ('schwebel', 7), ('zerlauß', 7), ('gletti', 7), ('müsche', 7), ('terperentin', 7), ('harnes', 7), ('harnstain', 7), ('antlütz', 7), ('auder', 7), ('odern', 7), ('kreuther', 7), ('vbereinander', 7), ('firdung', 7), ('koellen', 6), ('gedaen', 6), ('artzedyen', 6), ('dryncke', 6), ('quart', 6), ('vyssetzicheit', 6), ('knoflouch', 6), ('ouygen', 6), ('wasß', 6), ('duchten', 6), ('holwurtz', 6), ('wuntden', 6), ('bynae', 6), ('hijtz', 6), ('grynt', 6), ('scherp', 6)]

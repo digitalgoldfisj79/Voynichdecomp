@@ -1,0 +1,12 @@
+medium52_h5t6_stack_f0_w2              mean 2.99 (SD 0.10) | herbalA 2.10 (0.04) bathing 3.88 (0.19) | cells 237 read 100%
+T90 ours                               mean 3.03 (SD 0.13) | herbalA 1.95 (0.12) bathing 4.12 (0.23) | 
+medium78_h5t6_stack_f0_w2              mean 3.20 (SD 0.15) | herbalA 2.01 (0.10) bathing 4.39 (0.28) | cells 263 read 100%
+medium104_h5t6_stack_f0_w2             mean 3.47 (SD 0.06) | herbalA 2.21 (0.08) bathing 4.72 (0.07) | cells 289 read 100%
+coarse104_h5t6_stack_f0_w2             mean 3.57 (SD 0.16) | herbalA 2.28 (0.25) bathing 4.86 (0.21) | cells 289 read 100%
+medium150_h5t6_stack_f0_w2             mean 3.79 (SD 0.13) | herbalA 2.54 (0.19) bathing 5.05 (0.17) | cells 335 read 100%
+random2104_h5t6_stack_f0_w2            mean 3.86 (SD 0.13) | herbalA 2.53 (0.18) bathing 5.18 (0.19) | cells 289 read 100%
+single104_h5t6_stack_f0_w2             mean 3.90 (SD 0.17) | herbalA 2.63 (0.14) bathing 5.16 (0.31) | cells 289 read 100%
+fine104_h5t6_stack_f0_w2               mean 3.94 (SD 0.13) | herbalA 2.76 (0.18) bathing 5.12 (0.20) | cells 289 read 100%
+random1104_h5t6_stack_f0_w2            mean 3.97 (SD 0.13) | herbalA 2.75 (0.17) bathing 5.19 (0.20) | cells 289 read 100%
+T90 his                                mean 4.05 (SD 0.11) | herbalA 2.92 (0.11) bathing 5.17 (0.20) | 
+T90 refit                              mean 4.05 (SD 0.14) | herbalA 3.02 (0.12) bathing 5.07 (0.25) | 

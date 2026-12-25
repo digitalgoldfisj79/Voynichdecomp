@@ -1,0 +1,33 @@
+
+== zodiac: 291 label vords | joined share p 0.27 (from the other groups [np.float64(0.13), np.float64(0.41)]) | plain pieces [('al', 23), ('ar', 23), ('s', 10), ('o', 9), ('air', 8), ('y', 8), ('dar', 7), ('dal', 7)]
+null 0.496 SD 0.030, 95% point 0.554
+R0 as text                         AUC 0.796 (SD 0.014)  | opens o 42% q 1% | glyphs 4.94 | types/vord 0.65 | e.g. yteey choldy otos oteey chfaikchy oteos cheeky oteos okchesal
+R1 fixed start (after -n, -r)      AUC 0.803 (SD 0.011)  | opens o 44% q 1% | glyphs 4.84 | types/vord 0.67 | e.g. okaral cheal ar arar alchekoldy okeey oteal oteokey aiin
+R2 label start                     AUC 0.753 (SD 0.018)  | opens o 64% q 3% | glyphs 5.42 | types/vord 0.76 | e.g. oral otaiin okshal ody otar octhoar qotey ytokoy oko
+R3 label start, no common signs    AUC 0.798 (SD 0.012)  | opens o 66% q 3% | glyphs 6.41 | types/vord 0.86 | e.g. oteeody soleeolar darchdodeey otchdalo okydaiin otcheeyar ocpholaiin okolar okeolaiin
+R4 label start, joined             AUC 0.753 (SD 0.016)  | opens o 65% q 3% | glyphs 5.99 | types/vord 0.85 | e.g. okeody aly otechdal okolaiinor okoly odchecthy sheor okeodal otedy
+R5 other labels as they are        AUC 0.786 (SD 0.014)  | opens o 65% q 2% | glyphs 5.38 | types/vord 0.46 | e.g. oteeear okarchy cholar daiinoty octhys otys dal ytchodly otshey
+real labels: opens o 76% q 0% | glyphs 5.72 | types/vord 0.84 | commonest 15 text signs carry 39% of labels, 60% of text | label vords also in any paragraph text 56%
+join check: 288 vords; split into two common vords 30.6% | text matched, by vord 43.2% (SD 2.8%, ratio -4.6) | text matched, by type 27.9% (SD 2.8%, ratio +1.0)
+
+== bathing: 108 label vords | joined share p 0.30 (from the other groups [np.float64(0.15), np.float64(0.46)]) | plain pieces [('ol', 220), ('qol', 104), ('or', 64), ('dal', 61), ('dar', 58), ('dy', 50), ('y', 42), ('sol', 37)]
+null 0.498 SD 0.043, 95% point 0.558
+R0 as text                         AUC 0.860 (SD 0.018)  | opens o 21% q 27% | glyphs 4.63 | types/vord 0.73 | e.g. efchedy olchedy cheey chedy dasy solshed qoty dolshed cheedy
+R1 fixed start (after -n, -r)      AUC 0.865 (SD 0.023)  | opens o 28% q 4% | glyphs 4.25 | types/vord 0.66 | e.g. chedy cheekor dain oky okedy qopsheey chcphedy okal checthain
+R2 label start                     AUC 0.735 (SD 0.031)  | opens o 67% q 1% | glyphs 4.87 | types/vord 0.72 | e.g. oeeotain dchy odchecthar ofcheedy otey otedy qoty okey shear
+R3 label start, no common signs    AUC 0.784 (SD 0.027)  | opens o 69% q 1% | glyphs 5.94 | types/vord 0.92 | e.g. olcheedar oydchair aiiin okeed otolor ochody ofcheor ocphaly okardy
+R4 label start, joined             AUC 0.737 (SD 0.031)  | opens o 67% q 1% | glyphs 5.57 | types/vord 0.83 | e.g. ol otorol okoly ofcheedy otysar ofchedy yfol opar ykalol
+R5 other labels as they are        AUC 0.749 (SD 0.030)  | opens o 73% q 1% | glyphs 5.64 | types/vord 0.78 | e.g. chocfhy okeedy oteoly oeedy okoldy opocphor octhy otam opysam
+real labels: opens o 64% q 3% | glyphs 5.27 | types/vord 0.91 | commonest 15 text signs carry 57% of labels, 87% of text | label vords also in any paragraph text 70%
+join check: 107 vords; split into two common vords 63.6% | text matched, by vord 60.5% (SD 4.0%, ratio +0.8) | text matched, by type 38.9% (SD 4.7%, ratio +5.3)
+
+== stars: 71 label vords | joined share p 0.19 (from the other groups [np.float64(0.16), np.float64(0.21)]) | plain pieces [('s', 145), ('dy', 106), ('y', 73), ('dar', 68), ('ol', 60), ('or', 58), ('o', 48), ('dol', 44)]
+null 0.490 SD 0.073, 95% point 0.601
+R0 as text                         AUC 0.849 (SD 0.021)  | opens o 15% q 9% | glyphs 4.17 | types/vord 0.87 | e.g. daiidy daiin qokal kshy qotchy ytor shal sho chy
+R1 fixed start (after -n, -r)      AUC 0.858 (SD 0.024)  | opens o 14% q 7% | glyphs 4.09 | types/vord 0.86 | e.g. ohor otolohaiin cheeor ol ctheody ytol cho sheey otchy
+R2 label start                     AUC 0.723 (SD 0.048)  | opens o 67% q 1% | glyphs 4.65 | types/vord 0.82 | e.g. daiin okoeey okoloaiin oteey dor otchoshol ololdy opaiin ytey
+R3 label start, no common signs    AUC 0.712 (SD 0.042)  | opens o 69% q 2% | glyphs 5.80 | types/vord 0.95 | e.g. darchdoiin oldy olfsheeo okoiin otechdolohaiin okes oteody otoiin qokosy
+R4 label start, joined             AUC 0.667 (SD 0.056)  | opens o 66% q 1% | glyphs 5.11 | types/vord 0.88 | e.g. aiin doko okod oky oty opylo otoeey otalsheydar otody
+R5 other labels as they are        AUC 0.622 (SD 0.041)  | opens o 71% q 2% | glyphs 5.53 | types/vord 0.86 | e.g. otchodals ytedy otedol otald sheeos okealar otaiin otain opor
+real labels: opens o 66% q 1% | glyphs 5.49 | types/vord 0.99 | commonest 15 text signs carry 44% of labels, 75% of text | label vords also in any paragraph text 51%
+join check: 69 vords; split into two common vords 33.3% | text matched, by vord 46.4% (SD 5.7%, ratio -2.3) | text matched, by type 30.0% (SD 5.3%, ratio +0.6)

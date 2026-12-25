@@ -1,0 +1,30 @@
+herbalB herbalB 0 {}
+herbalB herbalB 1 {}
+herbalB: read back 100.0% cells 282 fixed share 0.0% again 0.0% | types 1172 once 57.3% top 1.86% top70 39.4% per1000 0.526 | place 0.177 join 0.122 para 0.93 twice 1.22%
+herbalA herbalA 0 {'take': ('daiin', 0.064), 'cold': ('s', 0.019)}
+herbalA herbalA 1 {'take': ('daiin', 0.064), 'female': ('s', 0.016)}
+herbalA: read back 100.0% cells 289 fixed share 7.7% again 0.5% | types 1917 once 52.8% top 5.98% top70 41.5% per1000 0.521 | place 0.139 join 0.114 para 0.89 twice 1.18%
+bathing bathing 0 {}
+bathing bathing 1 {}
+bathing: read back 100.0% cells 288 fixed share 0.0% again 0.0% | types 1620 once 55.6% top 1.98% top70 41.9% per1000 0.508 | place 0.116 join 0.235 para 0.77 twice 1.42%
+  File "/home/claude/fresh_20261223/scripts/t90_ours.py", line 28, in write13
+    s = l1[prop]; q = KIND['K2'](s)
+        ~~^^^^^^
+KeyError: 'med/paralysis'
+stars stars 0 {}
+stars stars 1 {}
+stars: read back 100.0% cells 312 fixed share 0.0% again 0.0% | types 2217 once 52.3% top 2.43% top70 41.3% per1000 0.514 | place 0.192 join 0.243 para 0.89 twice 1.46%
+pharma pharma 0 {'take': ('daiin', 0.064), 'cold': ('s', 0.019)}
+pharma pharma 1 {'take': ('daiin', 0.064), 'apply': ('s', 0.021)}
+pharma: read back 100.0% cells 281 fixed share 7.9% again 0.5% | types 892 once 61.9% top 5.83% top70 43.9% per1000 0.505 | place 0.119 join 0.113 para 0.71 twice 1.36%
+  File "/home/claude/fresh_20261223/scripts/t51_data.py", line 8, in fkey
+    m = re.match(r'f(\d+)([rv])(\d*)', f); return (int(m.group(1)), m.group(2), int(m.group(3) or 0))
+                                                       ^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+sky sky 0 {}
+sky sky 1 {}
+sky: read back 100.0% cells 293 fixed share 0.0% again 0.0% | types 1160 once 58.1% top 2.40% top70 43.0% per1000 0.494 | place 0.034 join 0.114 para 0.29 twice 1.41%
+borrowed endings 7
+borrowed endings 7
+borrowed endings 7
+textB: read back 100.0% cells 283 fixed share 0.0% again 0.0% | types 971 once 66.3% top 2.00% top70 36.5% per1000 0.580 | place 0.139 join 0.195 para 1.00 twice 1.19%

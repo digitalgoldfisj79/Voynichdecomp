@@ -1,0 +1,9 @@
+"""T33 descriptive: bench vords (ch-, sh-) and tall-sign vords with a small sign in front, after each kind of break; join strength beside it.   Usage: python3 s209_fronted.py"""
+import sys; sys.argv = ['x', 'none']; exec(compile(open('/home/claude/scripts/s204_clean.py').read().split("\nif __name__ ==", 1)[0], 's204', 'exec'), globals())
+if __name__ == '__main__':
+    pages = herbal_pages(); rg = np.random.default_rng(3209); X, w, e, nb, T, LS, LE, R, Lb = sets4(lambda r: r['f'] in pages, lambda r: r['w']); D = after_before(pages); AP = [(p, b, i + 2) for p, a, b, i, lf, rl in D if not rl]; g = fifths(e); OUT = {}; SM = {'y', 'd', 's', 'o', 'q', 'l', 'r'}; G = {'k', 't', 'p', 'f'}
+    def bench(V): c = [v for v in V if v[1][0] in ('ch', 'sh') or (v[1][0] in SM and len(v[1]) > 1 and v[1][1] in ('ch', 'sh'))]; return c, [v[1][0] in SM for v in c]
+    def tall(V): c = [v for v in V if v[1][0] in G or (v[1][0] in 'yo' and len(v[1]) > 1 and v[1][1] in G) or (v[1][:2] == ['q', 'o'] and len(v[1]) > 2 and v[1][2] in G)]; return c, [v[1][0] not in G for v in c]
+    def sh(c, y): pg = np.array([v[0] for v in c], dtype=object); y = np.array(y, float); u = sorted(set(pg)); a = np.array([[y[pg == p].sum(), (pg == p).sum()] for p in u]); s = a[rg.integers(0, len(u), (2000, len(u)))].sum(1); return float(y.mean()), float((s[:, 0] / s[:, 1]).std()), len(y)
+    for nm, V in [(f'fifth {j + 1}' + (' (narrowest)' if j == 0 else ' (widest)' if j == 4 else ''), [v for v, z in zip(R, g) if z == j]) for j in range(5)] + [('after a drawing', AP), ('line starts', LS)]: a = sh(*bench(V)); b = sh(*tall(V)); OUT[nm] = [a, b]; print(f'   {nm:22s} bench vords fronted by a small sign {a[0]:.0%} (SE {a[1]:.0%}, {a[2]}) | tall-sign vords fronted {b[0]:.0%} (SE {b[1]:.0%}, {b[2]})')
+    json.dump(OUT, open('work/T33_fronted.json', 'w'), indent=1)

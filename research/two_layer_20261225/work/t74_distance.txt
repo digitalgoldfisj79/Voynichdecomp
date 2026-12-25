@@ -1,0 +1,4 @@
+t73_both         2.17 (SD 0.17, n 5)
+two_both         2.18 (SD 0.10, n 5)
+two_head         2.46 (SD 0.05, n 5)
+base             3.18 (SD 0.14, n 5)

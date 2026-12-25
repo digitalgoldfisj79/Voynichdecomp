@@ -1,0 +1,5 @@
+herbalA  manuscript -0.0192 bits (null SD 0.0116, ratio -1.7) | build +0.2067 (SD 0.0088, 10 texts)
+bathing  manuscript -0.0209 bits (null SD 0.0093, ratio -2.2) | build +0.1989 (SD 0.0172, 10 texts)
+herbalB  manuscript -0.0319 bits (null SD 0.0197, ratio -1.6) | build +0.1678 (SD 0.0193, 10 texts)
+stars    manuscript -0.0425 bits (null SD 0.0104, ratio -4.1) | build +0.2312 (SD 0.0089, 10 texts)
+pharma   manuscript -0.0866 bits (null SD 0.0247, ratio -3.5) | build +0.1627 (SD 0.0145, 10 texts)

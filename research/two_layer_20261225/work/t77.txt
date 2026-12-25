@@ -1,0 +1,8 @@
+latin_match    read back 100.0% cells 312 | types  3551 once 54.8% top 1.79% top70 39.5% per1000 0.507 | place 0.148 join 0.200 para 0.87 long 0.650
+german         read back 100.0% cells 312 | types  3206 once 55.2% top 2.16% top70 42.5% per1000 0.473 | place 0.148 join 0.205 para 0.87 long 0.652
+latin_match+nd read back 100.0% cells 312 | types  3552 once 55.0% top 1.77% top70 38.9% per1000 0.512 | place 0.145 join 0.203 para 0.87 long 0.649
+german+nd      read back 100.0% cells 312 | types  3261 once 55.0% top 2.21% top70 41.7% per1000 0.484 | place 0.144 join 0.202 para 0.87 long 0.648
+latin+nd       read back 100.0% cells 312 | types  3611 once 54.7% top 1.72% top70 38.7% per1000 0.514 | place 0.147 join 0.200 para 0.87 long 0.646
+silvatico+nd   read back 100.0% cells 312 | types  3561 once 54.6% top 1.68% top70 38.5% per1000 0.509 | place 0.147 join 0.200 para 0.87 long 0.641
+verse+nd       read back 100.0% cells 312 | types  3496 once 54.2% top 2.30% top70 40.3% per1000 0.508 | place 0.141 join 0.208 para 0.87 long 0.675
+german_strict+nd read back 100.0% cells 312 | types  3249 once 54.8% top 1.90% top70 41.5% per1000 0.484 | place 0.148 join 0.199 para 0.87 long 0.658

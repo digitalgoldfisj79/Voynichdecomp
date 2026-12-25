@@ -1,0 +1,31 @@
+cut,section,"bunch, ten commonest","bunch, ranks 11-78",ratio,SD (half-size draws),line,verdict,ratio by folio
+our endings,herbal A,0.207,0.871,0.24,0.03,0.15,like content,0.22
+our endings,pharma,0.119,0.286,0.42,0.0,0.21,like content,0.42
+our endings,herbal B,0.132,0.382,0.35,0.1,0.18,like content,0.25
+our endings,stars,0.155,0.231,0.67,0.17,0.18,like content,0.62
+our endings,quire 13,0.115,0.191,0.6,0.2,0.18,like content,0.72
+last glyph,herbal A,0.114,1.385,0.08,nan,0.15,EMPTY,0.13
+last glyph,pharma,0.049,-0.215,nan,nan,0.21,EMPTY,nan
+last glyph,herbal B,0.067,0.609,0.11,nan,0.18,EMPTY,0.14
+last glyph,stars,0.041,0.289,0.14,nan,0.18,EMPTY,0.11
+last glyph,quire 13,0.015,0.576,0.03,nan,0.18,EMPTY,0.02
+last two glyphs,herbal A,0.194,0.685,0.28,0.04,0.15,like content,0.23
+last two glyphs,pharma,0.108,0.377,0.29,0.0,0.21,like content,0.24
+last two glyphs,herbal B,0.095,0.394,0.24,0.08,0.18,like content,0.37
+last two glyphs,stars,0.075,0.253,0.29,0.1,0.18,like content,0.23
+last two glyphs,quire 13,0.076,0.371,0.21,0.08,0.18,like content,0.22
+last three glyphs,herbal A,0.224,0.651,0.34,0.05,0.15,like content,0.36
+last three glyphs,pharma,0.13,0.378,0.34,0.0,0.21,like content,0.22
+last three glyphs,herbal B,0.205,0.433,0.47,0.13,0.18,like content,0.56
+last three glyphs,stars,0.162,0.31,0.52,0.1,0.18,like content,0.47
+last three glyphs,quire 13,0.11,0.304,0.36,0.09,0.18,like content,0.47
+fronts,herbal A,0.182,0.493,0.37,0.08,0.15,like content,0.37
+fronts,pharma,0.111,0.142,0.78,0.16,0.21,like content,0.64
+fronts,herbal B,0.156,0.338,0.46,0.18,0.18,like content,0.44
+fronts,stars,0.097,0.277,0.35,0.07,0.18,like content,0.34
+fronts,quire 13,0.092,0.257,0.36,0.1,0.18,like content,0.4
+whole vords,herbal A,0.356,0.627,0.57,0.19,0.15,like content,0.69
+whole vords,pharma,0.2,0.359,0.56,0.0,0.21,like content,1.4
+whole vords,herbal B,0.285,0.393,0.73,0.27,0.18,like content,0.67
+whole vords,stars,0.275,0.496,0.55,0.23,0.18,like content,0.66
+whole vords,quire 13,0.205,0.389,0.53,0.07,0.18,like content,0.5

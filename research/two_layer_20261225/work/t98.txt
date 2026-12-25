@@ -1,0 +1,31 @@
+{'zodiac': (291, Counter({'Lz': 299})), 'bathing': (108, Counter({'Ln': 63, 'Lt': 47})), 'stars': (71, Counter({'Ls': 76})), 'pharma': (224, Counter({'Lf': 194, 'Lc': 40})), 'cosmology': (154, Counter({'L0': 166, 'La': 6}))}
+
+== zodiac: 291 labels | real text there 910 | null SD 0.033, 95% point 0.543
+LABELS as it stands                  0.863 (0.011) | {'ok_ot': 0.31, 'opens_o': 0.35, 'opens_q': 0.0, 'glyphs': 4.78, 'types': 0.68, 'endings': 69.25}
+LABELS with a label row              0.785 (0.015) | {'ok_ot': 0.49, 'opens_o': 0.64, 'opens_q': 0.0, 'glyphs': 5.07, 'types': 0.71, 'endings': 69.2}
+real labels {'ok_ot': 0.54, 'opens_o': 0.76, 'opens_q': 0.0, 'glyphs': 5.72, 'types': 0.84, 'endings': 145.0}
+real text {'ok_ot': 0.35, 'opens_o': 0.42, 'opens_q': 0.02, 'glyphs': 4.91, 'types': 0.74, 'endings': 89.65}
+
+== bathing: 108 labels | real text there 6081 | null SD 0.061, 95% point 0.601
+LABELS as it stands                  0.900 (0.016) | {'ok_ot': 0.05, 'opens_o': 0.08, 'opens_q': 0.26, 'glyphs': 4.76, 'types': 0.84, 'endings': 50.58}
+LABELS with a label row              0.753 (0.028) | {'ok_ot': 0.48, 'opens_o': 0.66, 'opens_q': 0.0, 'glyphs': 4.93, 'types': 0.86, 'endings': 49.98}
+real labels {'ok_ot': 0.46, 'opens_o': 0.64, 'opens_q': 0.03, 'glyphs': 5.27, 'types': 0.91, 'endings': 48.0}
+real text {'ok_ot': 0.08, 'opens_o': 0.2, 'opens_q': 0.24, 'glyphs': 4.6, 'types': 0.75, 'endings': 25.7}
+
+== stars: 71 labels | real text there 696 | null SD 0.065, 95% point 0.599
+LABELS as it stands                  0.765 (0.035) | {'ok_ot': 0.32, 'opens_o': 0.35, 'opens_q': 0.0, 'glyphs': 4.76, 'types': 0.88, 'endings': 39.6}
+LABELS with a label row              0.649 (0.059) | {'ok_ot': 0.45, 'opens_o': 0.64, 'opens_q': 0.01, 'glyphs': 5.07, 'types': 0.9, 'endings': 39.17}
+real labels {'ok_ot': 0.44, 'opens_o': 0.66, 'opens_q': 0.01, 'glyphs': 5.49, 'types': 0.99, 'endings': 45.0}
+real text {'ok_ot': 0.2, 'opens_o': 0.26, 'opens_q': 0.06, 'glyphs': 4.83, 'types': 0.93, 'endings': 37.0}
+
+== cosmology: 154 labels | real text there 1807 | null SD 0.047, 95% point 0.565
+LABELS as it stands                  0.784 (0.017) | {'ok_ot': 0.33, 'opens_o': 0.36, 'opens_q': 0.0, 'glyphs': 4.81, 'types': 0.79, 'endings': 58.08}
+LABELS with a label row              0.685 (0.031) | {'ok_ot': 0.45, 'opens_o': 0.59, 'opens_q': 0.0, 'glyphs': 4.98, 'types': 0.81, 'endings': 57.2}
+real labels {'ok_ot': 0.35, 'opens_o': 0.64, 'opens_q': 0.01, 'glyphs': 5.4, 'types': 0.9, 'endings': 82.0}
+real text {'ok_ot': 0.21, 'opens_o': 0.37, 'opens_q': 0.06, 'glyphs': 4.56, 'types': 0.84, 'endings': 58.4}
+
+== pharma: 224 labels | real text there 2210 | null SD 0.037, 95% point 0.545
+LABELS as it stands                  0.914 (0.007) | {'ok_ot': 0.04, 'opens_o': 0.09, 'opens_q': 0.1, 'glyphs': 4.78, 'types': 0.7, 'endings': 64.75}
+LABELS with a label row              0.798 (0.016) | {'ok_ot': 0.46, 'opens_o': 0.64, 'opens_q': 0.0, 'glyphs': 5.07, 'types': 0.73, 'endings': 63.42}
+real labels {'ok_ot': 0.34, 'opens_o': 0.54, 'opens_q': 0.0, 'glyphs': 5.66, 'types': 0.93, 'endings': 126.0}
+real text {'ok_ot': 0.11, 'opens_o': 0.22, 'opens_q': 0.13, 'glyphs': 4.6, 'types': 0.73, 'endings': 63.55}

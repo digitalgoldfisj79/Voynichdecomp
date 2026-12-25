@@ -1,0 +1,105 @@
+pool 176
+
+silvatico: pool tags 5704, concepts used 168 | old list: tags 4724 concepts 102 spread 59.2 repeats 5.8% | own list: tags 5391 lines used 104 spread 68.3 repeats 5.1% rarest 11x
+  top [('leaf', 268), ('seed', 256), ('Cook or decoct', 216), ('root', 198), ('heat', 184), ('drink', 182), ('juice', 176), ('Combine ingredients', 160), ('pain', 148), ('apply', 141), ('flower', 121), ('Divide solids', 120)]
+  on own list, not on the 104: ['water', 'wine', 'oil', 'honey', 'vinegar', 'body', 'flux', 'milk', 'mead', 'salt', 'inflammation', 'limb', 'fat', 'haemorrhoids', 'egg', 'resin', 'bind', 'syrup', 'bark', 'rinse']
+
+verse: pool tags 2884, concepts used 160 | old list: tags 2381 concepts 100 spread 55.1 repeats 3.7% | own list: tags 2758 lines used 104 spread 61.7 repeats 2.7% rarest 4x
+  top [('drink', 179), ('Combine ingredients', 172), ('Divide solids', 144), ('wine', 131), ('Cook or decoct', 123), ('take', 102), ('juice', 92), ('pain', 75), ('herb', 69), ('honey', 67), ('root', 59), ('apply', 54)]
+  on own list, not on the 104: ['wine', 'honey', 'vinegar', 'oil', 'mead', 'salt', 'milk', 'flux', 'hip', 'limb', 'water', 'bread', 'body', 'plague', 'consumption', 'throat', 'egg']
+
+latin: pool tags 9838, concepts used 176 | old list: tags 8200 concepts 104 spread 59.9 repeats 5.2% | own list: tags 9247 lines used 104 spread 66.5 repeats 4.5% rarest 18x
+  top [('leaf', 413), ('drink', 406), ('seed', 395), ('Cook or decoct', 389), ('Combine ingredients', 358), ('root', 313), ('juice', 305), ('heat', 286), ('Divide solids', 285), ('pain', 262), ('wine', 262), ('apply', 213)]
+  on own list, not on the 104: ['wine', 'honey', 'oil', 'water', 'vinegar', 'milk', 'flux', 'body', 'mead', 'salt', 'limb', 'inflammation', 'egg', 'fat', 'bind', 'bread', 'flour']
+
+gart: pool tags 3549, concepts used 149 | old list: tags 2740 concepts 95 spread 49.8 repeats 8.0% | own list: tags 3410 lines used 104 spread 66.5 repeats 6.5% rarest 6x
+  top [('take', 227), ('heat', 142), ('Combine ingredients', 131), ('herb', 128), ('Divide solids', 106), ('drink', 104), ('Cook or decoct', 95), ('root', 86), ('leaf', 83), ('seed', 83), ('flower', 81), ('water', 79)]
+  on own list, not on the 104: ['water', 'wine', 'body', 'honey', 'bark', 'oil', 'limb', 'nut', 'vinegar', 'sugar', 'flux', 'wash', 'resin', 'gather', 'loins', 'flour', 'syrup', 'brain', 'butter', 'bind', 'plague', 'birth', 'paralysis', 'heat', 'mead', 'catarrh', 'stool', 'throat', 'genitals', 'sweat', 'thirst', 'egg', 'wax', 'roast']
+
+herbal1511: pool tags 3469, concepts used 125 | old list: tags 2654 concepts 82 spread 39.2 repeats 5.8% | own list: tags 3428 lines used 104 spread 56.6 repeats 4.3% rarest 3x
+  top [('drink', 225), ('take', 203), ('Cook or decoct', 167), ('root', 158), ('wine', 144), ('heat', 143), ('Divide solids', 127), ('herb', 119), ('Combine ingredients', 116), ('water', 95), ('juice', 89), ('leaf', 73)]
+  on own list, not on the 104: ['wine', 'water', 'oil', 'body', 'limb', 'honey', 'vinegar', 'wash', 'sugar', 'throat', 'burn', 'brain', 'flour', 'vein', 'loins', 'bind', 'flux', 'bark', 'bone', 'milk', 'salt', 'stool', 'sweat', 'resin', 'plague', 'egg', 'birth', 'mead', 'heat', 'melancholy', 'syrup', 'wood', 'boil', 'breathlessness']
+
+ F205 815
+   wash | lenden. Wer ſich [weſchet] vff dem
+   bark | riechenden munt. Diß [rynden] geleyt by
+   limb | coſti ſynt allen [glieddern] deß lybes
+   bark | macis ſy eyn [rynde] die komme
+   sugar | ein halb loit. [roſenzucker] eyn quintyn.
+   bind | ſal die vff [hencken] vnd die
+   bark | ſye warme Die [rynde] hait groiß
+   nut | dan die gemeyn [nüß.] Auch ſynt
+   honey | Der ſame mit [honig] geſſen verdrybet
+   wine | thun ſie in [wyn] oder in
+   wash | das angeſicht domit [geweſchen] benympt die
+   sugar | mo‍rgen nuchtern mit [zocker] vermenget eß
+   wine | wuͦrtzeln geleyt in [wyn] vnd dovon
+   wine | diß geſotten mit [wȳn] vnd den
+   resin | Serapi=num vnd diß [gūme] das man
+   limb | ſchmier die la=men [glidder] domit an
+   nut | ſpricht daz diß [nüß] ſynt heyß
+   body | honigwaſſer reȳniget den [lyp] faſt woͤl
+   oil | ſpricht daz das [oͤle] von haſelnüß
+   dimness | honig vn̄ die [dūckeln] augen vſſen
+   syrup | mit zucker. Diſſer [ſyrope] iſt auch
+   bark | zuͦ ſtercken. Diß [rynden] ſynt die
+   body | luß an dem [lybe] vnd auch
+   nut | darnach thu darzuͦ [nüſz] oͤle vnd
+   body | faſt wudet ym [lybe] der bruch
+   bark | man neme[...] die [rynden] darvon. aber
+   brain | heubt vnd dē [hyrn] die boͤſe
+   vinegar | bletter geſotten in [eſſig] vnd vff
+   water | lege die in [waſſer] dry oder
+   breathlessness | die eynen kurtzen [adem] haben. Vnd
+   wash | domit das antzlitz [geweſchen] iſt eß
+   vein | offe=net ſye alle [aderen] in dem
+   inflammation | dardurch eyn glidt [entzūt] mocht werden
+   water | auch mit dem [waſſer] die naſelocher
+   flux | naſturcii beſtopff den [fluß] deß heubtes
+   birth | das zyel der [geburt.] Oder daz
+   nut | Auellana ſpricht daz [haſelnüß] faſt meen
+   nut | nuſſen. Von diſſen [nüſſen] leſe das
+   wine | mit guͦten fyrnem [wyn] darnach ſyhe
+   wine | diß genutzet mit [wyn] machet woͤl
+
+ F167 815
+   wine | adˢ ſteynmȳtz ín [wyn] adˢ boemoley
+   honey | wenich mírra· ind [hoȳnich] darvyß gemacht
+   egg | fenugrecum gemēget mit [eyes] doyderen ind
+   limb | ſleych ind erſlagē [glydern] mit den
+   limb | ruͦnd knodich ind [glyget] gal=gaen Jtē
+   flour | blayterē Eppich duyck [mael] genutz is
+   egg | is tzweyerhant dy [ey] kleyn· dye
+   honey | mēge das mít [hoynich·] ind mache
+   water | mater gekoeget mit [waſſer] jnd darvnder
+   vinegar | alſo dat der [eyſſich] halff ín
+   body | adˢ an dem [lyue] wa dat
+   mead | Muͦyſoyre ſaff myt [hoynichwaſſer] gemēget is
+   throat | blat ín der [keelen] Jnd ouch
+   water | bletter geſoydē ī [waſſer] ind das
+   wash | hat bletder dy [waſchen] vyß der
+   body | geſwoltz an dem [lyue] dy dar
+   wine | ſyede dye ín [wyn·] ind drȳcke
+   wine | oeuernacht oeuernacht ín [wyn·] ind den
+   water | das Syedē ín [waſſer·] ind ſal
+   oil | gemēget mit roſen [oly·] jnd damit
+   burn | ſigillata vp dy [gebrāt] huͦyt ge=legt
+   water | dy geſoydē ī [waſſer] ind durch
+   wood | froelích; SAndalū ſandelen [hoyltz] jnd dat
+   oil | euforbiū gemēget mit [boemoley] jnd dy
+   water | íííj́loet Item wˢmuͦt [waſſer] gemēget vnder
+   water | ind lacôytzyē ī [waſſer] odˢ in
+   milk | das eyſſen vil [milch] jnd hat
+   water | oley· ader myt [waſſer] daryn mirra
+   throat | alſo an den [hals] gehangē. vˢdryft
+   vinegar | ſyeden byß der [eyſich] wal ín
+   vein | Jt① wil=ger verſtoet [adˢ] vol weˢ
+   flux | frauwē den wyſſen [fluyß] darvp geſeyſſen
+   oil | Itē ſtabwurtzelſaff myt [dyloley] gemēget· damít
+   stool | gedrūcken macht gut [ſtoelgenck] Jtem tzyt=loeß
+   wine | den gedrūckē mit [wyn] verdryf dē
+   water | gepuluert mit ſuyrampher [waſſer] de ge
+   vinegar | ind geſoyden myt [eyſſich·] ind darmyt
+   honey | ind gemēget mit [hoynich] ind die
+   oil | mēge ſaltz ind [boemoly] vnder eȳ
+   resin | ſpyet· der drynck [gūmi] arabichum mit

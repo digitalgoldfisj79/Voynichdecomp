@@ -1,0 +1,8 @@
+shape-corrected 0 planted share 0.00: mean +42.01 SD 192.98 | over .18: 10% | .10 or under: 80%
+shape-corrected 0 planted share 0.15: mean +0.25 SD 0.12 | over .18: 73% | .10 or under: 17%
+shape-corrected 0 planted share 0.25: mean +0.33 SD 0.16 | over .18: 83% | .10 or under: 7%
+shape-corrected 0 planted share 0.40: mean +61.12 SD 235.67 | over .18: 100% | .10 or under: 0%
+shape-corrected 1 planted share 0.00: mean -129.25 SD 695.46 | over .18: 30% | .10 or under: 53%
+shape-corrected 1 planted share 0.15: mean +12.11 SD 394.48 | over .18: 40% | .10 or under: 53%
+shape-corrected 1 planted share 0.25: mean +219.89 SD 539.39 | over .18: 57% | .10 or under: 30%
+shape-corrected 1 planted share 0.40: mean +15.04 SD 215.41 | over .18: 67% | .10 or under: 27%

@@ -1,0 +1,12 @@
+text (ZL3b),pages,lines,vords,S1,S2,null_S1,sd,null_S2,sd,S1_excess,S1_ratio,S2_excess,S2_ratio,label_by_rule
+"PRIMARY 27 pages, paragraph loci, characters",27,348,3229,0.1445,0.0746,0.0367,0.0168,0.0359,0.0081,0.1078,6.4304,0.0387,4.7564,ARTEFACT
+"27 pages, all loci",27,399,3284,0.1803,0.1146,0.0294,0.0176,0.0296,0.0087,0.1509,8.5733,0.085,9.7377,SURVIVES
+"27 pages, doubtful spaces joined",27,348,3023,0.1171,0.0732,0.0364,0.0173,0.0366,0.0091,0.0807,4.668,0.0366,4.0285,ARTEFACT
+"27 pages, glyph units",27,348,3229,0.111,0.0621,0.0309,0.0172,0.0314,0.0088,0.0801,4.6426,0.0307,3.4949,ARTEFACT
+"27 pages, drawing-gap segments as lines",27,482,3229,0.1445,0.079,0.0362,0.0175,0.036,0.0091,0.1083,6.1856,0.043,4.7151,ARTEFACT
+"header set $I=H $L=B, paragraph loci",32,377,3470,0.1273,0.0622,0.0287,0.0174,0.0299,0.0082,0.0987,5.6575,0.0323,3.94,ARTEFACT
+
+"bound, like-for-like null (primary text)",,,vords,,S2,,,null,sd,,,excess,ratio
+"b1 interior vords, lines of 4+",,,2524,,0.0683,,,0.0401,0.0101,,,0.0283,2.8
+b2 lines of 7+ vords,,,2984,,0.0674,,,0.0398,0.0091,,,0.0275,3.01
+b3 lines of 6 or fewer,,,245,,0.0551,,,0.0235,0.031,,,0.0316,1.02

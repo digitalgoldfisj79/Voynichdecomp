@@ -1,0 +1,4 @@
+"""T34: how much of the text the qo-/o- choice touches, on the language B pages that have word boxes and photographs (Takahashi's text).   Usage: python3 s238_qo_reach.py"""
+import json, re, collections, pickle
+T = json.load(open('ext/Voynichdecomp/voynich_transcriptions_slim.json'))['pages']; K = pickle.load(open('work/T33_inkkey_nodraw.pkl', 'rb')); pages = sorted({k['f'] for k in K.values()}); W = [w for f in pages for v in T.get(f, {}).values() for w in v['t'].get('TTIA', '').split() if re.fullmatch('[a-z]+', w)]; c = collections.Counter(W); q = [w for w in c if w.startswith('qo')]; pair = [w for w in q if w[1:] in c]
+o = dict(pages=len(pages), vords=len(W), qo_share=sum(c[w] for w in q) / len(W), qo_forms=len(q), qo_forms_with_o_twin=len(pair), qo_vords_with_o_twin=sum(c[w] for w in pair) / sum(c[w] for w in q)); json.dump(o, open('work/T34/qo_reach.json', 'w'), indent=1); print(o)

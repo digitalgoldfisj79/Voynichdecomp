@@ -1,0 +1,21 @@
+"""T28e per text: does written width drift with distance on the page?  Ratio of the median width difference five lines apart to that of neighbours.  Also writes the per-text and per-group tables.  Usage: python3 s169_width_by_distance.py"""
+import json, pickle, math, statistics as st, sys, os, collections, csv, numpy as np
+os.chdir('/home/claude'); R = json.load(open('work/T28_bounds.json')); D = pickle.load(open('work/T28_texts.pkl', 'rb'))['T']; WL = lambda l: sum(map(len, l)) + len(l) - 1
+def step(blocks, wid, d): return st.median(math.exp(abs(math.log(wid(b[i]) / wid(b[i + d])))) - 1 for b in blocks for i in range(len(b) - d) if b[i] and b[i + d])
+X = []
+for o in R:
+    if o['group'] in ('prose', 'verse by the line', 'records', 'verse written on') and o['text'] in D: b = D[o['text']]['blocks']; a, c = step(b, WL, 1), step(b, WL, 5); X.append((c / a, o['text'], o['group'], a, c))
+s2 = open('scripts/s147_row_test.py').read().split("rg = np.random.default_rng(20262600")[0]; n2 = {'__name__': 'R'}; sys.argv = ['x', 'real']; exec(compile(s2, 's147', 'exec'), n2); U = n2['U']; W = lambda l: sum(len(U(w)) for w in l) + len(l) - 1; HR = {}
+for layer in ('ZLZB', 'TTLI'):
+    rows = n2['herbalA'](layer); pg = collections.OrderedDict()
+    for i, (p, f, w) in enumerate(rows):
+        if i + 1 < len(rows) and rows[i + 1][0] == p and not rows[i + 1][1]: pg.setdefault(p, []).append(w)
+    a, c = step(list(pg.values()), W, 1), step(list(pg.values()), W, 5); HR[layer] = c / a; print(f'herbal A {layer}: neighbours {a:.1%}, five apart {c:.1%}, ratio {c / a:.2f}')
+r = sorted(X, reverse=True); print(len(X), 'period texts: ratio median', round(st.median(x[0] for x in X), 2), 'highest', [(t, g, round(q, 2), f'{a:.1%}', f'{c:.1%}') for q, t, g, a, c in r[:5]], '| at or above herbal A:', sum(q >= HR['ZLZB'] for q, *_ in X))
+ratio = {t: q for q, t, *_ in X}; S = json.load(open('work/T28_slopes.json')); w = csv.writer(open('out/period_slope/T28_all_texts.csv', 'w', newline='')); w.writerow(['text', 'layout group', 'date', 'title', 'lines of 5 or more words', 'slope, first letter (bits)', 'chance spread', 'slope, last letter', 'slope, word length', 'line start, first letter', 'line end, last letter', 'join inside lines', 'join across line breaks', 'the same rewrapped', 'cut at the break in SDs', 'neighbouring lines differ in width by', 'width drift, five lines apart over neighbours'])
+for o in R:
+    if o['group'] == 'B1': continue
+    c = o['cut']; w.writerow([o['text'], o['group'], o.get('date', ''), o.get('title', ''), o['n5']] + [round(o[k]['e'], 4) for k in ('slope',)] + [round(o['slope']['sd'], 4)] + [round(o[k]['e'], 4) for k in ('slope last', 'slope length', 'line start', 'line end')] + [round(c['inside'], 4), round(c['across'], 4), round(c['rew_across'], 4), round(c['z'], 1), round(o['width step'], 3), round(ratio[o['text']], 2) if o['text'] in ratio else (round(HR['ZLZB'], 2) if o['text'] == 'HERBAL A' else round(HR['TTLI'], 2) if o['text'].startswith('HERBAL A, T') else '')])
+by = collections.defaultdict(list); [by[o['group']].append(o) for o in R if o['group'] != 'B1']; w = csv.writer(open('out/period_slope/T28_by_layout.csv', 'w', newline='')); w.writerow(['layout', 'texts', 'slope, first letter: lowest', 'median', 'highest', 'texts at 3 SD', 'slope, word length: median', 'line start: median', 'line end: median', 'join left at the break: median', 'neighbouring lines differ in width by: median'])
+for g in ('HERBAL A', 'prose', 'charters', 'verse written on', 'verse by the line', "verse by an edition's lines", 'records', 'recipes cut one clause per line', 'recipes cut one clause per line (small or 13th c.)', 'self-citation generator'):
+    x = by[g][:1] if g == 'HERBAL A' else by[g]; e = [o['slope']['e'] for o in x]; w.writerow([g, len(x), round(min(e), 4), round(st.median(e), 4), round(max(e), 4), f"{sum(o['slope']['z'] >= 3 for o in x)} of {len(x)}"] + [round(st.median(o[k]['e'] for o in x), 4) for k in ('slope length', 'line start', 'line end')] + [round(st.median(o['cut']['across'] / o['cut']['rew_across'] for o in x if abs(o['cut']['rew_across']) > .01), 2) if any(abs(o['cut']['rew_across']) > .01 for o in x) else '', round(st.median(o['width step'] for o in x), 3)])

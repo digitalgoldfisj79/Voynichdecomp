@@ -1,0 +1,30 @@
+42                               ms 0.0 | a 2.659 (0.21) | b 2.639 (0.17) | c 1.977 (0.17) | d 2.077 (0.25)
+commonest vord                   ms 0.0483 | a 0.06022 (0.0017) | b 0.06133 (0.0018) | c 0.05925 (0.0012) | d 0.06085 (0.0012)
+70 commonest vords               ms 0.4292 | a 0.4083 (0.0041) | b 0.4015 (0.0031) | c 0.4146 (0.0071) | d 0.4393 (0.0053)
+different per 1,000              ms 0.5208 | a 0.5285 (0.0027) | b 0.5293 (0.0032) | c 0.5237 (0.0049) | d 0.5049 (0.0036)
+different vords in all           ms 2477.0 | a 1956 (30) | b 1957 (12) | c 1938 (25) | d 1858 (36)
+types seen once                  ms 0.7 | a 0.5346 (0.0081) | b 0.5346 (0.0094) | c 0.5366 (0.0092) | d 0.5247 (0.015)
+same vord twice running          ms 0.0091 | a 0.01059 (0.0012) | b 0.01072 (0.0012) | c 0.01071 (0.0013) | d 0.01315 (0.0011)
+conditional entropy              ms 2.0919 | a 1.968 (0.0042) | b 1.953 (0.0063) | c 1.953 (0.0051) | d 1.935 (0.007)
+place in line, first glyph       ms 0.0917 | a 0.1507 (0.0052) | b 0.1469 (0.0059) | c 0.1386 (0.004) | d 0.131 (0.0055)
+last glyph to next first         ms 0.1426 | a 0.1191 (0.007) | b 0.1187 (0.0063) | c 0.1178 (0.0061) | d 0.1177 (0.0054)
+paragraph opens with tall sign   ms 0.8659 | a 0.8961 (0.027) | b 0.8922 (0.018) | c 0.876 (0.028) | d 0.857 (0.011)
+long-range slope                 ms 0.619 | a 0.5112 (0.04) | b 0.5278 (0.022) | c 0.506 (0.026) | d 0.5132 (0.039)
+page drift                       ms 0.1961 | a 0.05699 (0.009) | b 0.05636 (0.0091) | c 0.05744 (0.0069) | d 0.06604 (0.0066)
+read back                        ms  | a 1 (0) | b 1 (0) | c 1 (0) | d 1 (0)
+cells                            ms  | a 290 (0) | b 289 (0) | c 289 (0) | d 288 (0)
+item share                       ms  | a 0.06355 (0) | b 0.06355 (0) | c 0.06355 (0) | d 0.06355 (0)
+thrown again                     ms  | a 0 (0) | b 0.004421 (0.001) | c 0.004172 (0.00093) | d 0.009228 (0.0016)
+fixed share                      ms  | a 0.06022 (0.0017) | b 0.06133 (0.0018) | c 0.07755 (0.0012) | d 0.1003 (0.0021)
+{'a': 10, 'b': 10, 'c': 10, 'd': 10}
+b v a: 42 gap -0.02, combined SD 0.26, ratio 0.1 | first glyph by place gap to ms 0.059 -> 0.055 ratio 0.5 | join kept 100% tall 0.89 commonest off 1.31 v 1.20
+c v a: 42 gap -0.68, combined SD 0.27, ratio 2.5 | first glyph by place gap to ms 0.059 -> 0.047 ratio 1.9 | join kept 99% tall 0.88 commonest off 1.10 v 1.20
+d v a: 42 gap -0.58, combined SD 0.33, ratio 1.8 | first glyph by place gap to ms 0.059 -> 0.039 ratio 2.6 | join kept 99% tall 0.86 commonest off 1.26 v 1.20
+d v b: 42 gap -0.56, combined SD 0.30, ratio 1.9 | first glyph by place gap to ms 0.055 -> 0.039 ratio 2.0 | join kept 99% tall 0.86 commonest off 1.26 v 1.31
+c v b: 42 gap -0.66, combined SD 0.24, ratio 2.8 | first glyph by place gap to ms 0.055 -> 0.047 ratio 1.2 | join kept 99% tall 0.88 commonest off 1.10 v 1.31
+d v c: 42 gap +0.10, combined SD 0.31, ratio 0.3 | first glyph by place gap to ms 0.047 -> 0.039 ratio 1.1 | join kept 100% tall 0.86 commonest off 1.26 v 1.10
+vord shares, manuscript {'daiin': 4.83, 's': 1.81, 'dain': 1.01, 'sho': 1.15, 'chol': 2.71, 'chor': 1.86, 'okaiin': 0.35, 'aiin': 0.48, 'r': 0.49}
+a {'daiin': np.float64(6.02), 's': np.float64(0.0), 'dain': np.float64(0.98), 'sho': np.float64(1.11), 'chol': np.float64(1.88), 'chor': np.float64(1.46), 'okaiin': np.float64(0.0), 'aiin': np.float64(0.0), 'r': np.float64(0.0)}
+b {'daiin': np.float64(6.13), 's': np.float64(0.0), 'dain': np.float64(0.85), 'sho': np.float64(1.11), 'chol': np.float64(1.57), 'chor': np.float64(1.45), 'okaiin': np.float64(0.08), 'aiin': np.float64(0.87), 'r': np.float64(0.0)}
+c {'daiin': np.float64(5.93), 's': np.float64(1.83), 'dain': np.float64(0.91), 'sho': np.float64(1.17), 'chol': np.float64(1.66), 'chor': np.float64(1.51), 'okaiin': np.float64(0.09), 'aiin': np.float64(0.87), 'r': np.float64(0.0)}
+d {'daiin': np.float64(6.08), 's': np.float64(1.75), 'dain': np.float64(1.01), 'sho': np.float64(1.19), 'chol': np.float64(1.71), 'chor': np.float64(1.51), 'okaiin': np.float64(0.06), 'aiin': np.float64(0.87), 'r': np.float64(0.0)}

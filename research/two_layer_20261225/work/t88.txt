@@ -1,0 +1,12 @@
+b herbal A 0 {'take': ('daiin', 0.064)}
+b herbal A 1 {'take': ('daiin', 0.064)}
+a herbal A 0 {'take': ('daiin', 0.064)}
+a herbal A 1 {'take': ('daiin', 0.064)}
+b: read back 100.0% cells 289 fixed share 6.1% again 0.4% | types 1957 once 53.5% top 6.13% top70 40.2% per1000 0.529 | place 0.147 join 0.119 para 0.89 twice 1.07%
+c herbal A 0 {'take': ('daiin', 0.064), 'cold': ('s', 0.019)}
+c herbal A 1 {'take': ('daiin', 0.064), 'female': ('s', 0.016)}
+a: read back 100.0% cells 290 fixed share 6.0% again 0.0% | types 1956 once 53.5% top 6.02% top70 40.8% per1000 0.529 | place 0.151 join 0.119 para 0.90 twice 1.06%
+d herbal A 0 {'take': ('daiin', 0.064), 'cold': ('s', 0.019), 'limb': ('sho', 0.013), 'fruit': ('dain', 0.01)}
+d herbal A 1 {'take': ('daiin', 0.064), 'female': ('s', 0.016), 'fruit': ('sho', 0.01), 'stone': ('dain', 0.01)}
+c: read back 100.0% cells 289 fixed share 7.8% again 0.4% | types 1938 once 53.7% top 5.93% top70 41.5% per1000 0.524 | place 0.139 join 0.118 para 0.88 twice 1.07%
+d: read back 100.0% cells 288 fixed share 10.0% again 0.9% | types 1858 once 52.5% top 6.08% top70 43.9% per1000 0.505 | place 0.131 join 0.118 para 0.86 twice 1.32%

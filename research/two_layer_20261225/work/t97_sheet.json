@@ -1,0 +1,934 @@
+{
+ "T1": [
+  {
+   "n": 1,
+   "en": "take",
+   "de": "nehmen, nutzen",
+   "sign": "daiin",
+   "whole": true,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 2,
+   "en": "removes",
+   "de": "benehmen, vertreiben",
+   "sign": "ol",
+   "whole": false,
+   "y": "ch",
+   "o": "ch"
+  },
+  {
+   "n": 3,
+   "en": "boil",
+   "de": "sieden",
+   "sign": "or",
+   "whole": false,
+   "y": "ch",
+   "o": "ch"
+  },
+  {
+   "n": 4,
+   "en": "root",
+   "de": "Wurzel",
+   "sign": "o",
+   "whole": false,
+   "y": "–",
+   "o": "sh"
+  },
+  {
+   "n": 5,
+   "en": "drink",
+   "de": "trinken",
+   "sign": "aiin",
+   "whole": false,
+   "y": "t",
+   "o": "ch"
+  },
+  {
+   "n": 6,
+   "en": "mix",
+   "de": "mischen",
+   "sign": "ey",
+   "whole": false,
+   "y": "ch",
+   "o": "ch"
+  },
+  {
+   "n": 7,
+   "en": "herb",
+   "de": "Kraut",
+   "sign": "ar",
+   "whole": false,
+   "y": "d",
+   "o": "d"
+  },
+  {
+   "n": 8,
+   "en": "hot",
+   "de": "heiß, warm",
+   "sign": "eey",
+   "whole": false,
+   "y": "",
+   "o": "sh"
+  },
+  {
+   "n": 9,
+   "en": "wine",
+   "de": "Wein",
+   "sign": "ody",
+   "whole": false,
+   "y": "cth",
+   "o": "ch"
+  },
+  {
+   "n": 10,
+   "en": "lay on",
+   "de": "legen",
+   "sign": "al",
+   "whole": false,
+   "y": "d",
+   "o": "d"
+  },
+  {
+   "n": 11,
+   "en": "pound",
+   "de": "stoßen, Pulver",
+   "sign": "ain",
+   "whole": false,
+   "y": "d",
+   "o": "d"
+  },
+  {
+   "n": 12,
+   "en": "heals",
+   "de": "heilen, helfen",
+   "sign": "eol",
+   "whole": false,
+   "y": "",
+   "o": "ch"
+  },
+  {
+   "n": 13,
+   "en": "water",
+   "de": "Wasser",
+   "sign": "am",
+   "whole": false,
+   "y": "d",
+   "o": "d"
+  },
+  {
+   "n": 14,
+   "en": "person",
+   "de": "Mensch",
+   "sign": "eor",
+   "whole": false,
+   "y": "",
+   "o": "ch"
+  },
+  {
+   "n": 15,
+   "en": "juice",
+   "de": "Saft",
+   "sign": "s",
+   "whole": true,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 16,
+   "en": "dry",
+   "de": "trocken",
+   "sign": "odaiin",
+   "whole": false,
+   "y": "",
+   "o": "ch"
+  },
+  {
+   "n": 17,
+   "en": "leaf",
+   "de": "Blatt",
+   "sign": "oiin",
+   "whole": false,
+   "y": "",
+   "o": "–"
+  },
+  {
+   "n": 18,
+   "en": "seed",
+   "de": "Same",
+   "sign": "om",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 19,
+   "en": "degree",
+   "de": "Grad",
+   "sign": "os",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 20,
+   "en": "cold",
+   "de": "kalt",
+   "sign": "an",
+   "whole": false,
+   "y": "",
+   "o": "ch"
+  },
+  {
+   "n": 21,
+   "en": "smear",
+   "de": "schmieren, salben",
+   "sign": "eo",
+   "whole": false,
+   "y": "",
+   "o": "sh"
+  },
+  {
+   "n": 22,
+   "en": "limb",
+   "de": "Glied",
+   "sign": "od",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 23,
+   "en": "moist",
+   "de": "feucht",
+   "sign": "oldy",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 24,
+   "en": "eat",
+   "de": "essen",
+   "sign": "air",
+   "whole": false,
+   "y": "",
+   "o": "d"
+  },
+  {
+   "n": 25,
+   "en": "woman",
+   "de": "Frau",
+   "sign": "ear",
+   "whole": false,
+   "y": "",
+   "o": "ch"
+  },
+  {
+   "n": 26,
+   "en": "bad matter",
+   "de": "böse",
+   "sign": "eody",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 27,
+   "en": "body",
+   "de": "Leib",
+   "sign": "eaiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 28,
+   "en": "flower",
+   "de": "Blume",
+   "sign": "oly",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 29,
+   "en": "big",
+   "de": "groß",
+   "sign": "odal",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 30,
+   "en": "strengthens",
+   "de": "stärken",
+   "sign": "ory",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 31,
+   "en": "honey",
+   "de": "Honig",
+   "sign": "eeor",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 32,
+   "en": "illness",
+   "de": "Krankheit",
+   "sign": "oaiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 33,
+   "en": "oil",
+   "de": "Öl",
+   "sign": "oy",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 34,
+   "en": "ulcer",
+   "de": "Geschwür",
+   "sign": "eos",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 35,
+   "en": "weight",
+   "de": "Lot",
+   "sign": "odar",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 36,
+   "en": "white",
+   "de": "weiß",
+   "sign": "aiiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 37,
+   "en": "wash",
+   "de": "waschen",
+   "sign": "e",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 38,
+   "en": "pain",
+   "de": "Schmerz, Weh",
+   "sign": "ydy",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 39,
+   "en": "brings on",
+   "de": "bringen",
+   "sign": "eeey",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 40,
+   "en": "colour",
+   "de": "Farbe",
+   "sign": "odain",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 41,
+   "en": "vinegar",
+   "de": "Essig",
+   "sign": "ydaiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 42,
+   "en": "stomach",
+   "de": "Magen",
+   "sign": "aiir",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 43,
+   "en": "stone",
+   "de": "Stein",
+   "sign": "aldy",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 44,
+   "en": "cleanses",
+   "de": "reinigen",
+   "sign": "ees",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 45,
+   "en": "belly",
+   "de": "Bauch",
+   "sign": "oldaiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 46,
+   "en": "eye",
+   "de": "Auge",
+   "sign": "olol",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 47,
+   "en": "sugar",
+   "de": "Zucker",
+   "sign": "ols",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 48,
+   "en": "poison",
+   "de": "Gift",
+   "sign": "yd",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 49,
+   "en": "wound",
+   "de": "Wunde",
+   "sign": "eeody",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 50,
+   "en": "smell",
+   "de": "Geruch",
+   "sign": "eeol",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 51,
+   "en": "plaster",
+   "de": "Pflaster",
+   "sign": "eodaiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 52,
+   "en": "bind",
+   "de": "binden",
+   "sign": "odam",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 53,
+   "en": "urine",
+   "de": "Harn",
+   "sign": "olor",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 54,
+   "en": "harms",
+   "de": "schaden",
+   "sign": "ordy",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 55,
+   "en": "beast",
+   "de": "Tier",
+   "sign": "eain",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 56,
+   "en": "stalk",
+   "de": "Stengel",
+   "sign": "eeaiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 57,
+   "en": "small",
+   "de": "klein",
+   "sign": "eees",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 58,
+   "en": "spleen",
+   "de": "Milz",
+   "sign": "eeo",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 59,
+   "en": "head",
+   "de": "Haupt",
+   "sign": "eodar",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 60,
+   "en": "skin",
+   "de": "Haut",
+   "sign": "als",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 61,
+   "en": "fruit",
+   "de": "Frucht",
+   "sign": "aly",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 62,
+   "en": "child",
+   "de": "Kind",
+   "sign": "ary",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 63,
+   "en": "wood",
+   "de": "Holz, Baum",
+   "sign": "eal",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 64,
+   "en": "blood",
+   "de": "Blut",
+   "sign": "eodal",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 65,
+   "en": "stops",
+   "de": "stopfen",
+   "sign": "es",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 66,
+   "en": "swelling",
+   "de": "Geschwulst",
+   "sign": "odol",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 67,
+   "en": "draws out",
+   "de": "ziehen",
+   "sign": "og",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 68,
+   "en": "softens",
+   "de": "weichen",
+   "sign": "oiiin",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 69,
+   "en": "womb",
+   "de": "Mutter",
+   "sign": "oldar",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 70,
+   "en": "flour",
+   "de": "Mehl",
+   "sign": "on",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 71,
+   "en": "mouth",
+   "de": "Mund",
+   "sign": "oor",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 72,
+   "en": "black",
+   "de": "schwarz",
+   "sign": "orain",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 73,
+   "en": "liver",
+   "de": "Leber",
+   "sign": "a",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 74,
+   "en": "green",
+   "de": "grün",
+   "sign": "aiim",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 75,
+   "en": "old",
+   "de": "alt",
+   "sign": "aim",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 76,
+   "en": "red",
+   "de": "rot",
+   "sign": "ean",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 77,
+   "en": "flux",
+   "de": "Fluss",
+   "sign": "eod",
+   "whole": false,
+   "y": "",
+   "o": ""
+  },
+  {
+   "n": 78,
+   "en": "flesh",
+   "de": "Fleisch",
+   "sign": "eodam",
+   "whole": false,
+   "y": "",
+   "o": ""
+  }
+ ],
+ "fill": {
+  "sign": "y",
+  "y": "d",
+  "o": "ch"
+ },
+ "fronts": {
+  "para|e": [
+   "pch",
+   "ksh",
+   "f",
+   "pch",
+   "p",
+   "k",
+   "tsh",
+   "fch",
+   "opch",
+   "pch",
+   "pch"
+  ],
+  "para|rest": [
+   "k",
+   "ksh",
+   "f",
+   "k",
+   "pch",
+   "p",
+   "tsh",
+   "fch",
+   "qot",
+   "k",
+   "k"
+  ],
+  "line|e": [
+   "qok",
+   "qotch",
+   "yk",
+   "qok",
+   "ych",
+   "dch",
+   "okch",
+   "chok",
+   "yt",
+   "qok",
+   "qok"
+  ],
+  "line|rest": [
+   "",
+   "qotch",
+   "ych",
+   "",
+   "d",
+   "sh",
+   "s",
+   "dch",
+   "qot",
+   "",
+   ""
+  ],
+  "y|e": [
+   "ch",
+   "cth",
+   "ok",
+   "ch",
+   "sh",
+   "k",
+   "t",
+   "kch",
+   "ksh",
+   "ch",
+   "ch"
+  ],
+  "y|rest": [
+   "ch",
+   "k",
+   "kch",
+   "ch",
+   "sh",
+   "d",
+   "cth",
+   "",
+   "qok",
+   "ch",
+   "ch"
+  ],
+  "n|e": [
+   "ch",
+   "ok",
+   "chok",
+   "ch",
+   "cth",
+   "sh",
+   "ckh",
+   "qok",
+   "yk",
+   "ch",
+   "ch"
+  ],
+  "n|rest": [
+   "ch",
+   "",
+   "qotch",
+   "ch",
+   "cth",
+   "d",
+   "sh",
+   "ot",
+   "q",
+   "ch",
+   "ch"
+  ],
+  "r|e": [
+   "ch",
+   "ch",
+   "cth",
+   "ch",
+   "ch",
+   "sh",
+   "sh",
+   "ok",
+   "okch",
+   "ch",
+   "ch"
+  ],
+  "r|rest": [
+   "ch",
+   "cth",
+   "ot",
+   "ch",
+   "sh",
+   "",
+   "d",
+   "ok",
+   "yt",
+   "ch",
+   "ch"
+  ],
+  "l|e": [
+   "ch",
+   "ok",
+   "chok",
+   "ch",
+   "sh",
+   "ch",
+   "cth",
+   "dch",
+   "k",
+   "ch",
+   "ch"
+  ],
+  "l|rest": [
+   "ch",
+   "cth",
+   "s",
+   "ch",
+   "",
+   "d",
+   "sh",
+   "ok",
+   "ot",
+   "ch",
+   "ch"
+  ],
+  "other|e": [
+   "ch",
+   "ok",
+   "ckh",
+   "ch",
+   "k",
+   "sh",
+   "ch",
+   "okch",
+   "cph",
+   "ch",
+   "ch"
+  ],
+  "other|rest": [
+   "",
+   "cth",
+   "k",
+   "",
+   "d",
+   "ch",
+   "sh",
+   "ot",
+   "kch",
+   "",
+   ""
+  ]
+ },
+ "passage": [
+  "big",
+  "stalk",
+  "small",
+  "leaf",
+  "white",
+  "flower",
+  "flower",
+  "take",
+  "hot",
+  "dry",
+  "degree",
+  "softens",
+  "boil",
+  "water",
+  "lay on",
+  "ulcer",
+  "softens",
+  "softens",
+  "pain",
+  "removes",
+  "lay on",
+  "wine",
+  "drink",
+  "strengthens",
+  "removes",
+  "pound",
+  "mix",
+  "honey",
+  "take",
+  "brings on",
+  "removes",
+  "cleanses",
+  "person",
+  "belly",
+  "head",
+  "strengthens"
+ ],
+ "title": "Camomilla camillenblomen Cap̄. Cap̄. lxxxiiij"
+}

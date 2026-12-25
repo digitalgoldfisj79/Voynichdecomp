@@ -1,0 +1,5 @@
+new_both         2.15 (SD 0.20, n 5)
+old_both         2.33 (SD 0.21, n 5)
+new_head         2.35 (SD 0.09, n 5)
+base             3.09 (SD 0.14, n 5)
+new_tail         3.45 (SD 0.06, n 5)

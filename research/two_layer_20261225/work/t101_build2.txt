@@ -1,0 +1,22 @@
+herbalB own_012: read back 100.0% cells 257 fixed share 0.0% again 0.0% | types 1067 once 54.5% top 4.20% top70 41.5% per1000 0.504 | place 0.178 join
+herbalB rank_000: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1047 once 56.2% top 5.22% top70 42.7% per1000 0.489 | place 0.162 joi
+herbalB rank_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1032 once 54.6% top 5.25% top70 43.1% per1000 0.490 | place 0.157 joi
+herbalB match_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1016 once 53.8% top 5.26% top70 44.0% per1000 0.480 | place 0.164 jo
+herbalB match_102: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1002 once 56.0% top 4.88% top70 46.3% per1000 0.472 | place 0.161 jo
+herbalB match_021: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1031 once 54.8% top 4.89% top70 43.3% per1000 0.488 | place 0.158 jo
+herbalB match_120: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 981 once 54.6% top 4.95% top70 46.8% per1000 0.459 | place 0.152 joi
+herbalB match_201: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 968 once 55.7% top 5.08% top70 47.5% per1000 0.445 | place 0.160 joi
+herbalB match_210: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 982 once 54.3% top 5.37% top70 46.2% per1000 0.459 | place 0.162 joi
+herbalB match_ownfronts_012: read back 100.0% cells 257 fixed share 0.0% again 0.0% | types 1093 once 53.0% top 5.27% top70 38.8% per1000 0.520 | plac
+herbalB list_strip_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1019 once 54.6% top 5.45% top70 44.8% per1000 0.477 | place 0.1
+herbalB list_ownfronts_012: read back 100.0% cells 257 fixed share 0.0% again 0.0% | types 1087 once 54.0% top 5.48% top70 40.4% per1000 0.512 | place
+herbalB list_reorder_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1024 once 54.4% top 5.08% top70 44.6% per1000 0.482 | place 0
+herbalB list_own_012: read back 100.0% cells 257 fixed share 0.0% again 0.0% | types 1124 once 54.4% top 3.83% top70 39.8% per1000 0.522 | place 0.178
+stars list_strip_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1929 once 48.9% top 5.22% top70 42.1% per1000 0.489 | place 0.166
+stars list_ownfronts_012: read back 100.0% cells 287 fixed share 0.0% again 0.0% | types 2002 once 48.0% top 6.24% top70 40.5% per1000 0.508 | place 0
+stars list_reorder_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1917 once 49.4% top 5.32% top70 42.0% per1000 0.487 | place 0.1
+stars list_own_012: read back 100.0% cells 287 fixed share 0.0% again 0.0% | types 2039 once 49.0% top 4.31% top70 40.8% per1000 0.506 | place 0.196 j
+bathing list_strip_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1406 once 50.5% top 5.27% top70 42.4% per1000 0.485 | place 0.1
+bathing list_ownfronts_012: read back 100.0% cells 263 fixed share 0.0% again 0.0% | types 1486 once 51.0% top 4.98% top70 40.5% per1000 0.499 | place
+bathing list_reorder_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1414 once 49.4% top 5.20% top70 41.9% per1000 0.489 | place 0
+bathing list_own_012: read back 100.0% cells 263 fixed share 0.0% again 0.0% | types 1499 once 51.1% top 4.79% top70 40.4% per1000 0.502 | place 0.116

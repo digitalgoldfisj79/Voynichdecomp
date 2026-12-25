@@ -1,0 +1,6 @@
+rows: ['join', 'line', 'types', 'one-offs', 'length', 'pairing']
+present      rows 6 [0.75, 1.1, 0.89, 0.79, 0.98, 0.74] | types+one-offs 0.839 | classifier 60 0.554 (0.105) | cells 258 | glances 1.92 | read-back 23200/23200 | different fronts 40, never in ms 0.0%
+O7A          rows 6 [0.8, 0.71, 0.9, 0.78, 0.94, 0.65] | types+one-offs 0.844 | classifier 60 0.853 (0.044) | cells 170 | glances 2.50 | read-back 23200/23200 | different fronts 27, never in ms 0.0%
+O7B          rows 6 [0.79, 0.68, 0.92, 0.8, 0.94, 0.51] | types+one-offs 0.856 | classifier 60 0.865 (0.040) | cells 170 | glances 2.50 | read-back 23200/23200 | different fronts 34, never in ms 2.2%
+O14A         rows 6 [0.74, 0.59, 0.92, 0.79, 0.97, 0.61] | types+one-offs 0.855 | classifier 60 0.710 (0.074) | cells 212 | glances 2.57 | read-back 23200/23200 | different fronts 31, never in ms 0.1%
+O14B         rows 6 [0.74, 0.54, 0.93, 0.8, 0.97, 0.62] | types+one-offs 0.866 | classifier 60 0.646 (0.085) | cells 212 | glances 2.57 | read-back 23200/23200 | different fronts 34, never in ms 1.1%

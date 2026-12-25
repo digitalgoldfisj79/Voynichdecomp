@@ -1,0 +1,12 @@
+silvatico      read back 100.0% cells 312 | types  3488 once 54.4% top 1.83% top70 39.3% per1000 0.503 | place 0.148 join 0.204 para 0.88 long 0.659
+latin          read back 100.0% cells 312 | types  3515 once 54.4% top 1.80% top70 39.2% per1000 0.508 | place 0.150 join 0.205 para 0.88 long 0.650
+verse          read back 100.0% cells 312 | types  3491 once 54.3% top 2.33% top70 40.8% per1000 0.505 | place 0.143 join 0.213 para 0.88 long 0.672
+gart           read back 100.0% cells 312 | types  3197 once 55.3% top 2.19% top70 42.7% per1000 0.473 | place 0.146 join 0.206 para 0.88 long 0.650
+herbal1511     read back 100.0% cells 312 | types  2840 once 54.4% top 2.54% top70 48.2% per1000 0.432 | place 0.146 join 0.211 para 0.88 long 0.660
+latin_s        read back 100.0% cells 312 | types  3332 once 54.2% top 1.96% top70 41.3% per1000 0.492 | place 0.148 join 0.204 para 0.88 long 0.649
+ulm            read back 100.0% cells 312 | types  2326 once 53.9% top 4.60% top70 56.8% per1000 0.363 | place 0.145 join 0.225 para 0.88 long 0.710
+gart_s         read back 100.0% cells 312 | types  3104 once 54.3% top 2.24% top70 43.5% per1000 0.468 | place 0.149 join 0.206 para 0.88 long 0.657
+surgery        read back 100.0% cells 312 | types  2052 once 53.3% top 7.50% top70 63.5% per1000 0.322 | place 0.147 join 0.234 para 0.86 long 0.729
+pfalzpaint     read back 100.0% cells 312 | types  2003 once 53.1% top 3.83% top70 62.5% per1000 0.321 | place 0.145 join 0.240 para 0.88 long 0.700
+health         read back 100.0% cells 312 | types  2523 once 53.7% top 3.06% top70 51.7% per1000 0.398 | place 0.145 join 0.217 para 0.87 long 0.692
+nature         read back 100.0% cells 312 | types  2545 once 53.1% top 2.32% top70 47.8% per1000 0.414 | place 0.148 join 0.216 para 0.88 long 0.649

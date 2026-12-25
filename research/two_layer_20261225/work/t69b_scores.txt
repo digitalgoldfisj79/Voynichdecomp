@@ -1,0 +1,22 @@
+section tables read-back 200880 of 200880
+read-back ours 200880 of 200880 | vords in layout 20088 | pages 68 | texts {'section tables': 10, 'manuscript': 1, 'ours': 10, 'naibbe': 20, 'naibbe later script': 5} | shortest Naibbe text 20845 | later script lengths [33122, 33122, 33122, 33122, 33122]
+measure                          manuscript |  ours, new dice |  section tables (SD) | Naibbe
+character entropy                     3.859 |           3.794 |           3.811 (0.002) | 3.864
+conditional entropy                   1.925 |           1.789 |           1.894 (0.002) | 2.001
+token lengths misplaced               0.000 |           0.045 |           0.036 (0.002) | 0.047
+type lengths misplaced                0.000 |           0.090 |           0.019 (0.005) | 0.063
+commonest vord                        0.022 |           0.014 |           0.014 (0.001) | 0.021
+70 commonest vords                    0.434 |           0.367 |           0.349 (0.002) | 0.433
+different per 1,000                   0.495 |           0.496 |           0.509 (0.002) | 0.560
+different vords in all             4401.000 |        2007.000 |        2906.000 (24.074) | 4522.650
+types seen once                       0.687 |           0.307 |           0.436 (0.008) | 0.497
+tokens found in manuscript            0.996 |           0.909 |           0.871 (0.002) | 0.735
+types found in manuscript             0.982 |           0.643 |           0.531 (0.006) | 0.363
+same vord twice running               0.008 |           0.010 |           0.010 (0.001) | 0.002
+long-range slope                      0.695 |           0.531 |           0.625 (0.015) | 0.540
+place in line, first glyph            0.135 |           0.151 |           0.138 (0.004) | 0.000
+place in line, last glyph             0.058 |          -0.000 |           0.000 (0.000) | 0.000
+paragraph opens with tall sign        0.862 |           0.933 |           0.876 (0.016) | 0.073
+page drift                            0.120 |           0.046 |           0.046 (0.003) | 0.006
+last glyph to next first              0.258 |           0.187 |           0.202 (0.005) | 0.003
+classifier {'section tables': 0.924, 'ours': 0.964, 'naibbe': 0.997, 'naibbe later script': 0.999}

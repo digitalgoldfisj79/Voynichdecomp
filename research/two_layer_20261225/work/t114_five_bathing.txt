@@ -1,0 +1,1 @@
+bathing  F_wide                 3.71 (0.19) in2  8 J 3.95 naive 3.54 len [ 0.2  0.1 -0.6] notes 31% cells 340 | endings used:+15.4 fronts used:+9.8 b.common vords:+9.4 different vords:+7.1 place, last glyph:+6.1 tie front-ending:-5.0 last glyph to next first:-4.4 lean endings:+3.9 b.common fronts:+3.7 vord lengths:+3.5

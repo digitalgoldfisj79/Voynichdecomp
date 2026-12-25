@@ -1,0 +1,11 @@
+
+== pharma: 224 label vords | joined share p 0.25 (from the other groups [np.float64(0.15), np.float64(0.18), np.float64(0.42)]) | plain pieces [('s', 45), ('ol', 42), ('or', 35), ('dal', 24), ('dar', 22), ('dol', 18), ('o', 15), ('dy', 14)]
+null 0.497 SD 0.035, 95% point 0.551
+R0 as text                         AUC 0.861 (SD 0.012)  | opens o 21% q 14% | glyphs 4.57 | types/vord 0.70 | e.g. cheol qokol sholdy okal ctheey sheey teesody olchor deeeo
+R1 fixed start (after -n, -r)      AUC 0.865 (SD 0.014)  | opens o 26% q 8% | glyphs 4.40 | types/vord 0.69 | e.g. shey dos ckheey al ykeey cheeey cphey chol opaiin
+R2 label start                     AUC 0.774 (SD 0.015)  | opens o 68% q 2% | glyphs 5.18 | types/vord 0.73 | e.g. okarolg okey otoshodaiir okey lchy ytchaiin oty ochoy okshald
+R3 label start, no common signs    AUC 0.737 (SD 0.015)  | opens o 66% q 1% | glyphs 6.27 | types/vord 0.88 | e.g. okeeor okoeey otoaiin okead dydar okom okchdory okeeor dain
+R4 label start, joined             AUC 0.742 (SD 0.022)  | opens o 68% q 2% | glyphs 5.70 | types/vord 0.83 | e.g. okeo orcheodydy okeoddal ykeolddal dy ypody otocheeydor orcheey octheeeosal
+R5 other labels as they are        AUC 0.658 (SD 0.020)  | opens o 69% q 1% | glyphs 5.52 | types/vord 0.68 | e.g. tol rkal okeody todaraiily okody doiir okoldy oty okolshy
+real labels: opens o 54% q 0% | glyphs 5.66 | types/vord 0.93 | commonest 15 text signs carry 33% of labels, 70% of text | label vords also in any paragraph text 46%
+join check: 214 vords; split into two common vords 39.7% | text matched, by vord 45.9% (SD 3.1%, ratio -2.0) | text matched, by type 32.3% (SD 3.1%, ratio +2.4)

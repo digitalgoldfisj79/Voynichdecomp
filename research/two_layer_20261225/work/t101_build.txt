@@ -1,0 +1,30 @@
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+AssertionError: halves differ
+bathing own_012: read back 100.0% cells 263 fixed share 0.0% again 0.0% | types 1362 once 52.3% top 4.73% top70 46.8% per1000 0.453 | place 0.114 join 0.253 para 0.78 twice 1.20%
+bathing rank_000: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1405 once 50.4% top 5.20% top70 42.1% per1000 0.490 | place 0.162 join 0.229 para 0.96 twice 0.47%
+bathing rank_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1344 once 51.0% top 4.87% top70 46.1% per1000 0.454 | place 0.162 join 0.231 para 0.97 twice 1.34%
+bathing match_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1363 once 50.5% top 4.95% top70 45.5% per1000 0.459 | place 0.156 join 0.226 para 0.97 twice 1.27%
+bathing match_021: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1341 once 51.3% top 5.11% top70 45.7% per1000 0.460 | place 0.156 join 0.226 para 0.95 twice 0.73%
+bathing match_102: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1340 once 51.0% top 5.00% top70 46.3% per1000 0.454 | place 0.161 join 0.234 para 0.96 twice 1.37%
+bathing match_120: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1387 once 49.7% top 4.97% top70 42.8% per1000 0.483 | place 0.153 join 0.222 para 0.97 twice 0.58%
+bathing match_201: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1363 once 51.0% top 4.95% top70 45.7% per1000 0.463 | place 0.151 join 0.218 para 0.96 twice 0.85%
+bathing match_210: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1395 once 49.2% top 5.22% top70 43.1% per1000 0.485 | place 0.155 join 0.212 para 0.96 twice 0.58%
+bathing match_ownfronts_012: read back 100.0% cells 263 fixed share 0.0% again 0.0% | types 1370 once 50.8% top 4.67% top70 45.1% per1000 0.461 | place 0.122 join 0.247 para 0.72 twice 1.20%
+stars own_012: read back 100.0% cells 287 fixed share 0.0% again 0.0% | types 1917 once 50.2% top 4.77% top70 45.4% per1000 0.470 | place 0.193 join 0.241 para 0.88 twice 0.86%
+stars rank_000: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1882 once 48.6% top 5.30% top70 42.0% per1000 0.484 | place 0.167 join 0.219 para 0.96 twice 0.52%
+stars rank_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1824 once 49.1% top 5.15% top70 45.9% per1000 0.461 | place 0.165 join 0.228 para 0.97 twice 0.80%
+stars match_021: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1823 once 49.6% top 5.23% top70 45.7% per1000 0.451 | place 0.170 join 0.230 para 0.96 twice 1.19%
+stars match_012: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1833 once 49.2% top 5.04% top70 45.1% per1000 0.464 | place 0.163 join 0.224 para 0.96 twice 0.81%
+stars match_102: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1910 once 48.6% top 5.10% top70 42.4% per1000 0.489 | place 0.168 join 0.226 para 0.95 twice 0.44%
+stars match_120: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1814 once 49.3% top 5.19% top70 46.1% per1000 0.452 | place 0.164 join 0.234 para 0.97 twice 1.22%
+stars match_201: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1904 once 49.4% top 5.01% top70 42.2% per1000 0.488 | place 0.169 join 0.216 para 0.96 twice 0.51%
+stars match_210: read back 100.0% cells 306 fixed share 0.0% again 0.0% | types 1836 once 48.9% top 5.08% top70 45.6% per1000 0.461 | place 0.167 join 0.230 para 0.97 twice 0.80%
+stars match_ownfronts_012: read back 100.0% cells 287 fixed share 0.0% again 0.0% | types 1917 once 48.5% top 6.49% top70 43.4% per1000 0.483 | place 0.197 join 0.216 para 0.88 twice 0.77%

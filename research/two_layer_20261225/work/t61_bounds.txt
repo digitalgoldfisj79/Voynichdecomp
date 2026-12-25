@@ -1,0 +1,13 @@
+zodiac   n 291 (null SD 0.033, 95% point 0.548) | as text 0.795 | b1 same first glyph 0.708 | b2 same first two 0.663 | b3 same first glyph, rare as likely 0.667
+         b4 common signs: labels 39.2%, matched text 54.6% (SD 3.0%, ratio -5.2)
+bathing  n 108 (null SD 0.056, 95% point 0.566) | as text 0.862 | b1 same first glyph 0.711 | b2 same first two 0.640 | b3 same first glyph, rare as likely 0.668
+         b4 common signs: labels 57.4%, matched text 85.1% (SD 3.4%, ratio -8.2)
+stars    n 71 (null SD 0.069, 95% point 0.613) | as text 0.839 | b1 same first glyph 0.720 | b2 same first two 0.661 | b3 same first glyph, rare as likely 0.580
+         b4 common signs: labels 43.7%, matched text 71.6% (SD 5.4%, ratio -5.2)
+pharma   n 224 (null SD 0.037, 95% point 0.538) | as text 0.859 | b1 same first glyph 0.793 | b2 same first two 0.753 | b3 same first glyph, rare as likely 0.655
+         b4 common signs: labels 32.6%, matched text 66.1% (SD 3.3%, ratio -10.3)
+b5 containers: n 36, opens o 53%, front ok/ot 31%, glyphs 6.69, different 1.00 
+   fragments:  n 188, opens o 54%, front ok/ot 27%, glyphs 5.46, different 0.93 
+   length difference +1.24 glyphs, null SD 0.30, ratio +4.2 | [('ok', 7), ('ot', 4), ('k', 4), ('d', 3), ('', 3), ('op', 2)] [('ot', 27), ('', 26), ('ok', 24), ('s', 16), ('d', 11), ('ch', 10), ('opch', 6), ('otok', 3)]
+b6 pharma labels: different signs 126 of 224 | used once 95 | label vords whose sign is found in paragraph text anywhere 79% | commonest [('y', 26), ('ol', 11), ('or', 8), ('ar', 6), ('oldy', 6), ('ary', 5), ('eor', 5), ('os', 5), ('al', 4), ('am', 4)]
+same number of pharma text vords: different signs 63.515

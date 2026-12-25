@@ -1,0 +1,4 @@
+L150_5 read back 100.0% cells 358 | types  4156 once 56.8% top 1.65% top70 36.2% per1000 0.548 | place 0.148 join 0.202 para 0.87 long 0.654 H1 3.813 H2 1.951 typelen 5.99 usual 16.1%
+L150_4 read back 100.0% cells 358 | types  3985 once 57.1% top 1.86% top70 39.9% per1000 0.518 | place 0.176 join 0.201 para 0.89 long 0.680 H1 3.812 H2 1.929 typelen 5.97 usual 23.7%
+L104_4 read back 100.0% cells 312 | types  3437 once 55.2% top 2.07% top70 43.2% per1000 0.479 | place 0.176 join 0.208 para 0.90 long 0.670 H1 3.813 H2 1.878 typelen 5.90 usual 25.9%
+L104_5 read back 100.0% cells 312 | types  3577 once 54.9% top 1.79% top70 39.4% per1000 0.507 | place 0.150 join 0.202 para 0.88 long 0.650 H1 3.813 H2 1.902 typelen 5.90 usual 17.2%

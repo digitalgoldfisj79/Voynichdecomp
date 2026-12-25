@@ -1,0 +1,14 @@
+herbal A endings (daiin on its own)        kinds   437 | top 1 19.4% top 5 51% top 10 68% top 20 80% top 52 90% top 104 94% | top 10 as share of top 104 72%
+my old merged concepts                     kinds   104 | top 1 6.4% top 5 23% top 10 40% top 20 59% top 52 85% top 104 100% | top 10 as share of top 104 40%
+GART 1487 full, content words              kinds  1606 | top 1 3.2% top 5 12% top 10 20% top 20 32% top 52 50% top 104 65% | top 10 as share of top 104 31%
+GART 1487 full, every word                 kinds  2159 | top 1 13.1% top 5 32% top 10 39% top 20 48% top 52 63% top 104 75% | top 10 as share of top 104 53%
+     commonest [('der', '13.1%'), ('und', '7.2%'), ('sein', '4.3%'), ('dasz', '3.9%'), ('in', '3.0%'), ('ein', '2.0%'), ('dieser', '1.9%'), ('mit', '1.5%')] same word twice running 0.9% | top 104 covers 62% of all words in the book
+Herbal 1511, content words                 kinds   847 | top 1 3.5% top 5 13% top 10 23% top 20 35% top 52 53% top 104 68% | top 10 as share of top 104 34%
+Herbal 1511, every word                    kinds  1077 | top 1 12.2% top 5 32% top 10 40% top 20 50% top 52 66% top 104 77% | top 10 as share of top 104 52%
+     commonest [('der', '12.2%'), ('und', '8.9%'), ('ein', '4.1%'), ('er', '3.8%'), ('sein', '2.6%'), ('dieser', '2.2%'), ('mit', '2.1%'), ('der[GD01616]', '1.6%')] same word twice running 0.9% | top 104 covers 64% of all words in the book
+Breslau, content words                     kinds  1084 | top 1 3.4% top 5 12% top 10 20% top 20 31% top 52 52% top 104 68% | top 10 as share of top 104 29%
+Breslau, every word                        kinds  1378 | top 1 9.5% top 5 29% top 10 42% top 20 54% top 52 69% top 104 81% | top 10 as share of top 104 52%
+     commonest [('der', '9.5%'), ('und', '8.2%'), ('dasz', '4.4%'), ('sein', '4.3%'), ('von', '2.7%'), ('ein', '2.6%'), ('mit', '2.6%'), ('in', '2.5%')] same word twice running 1.3% | top 104 covers 64% of all words in the book
+Admont, content words                      kinds   809 | top 1 5.5% top 5 14% top 10 21% top 20 32% top 52 51% top 104 67% | top 10 as share of top 104 32%
+Admont, every word                         kinds  1066 | top 1 12.4% top 5 31% top 10 42% top 20 52% top 52 67% top 104 78% | top 10 as share of top 104 53%
+     commonest [('der', '12.4%'), ('und', '7.5%'), ('dasz', '5.1%'), ('ein', '3.3%'), ('sein', '3.1%'), ('so', '2.7%'), ('in', '2.4%'), ('er', '1.9%')] same word twice running 0.9% | top 104 covers 71% of all words in the book

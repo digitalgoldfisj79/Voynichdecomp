@@ -1,0 +1,105 @@
+concept on sheet,sign,count I used,full Gart total,words inside (full Gart/1485/1511)
+admin/take,daiin,430,1088,nutzen 628/166/129; nehmen 460/82/83
+part/herb,o,247,800,kraut 800/120/114; kräuter 0/8/1
+med/heat,ol,285,666,heisz 317/63/62; hitze 162/32/27; warm 127/18/24; hitzig 60/16/9; wärme 0/7/0
+prep/Combine ingredients,aiin,247,635,mischen 422/101/1; vermengen 139/15/6; vermischen 40/13/0; mengen 34/3/138; untermischen 0/1/0
+prep/Cook or decoct,or,262,610,sieden 594/91/165; kochen 16/3/0
+part/root,ey,244,587,wurzel 536/80/163; wurz 51/2/1; eppichwurzel 0/1/1; fenchelwurzel 0/1/0; kerbelwurzel 0/1/0; swertelnwurzel 0/1/0; ibyschwurzel 0/0/2; ybischwurzel 0/0/2; ybyschwurzel 0/0/2; alantwurzel 0/0/3
+admin/drink,y,329,534,trinken 473/92/151; trank 29/10/15; trunk 18/0/0; getränk 14/0/0; drank 0/1/0; drunk 0/0/6
+medium/wine,eey,223,499,wein 499/79/144
+admin/apply,eor,142,495,legen 495/79/125
+prep/Divide solids,ar,233,493,stoszen 229/52/53; pulver 134/26/34; pulvern 119/15/39; reiben 11/4/0; zuostoszen 0/1/0; zerreiben 0/3/0; zerknischen 0/1/0; zerknisten 0/1/0; zerknüssen 0/1/0; krebsaugenpulver 0/1/0
+medium/water,ody,174,477,wasser 458/61/86; rosenwasser 10/8/0; regenwasser 6/1/2; gerstenwasser 1/2/0; eppichwasser 1/1/1; rettichwasser 1/1/0; fenchelwasser 0/1/0; endivienwasser 0/1/0; kürbiswasser 0/3/0
+part/juice,ain,152,460,saft 448/45/77; wegerichsaft 6/0/0; wermutsaft 4/1/0; rautensaft 2/1/0; brambernsaft 0/1/0; byngelkrutsaft 0/1/0; endiviensaft 0/1/0; fenchelsamensaft 0/1/0; hanfkrautsaft 0/1/0; hirzungsaft 0/1/0; hußwuortzsaft 0/1/0; isopsaft 0/1/0; koriandersaft 0/1/0; kürbiszsaft 0/1/0; liquiriciensaft 0/1/0; nuszläufensaft 0/1/0; schelwuortzsaft 0/1/0; selbensaft 0/1/0; sonnenwirbelsaft 0/1/0; wegbreitesaft 0/1/0
+part/seed,eol,151,423,same 398/75/47; magsame 12/1/0; fenchelsammen 10/1/0; senffsame 3/1/0; bilsensame 0/1/0; hanfsame 0/1/0; leinsamen 0/1/0; rautensame 0/1/0; wegbreitsamen 0/1/0
+part/leaf,al,156,397,blatt 397/75/62; buchsbaumblatt 0/1/0; kohlblatt 0/1/0; kolenblatt 0/1/0; kürbiszblatt 0/1/0; mandelbaumblatt 0/1/0; mulberenblatt 0/1/0; qwiddenbaumblatt 0/1/0; nuszlaub 0/1/0
+admin/smear,om,105,359,streichen 114/20/17; schmieren 105/24/29; salben 105/1/0; bestreichen 35/3/5
+admin/eat,os,104,345,essen 284/70/54; kost 37/6/0; speise 24/6/0
+med/cold,s,126,321,kalt 231/59/48; kälte 90/13/6
+med/body,oiin,109,302,leib 302/59/50
+med/female,odaiin,111,239,frau 233/47/65; weib 6/2/0
+part/flower,am,143,228,blume 228/58/57; kamillenblume 0/16/0; lavendelblume 0/1/0; rutenblume 0/1/0; kornblume 0/1/3; rittersblume 0/2/0; muscatenblume 0/4/0; muskatblume 0/1/0
+medium/oil,air,88,210,öl 208/19/29; leinöl 2/1/0; baumöl 0/9/17; rosenöl 0/6/0; dillöl 0/0/3; kamillenöl 0/1/0; bittermandelöl 0/1/0
+med/pain,eo,95,201,weh 147/14/20; schmerz 49/11/7; pein 3/1/4; schmerzen 1/2/0; zahnweh 1/3/0; hauptweh 0/9/0; heubtwehthum 0/1/0; zähnewehtum 0/2/0; fuszwehtum 0/1/0; augenwehtum 0/1/0
+medium/honey,oldy,89,194,honig 194/50/40
+med/humour,an,101,192,feuchtung 113/39/14; feuchtigkeit 79/19/26
+med/stomach,od,92,191,magen 191/57/32
+medium/vinegar,odal,64,187,essich 187/28/34
+med/ulcer,ydy,49,164,geschwür 164/30/29
+part/fruit,eaiin,67,163,frucht 163/58/10
+admin/poultice,ory,60,138,pflaster 136/29/28; pflastern 2/0/0; ziehpflaster 0/1/0
+med/eye,eos,53,136,auge 136/26/24; augenwehtum 0/1/0
+med/abdomen,eeol,32,135,bauch 135/16/16
+med/wound,aiir,40,134,wunde 127/5/27; wunden 5/0/3; wund 2/0/0; verwunden 0/2/0
+med/stone,oly,66,128,stein 128/26/39; steinlein 0/1/0
+med/limb,ear,85,127,glied 127/36/40; gliegen 0/0/4
+med/blood,oy,54,125,blut 88/22/4; geblüt 37/11/6; geblut 0/6/2
+med/head,eody,79,119,haupt 119/37/22; hauptweh 0/9/0; heubtwehthum 0/1/0
+admin/wash,e,49,112,waschen 106/19/39; zwagen 6/2/0
+med/mouth,ees,39,110,mund 106/26/13; maul 4/2/0
+med/liver,ydaiin,40,109,leber 109/21/16; lebersüchtig 0/3/0
+med/spleen,eeey,44,105,milz 105/17/25
+med/urine,oaiin,57,102,harn 94/18/5; harnen 5/6/20; seich 3/5/3
+med/poison,eeor,59,99,vergift 38/3/22; vergiftig 21/8/10; giftig 20/4/0; gift 20/1/3
+part/stalk,odain,42,98,stengel 55/14/8; stamm 43/14/4; stiel 0/1/0; fenchelstamm 0/1/0
+part/resin,ordy,31,98,gummi 91/22/10; harz 7/1/0
+med/heart,aldy,39,92,herz 92/29/10
+med/flux,olol,36,90,flusz 90/22/11
+med/skin,ols,36,90,haut 90/13/22
+part/bark,odar,53,87,rinde 87/40/13
+med/swelling,oldaiin,38,87,geschwulst 61/10/0; zerschwellen 15/4/0; schwellen 11/1/21; erswollen 0/0/2
+med/child,eain,29,85,kind 85/13/21
+med/chest,aly,25,84,brust 84/25/0
+medium/sugar,aiiin,52,82,zucker 80/22/22; tzucker 2/0/6; zuckerkand 0/1/0; rosenzucker 0/1/0
+medium/milk,alody,14,75,milch 75/2/11; frauwenmilch 0/1/0
+admin/give,eas,11,74,geben 74/13/9
+med/nose,ydal,15,68,nase 68/11/1; nasenloch 0/3/0
+med/loins,eeody,35,67,lende 67/19/14
+med/bladder,oldar,20,66,blase 66/18/2
+med/throat,olor,32,64,hals 34/2/10; kehle 30/6/3
+med/ear,aim,18,64,ohr 64/8/10
+med/worms,eees,28,62,wurm 58/5/16; spulwurm 4/1/1; haarwurm 0/1/0
+admin/fumigate,oees,16,60,rauch 60/5/10
+prep/Dry,a,20,57,dorren 28/8/0; trocknen 25/4/2; verdorren 3/1/0; dörren 1/1/0; getrocknen 0/1/0
+medium/flour,yd,36,53,mehl 53/13/11
+med/digestion,ary,25,53,verdauen 53/21/3; dauung 0/1/0
+med/sleep,oar,17,53,schlafen 33/11/6; schlaf 20/0/0
+med/birth,aiim,18,52,geburt 39/7/2; gebären 13/3/6
+med/cough,es,22,51,husten 51/17/0
+med/gout,eeo,27,49,gegicht 44/7/7; gicht 5/0/8
+admin/bind,eodar,26,48,hängen 30/8/9; binden 18/3/5
+med/brain,eodaiin,32,44,hirn 44/14/4; gebregen 0/0/6; bregen 0/0/6
+med/foot,eog,17,44,fusz 44/7/2; fuszwehtum 0/1/0
+medium/salt,aiidy,15,44,salz 44/4/11
+medium/egg,oraiin,16,43,ei 43/3/6; eiweisz 0/2/0; eidotter 0/1/0
+med/phlegm,aral,13,43,schleim 43/3/2; flegma 0/5/0
+prep/burn,als,26,41,brennen 32/4/17; asche 9/2/4
+admin/smell,osy,15,41,riechen 38/11/0; rauchen 3/5/0
+med/lung,ean,18,40,lunge 40/9/6; lungensiechtig 0/1/0
+prep/gather,eodal,23,37,sammeln 37/20/3
+prep/Soak or extract,oiiin,22,37,seihen 14/6/1; netzen 12/1/0; nätzen 10/1/2; beizen 1/3/0; abseihen 0/1/0; pressen 0/1/0
+med/tooth,ady,15,37,zahn 36/5/1; zahnweh 1/3/0; zähnewehtum 0/2/0
+med/fever,eam,12,35,fieber 35/6/6
+medium/syrup,og,22,34,syropel 27/10/1; sirup 7/4/2; syrop 0/4/1
+med/scabies,olody,16,33,grind 25/0/2; raude 5/0/0; räudig 3/1/0; räudigkeit 0/1/0
+med/asthma,oiir,16,32,keichen 32/8/1; keuchen 0/6/1
+med/dropsy,eodam,17,31,wassersucht 17/1/11; wassersüchtig 14/3/2
+part/nut,eeaiin,29,29,nusz 28/23/0; haselnusz 1/4/0; hasellnusz 0/2/0; welschnusz 0/2/0
+med/face,alor,13,29,antlitz 23/10/0; angesicht 6/3/0
+med/bone,arom,12,29,bein 29/1/11
+med/wind,aram,13,27,wind 27/7/24
+med/vein,eal,23,25,ader 25/6/15
+med/jaundice,odol,22,24,gelbsucht 24/5/12; gelbsüchtig 0/2/0
+med/plague,oor,20,24,pestilenz 24/11/7
+med/sweat,odan,17,23,schwitzen 23/1/7; schweisz 0/6/3
+med/bowel,olo,16,23,darm 14/4/7; gedärm 7/2/1; gedarm 2/2/0
+med/spots,ald,14,23,fleck 23/11/2; gryntenfleck 0/1/0
+med/stool,eod,18,22,stuhlgang 22/8/0; stoelgang 0/0/4
+med/paralysis,eeodol,11,21,lahm 20/4/1; lähme 1/1/0; leme 0/5/0
+medium/mead,oror,16,9,honigwasser 9/9/0; hoynichwasser 0/0/7
+medium/butter,ariin,13,8,butter 8/14/0
+med/menses,odam,32,0,
+med/leprosy,on,20,0,aussetzig 0/5/0; aussetzigkeit 0/4/0
+med/womb,orain,20,0,
+prep/heat,ais,15,0,wärmen 0/6/1; erwärmen 0/4/3
+med/falling-sickness,eeb,11,0,

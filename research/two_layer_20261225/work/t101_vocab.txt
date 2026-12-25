@@ -1,0 +1,5 @@
+single words same topic [np.float64(0.29), np.float64(0.44), np.float64(0.44), np.float64(0.43), np.float64(0.48), np.float64(0.56), np.float64(0.46)] median 0.444 | different topic median 0.604 range 0.378 0.705
+grouped properties same topic [np.float64(0.11), np.float64(0.18), np.float64(0.2), np.float64(0.18), np.float64(0.24), np.float64(0.36), np.float64(0.23)] median 0.204 | different topic median 0.334 range 0.147 0.439
+endings herbalB stars 0.082
+endings herbalB bathing 0.133
+endings stars bathing 0.108

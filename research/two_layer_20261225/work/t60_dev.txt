@@ -1,0 +1,7 @@
+half B only: 19 chunks of 60 | manuscript -y: n 187, fronts 105, bare y or dy 10%
+small words  old  S11: rows 3 out ['types', 'length', 'pairing'] | classifier 0.906 (SD 0.039) | [0.67, 1.08, 0.69, 0.77, 0.89, 0.0] | cells 273 | read-back 23200/23200 | -y: n 235, fronts 21, bare 41%
+small words  y    S11: rows 4 out ['types', 'pairing'] | classifier 0.810 (SD 0.086) | [0.81, 1.03, 0.7, 0.75, 0.94, 0.31] | cells 350 | read-back 23200/23200 | -y: n 235, fronts 38, bare 20%
+small words  y    H18: rows 3 out ['types', 'one-offs', 'pairing'] | classifier 0.819 (SD 0.060) | [0.75, 1.05, 0.73, 0.74, 0.94, 0.22] | cells 399 | read-back 23200/23200 | -y: n 235, fronts 52, bare 14%
+plain        old  S11: rows 6 out [] | classifier 0.535 (SD 0.100) | [0.79, 1.1, 0.88, 0.78, 0.98, 0.71] | cells 258 | read-back 23200/23200 | -y: n 56, fronts 13, bare 39%
+plain        y    S11: rows 6 out [] | classifier 0.662 (SD 0.079) | [0.88, 1.15, 0.87, 0.77, 0.97, 0.8] | cells 335 | read-back 23200/23200 | -y: n 56, fronts 21, bare 18%
+plain        y    H18: rows 6 out [] | classifier 0.669 (SD 0.122) | [0.85, 1.09, 0.88, 0.77, 0.97, 0.73] | cells 384 | read-back 23200/23200 | -y: n 56, fronts 28, bare 14%

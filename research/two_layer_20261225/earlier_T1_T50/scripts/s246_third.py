@@ -1,0 +1,16 @@
+"""T35 step 4: the held-out test of the dip readings on the 258 fresh labels (six pages never labelled before, hashed first).  Frozen before the run: the new reading is 'windows 2' (the two corrected windows on each side of the space), weights from the 503 development labels."""
+import sys; exec(compile(open('/home/claude/scripts/s245_window_dips.py').read().rsplit("if __name__ ==", 1)[0], 's245', 'exec'), globals())
+def frozen():
+    """the chance of a dip at every space: new reading, T34's reading, and one from ink away from the space only"""
+    F, _ = feats(); W = windows(5); ids = [i for i in F if i in W]; A = np.array([np.r_[F[i], W[i]] for i in ids]); mu, sd = np.nanmean(A, 0), np.nanstd(A, 0); Z = np.nan_to_num((A - mu) / sd); at = {i: k for k, i in enumerate(ids)}; Yd = {i: v for i, v in labels().items() if i in at}; k = np.array([at[i] for i in Yd]); y = np.array(list(Yd.values())) / 2; out = {}
+    for nm, s in {'new': [7, 8, 12, 13], 'T34': [0], 'away': [1, 4]}.items(): b = ridge_logit(np.c_[np.ones(len(y)), Z[k][:, s]], y, 1.); out[nm] = dict(zip(ids, 1 / (1 + np.exp(-np.c_[np.ones(len(Z)), Z[:, s]] @ b))))
+    return out
+if __name__ == '__main__':
+    O = frozen(); T = {int(i): v for i, v in json.load(open('work/T35/labels_third.json')).items()}; pg = {int(k): v['f'] for k, v in pickle.load(open('work/T33_inkkey_nodraw.pkl', 'rb')).items()}; assert not set(T) & set(labels()); r = np.random.default_rng(35); print(len(T), 'fresh labels on', len({pg[i] for i in T}), 'pages;', sum(v == 2 for v in T.values()), 'clear,', sum(v == 1 for v in T.values()), 'perhaps'); RES = {}
+    for nm, d in O.items():
+        ids = [i for i in T if i in d]; p = np.array([d[i] for i in ids]); t = np.array([T[i] for i in ids]); m = t != 1; auc = G19['auc'](p[m], (t[m] == 2).astype(int)); bs = []
+        for _ in range(2000): q = r.integers(0, m.sum(), m.sum()); pp, tt = p[m][q], (t[m][q] == 2).astype(int); bs.append(G19['auc'](pp, tt) if 0 < tt.sum() < len(tt) else np.nan)
+        any_ = G19['auc'](p, (t > 0).astype(int)); RES[nm] = [auc, float(np.nanstd(bs)), any_, loss(p, t / 2), p.mean(), t.mean() / 2, [float(p[t == v].mean()) for v in (0, 1, 2)]]; print(f'{nm:5s} n {len(ids)}: AUC clear against none {auc:.3f} (SE {np.nanstd(bs):.3f}); clear or perhaps against none {any_:.3f}; log loss {loss(p, t / 2):.3f} (base {loss(np.full(len(t), t.mean() / 2), t / 2):.3f}); mean chance {p.mean():.2f} against the eye {t.mean() / 2:.2f}; mean chance where none/perhaps/clear ' + ' '.join(f'{p[t == v].mean():.2f}' for v in (0, 1, 2)))
+    a, b = O['new'], O['T34']; ids = [i for i in T if i in a and i in b]; pa, pb, t = (np.array([x[i] for i in ids]) for x in (a, b, T)); m = t != 1; df = []
+    for _ in range(4000): q = r.integers(0, m.sum(), m.sum()); tt = (t[m][q] == 2).astype(int); df.append(G19['auc'](pa[m][q], tt) - G19['auc'](pb[m][q], tt) if 0 < tt.sum() < len(tt) else np.nan)
+    print(f'new minus T34, AUC: {RES["new"][0] - RES["T34"][0]:+.3f} (SE {np.nanstd(df):.3f})'); json.dump(RES, open('work/T35/detector_held.json', 'w'), indent=1); pickle.dump(O, open('work/T35/chance.pkl', 'wb')); ch = {k: np.array(list(v.values())) for k, v in O.items()}; print({k: (round(float(v.mean()), 3), round(float(v.std()), 3)) for k, v in ch.items()})

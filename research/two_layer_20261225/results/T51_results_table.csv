@@ -1,0 +1,11 @@
+text,n_vords,S1_as_written,S2_lines_kept,widthfill_null_S1,sd,widthfill_null_S2,sd,S1_excess,S1_ratio,S2_excess,S2_ratio,reading
+"B herbal, ZL, characters",3161,0.1805,0.1143,0.0281,0.0181,0.0303,0.0091,0.1525,8.4349,0.084,9.2064,SURVIVES
+"B herbal, Takahashi, characters",3031,0.167,0.1122,0.0272,0.0175,0.0258,0.0093,0.1399,8.0081,0.0864,9.3048,SURVIVES
+"B herbal, ZL, glyph units",3161,0.1478,0.1008,0.0263,0.0166,0.0279,0.0095,0.1216,7.3252,0.0728,7.7012,SURVIVES
+"herbal A (88 pages), ZL, characters; descriptive",7221,0.0834,0.0344,0.0158,0.0114,0.0153,0.0061,0.0676,5.9074,0.0192,3.136,ARTEFACT
+
+bound (like-for-like null),n_vords,,S2,null,sd,,,,,excess,ratio,
+"all vords, all lines (check)",3161,,0.1128,0.0317,0.0091,,,,,0.0811,8.95,
+"b1 interior vords, lines of 4+",2408,,0.0787,0.0449,0.0106,,,,,0.0339,3.21,
+b2 lines of 7+ vords,2831,,0.072,0.0413,0.0089,,,,,0.0307,3.46,
+b3 lines of 6 or fewer vords,330,,0.3837,0.2031,0.0315,,,,,0.1807,5.73,

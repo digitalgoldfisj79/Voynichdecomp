@@ -1,0 +1,20 @@
+"""T16: re-read every reported figure from the result files; write the summary table and the recovery pickle.  Usage: python3 -I s104_role_tables.py"""
+import json, csv, pickle
+r = json.load(open('work/s102_real.json')); b = json.load(open('work/s103_bounds.json')); pw = json.load(open('work/s102_power.json')); dv = json.load(open('work/s102_dev_v3.json')); hd = json.load(open('work/s102_heldout.json')); rows = []
+S1, S2, R = r['S1 across hands'], r['S2 spread of leans against page-shuffled residuals'], r['R role test']
+for k, v in S2.items(): print('S2', k, v)
+for k, v in S1.items(): print('S1', k, {x: v[x] for x in ('vords', 'rho', 'shared_sd', 'z', 'reading')}); rows.append(['across hands: ' + k, v['vords'], v['rho'], v['shared_sd'], v['z'], '', v['reading']])
+print('S2 by hand', {h: v['lean'] for h, v in r['S2 by hand'].items()})
+for k, v in R.items(): print('R', k, {x: v[x] for x in ('vords', 'E', 'null_sd', 'p', 'reading')}); rows.append(['role: ' + k, v['vords'], '', v['E'], v['null_sd'], v['p'], v['reading']])
+print('N lean', r['N leave-one-out share of the spread of lean predicted']); print('N after', r['N same for gap after']); print('N before', r['N same for gap before'])
+c = r['bound: certain-marked breaks only']; print('certain: present', c['present'], '| across hands rho', c['across_hands']['rho'], 'z', c['across_hands']['z'], c['across_hands']['reading'], '| role E', c['role']['E'], c['role']['reading'])
+x = r['bound: box widths on the same pages']; print('box same pages: ink against box rho', x['ink_against_box']['rho'], '| role E', x['role']['E'], x['role']['p'])
+a = r['bound: language A, hand 1, box widths']; print('language A:', a['breaks'], 'breaks', a['pages'], 'pages', a['vords'], 'vords | against B ink rho', a['against_B_ink']['rho'], 'z', a['against_B_ink']['z'], 'n', a['against_B_ink']['vords'], '| present', a['present'], '| role', a['role']['E'], a['role']['p'], a['role']['reading'])
+w = b['B1 hands 2 and 3, ink, physical width in the model']; print('B1 width in model: present', {k: (v['excess_sd'], v['z']) for k, v in w['present'].items() if k != 'after against before, same vord'}, '| role', w['role']['E'], w['role']['p'], '| same first glyph', w['role_among_same_first_glyph']['E'], w['role_among_same_first_glyph']['p'], '| share after first_1', w['share_after']['first_1'], 'role', w['share_after']['role'], '| share lean first_1', w['share_lean']['first_1'], 'role', w['share_lean']['role'])
+print('   across hands', {k: (v['rho'], v['z'], v['reading']) for k, v in w['across_hands'].items()}); print('   gap after by first glyph: as registered', b['B hands, ink, as registered: gap after by first glyph'], '| width in model', w['gap_after_by_first_glyph'])
+for t in ('B2 language A, hand 1, box widths, as registered', 'B2 language A, hand 1, box widths, physical width in the model'):
+    v = b[t]; print(t, '| role', v['role']['E'], v['role']['p'], v['role']['reading'], '| same first', v['role_among_same_first_glyph']['E'], v['role_among_same_first_glyph']['p'], '| same last', v['role_among_same_last_glyph']['E'], v['role_among_same_last_glyph']['p'], v['role_among_same_last_glyph']['reading'], '| share lean: role', v['share_lean']['role'], 'last_1', v['share_lean']['last_1'], 'first_1', v['share_lean']['first_1'], '| share before: role', v['share_before']['role'], '| share after: role', v['share_after']['role'], '| lean spread z', v['present']['lean']['z'])
+print('power', {k: (v.get('present'), v['across_hands'].get('STABLE', 0), v['role'].get('ROLE PREDICTS', 0), v['mean_E']) for k, v in pw.items() if k != 'setup'})
+print('forward', r['most forward-leaning']); print('backward', r['most backward-leaning'])
+with open('out/roles/T16_summary.csv', 'w', newline='') as fh: wr = csv.writer(fh); wr.writerow(['test', 'vords', 'correlation', 'shared SD or E', 'z or null SD', 'p', 'reading']); wr.writerows(rows)
+pickle.dump(dict(real=r, bounds=b, power=pw, phase1_dev=dv, phase1_heldout=hd), open('work/T16_results.pkl', 'wb'))

@@ -1,0 +1,4 @@
+== bathing (leaves from stars) | rows ['join', 'line', 'types', 'one-offs', 'length', 'pairing'] | front tie manuscript 0.100 (0.005)
+present      rows 5 [5, 5] out ['one-offs'] | bath [0.8, 1.3, 0.87, 0.57, 0.99, 0.79] SD [0.04, 0.05, 0.01, 0.02, 0.0, 0.07] | classifier 120 0.957 (0.011) 60 0.922 | front tie 0.011 | cells 258 | glances 1.92 | read-back 125200/125200 | different fronts 36, never in ms 0.0%
+chosen T7A   rows 5 [5, 5] out ['one-offs'] | bath [0.87, 1.12, 1.19, 0.67, 0.99, 0.97] SD [0.03, 0.05, 0.01, 0.01, 0.0, 0.06] | classifier 120 0.996 (0.003) 60 0.975 | front tie 0.014 | cells 205 | glances 2.58 | read-back 125200/125200 | different fronts 46, never in ms 0.0%
+naive cut    rows 5 [5, 5] out ['one-offs'] | bath [0.8, 1.41, 1.18, 0.67, 1.04, 0.82] SD [0.03, 0.06, 0.02, 0.01, 0.0, 0.11] | classifier 120 0.994 (0.005) 60 0.980 | front tie 0.017 | cells 205 | glances 2.43 | read-back 125200/125200 | different fronts 47, never in ms 0.9%

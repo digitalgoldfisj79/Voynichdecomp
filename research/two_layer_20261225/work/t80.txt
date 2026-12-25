@@ -1,0 +1,5 @@
+L104     read back 100.0% cells 312 | types  3581 once 54.7% top 1.80% top70 39.4% per1000 0.507 | place 0.147 join 0.204 para 0.88 long 0.640 H1 3.815 H2 1.904 typelen 5.91 borrowed {}
+L130     read back 100.0% cells 338 | types  3988 once 56.0% top 1.68% top70 36.9% per1000 0.537 | place 0.147 join 0.203 para 0.88 long 0.657 H1 3.814 H2 1.940 typelen 5.96 borrowed {}
+L150     read back 100.0% cells 358 | types  4125 once 56.8% top 1.67% top70 36.3% per1000 0.544 | place 0.147 join 0.199 para 0.87 long 0.660 H1 3.812 H2 1.947 typelen 5.96 borrowed {'bathing': 130}
+L176     read back 100.0% cells 384 | types  4280 once 57.6% top 1.49% top70 34.3% per1000 0.560 | place 0.150 join 0.198 para 0.88 long 0.659 H1 3.811 H2 1.966 typelen 5.99 borrowed {'herbal B': 310, 'bathing': 450}
+own150   read back 100.0% cells 358 | types  4191 once 56.9% top 1.50% top70 34.6% per1000 0.554 | place 0.145 join 0.195 para 0.88 long 0.648 H1 3.810 H2 1.955 typelen 5.99 borrowed {'bathing': 130}

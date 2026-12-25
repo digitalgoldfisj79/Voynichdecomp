@@ -1,0 +1,32 @@
+
+LANGUAGE B
+42                               ms 0 | none 2.385 (0.1) | one 3.232 (0.46) ratio 1.8 gap to ms 2.385 -> 3.232 | three 4.975 (0.43)
+different vords in all           ms 4401 | none 3583 (45) | one 3482 (42) ratio 1.6 gap to ms 818.2 -> 919 | three 3317 (35)
+types seen once                  ms 0.6873 | none 0.5473 (0.0074) | one 0.544 (0.01) ratio 0.3 gap to ms 0.1401 -> 0.1433 | three 0.5378 (0.0044)
+commonest vord                   ms 0.02185 | none 0.01801 (0.0011) | one 0.03751 (0.0017) ratio 9.6 gap to ms 0.003842 -> 0.01567 | three 0.03606 (0.0015)
+70 commonest vords               ms 0.4339 | none 0.3927 (0.0027) | one 0.4143 (0.004) ratio 4.5 gap to ms 0.04116 -> 0.01954 | three 0.4498 (0.0047)
+different per 1,000              ms 0.4948 | none 0.5078 (0.0033) | one 0.4934 (0.0037) ratio 2.9 gap to ms 0.01304 -> 0.001396 | three 0.4667 (0.0022)
+conditional entropy              ms 1.925 | none 1.907 (0.0057) | one 1.892 (0.0061) ratio 1.8 gap to ms 0.01815 -> 0.03286 | three 1.857 (0.0042)
+place in line, first glyph       ms 0.1349 | none 0.1456 (0.0033) | one 0.1365 (0.0044) ratio 1.6 gap to ms 0.01064 -> 0.001591 | three 0.1197 (0.0027)
+last glyph to next first         ms 0.2576 | none 0.2003 (0.0042) | one 0.1808 (0.0048) ratio 3.0 gap to ms 0.05735 -> 0.07681 | three 0.1522 (0.004)
+paragraph opens with tall sign   ms 0.8622 | none 0.879 (0.017) | one 0.8238 (0.016) ratio 2.4 gap to ms 0.01678 -> 0.03841 | three 0.7514 (0.013)
+same vord twice running          ms 0.00838 | none 0.01268 (0.00075) | one 0.02027 (0.0008) ratio 6.9 gap to ms 0.004305 -> 0.01189 | three 0.02555 (0.00099)
+long-range slope                 ms 0.6948 | none 0.6446 (0.011) | one 0.6434 (0.012) ratio 0.1 gap to ms 0.05017 -> 0.05138 | three 0.6545 (0.015)
+page drift                       ms 0.1199 | none 0.05626 (0.0038) | one 0.05562 (0.0021) ratio 0.1 gap to ms 0.06363 -> 0.06427 | three 0.05702 (0.005)
+kept 0.94 0.9 read back 1.0 cells 313.0
+
+HERBAL A
+42                               ms 0 | none 3.019 (0.13) | one 3.966 (0.61) ratio 1.5 gap to ms 3.019 -> 3.966 | three 5.143 (1.1)
+different vords in all           ms 2477 | none 1964 (35) | one 1898 (39) ratio 1.3 gap to ms 513.1 -> 578.6 | three 1828 (21)
+types seen once                  ms 0.7 | none 0.5334 (0.0091) | one 0.5302 (0.0079) ratio 0.3 gap to ms 0.1666 -> 0.1699 | three 0.5293 (0.0095)
+commonest vord                   ms 0.04826 | none 0.02026 (0.0012) | one 0.05035 (0.0038) ratio 7.5 gap to ms 0.02799 -> 0.002093 | three 0.05066 (0.0013)
+70 commonest vords               ms 0.4292 | none 0.3934 (0.0048) | one 0.4187 (0.0083) ratio 2.6 gap to ms 0.0358 -> 0.01045 | three 0.4508 (0.0065)
+different per 1,000              ms 0.5208 | none 0.5346 (0.0053) | one 0.5162 (0.0079) ratio 1.9 gap to ms 0.01374 -> 0.004621 | three 0.4951 (0.0049)
+conditional entropy              ms 2.092 | none 1.987 (0.0061) | one 1.97 (0.012) ratio 1.2 gap to ms 0.105 -> 0.1215 | three 1.942 (0.0047)
+place in line, first glyph       ms 0.09172 | none 0.1618 (0.005) | one 0.1559 (0.0089) ratio 0.6 gap to ms 0.07008 -> 0.06421 | three 0.1332 (0.0048)
+last glyph to next first         ms 0.1426 | none 0.1172 (0.0058) | one 0.1166 (0.0061) ratio 0.1 gap to ms 0.02532 -> 0.02598 | three 0.1147 (0.0048)
+paragraph opens with tall sign   ms 0.8659 | none 0.9547 (0.022) | one 0.9106 (0.019) ratio 1.5 gap to ms 0.08883 -> 0.04469 | three 0.8207 (0.027)
+same vord twice running          ms 0.009127 | none 0.01112 (0.0012) | one 0.01862 (0.002) ratio 3.2 gap to ms 0.001995 -> 0.009493 | three 0.02271 (0.002)
+long-range slope                 ms 0.619 | none 0.5198 (0.034) | one 0.5003 (0.03) ratio 0.4 gap to ms 0.0992 -> 0.1187 | three 0.5143 (0.036)
+page drift                       ms 0.1961 | none 0.07156 (0.0079) | one 0.07115 (0.0055) ratio 0.0 gap to ms 0.1245 -> 0.1249 | three 0.0815 (0.0078)
+kept 0.96 0.99 read back 1.0 cells 290.0

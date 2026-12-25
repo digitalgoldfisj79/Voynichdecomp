@@ -1,0 +1,25 @@
+texts scored 280 nan 0
+herbalA  ours 1.98 (0.12) | his 2.89 (0.11) | refit 3.01 (0.12) | nearer: his gap +0.91 SD 0.16 ratio 5.6 AHEAD | v his {'BETTER': 9, 'LEVEL': 3, 'WORSE': 3} | v refit {'BETTER': 7, 'LEVEL': 5, 'WORSE': 3} | one manuscript run from its mean 0.28 | cells 289 read back 100%
+pharma   ours 2.25 (0.47) | his 2.88 (0.26) | refit 3.21 (0.28) | nearer: his gap +0.63 SD 0.53 ratio 1.2 LEVEL | v his {'LEVEL': 7, 'WORSE': 2, 'BETTER': 6} | v refit {'LEVEL': 6, 'BETTER': 8, 'WORSE': 1} | one manuscript run from its mean 0.32 | cells 281 read back 100%
+herbalB  ours 2.54 (0.31) | his 3.24 (0.35) | refit 2.69 (0.20) | nearer: refit gap +0.15 SD 0.37 ratio 0.4 LEVEL | v his {'LEVEL': 4, 'WORSE': 5, 'BETTER': 6} | v refit {'LEVEL': 7, 'BETTER': 6, 'WORSE': 2} | one manuscript run from its mean 0.34 | cells 282 read back 100%
+bathing  ours 4.12 (0.23) | his 5.17 (0.20) | refit 5.07 (0.25) | nearer: refit gap +0.95 SD 0.33 ratio 2.8 AHEAD | v his {'LEVEL': 3, 'BETTER': 10, 'WORSE': 2} | v refit {'LEVEL': 3, 'BETTER': 10, 'WORSE': 2} | one manuscript run from its mean 0.32 | cells 288 read back 100%
+stars    ours 2.16 (0.24) | his 3.69 (0.22) | refit 2.75 (0.20) | nearer: refit gap +0.59 SD 0.32 ratio 1.9 LEVEL | v his {'LEVEL': 6, 'WORSE': 4, 'BETTER': 5} | v refit {'LEVEL': 4, 'BETTER': 5, 'WORSE': 6} | one manuscript run from its mean 0.37 | cells 312 read back 100%
+textB    ours 3.64 (0.44) | his 3.54 (0.44) | refit 3.49 (0.19) | nearer: refit gap -0.16 SD 0.48 ratio 0.3 LEVEL | v his {'LEVEL': 6, 'WORSE': 3, 'BETTER': 6} | v refit {'LEVEL': 5, 'WORSE': 2, 'BETTER': 8} | one manuscript run from its mean 0.37 | cells 283 read back 100%
+sky      ours 2.57 (0.27) | his 3.27 (0.23) | refit 2.46 (0.19) | nearer: refit gap -0.11 SD 0.33 ratio 0.3 LEVEL | v his {'LEVEL': 5, 'WORSE': 4, 'BETTER': 5} | v refit {'LEVEL': 4, 'WORSE': 7, 'BETTER': 3} | one manuscript run from its mean 0.44 | cells 293 read back 100%
+
+row by row, sections better/level/worse
+commonest vord                   v his: {'BETTER': 1, 'LEVEL': 6} v refit: {'BETTER': 1, 'LEVEL': 6}
+70 commonest vords               v his: {'LEVEL': 5, 'WORSE': 2} v refit: {'LEVEL': 4, 'BETTER': 1, 'WORSE': 2}
+different per 1,000              v his: {'BETTER': 3, 'LEVEL': 3, 'WORSE': 1} v refit: {'BETTER': 6, 'WORSE': 1}
+different vords in all           v his: {'WORSE': 3, 'LEVEL': 2, 'BETTER': 2} v refit: {'LEVEL': 1, 'BETTER': 4, 'WORSE': 2}
+types seen once                  v his: {'WORSE': 6, 'BETTER': 1} v refit: {'WORSE': 6, 'BETTER': 1}
+same vord twice running          v his: {'BETTER': 2, 'LEVEL': 5} v refit: {'BETTER': 2, 'LEVEL': 5}
+character entropy                v his: {'LEVEL': 1, 'BETTER': 2, 'WORSE': 4} v refit: {'WORSE': 5, 'LEVEL': 1, 'BETTER': 1}
+conditional entropy              v his: {'WORSE': 4, 'BETTER': 1, 'LEVEL': 2} v refit: {'WORSE': 3, 'LEVEL': 2, 'BETTER': 2}
+token lengths misplaced          v his: {'BETTER': 5, 'LEVEL': 2} v refit: {'LEVEL': 4, 'BETTER': 1, 'WORSE': 2}
+type lengths misplaced           v his: {'BETTER': 3, 'LEVEL': 1, 'WORSE': 3} v refit: {'LEVEL': 4, 'BETTER': 1, 'WORSE': 2}
+long-range slope                 v his: {'LEVEL': 7} v refit: {'LEVEL': 7}
+place in line, first glyph       v his: {'BETTER': 7} v refit: {'BETTER': 7}
+last glyph to next first         v his: {'BETTER': 7} v refit: {'BETTER': 7}
+paragraph opens with tall sign   v his: {'BETTER': 6} v refit: {'BETTER': 6}
+page drift                       v his: {'BETTER': 7} v refit: {'BETTER': 7}

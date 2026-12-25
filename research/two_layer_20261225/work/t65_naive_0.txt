@@ -1,0 +1,3 @@
+B herbal | first glyph: manuscript: pages 0.071 (null SD 0.009), first 120 of a leaf 0.071 | as it was: pages 0.008, first 120 of a leaf 0.006 | S6 strict: pages 0.053, first 120 of a leaf 0.067
+B herbal | first two: manuscript: pages 0.123 (null SD 0.014), first 120 of a leaf 0.127 | as it was: pages 0.034, first 120 of a leaf 0.032 | S6 strict: pages 0.105, first 120 of a leaf 0.119
+B herbal | last glyph: manuscript: pages 0.077 (null SD 0.007), first 120 of a leaf 0.066 | as it was: pages 0.035, first 120 of a leaf 0.030 | S6 strict: pages 0.035, first 120 of a leaf 0.030

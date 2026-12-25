@@ -1,0 +1,91 @@
+texts 11 words 427888
+
+number one content word:
+  GART 1487 full     132348 words, 40270 content | sprechen 1300 (3.2%), gut 1253 (3.1%), kraut 800 (2.0%), machen 781 (1.9%), meister 731 (1.8%)
+  Gart 1485 sample    25129 words,  8987 content | sprechen 284 (3.2%), gut 226 (2.5%), machen 183 (2.0%), meister 182 (2.0%), nutzen 166 (1.8%)
+  Herbal 1511         20749 words,  6662 content | gut 231 (3.5%), sieden 165 (2.5%), wurzel 163 (2.4%), machen 158 (2.4%), trinken 151 (2.3%)
+  Ortolf              32641 words,  8506 content | mensch 286 (3.4%), nehmen 273 (3.2%), geben 219 (2.6%), harn 156 (1.8%), kommen 139 (1.6%)
+  Admont              26020 words,  7582 content | nehmen 419 (5.5%), wein 164 (2.2%), mensch 160 (2.1%), gut 149 (2.0%), trinken 142 (1.9%)
+  Breslau             83536 words, 19913 content | gut 686 (3.4%), nehmen 681 (3.4%), machen 401 (2.0%), wasser 361 (1.8%), geben 330 (1.7%)
+  Ulm wounds          20442 words,  5155 content | nehmen 348 (6.8%), thun 160 (3.1%), gut 158 (3.1%), loth 141 (2.7%), salben 103 (2.0%)
+  Pfalzpaint          25535 words,  6096 content | gut 166 (2.7%), nehmen 159 (2.6%), wunde 153 (2.5%), thun 129 (2.1%), lassen 128 (2.1%)
+  Surgery 1497        21048 words,  5772 content | wunde 347 (6.0%), grosz 120 (2.1%), klein 83 (1.4%), geschehen 82 (1.4%), machen 72 (1.2%)
+  Health 1443         23333 words,  5897 content | gut 165 (2.8%), mensch 160 (2.7%), zeichen 142 (2.4%), haut 124 (2.1%), natur 113 (1.9%)
+  Nature c1350        17107 words,  5726 content | mensch 143 (2.5%), sprechen 132 (2.3%), tier 115 (2.0%), heiszen 110 (1.9%), leute 62 (1.1%)
+
+rank (per 1,000 running words):
+  sprechen  GART 1487 1 (9.8) | Gart 1485 1 (11.3) | Herbal 15 105 (0.7) | Ortolf 160 (0.3) | Admont 74 (1.0) | Breslau 77 (0.7) | Ulm wound 158 (0.3) | Pfalzpain 144 (0.4) | Surgery 1 31 (1.4) | Health 14 18 (2.6) | Nature c1 2 (7.7)
+  gut       GART 1487 2 (9.5) | Gart 1485 2 (9.0) | Herbal 15 1 (11.1) | Ortolf 15 (2.7) | Admont 4 (5.7) | Breslau 1 (8.2) | Ulm wound 3 (7.7) | Pfalzpain 1 (6.5) | Surgery 1 10 (2.7) | Health 14 1 (7.1) | Nature c1 30 (1.7)
+  nutzen    GART 1487 9 (4.7) | Gart 1485 5 (6.6) | Herbal 15 9 (6.2) | Ortolf 171 (0.3) | Admont 165 (0.4) | Breslau 26 (2.0) | Ulm wound 148 (0.3) | Pfalzpain 252 (0.2) | Surgery 1 286 (0.2) | Health 14 458 (0.1) | Nature c1 799 (0.1)
+  nehmen    GART 1487 16 (3.5) | Gart 1485 16 (3.3) | Herbal 15 13 (4.0) | Ortolf 2 (8.4) | Admont 1 (16.1) | Breslau 2 (8.2) | Ulm wound 1 (17.0) | Pfalzpain 2 (6.2) | Surgery 1 20 (1.9) | Health 14 22 (2.2) | Nature c1 35 (1.5)
+  trinken   GART 1487 14 (3.6) | Gart 1485 12 (3.7) | Herbal 15 5 (7.3) | Ortolf 9 (3.1) | Admont 5 (5.5) | Breslau 12 (2.7) | Ulm wound 17 (2.5) | Pfalzpain 68 (0.9) | Surgery 1 174 (0.4) | Health 14 91 (0.7) | Nature c1 50 (1.2)
+  machen    GART 1487 4 (5.9) | Gart 1485 3 (7.3) | Herbal 15 4 (7.6) | Ortolf 33 (1.9) | Admont 9 (4.2) | Breslau 3 (4.8) | Ulm wound 7 (3.6) | Pfalzpain 7 (4.6) | Surgery 1 5 (3.4) | Health 14 8 (3.9) | Nature c1 12 (2.7)
+  kraut     GART 1487 3 (6.0) | Gart 1485 10 (4.8) | Herbal 15 11 (5.5) | Ortolf 93 (0.6) | Admont 56 (1.2) | Breslau 98 (0.6) | Ulm wound 57 (0.8) | Pfalzpain 63 (0.9) | Surgery 1 548 (0.1) | Health 14 409 (0.1) | Nature c1 696 (0.1)
+  wurzel    GART 1487 11 (4.0) | Gart 1485 17 (3.2) | Herbal 15 3 (7.9) | Ortolf 395 (0.1) | Admont - (0.0) | Breslau - (0.0) | Ulm wound - (0.0) | Pfalzpain 397 (0.1) | Surgery 1 266 (0.2) | Health 14 - (0.0) | Nature c1 - (0.0)
+  wein      GART 1487 12 (3.8) | Gart 1485 18 (3.1) | Herbal 15 6 (6.9) | Ortolf 17 (2.7) | Admont 2 (6.3) | Breslau 6 (3.9) | Ulm wound 23 (2.2) | Pfalzpain 81 (0.7) | Surgery 1 136 (0.5) | Health 14 130 (0.5) | Nature c1 238 (0.3)
+  wasser    GART 1487 17 (3.5) | Gart 1485 28 (2.4) | Herbal 15 12 (4.1) | Ortolf 7 (3.1) | Admont 6 (5.3) | Breslau 4 (4.3) | Ulm wound 9 (3.3) | Pfalzpain 37 (1.6) | Surgery 1 109 (0.6) | Health 14 26 (2.1) | Nature c1 7 (3.3)
+  sieden    GART 1487 10 (4.5) | Gart 1485 13 (3.6) | Herbal 15 2 (8.0) | Ortolf 46 (1.4) | Admont 15 (3.0) | Breslau 11 (2.8) | Ulm wound 15 (2.6) | Pfalzpain 181 (0.2) | Surgery 1 170 (0.4) | Health 14 452 (0.1) | Nature c1 - (0.0)
+  benehmen  GART 1487 8 (4.8) | Gart 1485 7 (5.6) | Herbal 15 7 (6.7) | Ortolf 687 (0.0) | Admont 529 (0.1) | Breslau 445 (0.1) | Ulm wound - (0.0) | Pfalzpain 273 (0.1) | Surgery 1 1040 (0.0) | Health 14 449 (0.1) | Nature c1 324 (0.2)
+  legen     GART 1487 13 (3.7) | Gart 1485 19 (3.1) | Herbal 15 10 (6.0) | Ortolf 24 (2.3) | Admont 7 (4.6) | Breslau 10 (3.1) | Ulm wound 10 (3.3) | Pfalzpain 11 (3.0) | Surgery 1 15 (2.1) | Health 14 125 (0.5) | Nature c1 294 (0.2)
+
+top 104 shared: 1487 v 1485 sample 86 | 1487 v 1511 75 | all three 63
+log-frequency agreement over both top 104s: 1487 v 1485 0.8 | 1487 v 1511 0.61
+
+concepts on the sheet and the words inside (full Gart, 1485, 1511):
+  admin/take                   daiin  mine  430 | Gart 1088 | nutzen 628/166/129, nehmen 460/82/83
+  part/herb                    o      mine  247 | Gart  800 | kraut 800/120/114, kräuter 0/8/1
+  med/heat                     ol     mine  285 | Gart  666 | heisz 317/63/62, hitze 162/32/27, warm 127/18/24, hitzig 60/16/9, wärme 0/7/0
+  prep/Combine ingredients     aiin   mine  247 | Gart  635 | mischen 422/101/1, vermengen 139/15/6, vermischen 40/13/0, mengen 34/3/138, untermischen 0/1/0
+  prep/Cook or decoct          or     mine  262 | Gart  610 | sieden 594/91/165, kochen 16/3/0
+  part/root                    ey     mine  244 | Gart  587 | wurzel 536/80/163, wurz 51/2/1, eppichwurzel 0/1/1, fenchelwurzel 0/1/0, kerbelwurzel 0/1/0, swertelnwurzel 0/1/0, ibyschwurzel 0/0/2
+  admin/drink                  y      mine  329 | Gart  534 | trinken 473/92/151, trank 29/10/15, trunk 18/0/0, getränk 14/0/0, drank 0/1/0, drunk 0/0/6
+  medium/wine                  eey    mine  223 | Gart  499 | wein 499/79/144
+  admin/apply                  eor    mine  142 | Gart  495 | legen 495/79/125
+  prep/Divide solids           ar     mine  233 | Gart  493 | stoszen 229/52/53, pulver 134/26/34, pulvern 119/15/39, reiben 11/4/0, zuostoszen 0/1/0, zerreiben 0/3/0, zerknischen 0/1/0
+  medium/water                 ody    mine  174 | Gart  477 | wasser 458/61/86, rosenwasser 10/8/0, regenwasser 6/1/2, gerstenwasser 1/2/0, eppichwasser 1/1/1, rettichwasser 1/1/0, fenchelwasser 0/1/0
+  part/juice                   ain    mine  152 | Gart  460 | saft 448/45/77, wegerichsaft 6/0/0, wermutsaft 4/1/0, rautensaft 2/1/0, brambernsaft 0/1/0, byngelkrutsaft 0/1/0, endiviensaft 0/1/0
+  part/seed                    eol    mine  151 | Gart  423 | same 398/75/47, magsame 12/1/0, fenchelsammen 10/1/0, senffsame 3/1/0, bilsensame 0/1/0, hanfsame 0/1/0, leinsamen 0/1/0
+  part/leaf                    al     mine  156 | Gart  397 | blatt 397/75/62, buchsbaumblatt 0/1/0, kohlblatt 0/1/0, kolenblatt 0/1/0, kürbiszblatt 0/1/0, mandelbaumblatt 0/1/0, mulberenblatt 0/1/0
+  admin/smear                  om     mine  105 | Gart  359 | streichen 114/20/17, schmieren 105/24/29, salben 105/1/0, bestreichen 35/3/5
+  admin/eat                    os     mine  104 | Gart  345 | essen 284/70/54, kost 37/6/0, speise 24/6/0
+  med/cold                     s      mine  126 | Gart  321 | kalt 231/59/48, kälte 90/13/6
+  med/body                     oiin   mine  109 | Gart  302 | leib 302/59/50
+  med/female                   odaiin mine  111 | Gart  239 | frau 233/47/65, weib 6/2/0
+  part/flower                  am     mine  143 | Gart  228 | blume 228/58/57, kamillenblume 0/16/0, lavendelblume 0/1/0, rutenblume 0/1/0, kornblume 0/1/3, rittersblume 0/2/0, muscatenblume 0/4/0
+  medium/oil                   air    mine   88 | Gart  210 | öl 208/19/29, leinöl 2/1/0, baumöl 0/9/17, rosenöl 0/6/0, dillöl 0/0/3, kamillenöl 0/1/0, bittermandelöl 0/1/0
+  med/pain                     eo     mine   95 | Gart  201 | weh 147/14/20, schmerz 49/11/7, pein 3/1/4, schmerzen 1/2/0, zahnweh 1/3/0, hauptweh 0/9/0, heubtwehthum 0/1/0
+  medium/honey                 oldy   mine   89 | Gart  194 | honig 194/50/40
+  med/humour                   an     mine  101 | Gart  192 | feuchtung 113/39/14, feuchtigkeit 79/19/26
+  med/stomach                  od     mine   92 | Gart  191 | magen 191/57/32
+  medium/vinegar               odal   mine   64 | Gart  187 | essich 187/28/34
+  med/ulcer                    ydy    mine   49 | Gart  164 | geschwür 164/30/29
+  part/fruit                   eaiin  mine   67 | Gart  163 | frucht 163/58/10
+  admin/poultice               ory    mine   60 | Gart  138 | pflaster 136/29/28, pflastern 2/0/0, ziehpflaster 0/1/0
+  med/eye                      eos    mine   53 | Gart  136 | auge 136/26/24, augenwehtum 0/1/0
+  med/abdomen                  eeol   mine   32 | Gart  135 | bauch 135/16/16
+  med/wound                    aiir   mine   40 | Gart  134 | wunde 127/5/27, wunden 5/0/3, wund 2/0/0, verwunden 0/2/0
+  med/stone                    oly    mine   66 | Gart  128 | stein 128/26/39, steinlein 0/1/0
+  med/limb                     ear    mine   85 | Gart  127 | glied 127/36/40, gliegen 0/0/4
+  med/blood                    oy     mine   54 | Gart  125 | blut 88/22/4, geblüt 37/11/6, geblut 0/6/2
+  med/head                     eody   mine   79 | Gart  119 | haupt 119/37/22, hauptweh 0/9/0, heubtwehthum 0/1/0
+  admin/wash                   e      mine   49 | Gart  112 | waschen 106/19/39, zwagen 6/2/0
+  med/mouth                    ees    mine   39 | Gart  110 | mund 106/26/13, maul 4/2/0
+  med/liver                    ydaiin mine   40 | Gart  109 | leber 109/21/16, lebersüchtig 0/3/0
+  med/spleen                   eeey   mine   44 | Gart  105 | milz 105/17/25
+
+share of content words the list can write: my 104 concepts {'GART 1487 full': 0.4, 'Gart 1485 sample': 0.37, 'Herbal 1511': 0.49} | proper 104 words {'GART 1487 full': 0.65, 'Gart 1485 sample': 0.59, 'Herbal 1511': 0.61}
+
+proper pooled top 104 (Gart 1487 + 1511, equal weight): gut machen sieden wurzel kraut benehmen nutzen trinken wein sprechen legen nennen wasser nehmen saft mengen mensch blatt grad meister trocken heisz capitel same natur frau essen leib blume stoszen kalt buch böse weisz lassen heilen honig mischen bringen essich magen öl glied stein pulvern wachsen grosz helfen waschen pulver geschwür hitze kommen vertreiben pflaster beschreiben reinigen treiben wunde schmieren auge arznei gehen warm farbe weh milz haupt loth feuchtigkeit zeit dienen klein bauch genesen ziehen haut frucht streichen zucker schaden kind thun schwarz stärken sucht leber feucht feuchtung alt rot krankheit baum heiszen fleisch mund lang stehen wind statt vergift vermengen rinde tugend
+
+of these NOT on my sheet: 50 gut machen benehmen sprechen nennen mensch grad meister trocken capitel natur buch böse weisz lassen heilen bringen wachsen grosz helfen kommen vertreiben beschreiben reinigen treiben arznei gehen farbe loth zeit dienen klein genesen ziehen schaden thun schwarz stärken sucht feucht alt rot krankheit baum heiszen fleisch lang stehen statt tugend
+
+on my sheet, but no word in it makes the proper 104: 59 urine blood stalk heart swelling flux flour loins brain menses throat resin nut worms gout bind burn chest digestion vein gather cough jaundice syrup Soak or extract bladder leprosy plague womb Dry birth ear lung stool dropsy foot sleep sweat fumigate asthma bowel scabies egg mead smell nose tooth salt heat spots milk face phlegm butter bone fever give falling-sickness paralysis
+
+commonest word as a share of what is written with the proper 104: [('gut', 0.0507), ('machen', 0.0332), ('sieden', 0.0306), ('wurzel', 0.0293), ('kraut', 0.0284), ('benehmen', 0.0283), ('nutzen', 0.027), ('trinken', 0.0267)] | nutzen 0.027 nehmen 0.0184 | both 0.0453
+leaving out the book-talk words ['sprechen', 'meister', 'capitel', 'buch', 'nennen', 'beschreiben', 'heiszen'] : [('gut', 0.0546), ('machen', 0.0358), ('sieden', 0.033), ('wurzel', 0.0316), ('kraut', 0.0306), ('benehmen', 0.0305), ('nutzen', 0.0291), ('trinken', 0.0288)]
+
+== words actually written, and doubles, with the proper 104 ==
+  GART 1487 full: 25782 of 132348 words are on the list (19%); same word twice running 2.3%; [('blatt', 43), ('gut', 43), ('wurzel', 32), ('machen', 28), ('kraut', 27), ('same', 24)]; gut = 4.9%, nutzen 2.4%, nehmen 1.8%, commonest [('sprechen', 1300), ('gut', 1253), ('kraut', 800)]
+  Gart 1485 sample: 5240 of 25129 words are on the list (21%); same word twice running 2.4%; [('blume', 8), ('nutzen', 8), ('loth', 7), ('essen', 6), ('wurzel', 5), ('nennen', 5)]; gut = 4.3%, nutzen 3.2%, nehmen 1.6%, commonest [('sprechen', 284), ('gut', 226), ('machen', 183)]
+  Herbal 1511: 4396 of 20749 words are on the list (21%); same word twice running 2.6%; [('gut', 12), ('wurzel', 8), ('blume', 6), ('wein', 6), ('machen', 5), ('blatt', 5)]; gut = 5.3%, nutzen 2.9%, nehmen 1.9%, commonest [('gut', 231), ('sieden', 165), ('wurzel', 163)]
+merged concept shares: [('take', 1088), ('herb', 800), ('heat', 666), ('Combine ingredients', 635), ('Cook or decoct', 610), ('root', 587), ('drink', 534), ('wine', 499)]

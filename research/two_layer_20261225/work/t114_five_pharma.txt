@@ -1,0 +1,1 @@
+pharma   F_wide                 2.07 (0.13) in2 12 J 2.44 naive 1.71 len [ 0.1 -0.6 -1. ] notes 33% cells 340 | fronts used:+6.4 place, last glyph:+4.3 endings used:+3.7 last glyph to next first:-3.2 b.common endings:+3.0 lengths of different vords:+2.7 link, neighbouring endings:+2.5 vord lengths:+2.5 b.common vords:+2.4 one-offs:-2.2

@@ -1,0 +1,10 @@
+silvatico      read back 100.0% cells 312 | types  3453 once 54.6% top 1.88% top70 40.0% per1000 0.497 | place 0.145 join 0.203 para 0.87 long 0.651
+verse          read back 100.0% cells 312 | types  3469 once 54.4% top 2.35% top70 40.9% per1000 0.503 | place 0.146 join 0.213 para 0.88 long 0.666
+herbal1511     read back 100.0% cells 312 | types  2849 once 54.8% top 2.50% top70 48.1% per1000 0.433 | place 0.145 join 0.215 para 0.87 long 0.659
+gart           read back 100.0% cells 312 | types  3182 once 54.5% top 2.18% top70 42.5% per1000 0.474 | place 0.147 join 0.204 para 0.87 long 0.653
+latin          read back 100.0% cells 312 | types  3492 once 54.9% top 1.87% top70 40.1% per1000 0.502 | place 0.148 join 0.203 para 0.88 long 0.654
+silvatico+own  read back 100.0% cells 312 | types  3700 once 54.1% top 1.66% top70 36.2% per1000 0.528 | place 0.146 join 0.198 para 0.87 long 0.651
+verse+own      read back 100.0% cells 312 | types  3677 once 54.4% top 2.01% top70 38.4% per1000 0.526 | place 0.145 join 0.205 para 0.87 long 0.661
+gart+own       read back 100.0% cells 312 | types  3684 once 54.2% top 1.81% top70 36.1% per1000 0.527 | place 0.149 join 0.199 para 0.88 long 0.658
+herbal1511+own read back 100.0% cells 312 | types  3488 once 55.0% top 1.99% top70 40.5% per1000 0.504 | place 0.146 join 0.206 para 0.88 long 0.652
+latin+own      read back 100.0% cells 312 | types  3662 once 54.7% top 1.61% top70 37.0% per1000 0.523 | place 0.149 join 0.198 para 0.88 long 0.658

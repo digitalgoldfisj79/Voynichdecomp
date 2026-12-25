@@ -1,0 +1,13 @@
+Latin dictionary                     n=   591 top=admin/drink       6.9% | leaf 20 3.4% rank 7 | drink 41 6.9% rank 1 | take 10 1.7% rank 19
+Latin ALL FIVE                       n=  8200 top=part/leaf         5.0% | leaf 413 5.0% rank 1 | drink 406 5.0% rank 2 | take 152 1.9% rank 15
+Latin short                          n=   182 top=part/herb         8.8% | leaf 10 5.5% rank 5 | drink 4 2.2% rank 13 | take 3 1.6% rank 22
+Latin verse                          n=  2381 top=admin/drink       7.5% | leaf 37 1.6% rank 16 | drink 179 7.5% rank 1 | take 102 4.3% rank 5
+Latin silvatico                      n=  4724 top=part/leaf         5.7% | leaf 268 5.7% rank 1 | drink 182 3.9% rank 6 | take 37 0.8% rank 33
+Latin simon                          n=   322 top=part/leaf        24.2% | leaf 78 24.2% rank 1 | drink 0 0.0% rank - | take 0 0.0% rank -
+German Gart 1485                     n=  2745 top=admin/take        8.3% | leaf 83 3.0% rank 11 | drink 104 3.8% rank 6 | take 227 8.3% rank 1
+German herbal 1511                   n=  2654 top=admin/drink       8.5% | leaf 73 2.8% rank 10 | drink 225 8.5% rank 1 | take 203 7.6% rank 2
+German Ulm wounds                    n=  1733 top=admin/take       20.4% | leaf 17 1.0% rank 25 | drink 60 3.5% rank 10 | take 353 20.4% rank 1
+German Pfalzpaint wounds             n=  1425 top=med/wound        12.8% | leaf 0 0.0% rank - | drink 72 5.1% rank 7 | take 158 11.1% rank 3
+German surgery 1497                  n=  1110 top=med/wound        42.6% | leaf 0 0.0% rank - | drink 9 0.8% rank 22 | take 29 2.6% rank 8
+German health and stars 1443         n=  1095 top=med/heat         10.8% | leaf 1 0.1% rank 63 | drink 41 3.7% rank 7 | take 46 4.2% rank 5
+German Book of Nature c.1350-75      n=   786 top=med/female        7.0% | leaf 3 0.4% rank 42 | drink 23 2.9% rank 12 | take 23 2.9% rank 11

@@ -1,0 +1,30 @@
+b1 B herbal, 120 a chunk (24): S0 0.715 (SD 0.044) | split bar 0.803 (gate 0.493, SD 0.155) | label-permuted 95% bar 0.650 (SD 0.119) | draws under both 1/20 | does not pass
+b1 B herbal, 120 a chunk (24): S1 0.949 (SD 0.030) | split bar 0.803 (gate 0.493, SD 0.155) | label-permuted 95% bar 0.677 (SD 0.110) | draws under both 0/20 | does not pass
+b1 B herbal, 60 a chunk (48): S0 0.597 (SD 0.062) | split bar 0.709 (gate 0.492, SD 0.109) | label-permuted 95% bar 0.612 (SD 0.085) | draws under both 14/20 | PASSES
+b1 B herbal, 60 a chunk (48): S1 0.907 (SD 0.025) | split bar 0.709 (gate 0.492, SD 0.109) | label-permuted 95% bar 0.618 (SD 0.078) | draws under both 0/20 | does not pass
+b1 herbal A, 120 a chunk (66): S0 0.914 (SD 0.011) | split bar 0.675 (gate 0.487, SD 0.094) | label-permuted 95% bar 0.593 (SD 0.066) | draws under both 0/20 | does not pass
+b1 herbal A, 120 a chunk (66): S1 0.870 (SD 0.020) | split bar 0.675 (gate 0.487, SD 0.094) | label-permuted 95% bar 0.607 (SD 0.074) | draws under both 0/20 | does not pass
+b2 S0 B herbal [(5, ['pairing']), (5, ['pairing']), (6, []), (6, []), (6, [])]
+b2 S0 herbal A [(4, ['types', 'one-offs']), (3, ['join', 'types', 'one-offs']), (3, ['line', 'types', 'one-offs'])]
+b2 S1 B herbal [(3, ['types', 'length', 'pairing']), (4, ['types', 'pairing']), (4, ['types', 'pairing']), (3, ['types', 'length', 'pairing']), (4, ['types', 'pairing'])]
+b2 S1 herbal A [(3, ['types', 'one-offs', 'pairing']), (2, ['join', 'types', 'one-offs', 'pairing']), (3, ['types', 'one-offs', 'pairing'])]
+b3 half A: manuscript 0.153 bits (null SD 0.018) {'S0': 0.228, 'S1': 0.25, 'CEIL': 0.259}
+b3 half B: manuscript 0.155 bits (null SD 0.015) {'S0': 0.114, 'S1': 0.163, 'CEIL': 0.175}
+b3 half X: manuscript 0.167 bits (null SD 0.011) {'S0': 0.14, 'S1': 0.143, 'CEIL': 0.122}
+b3 half Y: manuscript 0.107 bits (null SD 0.013) {'S0': 0.11, 'S1': 0.108, 'CEIL': 0.098}
+   -y     manuscript n  518 fronts 205, top five d 7%, chd 7%, chckh 6%, (none) 5%, chek 4%
+          CEIL build n  538 fronts  33, top five (none) 25%, d 21%, k 7%, ok 7%, ot 6%
+   -edy   manuscript n  336 fronts  69, top five ch 17%, qok 12%, sh 10%, ok 7%, ot 6%
+          CEIL build n  304 fronts  34, top five ch 22%, sh 15%, qok 12%, ok 10%, yk 6%
+   -ar    manuscript n  247 fronts  43, top five (none) 23%, d 17%, ok 11%, qok 9%, k 6%
+          CEIL build n  243 fronts  29, top five (none) 23%, d 18%, ok 9%, ch 7%, chd 6%
+   -aiin  manuscript n  242 fronts  40, top five (none) 27%, d 26%, ok 11%, qok 5%, s 5%
+          CEIL build n  261 fronts  25, top five (none) 26%, d 15%, ok 9%, ch 7%, chd 7%
+   -ey    manuscript n  118 fronts  62, top five ch 14%, sh 6%, ok 5%, cth 4%, lch 3%
+          CEIL build n  138 fronts  24, top five ch 18%, ok 14%, sh 14%, qok 10%, yk 8%
+   -al    manuscript n  106 fronts  26, top five d 19%, ok 17%, (none) 12%, ot 11%, chd 6%
+          CEIL build n  118 fronts  21, top five (none) 25%, d 16%, chd 9%, k 8%, ch 7%
+   -or    manuscript n   98 fronts  20, top five (none) 58%, k 5%, d 5%, ch 5%, sh 4%
+          CEIL build n  119 fronts  19, top five (none) 29%, d 21%, ch 8%, chd 7%, ok 7%
+   -ol    manuscript n   77 fronts  24, top five (none) 31%, sh 14%, qok 10%, ch 9%, t 5%
+          CEIL build n   64 fronts  19, top five (none) 23%, d 19%, qok 9%, ok 8%, chd 8%

@@ -1,0 +1,8 @@
+"""T35 side check: does the loss of the qo-/o- choice with the new reading come from the reading leaning on the glyphs themselves?  The new chances freed of page, last glyph and opening (in logits), then put back on the same scale."""
+import sys; exec(compile(open('/home/claude/scripts/s230_q_or_all.py').read().rsplit("if __name__ ==", 1)[0], 's230', 'exec'), globals())
+X = load4(); CH = pickle.load(open('work/T35/chance.pkl', 'rb')); f = np.array([x['R'][0] for x in X], dtype=object); oq = np.array([x['R'][0] == 'o' or x['R'][:2] == ['q', 'o'] for x in X]); OUT = {}
+for nm in ('new', 'away'):
+    p = np.array([CH[nm].get(x['id'], np.nan) for x in X]); h = np.isfinite(p); lg = np.log(p / (1 - p)); g = lambda x, j: x[j] if -len(x) <= j < len(x) else '-'; C = [[x['pg'] for x in X], [x['L'][-1] for x in X], [x['R'][0] for x in X], [g(x['L'], -2) for x in X], [g(x['R'], 1) for x in X], [g(x['R'], 2) for x in X], [min(len(x['L']), 8) for x in X], [min(len(x['R']), 8) for x in X]]; e = np.full(len(X), np.nan); e[h] = G19['free'](lg[h], *[[a for a, z in zip(c, h) if z] for c in C]); r = np.argsort(np.argsort(e[h])); q = p.copy(); q[h] = np.sort(p[h])[r]
+    print(nm, f'correlation with the chances as they were {np.corrcoef(p[h], q[h])[0, 1]:.2f}')
+    for tag, m in (('all openings', h), ('(A) only the choice between qo- and o-', h & oq), ('(B) openings other than qo- and o-', h & (f != 'q') & (f != 'o'))): b, se = runf([x for x, z in zip(X, m) if z], q[m], f[m]); pb = q[m].mean(); s = b[1] / b[0]; OUT[f'{nm} freed | {tag}'] = [b.tolist(), se.tolist()]; print(f'   {tag:42s} lost at a dip {b[1]:+.2f} (SE {se[1]:.2f}; {b[1] / se[1]:+.1f} SE) = share {s / (1 - s * pb):+.2f}')
+json.dump(OUT, open('work/T35/new_freed.json', 'w'), indent=1)

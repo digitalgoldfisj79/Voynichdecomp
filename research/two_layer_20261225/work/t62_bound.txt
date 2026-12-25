@@ -1,0 +1,7 @@
+zodiac   156 ok/ot labels, ok 48% | page spread 6.60, shuffled 2.76 (SD 1.11, ratio +3.5, chance 0.0028) | neighbours agree 76/144, shuffled in page 79.3 (SD 5.0, ratio -0.7)
+bathing  50 ok/ot labels, ok 56% | page spread 5.13, shuffled 2.27 (SD 0.90, ratio +3.2, chance 0.0048) | neighbours agree 28/40, shuffled in page 25.6 (SD 2.2, ratio +1.1)
+stars    31 ok/ot labels, ok 42% | page spread 0.21, shuffled 0.77 (SD 0.57, ratio -1.0, chance 0.8614) | neighbours agree 11/27, shuffled in page 12.4 (SD 2.4, ratio -0.6)
+pharma   76 ok/ot labels, ok 49% | page spread 5.42, shuffled 3.29 (SD 1.10, ratio +1.9, chance 0.0364) | neighbours agree 36/62, shuffled in page 34.9 (SD 2.7, ratio +0.4)
+zodiac first five pages (f70v2, f70v1, f71r, f71v, f72r1): ok 17 ot 49; the rest: ok 58 ot 32; difference 39%; best cut anywhere 39%, shuffled 17% (SD 7%, ratio +3.0)
+ring text on the same pages, ok/ot: first five (46, 96) rest (62, 114)
+all four sections: 694 {'ot': 160, None: 376, 'ok': 153, 'qok': 2, 'qot': 3} ok or ot 45%

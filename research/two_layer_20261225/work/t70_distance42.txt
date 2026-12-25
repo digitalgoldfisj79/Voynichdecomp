@@ -1,0 +1,7 @@
+{'manuscript': 1, 'ours_sections': 10, 'naibbe_refitted': 10, 'naibbe_his_tables': 10, 'naibbe published': 20}
+his target (whole manuscript, EVA Basic) manuscript 4.04 (0.00) | ours_sections 3.71 (0.14) | naibbe_refitted 3.50 (0.08) | naibbe_his_tables 4.16 (0.15) | naibbe published 4.24 (0.11)
+   ours minus refitted Naibbe: +0.21, combined SD 0.16, ratio 1.3 -> within 2 SD
+his Currier B file manuscript 2.07 (0.00) | ours_sections 3.27 (0.15) | naibbe_refitted 3.76 (0.23) | naibbe_his_tables 3.39 (0.14) | naibbe published 3.25 (0.17)
+   ours minus refitted Naibbe: -0.49, combined SD 0.27, ratio 1.8 -> within 2 SD
+ZL3b language B, same pages manuscript 0.00 (0.00) | ours_sections 3.15 (0.16) | naibbe_refitted 3.34 (0.16) | naibbe_his_tables 3.78 (0.24) | naibbe published 3.68 (0.14)
+   ours minus refitted Naibbe: -0.19, combined SD 0.22, ratio 0.9 -> within 2 SD

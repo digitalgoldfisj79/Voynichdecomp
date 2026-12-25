@@ -1,0 +1,2035 @@
+section,table,row or German word,throw,write
+herbalA,strip (note -> ending),sprechen,,ain
+herbalA,strip (note -> ending),gut,,eol
+herbalA,strip (note -> ending),kraut,,eor
+herbalA,strip (note -> ending),machen,,am
+herbalA,strip (note -> ending),meister,,odaiin
+herbalA,strip (note -> ending),capitel,,oiin
+herbalA,strip (note -> ending),nennen,,os
+herbalA,strip (note -> ending),benehmen,,om
+herbalA,strip (note -> ending),nutzen,,an
+herbalA,strip (note -> ending),sieden,,eo
+herbalA,strip (note -> ending),wurzel,,od
+herbalA,strip (note -> ending),wein,,air
+herbalA,strip (note -> ending),legen,,ear
+herbalA,strip (note -> ending),trinken,,odal
+herbalA,strip (note -> ending),buch,,eody
+herbalA,strip (note -> ending),nehmen,,eaiin
+herbalA,strip (note -> ending),wasser,,oy
+herbalA,strip (note -> ending),saft,,oaiin
+herbalA,strip (note -> ending),mischen,,eeor
+herbalA,strip (note -> ending),same,,eos
+herbalA,strip (note -> ending),blatt,,odar
+herbalA,strip (note -> ending),grad,,aiiin
+herbalA,strip (note -> ending),natur,,eeey
+herbalA,strip (note -> ending),mensch,,ees
+herbalA,strip (note -> ending),trocken,,e
+herbalA,strip (note -> ending),heisz,,odain
+herbalA,strip (note -> ending),beschreiben,,es
+herbalA,strip (note -> ending),leib,,aiir
+herbalA,strip (note -> ending),lassen,,eeol
+herbalA,strip (note -> ending),essen,,eal
+herbalA,strip (note -> ending),böse,,eeody
+herbalA,strip (note -> ending),frau,,eodaiin
+herbalA,strip (note -> ending),kalt,,eees
+herbalA,strip (note -> ending),grosz,,odam
+herbalA,strip (note -> ending),stoszen,,eain
+herbalA,strip (note -> ending),weisz,,odol
+herbalA,strip (note -> ending),blume,,eeaiin
+herbalA,strip (note -> ending),bringen,,eeo
+herbalA,strip (note -> ending),wachsen,,eodar
+herbalA,strip (note -> ending),öl,,oar
+herbalA,strip (note -> ending),honig,,oor
+herbalA,strip (note -> ending),kommen,,oees
+herbalA,strip (note -> ending),magen,,on
+herbalA,strip (note -> ending),essich,,og
+herbalA,strip (note -> ending),gehen,,oiiin
+herbalA,strip (note -> ending),tugend,,eodal
+herbalA,strip (note -> ending),geschwür,,oeees
+herbalA,strip (note -> ending),heilen,,eog
+herbalA,strip (note -> ending),frucht,,eod
+herbalA,strip (note -> ending),hitze,,aiim
+herbalA,strip (note -> ending),arznei,,ean
+herbalA,strip (note -> ending),baum,,a
+herbalA,strip (note -> ending),thun,,aim
+herbalA,strip (note -> ending),helfen,,oiir
+herbalA,strip (note -> ending),weh,,ais
+herbalA,strip (note -> ending),heiszen,,eodam
+herbalA,strip (note -> ending),vermengen,,odan
+herbalA,strip (note -> ending),auge,,aiil
+herbalA,strip (note -> ending),pflaster,,ooiin
+herbalA,strip (note -> ending),bauch,,ady
+herbalA,"filler endings, known by heart",,,y
+herbalA,"filler endings, known by heart",,,ol
+herbalA,"filler endings, known by heart",,,or
+herbalA,"filler endings, known by heart",,,aiin
+herbalA,"filler endings, known by heart",,,o
+herbalA,"filler endings, known by heart",,,ey
+herbalA,"filler endings, known by heart",,,ar
+herbalA,"filler endings, known by heart",,,al
+herbalA,"filler endings, known by heart",,,eey
+herbalA,"filler endings, known by heart",,,ody
+herbalA,filler table,after anything else,"light die 4, dark 1",y
+herbalA,filler table,after anything else,"light die 4, dark 2",ol
+herbalA,filler table,after anything else,"light die 4, dark 3",y
+herbalA,filler table,after anything else,"light die 4, dark 4",aiin
+herbalA,filler table,after anything else,"light die 4, dark 5",or
+herbalA,filler table,after anything else,"light die 4, dark 6",ol
+herbalA,filler table,after anything else,"light die 3, dark 1",(bare vord)
+herbalA,filler table,after anything else,"light die 3, dark 2",y
+herbalA,filler table,after anything else,"light die 3, dark 3",o
+herbalA,filler table,after anything else,"light die 3, dark 4",ar
+herbalA,filler table,after anything else,"light die 3, dark 5",aiin
+herbalA,filler table,after anything else,"light die 3, dark 6",ey
+herbalA,filler table,after a vord in y,"light die 4, dark 1",ol
+herbalA,filler table,after a vord in y,"light die 4, dark 2",y
+herbalA,filler table,after a vord in y,"light die 4, dark 3",or
+herbalA,filler table,after a vord in y,"light die 4, dark 4",ol
+herbalA,filler table,after a vord in y,"light die 4, dark 5",al
+herbalA,filler table,after a vord in y,"light die 4, dark 6",y
+herbalA,filler table,after a vord in y,"light die 3, dark 1",or
+herbalA,filler table,after a vord in y,"light die 3, dark 2",ody
+herbalA,filler table,after a vord in y,"light die 3, dark 3",eey
+herbalA,filler table,after a vord in y,"light die 3, dark 4",ol
+herbalA,filler table,after a vord in y,"light die 3, dark 5",aiin
+herbalA,filler table,after a vord in y,"light die 3, dark 6",(bare vord)
+herbalA,filler table,first vord of a line,"light die 4, dark 1",or
+herbalA,filler table,first vord of a line,"light die 4, dark 2",y
+herbalA,filler table,first vord of a line,"light die 4, dark 3",or
+herbalA,filler table,first vord of a line,"light die 4, dark 4",y
+herbalA,filler table,first vord of a line,"light die 4, dark 5",or
+herbalA,filler table,first vord of a line,"light die 4, dark 6",ol
+herbalA,filler table,first vord of a line,"light die 3, dark 1",o
+herbalA,filler table,first vord of a line,"light die 3, dark 2",al
+herbalA,filler table,first vord of a line,"light die 3, dark 3",y
+herbalA,filler table,first vord of a line,"light die 3, dark 4",or
+herbalA,filler table,first vord of a line,"light die 3, dark 5",aiin
+herbalA,filler table,first vord of a line,"light die 3, dark 6",eey
+herbalA,filler table,first vord of a paragraph,"light die 4, dark 1",ol
+herbalA,filler table,first vord of a paragraph,"light die 4, dark 2",ol
+herbalA,filler table,first vord of a paragraph,"light die 4, dark 3",ol
+herbalA,filler table,first vord of a paragraph,"light die 4, dark 4",ody
+herbalA,filler table,first vord of a paragraph,"light die 4, dark 5",y
+herbalA,filler table,first vord of a paragraph,"light die 4, dark 6",ol
+herbalA,filler table,first vord of a paragraph,"light die 3, dark 1",or
+herbalA,filler table,first vord of a paragraph,"light die 3, dark 2",ody
+herbalA,filler table,first vord of a paragraph,"light die 3, dark 3",y
+herbalA,filler table,first vord of a paragraph,"light die 3, dark 4",ol
+herbalA,filler table,first vord of a paragraph,"light die 3, dark 5",or
+herbalA,filler table,first vord of a paragraph,"light die 3, dark 6",o
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 1",d
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 2",d
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 3",d
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 4",d
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 5",ok
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 6",qot
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 1",d
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 2",d
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 3",s
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 4",octh
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 5",ok
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 6",octh
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 1",ykyk
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 2",solk
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 3",dch
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 4",d
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 5",shcth
+herbalA,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 6",lch
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 1",qok
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 2",dch
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 3",ych
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 4",chok
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 5",ykchok
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 6",tchotsh
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 1",yksh
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 2",chotch
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 3",tchotch
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 4",solsh
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 5",yok
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 6",tosh
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 1",schok
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 2",oyk
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 3",oyt
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 4",yt
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 5",tch
+herbalA,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 6",qot
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 1",(no front)
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 2",(no front)
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 3",sh
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 4",s
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 5",(no front)
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 6",tsh
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 1",ych
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 2",qotch
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 3",shocth
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 4",sch
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 5",och
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 6",l
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 1",shot
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 2",otsh
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 3",chot
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 4",ch
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 5",qocth
+herbalA,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 6",qok
+herbalA,fronts table,after anything else; ending starts with a,"light die 1-2, dark 1",d
+herbalA,fronts table,after anything else; ending starts with a,"light die 1-2, dark 2",d
+herbalA,fronts table,after anything else; ending starts with a,"light die 1-2, dark 3",d
+herbalA,fronts table,after anything else; ending starts with a,"light die 1-2, dark 4",d
+herbalA,fronts table,after anything else; ending starts with a,"light die 1-2, dark 5",qot
+herbalA,fronts table,after anything else; ending starts with a,"light die 1-2, dark 6",tch
+herbalA,fronts table,after anything else; ending starts with a,"light die 3-4, dark 1",d
+herbalA,fronts table,after anything else; ending starts with a,"light die 3-4, dark 2",ch
+herbalA,fronts table,after anything else; ending starts with a,"light die 3-4, dark 3",qotch
+herbalA,fronts table,after anything else; ending starts with a,"light die 3-4, dark 4",chot
+herbalA,fronts table,after anything else; ending starts with a,"light die 3-4, dark 5",(no front)
+herbalA,fronts table,after anything else; ending starts with a,"light die 3-4, dark 6",d
+herbalA,fronts table,after anything else; ending starts with a,"light die 5-6, dark 1",chok
+herbalA,fronts table,after anything else; ending starts with a,"light die 5-6, dark 2",dch
+herbalA,fronts table,after anything else; ending starts with a,"light die 5-6, dark 3",ch
+herbalA,fronts table,after anything else; ending starts with a,"light die 5-6, dark 4",cth
+herbalA,fronts table,after anything else; ending starts with a,"light die 5-6, dark 5",k
+herbalA,fronts table,after anything else; ending starts with a,"light die 5-6, dark 6",yk
+herbalA,fronts table,after anything else; ending starts with e,"light die 1-2, dark 1",ch
+herbalA,fronts table,after anything else; ending starts with e,"light die 1-2, dark 2",ch
+herbalA,fronts table,after anything else; ending starts with e,"light die 1-2, dark 3",sh
+herbalA,fronts table,after anything else; ending starts with e,"light die 1-2, dark 4",ch
+herbalA,fronts table,after anything else; ending starts with e,"light die 1-2, dark 5",chotch
+herbalA,fronts table,after anything else; ending starts with e,"light die 1-2, dark 6",chckh
+herbalA,fronts table,after anything else; ending starts with e,"light die 3-4, dark 1",sh
+herbalA,fronts table,after anything else; ending starts with e,"light die 3-4, dark 2",ch
+herbalA,fronts table,after anything else; ending starts with e,"light die 3-4, dark 3",chokch
+herbalA,fronts table,after anything else; ending starts with e,"light die 3-4, dark 4",dsh
+herbalA,fronts table,after anything else; ending starts with e,"light die 3-4, dark 5",k
+herbalA,fronts table,after anything else; ending starts with e,"light die 3-4, dark 6",dch
+herbalA,fronts table,after anything else; ending starts with e,"light die 5-6, dark 1",chok
+herbalA,fronts table,after anything else; ending starts with e,"light die 5-6, dark 2",chet
+herbalA,fronts table,after anything else; ending starts with e,"light die 5-6, dark 3",sh
+herbalA,fronts table,after anything else; ending starts with e,"light die 5-6, dark 4",pch
+herbalA,fronts table,after anything else; ending starts with e,"light die 5-6, dark 5",ksh
+herbalA,fronts table,after anything else; ending starts with e,"light die 5-6, dark 6",cht
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 1",ch
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 2",ch
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 3",(no front)
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 4",sh
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 5",ckh
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 6",s
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 1",cth
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 2",ch
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 3",yt
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 4",qok
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 5",(no front)
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 6",d
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 1",otch
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 2",kch
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 3",sh
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 4",ot
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 5",ok
+herbalA,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 6",q
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 1",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 2",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 3",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 4",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 5",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 6",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 1",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 2",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 3",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 4",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 5",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 6",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 1",p
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 2",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 3",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 4",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 5",poch
+herbalA,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 6",poalshs
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 1",ok
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 2",ok
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 3",possh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 4",posh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 5",possh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 6",posh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 1",ok
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 2",possh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 3",ych
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 4",possh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 5",posh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 6",ok
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 1",posh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 2",ok
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 3",possh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 4",posh
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 5",ych
+herbalA,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 6",ok
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 1",p
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 2",k
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 3",p
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 4",f
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 5",toldsh
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 6",tocph
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 1",k
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 2",t
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 3",tdokchcfh
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 4",qotchyt
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 5",torch
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 6",psh
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 1",pyk
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 2",pydchd
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 3",fsh
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 4",qok
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 5",p
+herbalA,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 6",torsh
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 1",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 2",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 3",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 4",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 5",qopch
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 6",dch
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 1",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 2",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 3",cth
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 4",chetch
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 5",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 6",d
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 1",ckh
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 2",tch
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 3",s
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 4",ypch
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 5",kch
+herbalA,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 6",k
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 1",ch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 2",sh
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 3",k
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 4",oksh
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 5",qotsh
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 6",fch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 1",chkch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 2",ch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 3",t
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 4",shorch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 5",dsh
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 6",ysh
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 1",qkch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 2",dytch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 3",ofch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 4",otch
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 5",sh
+herbalA,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 6",cth
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 1",ch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 2",(no front)
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 3",ch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 4",d
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 5",sh
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 6",ykch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 1",qokch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 2",cph
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 3",qotch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 4",tch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 5",okch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 6",qot
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 1",opch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 2",chk
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 3",t
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 4",cth
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 5",ytch
+herbalA,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 6",chcth
+herbalA,bare vords,,dark die 1,s
+herbalA,bare vords,,dark die 2,s
+herbalA,bare vords,,dark die 3,r
+herbalA,bare vords,,dark die 4,d
+herbalA,bare vords,,dark die 5,l
+herbalA,bare vords,,dark die 6,s
+pharma,strip (note -> ending),nehmen,,ar
+pharma,strip (note -> ending),gut,,o
+pharma,strip (note -> ending),geben,,eo
+pharma,strip (note -> ending),mensch,,ody
+pharma,strip (note -> ending),wasser,,ain
+pharma,strip (note -> ending),machen,,air
+pharma,strip (note -> ending),wein,,os
+pharma,strip (note -> ending),harn,,am
+pharma,strip (note -> ending),trinken,,eos
+pharma,strip (note -> ending),kommen,,eeol
+pharma,strip (note -> ending),hitze,,odaiin
+pharma,strip (note -> ending),legen,,eeody
+pharma,strip (note -> ending),thun,,oiin
+pharma,strip (note -> ending),haupt,,eeor
+pharma,strip (note -> ending),helfen,,od
+pharma,strip (note -> ending),leib,,oiiin
+pharma,strip (note -> ending),lassen,,eeo
+pharma,strip (note -> ending),heiszen,,oor
+pharma,strip (note -> ending),öl,,eeey
+pharma,strip (note -> ending),feuchte,,ear
+pharma,strip (note -> ending),gehen,,oaiin
+pharma,strip (note -> ending),siechtum,,eeos
+pharma,strip (note -> ending),sieden,,edy
+pharma,strip (note -> ending),blut,,om
+pharma,strip (note -> ending),sucht,,eod
+pharma,strip (note -> ending),auge,,eodal
+pharma,strip (note -> ending),kalt,,as
+pharma,strip (note -> ending),tag,,oiir
+pharma,strip (note -> ending),saft,,ees
+pharma,strip (note -> ending),salben,,oy
+pharma,strip (note -> ending),warm,,oar
+pharma,strip (note -> ending),essen,,eal
+pharma,strip (note -> ending),vertreiben,,oeeor
+pharma,strip (note -> ending),grosz,,es
+pharma,strip (note -> ending),natur,,eoy
+pharma,strip (note -> ending),stoszen,,oeey
+pharma,strip (note -> ending),sehen,,oeol
+pharma,strip (note -> ending),merken,,e
+pharma,strip (note -> ending),heisz,,odain
+pharma,strip (note -> ending),trocken,,aim
+pharma,strip (note -> ending),magen,,eom
+pharma,strip (note -> ending),rot,,eedy
+pharma,strip (note -> ending),loth,,odol
+pharma,strip (note -> ending),rose,,aiiin
+pharma,strip (note -> ending),pulver,,odor
+pharma,strip (note -> ending),kälte,,ool
+pharma,strip (note -> ending),nutzen,,a
+pharma,strip (note -> ending),weh,,eeeo
+pharma,strip (note -> ending),leber,,eeoy
+pharma,strip (note -> ending),siech,,eady
+pharma,strip (note -> ending),böse,,oeees
+pharma,strip (note -> ending),ding,,eear
+pharma,strip (note -> ending),bedeuten,,eam
+pharma,strip (note -> ending),same,,oeair
+pharma,strip (note -> ending),milch,,eaiin
+pharma,strip (note -> ending),mischen,,ead
+pharma,strip (note -> ending),seihen,,eodain
+pharma,strip (note -> ending),arznei,,oaiis
+pharma,strip (note -> ending),pflaster,,eeedol
+pharma,strip (note -> ending),speise,,edain
+pharma,"filler endings, known by heart",,,ol
+pharma,"filler endings, known by heart",,,y
+pharma,"filler endings, known by heart",,,ey
+pharma,"filler endings, known by heart",,,aiin
+pharma,"filler endings, known by heart",,,eol
+pharma,"filler endings, known by heart",,,eey
+pharma,"filler endings, known by heart",,,or
+pharma,"filler endings, known by heart",,,al
+pharma,"filler endings, known by heart",,,eody
+pharma,"filler endings, known by heart",,,eor
+pharma,filler table,after anything else,"light die 4, dark 1",ol
+pharma,filler table,after anything else,"light die 4, dark 2",y
+pharma,filler table,after anything else,"light die 4, dark 3",ey
+pharma,filler table,after anything else,"light die 4, dark 4",aiin
+pharma,filler table,after anything else,"light die 4, dark 5",eol
+pharma,filler table,after anything else,"light die 4, dark 6",ol
+pharma,filler table,after anything else,"light die 3, dark 1",eey
+pharma,filler table,after anything else,"light die 3, dark 2",or
+pharma,filler table,after anything else,"light die 3, dark 3",(bare vord)
+pharma,filler table,after anything else,"light die 3, dark 4",y
+pharma,filler table,after anything else,"light die 3, dark 5",al
+pharma,filler table,after anything else,"light die 3, dark 6",eody
+pharma,filler table,after a vord in y,"light die 4, dark 1",ey
+pharma,filler table,after a vord in y,"light die 4, dark 2",ol
+pharma,filler table,after a vord in y,"light die 4, dark 3",eol
+pharma,filler table,after a vord in y,"light die 4, dark 4",aiin
+pharma,filler table,after a vord in y,"light die 4, dark 5",eey
+pharma,filler table,after a vord in y,"light die 4, dark 6",eor
+pharma,filler table,after a vord in y,"light die 3, dark 1",ey
+pharma,filler table,after a vord in y,"light die 3, dark 2",y
+pharma,filler table,after a vord in y,"light die 3, dark 3",ol
+pharma,filler table,after a vord in y,"light die 3, dark 4",eol
+pharma,filler table,after a vord in y,"light die 3, dark 5",aiin
+pharma,filler table,after a vord in y,"light die 3, dark 6",eey
+pharma,filler table,first vord of a line,"light die 4, dark 1",or
+pharma,filler table,first vord of a line,"light die 4, dark 2",or
+pharma,filler table,first vord of a line,"light die 4, dark 3",eor
+pharma,filler table,first vord of a line,"light die 4, dark 4",or
+pharma,filler table,first vord of a line,"light die 4, dark 5",eor
+pharma,filler table,first vord of a line,"light die 4, dark 6",or
+pharma,filler table,first vord of a line,"light die 3, dark 1",ey
+pharma,filler table,first vord of a line,"light die 3, dark 2",ol
+pharma,filler table,first vord of a line,"light die 3, dark 3",y
+pharma,filler table,first vord of a line,"light die 3, dark 4",eor
+pharma,filler table,first vord of a line,"light die 3, dark 5",aiin
+pharma,filler table,first vord of a line,"light die 3, dark 6",or
+pharma,filler table,first vord of a paragraph,"light die 4, dark 1",ol
+pharma,filler table,first vord of a paragraph,"light die 4, dark 2",ol
+pharma,filler table,first vord of a paragraph,"light die 4, dark 3",ol
+pharma,filler table,first vord of a paragraph,"light die 4, dark 4",ol
+pharma,filler table,first vord of a paragraph,"light die 4, dark 5",ol
+pharma,filler table,first vord of a paragraph,"light die 4, dark 6",eody
+pharma,filler table,first vord of a paragraph,"light die 3, dark 1",ol
+pharma,filler table,first vord of a paragraph,"light die 3, dark 2",y
+pharma,filler table,first vord of a paragraph,"light die 3, dark 3",eody
+pharma,filler table,first vord of a paragraph,"light die 3, dark 4",ol
+pharma,filler table,first vord of a paragraph,"light die 3, dark 5",y
+pharma,filler table,first vord of a paragraph,"light die 3, dark 6",eody
+pharma,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 1",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 2",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 3",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 4",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 5",osheok
+pharma,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 6",kockh
+pharma,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 1",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 2",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 3",s
+pharma,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 4",t
+pharma,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 5",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 6",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 1",osheok
+pharma,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 2",kockh
+pharma,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 3",d
+pharma,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 4",qok
+pharma,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 5",yot
+pharma,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 6",td
+pharma,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 1",yk
+pharma,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 2",qok
+pharma,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 3",dch
+pharma,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 4",yk
+pharma,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 5",sh
+pharma,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 6",dch
+pharma,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 1",qok
+pharma,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 2",dsh
+pharma,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 3",yk
+pharma,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 4",t
+pharma,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 5",chockh
+pharma,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 6",ykeockh
+pharma,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 1",ok
+pharma,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 2",q
+pharma,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 3",sorsh
+pharma,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 4",sch
+pharma,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 5",ksh
+pharma,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 6",d
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 1",(no front)
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 2",(no front)
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 3",s
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 4",d
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 5",ycheok
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 6",tochh
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 1",t
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 2",(no front)
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 3",tachs
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 4",saiich
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 5",tch
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 6",shockh
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 1",koch
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 2",dsh
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 3",s
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 4",ytch
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 5",ysh
+pharma,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 6",yok
+pharma,fronts table,after anything else; ending starts with a,"light die 1-2, dark 1",d
+pharma,fronts table,after anything else; ending starts with a,"light die 1-2, dark 2",d
+pharma,fronts table,after anything else; ending starts with a,"light die 1-2, dark 3",d
+pharma,fronts table,after anything else; ending starts with a,"light die 1-2, dark 4",d
+pharma,fronts table,after anything else; ending starts with a,"light die 1-2, dark 5",chk
+pharma,fronts table,after anything else; ending starts with a,"light die 1-2, dark 6",d
+pharma,fronts table,after anything else; ending starts with a,"light die 3-4, dark 1",d
+pharma,fronts table,after anything else; ending starts with a,"light die 3-4, dark 2",(no front)
+pharma,fronts table,after anything else; ending starts with a,"light die 3-4, dark 3",chockh
+pharma,fronts table,after anything else; ending starts with a,"light die 3-4, dark 4",qok
+pharma,fronts table,after anything else; ending starts with a,"light die 3-4, dark 5",d
+pharma,fronts table,after anything else; ending starts with a,"light die 3-4, dark 6",(no front)
+pharma,fronts table,after anything else; ending starts with a,"light die 5-6, dark 1",(no front)
+pharma,fronts table,after anything else; ending starts with a,"light die 5-6, dark 2",ykeeyk
+pharma,fronts table,after anything else; ending starts with a,"light die 5-6, dark 3",d
+pharma,fronts table,after anything else; ending starts with a,"light die 5-6, dark 4",(no front)
+pharma,fronts table,after anything else; ending starts with a,"light die 5-6, dark 5",ok
+pharma,fronts table,after anything else; ending starts with a,"light die 5-6, dark 6",r
+pharma,fronts table,after anything else; ending starts with e,"light die 1-2, dark 1",ch
+pharma,fronts table,after anything else; ending starts with e,"light die 1-2, dark 2",ch
+pharma,fronts table,after anything else; ending starts with e,"light die 1-2, dark 3",sh
+pharma,fronts table,after anything else; ending starts with e,"light die 1-2, dark 4",ch
+pharma,fronts table,after anything else; ending starts with e,"light die 1-2, dark 5",yt
+pharma,fronts table,after anything else; ending starts with e,"light die 1-2, dark 6",qot
+pharma,fronts table,after anything else; ending starts with e,"light die 3-4, dark 1",sh
+pharma,fronts table,after anything else; ending starts with e,"light die 3-4, dark 2",ok
+pharma,fronts table,after anything else; ending starts with e,"light die 3-4, dark 3",ockh
+pharma,fronts table,after anything else; ending starts with e,"light die 3-4, dark 4",(no front)
+pharma,fronts table,after anything else; ending starts with e,"light die 3-4, dark 5",ch
+pharma,fronts table,after anything else; ending starts with e,"light die 3-4, dark 6",qok
+pharma,fronts table,after anything else; ending starts with e,"light die 5-6, dark 1",cth
+pharma,fronts table,after anything else; ending starts with e,"light die 5-6, dark 2",olch
+pharma,fronts table,after anything else; ending starts with e,"light die 5-6, dark 3",yk
+pharma,fronts table,after anything else; ending starts with e,"light die 5-6, dark 4",ot
+pharma,fronts table,after anything else; ending starts with e,"light die 5-6, dark 5",ckh
+pharma,fronts table,after anything else; ending starts with e,"light die 5-6, dark 6",sh
+pharma,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 1",(no front)
+pharma,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 2",(no front)
+pharma,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 3",ch
+pharma,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 4",(no front)
+pharma,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 5",cth
+pharma,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 6",qok
+pharma,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 1",ch
+pharma,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 2",d
+pharma,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 3",qockh
+pharma,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 4",k
+pharma,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 5",(no front)
+pharma,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 6",sh
+pharma,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 1",chek
+pharma,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 2",op
+pharma,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 3",q
+pharma,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 4",ok
+pharma,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 5",ch
+pharma,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 6",s
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 1",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 2",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 3",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 4",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 5",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 6",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 1",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 2",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 3",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 4",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 5",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 6",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 1",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 2",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 3",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 4",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 5",ls
+pharma,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 6",ls
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 1",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 2",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 3",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 4",tosh
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 5",tch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 6",t
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 1",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 2",tosh
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 3",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 4",tch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 5",t
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 6",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 1",t
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 2",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 3",tosh
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 4",t
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 5",kolch
+pharma,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 6",tosh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 1",k
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 2",psh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 3",f
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 4",k
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 5",k
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 6",pydch
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 1",pydch
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 2",psh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 3",psh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 4",porach
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 5",porach
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 6",podeesh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 1",podeesh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 2",folsh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 3",folsh
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 4",f
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 5",s
+pharma,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 6",t
+pharma,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 1",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 2",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 3",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 4",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 5",otch
+pharma,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 6",(no front)
+pharma,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 1",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 2",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 3",qopd
+pharma,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 4",ld
+pharma,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 5",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 6",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 1",ok
+pharma,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 2",ot
+pharma,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 3",s
+pharma,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 4",d
+pharma,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 5",s
+pharma,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 6",qok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 1",qok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 2",ok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 3",qok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 4",ok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 5",chok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 6",cfh
+pharma,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 1",ch
+pharma,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 2",qok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 3",d
+pharma,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 4",qot
+pharma,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 5",ok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 6",k
+pharma,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 1",shok
+pharma,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 2",qokch
+pharma,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 3",ch
+pharma,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 4",cph
+pharma,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 5",ych
+pharma,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 6",shek
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 1",(no front)
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 2",ch
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 3",d
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 4",qok
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 5",t
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 6",qotch
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 1",q
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 2",cheok
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 3",pch
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 4",p
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 5",okch
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 6",(no front)
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 1",och
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 2",cheocph
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 3",ok
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 4",ch
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 5",l
+pharma,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 6",qockh
+pharma,bare vords,,dark die 1,s
+pharma,bare vords,,dark die 2,s
+pharma,bare vords,,dark die 3,s
+pharma,bare vords,,dark die 4,l
+pharma,bare vords,,dark die 5,r
+pharma,bare vords,,dark die 6,du
+herbalB,strip (note -> ending),sprechen,,eey
+herbalB,strip (note -> ending),gut,,am
+herbalB,strip (note -> ending),kraut,,eedy
+herbalB,strip (note -> ending),machen,,eody
+herbalB,strip (note -> ending),meister,,eol
+herbalB,strip (note -> ending),capitel,,air
+herbalB,strip (note -> ending),nennen,,o
+herbalB,strip (note -> ending),benehmen,,eo
+herbalB,strip (note -> ending),nutzen,,ed
+herbalB,strip (note -> ending),sieden,,eos
+herbalB,strip (note -> ending),wurzel,,edar
+herbalB,strip (note -> ending),wein,,odaiin
+herbalB,strip (note -> ending),legen,,ees
+herbalB,strip (note -> ending),trinken,,os
+herbalB,strip (note -> ending),buch,,es
+herbalB,strip (note -> ending),nehmen,,as
+herbalB,strip (note -> ending),wasser,,eeody
+herbalB,strip (note -> ending),saft,,aiir
+herbalB,strip (note -> ending),mischen,,edal
+herbalB,strip (note -> ending),same,,eor
+herbalB,strip (note -> ending),blatt,,eod
+herbalB,strip (note -> ending),grad,,od
+herbalB,strip (note -> ending),natur,,edain
+herbalB,strip (note -> ending),mensch,,odain
+herbalB,strip (note -> ending),trocken,,ee
+herbalB,strip (note -> ending),heisz,,edaiin
+herbalB,strip (note -> ending),beschreiben,,eeol
+herbalB,strip (note -> ending),leib,,eeo
+herbalB,strip (note -> ending),lassen,,aiiin
+herbalB,strip (note -> ending),essen,,oaiin
+herbalB,strip (note -> ending),böse,,ear
+herbalB,strip (note -> ending),frau,,odar
+herbalB,strip (note -> ending),kalt,,odal
+herbalB,strip (note -> ending),grosz,,ag
+herbalB,strip (note -> ending),stoszen,,eeey
+herbalB,strip (note -> ending),weisz,,e
+herbalB,strip (note -> ending),blume,,eodaiin
+herbalB,strip (note -> ending),bringen,,eeedy
+herbalB,strip (note -> ending),wachsen,,an
+herbalB,strip (note -> ending),öl,,eeor
+herbalB,strip (note -> ending),honig,,oar
+herbalB,strip (note -> ending),kommen,,eed
+herbalB,strip (note -> ending),magen,,oees
+herbalB,strip (note -> ending),essich,,oiiin
+herbalB,strip (note -> ending),gehen,,eodal
+herbalB,strip (note -> ending),tugend,,eedal
+herbalB,strip (note -> ending),geschwür,,eeod
+herbalB,strip (note -> ending),heilen,,oiin
+herbalB,strip (note -> ending),frucht,,eedey
+herbalB,strip (note -> ending),hitze,,eda
+herbalB,strip (note -> ending),arznei,,eedar
+herbalB,strip (note -> ending),baum,,aiis
+herbalB,strip (note -> ending),thun,,edair
+herbalB,strip (note -> ending),helfen,,edam
+herbalB,strip (note -> ending),weh,,odair
+herbalB,strip (note -> ending),heiszen,,eeoy
+herbalB,strip (note -> ending),vermengen,,eedam
+herbalB,strip (note -> ending),auge,,oeeeos
+herbalB,strip (note -> ending),pflaster,,oear
+herbalB,strip (note -> ending),bauch,,eam
+herbalB,"filler endings, known by heart",,,y
+herbalB,"filler endings, known by heart",,,ar
+herbalB,"filler endings, known by heart",,,edy
+herbalB,"filler endings, known by heart",,,aiin
+herbalB,"filler endings, known by heart",,,al
+herbalB,"filler endings, known by heart",,,ol
+herbalB,"filler endings, known by heart",,,or
+herbalB,"filler endings, known by heart",,,ey
+herbalB,"filler endings, known by heart",,,ain
+herbalB,"filler endings, known by heart",,,ody
+herbalB,filler table,after anything else,"light die 4, dark 1",y
+herbalB,filler table,after anything else,"light die 4, dark 2",ar
+herbalB,filler table,after anything else,"light die 4, dark 3",y
+herbalB,filler table,after anything else,"light die 4, dark 4",aiin
+herbalB,filler table,after anything else,"light die 4, dark 5",edy
+herbalB,filler table,after anything else,"light die 4, dark 6",ol
+herbalB,filler table,after anything else,"light die 3, dark 1",al
+herbalB,filler table,after anything else,"light die 3, dark 2",or
+herbalB,filler table,after anything else,"light die 3, dark 3",ar
+herbalB,filler table,after anything else,"light die 3, dark 4",y
+herbalB,filler table,after anything else,"light die 3, dark 5",ey
+herbalB,filler table,after anything else,"light die 3, dark 6",ain
+herbalB,filler table,after a vord in y,"light die 4, dark 1",y
+herbalB,filler table,after a vord in y,"light die 4, dark 2",edy
+herbalB,filler table,after a vord in y,"light die 4, dark 3",aiin
+herbalB,filler table,after a vord in y,"light die 4, dark 4",y
+herbalB,filler table,after a vord in y,"light die 4, dark 5",(bare vord)
+herbalB,filler table,after a vord in y,"light die 4, dark 6",edy
+herbalB,filler table,after a vord in y,"light die 3, dark 1",ar
+herbalB,filler table,after a vord in y,"light die 3, dark 2",al
+herbalB,filler table,after a vord in y,"light die 3, dark 3",ody
+herbalB,filler table,after a vord in y,"light die 3, dark 4",ol
+herbalB,filler table,after a vord in y,"light die 3, dark 5",aiin
+herbalB,filler table,after a vord in y,"light die 3, dark 6",y
+herbalB,filler table,first vord of a line,"light die 4, dark 1",edy
+herbalB,filler table,first vord of a line,"light die 4, dark 2",edy
+herbalB,filler table,first vord of a line,"light die 4, dark 3",(bare vord)
+herbalB,filler table,first vord of a line,"light die 4, dark 4",ar
+herbalB,filler table,first vord of a line,"light die 4, dark 5",edy
+herbalB,filler table,first vord of a line,"light die 4, dark 6",or
+herbalB,filler table,first vord of a line,"light die 3, dark 1",ey
+herbalB,filler table,first vord of a line,"light die 3, dark 2",(bare vord)
+herbalB,filler table,first vord of a line,"light die 3, dark 3",ar
+herbalB,filler table,first vord of a line,"light die 3, dark 4",edy
+herbalB,filler table,first vord of a line,"light die 3, dark 5",aiin
+herbalB,filler table,first vord of a line,"light die 3, dark 6",al
+herbalB,filler table,first vord of a paragraph,"light die 4, dark 1",or
+herbalB,filler table,first vord of a paragraph,"light die 4, dark 2",ey
+herbalB,filler table,first vord of a paragraph,"light die 4, dark 3",(bare vord)
+herbalB,filler table,first vord of a paragraph,"light die 4, dark 4",ar
+herbalB,filler table,first vord of a paragraph,"light die 4, dark 5",or
+herbalB,filler table,first vord of a paragraph,"light die 4, dark 6",ey
+herbalB,filler table,first vord of a paragraph,"light die 3, dark 1",(bare vord)
+herbalB,filler table,first vord of a paragraph,"light die 3, dark 2",ar
+herbalB,filler table,first vord of a paragraph,"light die 3, dark 3",or
+herbalB,filler table,first vord of a paragraph,"light die 3, dark 4",ey
+herbalB,filler table,first vord of a paragraph,"light die 3, dark 5",(bare vord)
+herbalB,filler table,first vord of a paragraph,"light die 3, dark 6",ar
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 1",d
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 2",s
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 3",d
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 4",t
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 5",lok
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 6",lchd
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 1",olchd
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 2",dsh
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 3",at
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 4",archyt
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 5",yk
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 6",tchd
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 1",s
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 2",lsh
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 3",ot
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 4",tedyk
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 5",tchk
+herbalB,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 6",qek
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 1",dsh
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 2",sh
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 3",ot
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 4",qokch
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 5",ytsh
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 6",ytech
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 1",ytch
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 2",ysh
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 3",ykch
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 4",tolk
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 5",tch
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 6",lsh
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 1",dyk
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 2",dch
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 3",t
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 4",tsh
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 5",olsh
+herbalB,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 6",qok
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 1",(no front)
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 2",t
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 3",(no front)
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 4",t
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 5",tocth
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 6",shokesh
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 1",sh
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 2",ytchd
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 3",s
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 4",dch
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 5",(no front)
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 6",tch
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 1",sh
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 2",d
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 3",p
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 4",t
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 5",ykchd
+herbalB,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 6",ykak
+herbalB,fronts table,after anything else; ending starts with a,"light die 1-2, dark 1",(no front)
+herbalB,fronts table,after anything else; ending starts with a,"light die 1-2, dark 2",(no front)
+herbalB,fronts table,after anything else; ending starts with a,"light die 1-2, dark 3",(no front)
+herbalB,fronts table,after anything else; ending starts with a,"light die 1-2, dark 4",ok
+herbalB,fronts table,after anything else; ending starts with a,"light die 1-2, dark 5",k
+herbalB,fronts table,after anything else; ending starts with a,"light die 1-2, dark 6",chek
+herbalB,fronts table,after anything else; ending starts with a,"light die 3-4, dark 1",(no front)
+herbalB,fronts table,after anything else; ending starts with a,"light die 3-4, dark 2",ot
+herbalB,fronts table,after anything else; ending starts with a,"light die 3-4, dark 3",chd
+herbalB,fronts table,after anything else; ending starts with a,"light die 3-4, dark 4",d
+herbalB,fronts table,after anything else; ending starts with a,"light die 3-4, dark 5",d
+herbalB,fronts table,after anything else; ending starts with a,"light die 3-4, dark 6",ok
+herbalB,fronts table,after anything else; ending starts with a,"light die 5-6, dark 1",ok
+herbalB,fronts table,after anything else; ending starts with a,"light die 5-6, dark 2",(no front)
+herbalB,fronts table,after anything else; ending starts with a,"light die 5-6, dark 3",(no front)
+herbalB,fronts table,after anything else; ending starts with a,"light die 5-6, dark 4",qok
+herbalB,fronts table,after anything else; ending starts with a,"light die 5-6, dark 5",yk
+herbalB,fronts table,after anything else; ending starts with a,"light die 5-6, dark 6",ot
+herbalB,fronts table,after anything else; ending starts with e,"light die 1-2, dark 1",ch
+herbalB,fronts table,after anything else; ending starts with e,"light die 1-2, dark 2",ch
+herbalB,fronts table,after anything else; ending starts with e,"light die 1-2, dark 3",sh
+herbalB,fronts table,after anything else; ending starts with e,"light die 1-2, dark 4",ch
+herbalB,fronts table,after anything else; ending starts with e,"light die 1-2, dark 5",ockh
+herbalB,fronts table,after anything else; ending starts with e,"light die 1-2, dark 6",lk
+herbalB,fronts table,after anything else; ending starts with e,"light die 3-4, dark 1",ok
+herbalB,fronts table,after anything else; ending starts with e,"light die 3-4, dark 2",sh
+herbalB,fronts table,after anything else; ending starts with e,"light die 3-4, dark 3",lch
+herbalB,fronts table,after anything else; ending starts with e,"light die 3-4, dark 4",k
+herbalB,fronts table,after anything else; ending starts with e,"light die 3-4, dark 5",ch
+herbalB,fronts table,after anything else; ending starts with e,"light die 3-4, dark 6",ok
+herbalB,fronts table,after anything else; ending starts with e,"light die 5-6, dark 1",ypch
+herbalB,fronts table,after anything else; ending starts with e,"light die 5-6, dark 2",ych
+herbalB,fronts table,after anything else; ending starts with e,"light die 5-6, dark 3",ot
+herbalB,fronts table,after anything else; ending starts with e,"light die 5-6, dark 4",(no front)
+herbalB,fronts table,after anything else; ending starts with e,"light die 5-6, dark 5",yt
+herbalB,fronts table,after anything else; ending starts with e,"light die 5-6, dark 6",qok
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 1",(no front)
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 2",(no front)
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 3",(no front)
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 4",(no front)
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 5",chek
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 6",ok
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 1",ch
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 2",sh
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 3",t
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 4",s
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 5",(no front)
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 6",chckh
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 1",otchd
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 2",l
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 3",chd
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 4",q
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 5",olk
+herbalB,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 6",chk
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 1",tshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 2",pshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 3",tshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 4",pshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 5",pds
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 6",t
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 1",tshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 2",pshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 3",pds
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 4",t
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 5",tshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 6",pshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 1",tshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 2",pshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 3",pds
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 4",t
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 5",tshd
+herbalB,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 6",pshd
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 1",ksh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 2",ksh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 3",ksh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 4",ksh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 5",ksh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 6",pch
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 1",psh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 2",tch
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 3",psh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 4",tshok
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 5",ksh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 6",pch
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 1",tch
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 2",ksh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 3",psh
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 4",tshok
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 5",tch
+herbalB,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 6",tsh
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 1",kshd
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 2",kshd
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 3",p
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 4",tch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 5",tch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 6",tolkchd
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 1",tolkchd
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 2",tarch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 3",tarch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 4",pcheoepch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 5",pcheoepch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 6",pcheodch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 1",pcheodch
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 2",kshd
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 3",kshd
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 4",kcheedchd
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 5",p
+herbalB,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 6",tchd
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 1",d
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 2",d
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 3",d
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 4",ok
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 5",cholk
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 6",chef
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 1",d
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 2",k
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 3",qof
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 4",pch
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 5",qok
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 6",qot
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 1",of
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 2",f
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 3",ok
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 4",d
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 5",yk
+herbalB,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 6",ld
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 1",ok
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 2",ch
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 3",qok
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 4",sh
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 5",qok
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 6",oksh
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 1",ok
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 2",ot
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 3",okch
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 4",fch
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 5",t
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 6",ch
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 1",cth
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 2",yk
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 3",k
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 4",ckh
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 5",cht
+herbalB,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 6",chek
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 1",(no front)
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 2",d
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 3",(no front)
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 4",qok
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 5",shek
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 6",kchd
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 1",qokchd
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 2",ch
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 3",checkh
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 4",chcth
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 5",yt
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 6",shd
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 1",kch
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 2",chet
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 3",qot
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 4",chd
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 5",k
+herbalB,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 6",ot
+herbalB,bare vords,,dark die 1,s
+herbalB,bare vords,,dark die 2,s
+herbalB,bare vords,,dark die 3,r
+herbalB,bare vords,,dark die 4,k
+herbalB,bare vords,,dark die 5,yk
+herbalB,bare vords,,dark die 6,okchd
+stars,strip (note -> ending),feucht,,or
+stars,strip (note -> ending),tag,,air
+stars,strip (note -> ending),zeit,,eol
+stars,strip (note -> ending),theil,,am
+stars,strip (note -> ending),gut,,o
+stars,strip (note -> ending),zeichen,,eo
+stars,strip (note -> ending),frisch,,eody
+stars,strip (note -> ending),sonne,,ody
+stars,strip (note -> ending),heiszen,,odaiin
+stars,strip (note -> ending),jahr,,eeey
+stars,strip (note -> ending),mensch,,edar
+stars,strip (note -> ending),kalt,,ed
+stars,strip (note -> ending),gehen,,eeo
+stars,strip (note -> ending),mond,,edaiin
+stars,strip (note -> ending),mittwoche,,edal
+stars,strip (note -> ending),freitag,,eor
+stars,strip (note -> ending),böse,,edain
+stars,strip (note -> ending),sprechen,,eeody
+stars,strip (note -> ending),natur,,ear
+stars,strip (note -> ending),montag,,eedar
+stars,strip (note -> ending),machen,,eeedy
+stars,strip (note -> ending),windig,,eal
+stars,strip (note -> ending),planet,,os
+stars,strip (note -> ending),sonntag,,aiir
+stars,strip (note -> ending),monat,,aiiin
+stars,strip (note -> ending),samstag,,eed
+stars,strip (note -> ending),dienstag,,es
+stars,strip (note -> ending),stunde,,eos
+stars,strip (note -> ending),vierteil,,eeor
+stars,strip (note -> ending),wissen,,odain
+stars,strip (note -> ending),haut,,oiin
+stars,strip (note -> ending),leib,,oaiin
+stars,strip (note -> ending),donnerstag,,oeedy
+stars,strip (note -> ending),geben,,od
+stars,strip (note -> ending),kommen,,edam
+stars,strip (note -> ending),blut,,odar
+stars,strip (note -> ending),himmel,,oar
+stars,strip (note -> ending),mittag,,an
+stars,strip (note -> ending),thun,,eedain
+stars,strip (note -> ending),stern,,eodar
+stars,strip (note -> ending),sagen,,oeey
+stars,strip (note -> ending),warm,,eodaiin
+stars,strip (note -> ending),meister,,eedal
+stars,strip (note -> ending),nehmen,,odal
+stars,strip (note -> ending),wasser,,eear
+stars,strip (note -> ending),leute,,eod
+stars,strip (note -> ending),gott,,ail
+stars,strip (note -> ending),ader,,aim
+stars,strip (note -> ending),ende,,ees
+stars,strip (note -> ending),speise,,eedaiin
+stars,strip (note -> ending),ding,,eodal
+stars,strip (note -> ending),capitel,,oiiin
+stars,strip (note -> ending),essen,,eees
+stars,strip (note -> ending),glied,,oy
+stars,strip (note -> ending),minute,,eeol
+stars,strip (note -> ending),schädlich,,a
+stars,strip (note -> ending),luft,,as
+stars,strip (note -> ending),erde,,oin
+stars,strip (note -> ending),land,,om
+stars,strip (note -> ending),schreiben,,eam
+stars,"filler endings, known by heart",,,edy
+stars,"filler endings, known by heart",,,y
+stars,"filler endings, known by heart",,,aiin
+stars,"filler endings, known by heart",,,ar
+stars,"filler endings, known by heart",,,eey
+stars,"filler endings, known by heart",,,eedy
+stars,"filler endings, known by heart",,,al
+stars,"filler endings, known by heart",,,ain
+stars,"filler endings, known by heart",,,ey
+stars,"filler endings, known by heart",,,ol
+stars,filler table,after anything else,"light die 4, dark 1",edy
+stars,filler table,after anything else,"light die 4, dark 2",aiin
+stars,filler table,after anything else,"light die 4, dark 3",y
+stars,filler table,after anything else,"light die 4, dark 4",ar
+stars,filler table,after anything else,"light die 4, dark 5",al
+stars,filler table,after anything else,"light die 4, dark 6",ain
+stars,filler table,after anything else,"light die 3, dark 1",eey
+stars,filler table,after anything else,"light die 3, dark 2",eedy
+stars,filler table,after anything else,"light die 3, dark 3",ol
+stars,filler table,after anything else,"light die 3, dark 4",edy
+stars,filler table,after anything else,"light die 3, dark 5",ey
+stars,filler table,after anything else,"light die 3, dark 6",aiin
+stars,filler table,after a vord in y,"light die 4, dark 1",y
+stars,filler table,after a vord in y,"light die 4, dark 2",ar
+stars,filler table,after a vord in y,"light die 4, dark 3",edy
+stars,filler table,after a vord in y,"light die 4, dark 4",y
+stars,filler table,after a vord in y,"light die 4, dark 5",(bare vord)
+stars,filler table,after a vord in y,"light die 4, dark 6",eey
+stars,filler table,after a vord in y,"light die 3, dark 1",eedy
+stars,filler table,after a vord in y,"light die 3, dark 2",al
+stars,filler table,after a vord in y,"light die 3, dark 3",aiin
+stars,filler table,after a vord in y,"light die 3, dark 4",ar
+stars,filler table,after a vord in y,"light die 3, dark 5",ain
+stars,filler table,after a vord in y,"light die 3, dark 6",edy
+stars,filler table,first vord of a line,"light die 4, dark 1",ey
+stars,filler table,first vord of a line,"light die 4, dark 2",y
+stars,filler table,first vord of a line,"light die 4, dark 3",ey
+stars,filler table,first vord of a line,"light die 4, dark 4",y
+stars,filler table,first vord of a line,"light die 4, dark 5",ol
+stars,filler table,first vord of a line,"light die 4, dark 6",ey
+stars,filler table,first vord of a line,"light die 3, dark 1",y
+stars,filler table,first vord of a line,"light die 3, dark 2",aiin
+stars,filler table,first vord of a line,"light die 3, dark 3",ol
+stars,filler table,first vord of a line,"light die 3, dark 4",eey
+stars,filler table,first vord of a line,"light die 3, dark 5",(bare vord)
+stars,filler table,first vord of a line,"light die 3, dark 6",ey
+stars,filler table,first vord of a paragraph,"light die 4, dark 1",y
+stars,filler table,first vord of a paragraph,"light die 4, dark 2",y
+stars,filler table,first vord of a paragraph,"light die 4, dark 3",ol
+stars,filler table,first vord of a paragraph,"light die 4, dark 4",y
+stars,filler table,first vord of a paragraph,"light die 4, dark 5",ol
+stars,filler table,first vord of a paragraph,"light die 4, dark 6",y
+stars,filler table,first vord of a paragraph,"light die 3, dark 1",eedy
+stars,filler table,first vord of a paragraph,"light die 3, dark 2",aiin
+stars,filler table,first vord of a paragraph,"light die 3, dark 3",ol
+stars,filler table,first vord of a paragraph,"light die 3, dark 4",y
+stars,filler table,first vord of a paragraph,"light die 3, dark 5",eey
+stars,filler table,first vord of a paragraph,"light die 3, dark 6",(bare vord)
+stars,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 1",s
+stars,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 2",d
+stars,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 3",s
+stars,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 4",d
+stars,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 5",ok
+stars,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 6",s
+stars,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 1",s
+stars,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 2",d
+stars,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 3",dl
+stars,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 4",qok
+stars,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 5",s
+stars,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 6",d
+stars,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 1",ysh
+stars,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 2",syk
+stars,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 3",s
+stars,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 4",d
+stars,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 5",p
+stars,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 6",pchd
+stars,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 1",ych
+stars,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 2",ych
+stars,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 3",dch
+stars,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 4",ysh
+stars,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 5",okech
+stars,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 6",ssh
+stars,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 1",dsh
+stars,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 2",ych
+stars,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 3",sch
+stars,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 4",ch
+stars,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 5",och
+stars,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 6",tch
+stars,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 1",yk
+stars,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 2",ytedsh
+stars,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 3",ot
+stars,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 4",ytch
+stars,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 5",cheet
+stars,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 6",dch
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 1",(no front)
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 2",(no front)
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 3",(no front)
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 4",s
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 5",ycheot
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 6",ycheech
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 1",(no front)
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 2",s
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 3",tockh
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 4",sheeyk
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 5",(no front)
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 6",s
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 1",shedch
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 2",saith
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 3",olkeech
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 4",olsh
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 5",ych
+stars,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 6",yoch
+stars,fronts table,after anything else; ending starts with a,"light die 1-2, dark 1",(no front)
+stars,fronts table,after anything else; ending starts with a,"light die 1-2, dark 2",(no front)
+stars,fronts table,after anything else; ending starts with a,"light die 1-2, dark 3",(no front)
+stars,fronts table,after anything else; ending starts with a,"light die 1-2, dark 4",(no front)
+stars,fronts table,after anything else; ending starts with a,"light die 1-2, dark 5",chd
+stars,fronts table,after anything else; ending starts with a,"light die 1-2, dark 6",sh
+stars,fronts table,after anything else; ending starts with a,"light die 3-4, dark 1",(no front)
+stars,fronts table,after anything else; ending starts with a,"light die 3-4, dark 2",ok
+stars,fronts table,after anything else; ending starts with a,"light die 3-4, dark 3",r
+stars,fronts table,after anything else; ending starts with a,"light die 3-4, dark 4",yt
+stars,fronts table,after anything else; ending starts with a,"light die 3-4, dark 5",ot
+stars,fronts table,after anything else; ending starts with a,"light die 3-4, dark 6",d
+stars,fronts table,after anything else; ending starts with a,"light die 5-6, dark 1",olch
+stars,fronts table,after anything else; ending starts with a,"light die 5-6, dark 2",s
+stars,fronts table,after anything else; ending starts with a,"light die 5-6, dark 3",(no front)
+stars,fronts table,after anything else; ending starts with a,"light die 5-6, dark 4",ok
+stars,fronts table,after anything else; ending starts with a,"light die 5-6, dark 5",qok
+stars,fronts table,after anything else; ending starts with a,"light die 5-6, dark 6",ot
+stars,fronts table,after anything else; ending starts with e,"light die 1-2, dark 1",ch
+stars,fronts table,after anything else; ending starts with e,"light die 1-2, dark 2",ch
+stars,fronts table,after anything else; ending starts with e,"light die 1-2, dark 3",ch
+stars,fronts table,after anything else; ending starts with e,"light die 1-2, dark 4",sh
+stars,fronts table,after anything else; ending starts with e,"light die 1-2, dark 5",olk
+stars,fronts table,after anything else; ending starts with e,"light die 1-2, dark 6",lk
+stars,fronts table,after anything else; ending starts with e,"light die 3-4, dark 1",ch
+stars,fronts table,after anything else; ending starts with e,"light die 3-4, dark 2",ok
+stars,fronts table,after anything else; ending starts with e,"light die 3-4, dark 3",lch
+stars,fronts table,after anything else; ending starts with e,"light die 3-4, dark 4",t
+stars,fronts table,after anything else; ending starts with e,"light die 3-4, dark 5",sh
+stars,fronts table,after anything else; ending starts with e,"light die 3-4, dark 6",ot
+stars,fronts table,after anything else; ending starts with e,"light die 5-6, dark 1",yk
+stars,fronts table,after anything else; ending starts with e,"light die 5-6, dark 2",qotch
+stars,fronts table,after anything else; ending starts with e,"light die 5-6, dark 3",qok
+stars,fronts table,after anything else; ending starts with e,"light die 5-6, dark 4",k
+stars,fronts table,after anything else; ending starts with e,"light die 5-6, dark 5",qot
+stars,fronts table,after anything else; ending starts with e,"light die 5-6, dark 6",ch
+stars,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 1",(no front)
+stars,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 2",(no front)
+stars,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 3",(no front)
+stars,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 4",(no front)
+stars,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 5",chot
+stars,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 6",checkh
+stars,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 1",ch
+stars,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 2",q
+stars,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 3",shckh
+stars,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 4",op
+stars,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 5",(no front)
+stars,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 6",chd
+stars,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 1",d
+stars,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 2",shk
+stars,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 3",chckh
+stars,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 4",l
+stars,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 5",chcth
+stars,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 6",ch
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 1",p
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 2",p
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 3",kchd
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 4",p
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 5",fcheok
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 6",polch
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 1",polch
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 2",kchd
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 3",pchd
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 4",pch
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 5",p
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 6",d
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 1",kchd
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 2",fcheok
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 3",pshd
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 4",pchoet
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 5",oqok
+stars,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 6",kcheoak
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 1",kch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 2",kch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 3",tch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 4",kch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 5",fch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 6",polk
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 1",tsh
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 2",psh
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 3",ok
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 4",ksh
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 5",fch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 6",ksh
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 1",tolksh
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 2",tedch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 3",tch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 4",kch
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 5",tsh
+stars,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 6",psh
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 1",p
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 2",p
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 3",p
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 4",tchd
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 5",tcheok
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 6",qolsh
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 1",tsh
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 2",pch
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 3",pych
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 4",porarch
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 5",f
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 6",tch
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 1",polchech
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 2",polchd
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 3",psh
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 4",tshedk
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 5",tshd
+stars,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 6",tcheorsh
+stars,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 1",qok
+stars,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 2",qok
+stars,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 3",d
+stars,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 4",ot
+stars,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 5",d
+stars,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 6",ot
+stars,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 1",ok
+stars,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 2",r
+stars,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 3",ok
+stars,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 4",chk
+stars,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 5",qot
+stars,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 6",qok
+stars,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 1",cheok
+stars,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 2",shd
+stars,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 3",olk
+stars,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 4",chek
+stars,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 5",(no front)
+stars,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 6",t
+stars,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 1",qok
+stars,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 2",ch
+stars,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 3",qok
+stars,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 4",ch
+stars,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 5",qopch
+stars,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 6",opch
+stars,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 1",ok
+stars,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 2",qok
+stars,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 3",qokch
+stars,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 4",okch
+stars,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 5",lk
+stars,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 6",ot
+stars,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 1",lch
+stars,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 2",chok
+stars,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 3",qot
+stars,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 4",k
+stars,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 5",sh
+stars,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 6",otch
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 1",q
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 2",q
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 3",(no front)
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 4",lsh
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 5",cth
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 6",ch
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 1",qokchd
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 2",sh
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 3",(no front)
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 4",qop
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 5",qot
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 6",q
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 1",cheek
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 2",sheckh
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 3",qok
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 4",pch
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 5",opchd
+stars,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 6",qotchd
+stars,bare vords,,dark die 1,l
+stars,bare vords,,dark die 2,r
+stars,bare vords,,dark die 3,l
+stars,bare vords,,dark die 4,s
+stars,bare vords,,dark die 5,chl
+stars,bare vords,,dark die 6,qokchd
+bathing,strip (note -> ending),bad,,or
+bathing,strip (note -> ending),mensch,,eol
+bathing,strip (note -> ending),nehmen,,am
+bathing,strip (note -> ending),baden,,o
+bathing,strip (note -> ending),leib,,eor
+bathing,strip (note -> ending),gut,,ed
+bathing,strip (note -> ending),geben,,ees
+bathing,strip (note -> ending),wasser,,es
+bathing,strip (note -> ending),gehen,,air
+bathing,strip (note -> ending),machen,,edar
+bathing,strip (note -> ending),salben,,oiin
+bathing,strip (note -> ending),thun,,aiiin
+bathing,strip (note -> ending),öl,,eed
+bathing,strip (note -> ending),kalt,,eeey
+bathing,strip (note -> ending),kommen,,edal
+bathing,strip (note -> ending),warm,,an
+bathing,strip (note -> ending),speise,,eal
+bathing,strip (note -> ending),hitze,,eeedy
+bathing,strip (note -> ending),wein,,edaiin
+bathing,strip (note -> ending),lassen,,oiiin
+bathing,strip (note -> ending),blut,,eeol
+bathing,strip (note -> ending),essen,,a
+bathing,strip (note -> ending),sprechen,,edor
+bathing,strip (note -> ending),tag,,edam
+bathing,strip (note -> ending),schwitzen,,as
+bathing,strip (note -> ending),haupt,,oeedy
+bathing,strip (note -> ending),heisz,,eedar
+bathing,strip (note -> ending),trinken,,edol
+bathing,strip (note -> ending),sucht,,eeor
+bathing,strip (note -> ending),haut,,oeeedy
+bathing,strip (note -> ending),feuchte,,os
+bathing,strip (note -> ending),böse,,om
+bathing,strip (note -> ending),ding,,oin
+bathing,strip (note -> ending),siechtum,,odol
+bathing,strip (note -> ending),merken,,eg
+bathing,strip (note -> ending),krank,,edeey
+bathing,strip (note -> ending),sieden,,edair
+bathing,strip (note -> ending),leute,,odeey
+bathing,strip (note -> ending),liegen,,ededy
+bathing,strip (note -> ending),natur,,aiil
+bathing,strip (note -> ending),rose,,ee
+bathing,strip (note -> ending),heiszen,,eeal
+bathing,strip (note -> ending),glied,,eel
+bathing,strip (note -> ending),statt,,eees
+bathing,strip (note -> ending),bitten,,ady
+bathing,strip (note -> ending),pulver,,ail
+bathing,strip (note -> ending),gesund,,er
+bathing,strip (note -> ending),loth,,eoy
+bathing,strip (note -> ending),kälte,,oes
+bathing,strip (note -> ending),auge,,ag
+bathing,strip (note -> ending),legen,,ai
+bathing,strip (note -> ending),darnach,,aiir
+bathing,strip (note -> ending),feuchtigkeit,,ody
+bathing,strip (note -> ending),schaden,,eedam
+bathing,"filler endings, known by heart",,,edy
+bathing,"filler endings, known by heart",,,y
+bathing,"filler endings, known by heart",,,ol
+bathing,"filler endings, known by heart",,,ey
+bathing,"filler endings, known by heart",,,ain
+bathing,"filler endings, known by heart",,,al
+bathing,"filler endings, known by heart",,,eedy
+bathing,"filler endings, known by heart",,,aiin
+bathing,"filler endings, known by heart",,,ar
+bathing,"filler endings, known by heart",,,eey
+bathing,filler table,after a vord in y,"light die 4, dark 1",edy
+bathing,filler table,after a vord in y,"light die 4, dark 2",edy
+bathing,filler table,after a vord in y,"light die 4, dark 3",y
+bathing,filler table,after a vord in y,"light die 4, dark 4",ol
+bathing,filler table,after a vord in y,"light die 4, dark 5",al
+bathing,filler table,after a vord in y,"light die 4, dark 6",eedy
+bathing,filler table,after a vord in y,"light die 3, dark 1",ain
+bathing,filler table,after a vord in y,"light die 3, dark 2",aiin
+bathing,filler table,after a vord in y,"light die 3, dark 3",ey
+bathing,filler table,after a vord in y,"light die 3, dark 4",edy
+bathing,filler table,after a vord in y,"light die 3, dark 5",ar
+bathing,filler table,after a vord in y,"light die 3, dark 6",y
+bathing,filler table,after anything else,"light die 4, dark 1",edy
+bathing,filler table,after anything else,"light die 4, dark 2",ol
+bathing,filler table,after anything else,"light die 4, dark 3",y
+bathing,filler table,after anything else,"light die 4, dark 4",edy
+bathing,filler table,after anything else,"light die 4, dark 5",eey
+bathing,filler table,after anything else,"light die 4, dark 6",ey
+bathing,filler table,after anything else,"light die 3, dark 1",ol
+bathing,filler table,after anything else,"light die 3, dark 2",al
+bathing,filler table,after anything else,"light die 3, dark 3",ain
+bathing,filler table,after anything else,"light die 3, dark 4",y
+bathing,filler table,after anything else,"light die 3, dark 5",(bare vord)
+bathing,filler table,after anything else,"light die 3, dark 6",eedy
+bathing,filler table,first vord of a line,"light die 4, dark 1",edy
+bathing,filler table,first vord of a line,"light die 4, dark 2",edy
+bathing,filler table,first vord of a line,"light die 4, dark 3",aiin
+bathing,filler table,first vord of a line,"light die 4, dark 4",edy
+bathing,filler table,first vord of a line,"light die 4, dark 5",aiin
+bathing,filler table,first vord of a line,"light die 4, dark 6",ol
+bathing,filler table,first vord of a line,"light die 3, dark 1",eey
+bathing,filler table,first vord of a line,"light die 3, dark 2",ar
+bathing,filler table,first vord of a line,"light die 3, dark 3",edy
+bathing,filler table,first vord of a line,"light die 3, dark 4",aiin
+bathing,filler table,first vord of a line,"light die 3, dark 5",ey
+bathing,filler table,first vord of a line,"light die 3, dark 6",ol
+bathing,filler table,first vord of a paragraph,"light die 4, dark 1",edy
+bathing,filler table,first vord of a paragraph,"light die 4, dark 2",y
+bathing,filler table,first vord of a paragraph,"light die 4, dark 3",edy
+bathing,filler table,first vord of a paragraph,"light die 4, dark 4",ar
+bathing,filler table,first vord of a paragraph,"light die 4, dark 5",y
+bathing,filler table,first vord of a paragraph,"light die 4, dark 6",edy
+bathing,filler table,first vord of a paragraph,"light die 3, dark 1",ar
+bathing,filler table,first vord of a paragraph,"light die 3, dark 2",y
+bathing,filler table,first vord of a paragraph,"light die 3, dark 3",edy
+bathing,filler table,first vord of a paragraph,"light die 3, dark 4",ar
+bathing,filler table,first vord of a paragraph,"light die 3, dark 5",y
+bathing,filler table,first vord of a paragraph,"light die 3, dark 6",aiin
+bathing,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 1",s
+bathing,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 2",qok
+bathing,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 3",s
+bathing,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 4",d
+bathing,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 5",qot
+bathing,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 6",t
+bathing,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 1",qok
+bathing,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 2",s
+bathing,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 3",s
+bathing,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 4",ykchd
+bathing,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 5",d
+bathing,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 6",qok
+bathing,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 1",tolk
+bathing,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 2",ok
+bathing,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 3",s
+bathing,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 4",olk
+bathing,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 5",d
+bathing,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 6",qok
+bathing,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 1",qok
+bathing,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 2",qok
+bathing,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 3",dsh
+bathing,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 4",qok
+bathing,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 5",dsh
+bathing,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 6",ysh
+bathing,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 1",pch
+bathing,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 2",dch
+bathing,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 3",ych
+bathing,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 4",sch
+bathing,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 5",yt
+bathing,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 6",ch
+bathing,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 1",k
+bathing,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 2",solsh
+bathing,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 3",solch
+bathing,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 4",qotch
+bathing,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 5",qokch
+bathing,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 6",cth
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 1",s
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 2",s
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 3",otch
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 4",s
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 5",dchd
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 6",qot
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 1",(no front)
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 2",t
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 3",chckh
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 4",d
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 5",tchd
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 6",solk
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 1",otch
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 2",ychckh
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 3",qok
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 4",p
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 5",okchd
+bathing,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 6",ok
+bathing,fronts table,after anything else; ending starts with a,"light die 1-2, dark 1",(no front)
+bathing,fronts table,after anything else; ending starts with a,"light die 1-2, dark 2",ok
+bathing,fronts table,after anything else; ending starts with a,"light die 1-2, dark 3",d
+bathing,fronts table,after anything else; ending starts with a,"light die 1-2, dark 4",(no front)
+bathing,fronts table,after anything else; ending starts with a,"light die 1-2, dark 5",chk
+bathing,fronts table,after anything else; ending starts with a,"light die 1-2, dark 6",op
+bathing,fronts table,after anything else; ending starts with a,"light die 3-4, dark 1",olk
+bathing,fronts table,after anything else; ending starts with a,"light die 3-4, dark 2",ok
+bathing,fronts table,after anything else; ending starts with a,"light die 3-4, dark 3",cht
+bathing,fronts table,after anything else; ending starts with a,"light die 3-4, dark 4",chek
+bathing,fronts table,after anything else; ending starts with a,"light die 3-4, dark 5",d
+bathing,fronts table,after anything else; ending starts with a,"light die 3-4, dark 6",qok
+bathing,fronts table,after anything else; ending starts with a,"light die 5-6, dark 1",shk
+bathing,fronts table,after anything else; ending starts with a,"light die 5-6, dark 2",qot
+bathing,fronts table,after anything else; ending starts with a,"light die 5-6, dark 3",(no front)
+bathing,fronts table,after anything else; ending starts with a,"light die 5-6, dark 4",ot
+bathing,fronts table,after anything else; ending starts with a,"light die 5-6, dark 5",sh
+bathing,fronts table,after anything else; ending starts with a,"light die 5-6, dark 6",olt
+bathing,fronts table,after anything else; ending starts with e,"light die 1-2, dark 1",sh
+bathing,fronts table,after anything else; ending starts with e,"light die 1-2, dark 2",ch
+bathing,fronts table,after anything else; ending starts with e,"light die 1-2, dark 3",sh
+bathing,fronts table,after anything else; ending starts with e,"light die 1-2, dark 4",ch
+bathing,fronts table,after anything else; ending starts with e,"light die 1-2, dark 5",sh
+bathing,fronts table,after anything else; ending starts with e,"light die 1-2, dark 6",olk
+bathing,fronts table,after anything else; ending starts with e,"light die 3-4, dark 1",sh
+bathing,fronts table,after anything else; ending starts with e,"light die 3-4, dark 2",ch
+bathing,fronts table,after anything else; ending starts with e,"light die 3-4, dark 3",yk
+bathing,fronts table,after anything else; ending starts with e,"light die 3-4, dark 4",qolch
+bathing,fronts table,after anything else; ending starts with e,"light die 3-4, dark 5",sh
+bathing,fronts table,after anything else; ending starts with e,"light die 3-4, dark 6",ch
+bathing,fronts table,after anything else; ending starts with e,"light die 5-6, dark 1",opch
+bathing,fronts table,after anything else; ending starts with e,"light die 5-6, dark 2",lk
+bathing,fronts table,after anything else; ending starts with e,"light die 5-6, dark 3",ok
+bathing,fronts table,after anything else; ending starts with e,"light die 5-6, dark 4",qok
+bathing,fronts table,after anything else; ending starts with e,"light die 5-6, dark 5",ot
+bathing,fronts table,after anything else; ending starts with e,"light die 5-6, dark 6",k
+bathing,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 1",(no front)
+bathing,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 2",(no front)
+bathing,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 3",(no front)
+bathing,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 4",(no front)
+bathing,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 5",checkh
+bathing,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 6",shecth
+bathing,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 1",(no front)
+bathing,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 2",d
+bathing,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 3",shcth
+bathing,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 4",olk
+bathing,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 5",(no front)
+bathing,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 6",chckh
+bathing,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 1",q
+bathing,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 2",chd
+bathing,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 3",shckh
+bathing,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 4",sheckh
+bathing,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 5",checth
+bathing,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 6",chcth
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 1",polshd
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 2",polshd
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 3",polshd
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 4",polshd
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 5",sak
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 6",pcheolk
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 1",sak
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 2",pcheolk
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 3",sak
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 4",pcheolk
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 5",polshd
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 6",sak
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 1",t
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 2",tch
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 3",pcheolk
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 4",t
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 5",tch
+bathing,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 6",polshd
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 1",tsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 2",tsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 3",tsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 4",tolsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 5",pcholsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 6",tsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 1",qofch
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 2",tsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 3",psh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 4",pcholsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 5",psh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 6",pch
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 1",pch
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 2",tsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 3",tolsh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 4",qofch
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 5",qosh
+bathing,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 6",polk
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 1",polch
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 2",otd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 3",p
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 4",torolshsd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 5",kolchd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 6",cphd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 1",tok
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 2",qotchsd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 3",polch
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 4",otd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 5",psholpchcfhd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 6",psh
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 1",k
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 2",kolchd
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 3",posalsh
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 4",poltesh
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 5",polsh
+bathing,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 6",pd
+bathing,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 1",qok
+bathing,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 2",qok
+bathing,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 3",d
+bathing,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 4",qok
+bathing,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 5",qolk
+bathing,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 6",(no front)
+bathing,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 1",d
+bathing,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 2",qok
+bathing,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 3",ot
+bathing,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 4",tch
+bathing,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 5",qot
+bathing,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 6",d
+bathing,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 1",l
+bathing,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 2",shek
+bathing,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 3",qok
+bathing,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 4",r
+bathing,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 5",s
+bathing,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 6",ok
+bathing,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 1",qok
+bathing,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 2",qok
+bathing,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 3",qok
+bathing,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 4",ch
+bathing,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 5",rch
+bathing,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 6",olsh
+bathing,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 1",qok
+bathing,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 2",ok
+bathing,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 3",olk
+bathing,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 4",olch
+bathing,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 5",sh
+bathing,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 6",qot
+bathing,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 1",k
+bathing,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 2",rsh
+bathing,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 3",lch
+bathing,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 4",ot
+bathing,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 5",lsh
+bathing,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 6",t
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 1",(no front)
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 2",q
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 3",qok
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 4",(no front)
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 5",ch
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 6",chet
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 1",d
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 2",qot
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 3",s
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 4",lcheckh
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 5",q
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 6",l
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 1",cheek
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 2",lch
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 3",qok
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 4",ot
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 5",(no front)
+bathing,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 6",r
+bathing,bare vords,,dark die 1,r
+bathing,bare vords,,dark die 2,s
+bathing,bare vords,,dark die 3,l
+bathing,bare vords,,dark die 4,r
+bathing,bare vords,,dark die 5,d
+bathing,bare vords,,dark die 6,lr
+sky,strip (note -> ending),feucht,,o
+sky,strip (note -> ending),tag,,eody
+sky,strip (note -> ending),zeit,,ody
+sky,strip (note -> ending),theil,,am
+sky,strip (note -> ending),gut,,eedy
+sky,strip (note -> ending),zeichen,,os
+sky,strip (note -> ending),frisch,,eo
+sky,strip (note -> ending),sonne,,ees
+sky,strip (note -> ending),heiszen,,ain
+sky,strip (note -> ending),jahr,,eeody
+sky,strip (note -> ending),mensch,,odaiin
+sky,strip (note -> ending),kalt,,eos
+sky,strip (note -> ending),gehen,,edaiin
+sky,strip (note -> ending),mond,,es
+sky,strip (note -> ending),mittwoche,,eol
+sky,strip (note -> ending),freitag,,eor
+sky,strip (note -> ending),böse,,odar
+sky,strip (note -> ending),sprechen,,aiir
+sky,strip (note -> ending),natur,,eeey
+sky,strip (note -> ending),montag,,edar
+sky,strip (note -> ending),machen,,edal
+sky,strip (note -> ending),windig,,eeos
+sky,strip (note -> ending),planet,,eeo
+sky,strip (note -> ending),sonntag,,oaiin
+sky,strip (note -> ending),monat,,eodar
+sky,strip (note -> ending),samstag,,eeedy
+sky,strip (note -> ending),dienstag,,oiin
+sky,strip (note -> ending),stunde,,oar
+sky,strip (note -> ending),vierteil,,eeor
+sky,strip (note -> ending),wissen,,eod
+sky,strip (note -> ending),haut,,eodal
+sky,strip (note -> ending),leib,,oees
+sky,strip (note -> ending),donnerstag,,a
+sky,strip (note -> ending),geben,,eeodaiin
+sky,strip (note -> ending),kommen,,eed
+sky,strip (note -> ending),blut,,odal
+sky,strip (note -> ending),himmel,,aiiin
+sky,strip (note -> ending),mittag,,ady
+sky,strip (note -> ending),thun,,eeal
+sky,strip (note -> ending),stern,,e
+sky,strip (note -> ending),sagen,,ed
+sky,strip (note -> ending),warm,,eodaiin
+sky,strip (note -> ending),meister,,eees
+sky,strip (note -> ending),nehmen,,an
+sky,strip (note -> ending),wasser,,odain
+sky,strip (note -> ending),leute,,eal
+sky,strip (note -> ending),gott,,ais
+sky,strip (note -> ending),ader,,ear
+sky,strip (note -> ending),ende,,oiir
+sky,strip (note -> ending),speise,,odair
+sky,strip (note -> ending),ding,,eedaiin
+sky,strip (note -> ending),capitel,,oedy
+sky,strip (note -> ending),essen,,oair
+sky,strip (note -> ending),glied,,eedal
+sky,strip (note -> ending),minute,,eodain
+sky,strip (note -> ending),schädlich,,oeey
+sky,strip (note -> ending),luft,,oes
+sky,strip (note -> ending),erde,,eoor
+sky,strip (note -> ending),land,,oain
+sky,strip (note -> ending),schreiben,,oeol
+sky,"filler endings, known by heart",,,y
+sky,"filler endings, known by heart",,,ar
+sky,"filler endings, known by heart",,,al
+sky,"filler endings, known by heart",,,aiin
+sky,"filler endings, known by heart",,,ol
+sky,"filler endings, known by heart",,,eey
+sky,"filler endings, known by heart",,,ey
+sky,"filler endings, known by heart",,,or
+sky,"filler endings, known by heart",,,edy
+sky,"filler endings, known by heart",,,air
+sky,filler table,after anything else,"light die 4, dark 1",ar
+sky,filler table,after anything else,"light die 4, dark 2",y
+sky,filler table,after anything else,"light die 4, dark 3",al
+sky,filler table,after anything else,"light die 4, dark 4",ol
+sky,filler table,after anything else,"light die 4, dark 5",aiin
+sky,filler table,after anything else,"light die 4, dark 6",ar
+sky,filler table,after anything else,"light die 3, dark 1",or
+sky,filler table,after anything else,"light die 3, dark 2",y
+sky,filler table,after anything else,"light die 3, dark 3",(bare vord)
+sky,filler table,after anything else,"light die 3, dark 4",eey
+sky,filler table,after anything else,"light die 3, dark 5",ey
+sky,filler table,after anything else,"light die 3, dark 6",edy
+sky,filler table,after a vord in y,"light die 4, dark 1",y
+sky,filler table,after a vord in y,"light die 4, dark 2",ar
+sky,filler table,after a vord in y,"light die 4, dark 3",al
+sky,filler table,after a vord in y,"light die 4, dark 4",aiin
+sky,filler table,after a vord in y,"light die 4, dark 5",ol
+sky,filler table,after a vord in y,"light die 4, dark 6",air
+sky,filler table,after a vord in y,"light die 3, dark 1",y
+sky,filler table,after a vord in y,"light die 3, dark 2",ar
+sky,filler table,after a vord in y,"light die 3, dark 3",al
+sky,filler table,after a vord in y,"light die 3, dark 4",eey
+sky,filler table,after a vord in y,"light die 3, dark 5",aiin
+sky,filler table,after a vord in y,"light die 3, dark 6",ey
+sky,filler table,first vord of a line,"light die 4, dark 1",ol
+sky,filler table,first vord of a line,"light die 4, dark 2",or
+sky,filler table,first vord of a line,"light die 4, dark 3",y
+sky,filler table,first vord of a line,"light die 4, dark 4",edy
+sky,filler table,first vord of a line,"light die 4, dark 5",ol
+sky,filler table,first vord of a line,"light die 4, dark 6",or
+sky,filler table,first vord of a line,"light die 3, dark 1",ar
+sky,filler table,first vord of a line,"light die 3, dark 2",air
+sky,filler table,first vord of a line,"light die 3, dark 3",y
+sky,filler table,first vord of a line,"light die 3, dark 4",edy
+sky,filler table,first vord of a line,"light die 3, dark 5",(bare vord)
+sky,filler table,first vord of a line,"light die 3, dark 6",eey
+sky,filler table,first vord of a paragraph,"light die 4, dark 1",ol
+sky,filler table,first vord of a paragraph,"light die 4, dark 2",ol
+sky,filler table,first vord of a paragraph,"light die 4, dark 3",ol
+sky,filler table,first vord of a paragraph,"light die 4, dark 4",ol
+sky,filler table,first vord of a paragraph,"light die 4, dark 5",y
+sky,filler table,first vord of a paragraph,"light die 4, dark 6",ol
+sky,filler table,first vord of a paragraph,"light die 3, dark 1",y
+sky,filler table,first vord of a paragraph,"light die 3, dark 2",ar
+sky,filler table,first vord of a paragraph,"light die 3, dark 3",ol
+sky,filler table,first vord of a paragraph,"light die 3, dark 4",ey
+sky,filler table,first vord of a paragraph,"light die 3, dark 5",y
+sky,filler table,first vord of a paragraph,"light die 3, dark 6",ar
+sky,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 1",d
+sky,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 2",s
+sky,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 3",d
+sky,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 4",s
+sky,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 5",ycheolt
+sky,fronts table,first vord of a line; ending starts with a,"light die 1-2, dark 6",dok
+sky,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 1",d
+sky,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 2",s
+sky,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 3",r
+sky,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 4",otchd
+sky,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 5",d
+sky,fronts table,first vord of a line; ending starts with a,"light die 3-4, dark 6",r
+sky,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 1",ok
+sky,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 2",ch
+sky,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 3",otchd
+sky,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 4",s
+sky,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 5",d
+sky,fronts table,first vord of a line; ending starts with a,"light die 5-6, dark 6",(no front)
+sky,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 1",ok
+sky,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 2",ok
+sky,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 3",ok
+sky,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 4",yk
+sky,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 5",pch
+sky,fronts table,first vord of a line; ending starts with e,"light die 1-2, dark 6",okech
+sky,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 1",osh
+sky,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 2",ot
+sky,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 3",ysh
+sky,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 4",ypolch
+sky,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 5",oksh
+sky,fronts table,first vord of a line; ending starts with e,"light die 3-4, dark 6",dsh
+sky,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 1",yek
+sky,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 2",ssh
+sky,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 3",chockh
+sky,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 4",ok
+sky,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 5",yk
+sky,fronts table,first vord of a line; ending starts with e,"light die 5-6, dark 6",dch
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 1",(no front)
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 2",s
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 3",(no front)
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 4",ok
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 5",ch
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 1-2, dark 6",ot
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 1",d
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 2",otok
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 3",t
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 4",ytchd
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 5",otech
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 3-4, dark 6",s
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 1",ykech
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 2",sosh
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 3",qok
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 4",k
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 5",oteot
+sky,fronts table,first vord of a line; ending starts with o or y,"light die 5-6, dark 6",yt
+sky,fronts table,after anything else; ending starts with a,"light die 1-2, dark 1",(no front)
+sky,fronts table,after anything else; ending starts with a,"light die 1-2, dark 2",(no front)
+sky,fronts table,after anything else; ending starts with a,"light die 1-2, dark 3",(no front)
+sky,fronts table,after anything else; ending starts with a,"light die 1-2, dark 4",(no front)
+sky,fronts table,after anything else; ending starts with a,"light die 1-2, dark 5",yt
+sky,fronts table,after anything else; ending starts with a,"light die 1-2, dark 6",yk
+sky,fronts table,after anything else; ending starts with a,"light die 3-4, dark 1",(no front)
+sky,fronts table,after anything else; ending starts with a,"light die 3-4, dark 2",(no front)
+sky,fronts table,after anything else; ending starts with a,"light die 3-4, dark 3",olk
+sky,fronts table,after anything else; ending starts with a,"light die 3-4, dark 4",chd
+sky,fronts table,after anything else; ending starts with a,"light die 3-4, dark 5",d
+sky,fronts table,after anything else; ending starts with a,"light die 3-4, dark 6",(no front)
+sky,fronts table,after anything else; ending starts with a,"light die 5-6, dark 1",qot
+sky,fronts table,after anything else; ending starts with a,"light die 5-6, dark 2",op
+sky,fronts table,after anything else; ending starts with a,"light die 5-6, dark 3",d
+sky,fronts table,after anything else; ending starts with a,"light die 5-6, dark 4",ok
+sky,fronts table,after anything else; ending starts with a,"light die 5-6, dark 5",ot
+sky,fronts table,after anything else; ending starts with a,"light die 5-6, dark 6",s
+sky,fronts table,after anything else; ending starts with e,"light die 1-2, dark 1",ot
+sky,fronts table,after anything else; ending starts with e,"light die 1-2, dark 2",ch
+sky,fronts table,after anything else; ending starts with e,"light die 1-2, dark 3",ot
+sky,fronts table,after anything else; ending starts with e,"light die 1-2, dark 4",ch
+sky,fronts table,after anything else; ending starts with e,"light die 1-2, dark 5",chet
+sky,fronts table,after anything else; ending starts with e,"light die 1-2, dark 6",opch
+sky,fronts table,after anything else; ending starts with e,"light die 3-4, dark 1",sh
+sky,fronts table,after anything else; ending starts with e,"light die 3-4, dark 2",ok
+sky,fronts table,after anything else; ending starts with e,"light die 3-4, dark 3",olch
+sky,fronts table,after anything else; ending starts with e,"light die 3-4, dark 4",octh
+sky,fronts table,after anything else; ending starts with e,"light die 3-4, dark 5",k
+sky,fronts table,after anything else; ending starts with e,"light die 3-4, dark 6",yt
+sky,fronts table,after anything else; ending starts with e,"light die 5-6, dark 1",ockh
+sky,fronts table,after anything else; ending starts with e,"light die 5-6, dark 2",chot
+sky,fronts table,after anything else; ending starts with e,"light die 5-6, dark 3",yk
+sky,fronts table,after anything else; ending starts with e,"light die 5-6, dark 4",oek
+sky,fronts table,after anything else; ending starts with e,"light die 5-6, dark 5",ot
+sky,fronts table,after anything else; ending starts with e,"light die 5-6, dark 6",qok
+sky,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 1",(no front)
+sky,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 2",(no front)
+sky,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 3",(no front)
+sky,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 4",(no front)
+sky,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 5",q
+sky,fronts table,after anything else; ending starts with o or y,"light die 1-2, dark 6",d
+sky,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 1",(no front)
+sky,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 2",(no front)
+sky,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 3",okchd
+sky,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 4",of
+sky,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 5",ch
+sky,fronts table,after anything else; ending starts with o or y,"light die 3-4, dark 6",(no front)
+sky,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 1",t
+sky,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 2",okch
+sky,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 3",ot
+sky,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 4",ok
+sky,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 5",sh
+sky,fronts table,after anything else; ending starts with o or y,"light die 5-6, dark 6",chek
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 1",t
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 2",ot
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 3",ok
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 4",t
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 5",ot
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 1-2, dark 6",d
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 1",ot
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 2",d
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 3",ok
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 4",ot
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 5",ok
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 3-4, dark 6",t
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 1",d
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 2",ok
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 3",ot
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 4",d
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 5",ok
+sky,fronts table,first vord of a paragraph; ending starts with a,"light die 5-6, dark 6",t
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 1",pch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 2",ok
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 3",tch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 4",pch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 5",t
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 1-2, dark 6",ok
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 1",ytoeopch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 2",tsh
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 3",tch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 4",pch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 5",t
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 3-4, dark 6",ok
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 1",t
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 2",ok
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 3",tch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 4",pch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 5",ytoeopch
+sky,fronts table,first vord of a paragraph; ending starts with e,"light die 5-6, dark 6",tsh
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 1",t
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 2",oparch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 3",t
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 4",ot
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 5",ch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 1-2, dark 6",ot
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 1",ydch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 2",toeeedch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 3",ydch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 4",toeeedch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 5",opodch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 3-4, dark 6",oparch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 1",opodch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 2",oparch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 3",kech
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 4",t
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 5",tch
+sky,fronts table,first vord of a paragraph; ending starts with o or y,"light die 5-6, dark 6",d
+sky,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 1",d
+sky,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 2",d
+sky,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 3",d
+sky,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 4",ot
+sky,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 5",s
+sky,fronts table,after a vord in y; ending starts with a,"light die 1-2, dark 6",t
+sky,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 1",s
+sky,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 2",qok
+sky,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 3",chk
+sky,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 4",yk
+sky,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 5",d
+sky,fronts table,after a vord in y; ending starts with a,"light die 3-4, dark 6",ok
+sky,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 1",ch
+sky,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 2",q
+sky,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 3",ot
+sky,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 4",(no front)
+sky,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 5",olk
+sky,fronts table,after a vord in y; ending starts with a,"light die 5-6, dark 6",yt
+sky,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 1",ot
+sky,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 2",ch
+sky,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 3",ok
+sky,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 4",sh
+sky,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 5",tch
+sky,fronts table,after a vord in y; ending starts with e,"light die 1-2, dark 6",qotch
+sky,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 1",ot
+sky,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 2",ch
+sky,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 3",qopch
+sky,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 4",qokch
+sky,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 5",ok
+sky,fronts table,after a vord in y; ending starts with e,"light die 3-4, dark 6",sh
+sky,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 1",orsh
+sky,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 2",och
+sky,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 3",ykch
+sky,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 4",otch
+sky,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 5",ypch
+sky,fronts table,after a vord in y; ending starts with e,"light die 5-6, dark 6",ych
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 1",(no front)
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 2",ot
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 3",(no front)
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 4",ch
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 5",chckh
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 1-2, dark 6",ytch
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 1",d
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 2",ot
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 3",dch
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 4",k
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 5",(no front)
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 3-4, dark 6",qot
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 1",chd
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 2",ok
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 3",tchd
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 4",shd
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 5",cth
+sky,fronts table,after a vord in y; ending starts with o or y,"light die 5-6, dark 6",chok
+sky,bare vords,,dark die 1,s
+sky,bare vords,,dark die 2,r
+sky,bare vords,,dark die 3,ot
+sky,bare vords,,dark die 4,s
+sky,bare vords,,dark die 5,l
+sky,bare vords,,dark die 6,d
