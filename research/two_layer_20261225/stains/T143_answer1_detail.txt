@@ -1,0 +1,36 @@
+stain order : 103r 103v 104r 104v 105r 105v 106r 106v 107r 107v 108r 108v 111r 111v 112r 112v 113r 113v 114v 114r 115r 115v
+trap order  : 115v 115r 114v 111v 103v 106v 104v 108v 107v 112v 111r 103r 104r 113v 108r 105r 112r 106r 113r 107r 105v 114r
+exact 20 of 22, within one 22, within two 22, furthest out 1
+correlation 0.999, null SD 0.218, ratio 4.6, best of 200,000 random orders 0.84
+by leaf (11, front and back averaged): 1.000, null SD 0.316, ratio 3.2
+neighbours that are one leaf front and back: 11 of 11 possible; neighbours that are facing pages: 8 of 10 possible (108v and 111r counted as facing)
+neighbours right 19 of 21; chance 1.9, SD 1.3
+f103-f108 alone: 1.00
+f111-f115 alone: 0.99
+sheet 104/115: halves put 18.0 places apart; today 18.0
+sheet 105/114: halves put 14.0 places apart; today 14.0
+sheet 106/113: halves put 10.0 places apart; today 10.0
+sheet 107/112: halves put 6.0 places apart; today 6.0
+sheet 108/111: halves put 2.0 places apart; today 2.0
+103r	1	1	0
+103v	2	2	0
+104r	3	3	0
+104v	4	4	0
+105r	5	5	0
+105v	6	6	0
+106r	7	7	0
+106v	8	8	0
+107r	9	9	0
+107v	10	10	0
+108r	11	11	0
+108v	12	12	0
+111r	13	13	0
+111v	14	14	0
+112r	15	15	0
+112v	16	16	0
+113r	17	17	0
+113v	18	18	0
+114r	19	20	1
+114v	20	19	-1
+115r	21	21	0
+115v	22	22	0
