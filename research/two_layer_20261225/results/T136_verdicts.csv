@@ -1,0 +1,13 @@
+ours,against,wins,losses,level,verdict,surprise,letter+3,fresh letters,length and first,neighbours,common and near,growth,known words,next word,clustering,parts,company,first lines,second word,next side,full lines
+one sheet,Naibbe published,9,3,4,HOLDS,1,-1,-1,0,1,1,1,1,-1,1,1,1,0,1,0,0
+one sheet,Naibbe A recipe,11,3,2,HOLDS,1,-1,-1,1,1,1,1,1,-1,1,1,1,0,1,1,0
+one sheet,Naibbe refitted,7,4,5,UNDECIDED,1,1,0,0,-1,1,-1,1,1,-1,-1,1,0,1,0,0
+one sheet,dealt by place,6,7,3,FAILS,1,-1,-1,-1,-1,1,-1,1,1,-1,-1,1,0,0,1,0
+two sheets,Naibbe published,9,2,5,HOLDS,1,0,-1,0,1,1,1,1,-1,1,1,1,0,1,0,0
+two sheets,Naibbe A recipe,10,2,4,HOLDS,1,0,-1,0,1,1,1,1,-1,1,1,1,0,1,1,0
+two sheets,Naibbe refitted,7,5,4,UNDECIDED,1,1,-1,-1,0,1,-1,1,1,-1,-1,1,0,1,0,0
+two sheets,dealt by place,7,5,4,UNDECIDED,1,0,-1,-1,-1,1,-1,1,1,-1,1,1,0,0,1,0
+nine sheets,Naibbe published,9,4,3,HOLDS,1,-1,-1,-1,1,1,1,1,-1,1,1,1,0,1,0,0
+nine sheets,Naibbe A recipe,10,3,3,HOLDS,1,-1,-1,0,1,1,1,1,-1,1,1,1,0,1,1,0
+nine sheets,Naibbe refitted,8,3,5,HOLDS,1,1,-1,-1,1,1,0,1,1,0,-1,1,0,1,0,0
+nine sheets,dealt by place,4,5,7,FAILS,1,-1,-1,-1,-1,1,0,1,0,0,-1,1,0,0,0,0
