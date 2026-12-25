@@ -1,0 +1,34 @@
+{
+ "engine": "sim/build11/engine.js",
+ "rules": {
+  "own": 1,
+  "above": 1,
+  "ownf": 1,
+  "same": 1,
+  "close": 1,
+  "place": 1,
+  "end": 1,
+  "house": 1,
+  "ends": 1,
+  "last": 0,
+  "join": 2,
+  "bare2": 1,
+  "wheel": 1,
+  "back": 0,
+  "seekq": 0
+ },
+ "tables": "work/t122_<section>_R4.json",
+ "kept_out_tables": "work/t122hold_<section>.json",
+ "sections": [
+  "herbalA",
+  "herbalB",
+  "astro",
+  "text",
+  "zodiac",
+  "baths",
+  "rosettes",
+  "pharma",
+  "stars"
+ ],
+ "texts_scored": "20 books, seeds 4000-4019 (sim/test/t124_books.js, arm S)"
+}
