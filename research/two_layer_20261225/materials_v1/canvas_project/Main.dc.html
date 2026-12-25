@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rules, part 1</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#1a1a1a}a:hover{color:#444}
+h2{margin:0 0 4px;font-size:18px;line-height:22px;font-weight:700}
+p{margin:0}
+ul{margin:0;padding-left:20px}li{margin-bottom:3px}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;width:100%}
+.t th,.t td{text-align:left;vertical-align:top;border-bottom:1px solid #bdbdbd;padding:4px 6px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 48px 56px; background: #ffffff; color: #1a1a1a; font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-size: 15.5px; line-height: 20.5px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1a1a1a; padding-bottom: 4px">
+<h1 style="margin: 0; font-size: 27px; line-height: 32px; font-weight: 700">Scribe materials: Baseline v1</h1>
+<div style="font-size: 13px">Page 1 of 28 · Rules, part 1</div>
+</div>
+<p>One set of rules for all nine sections. Each section has its own word list and tables (pages 9 to 27) and a worked passage (pages 4 to 8). These are the rules of the build frozen on 25 December 2026 (Baseline v1). A second scribe written from these words alone, given the same dice, wrote the same 95,645 vords as the frozen code on every page the tables were not counted on, in all nine sections.</p>
+<div>
+<h2>You need</h2>
+<p>Two dice you can tell apart, one <b>light</b> and one <b>dark</b>. A pen, a clock, the section’s two table pages, its passage with the notes marked, and the throw log (page 28). Whenever a table is read: <b>light die first, then dark</b>.</p>
+</div>
+<div>
+<h2>Glyphs</h2>
+<p>ch, sh, ckh, cth, cph and cfh each count as one glyph. The <b>bench and tall signs</b> are ch, sh, ckh, cth, cph, cfh, k, t, p and f. “Opens with” means the first glyph: cth is not ch, and ckh is not k.</p>
+</div>
+<div>
+<h2>Places</h2>
+<p>Every vord has one of four places, and the place picks the row in both tables: <b>first of a paragraph</b>, <b>first of a line</b>, <b>after a vord ending in y</b>, and <b>anywhere else</b>.</p>
+</div>
+<div>
+<h2>Lines</h2>
+<p>Each line has a set number of vords, taken from the real folio. A closed-up pair counts as one vord of the line. <b>The last vord</b> of a line means the last vord of a line of three or more.</p>
+</div>
+<div>
+<h2>Before each page</h2>
+<ul>
+<li><b>Own fillers.</b> Throw three times. Filler table, row “after a vord in y”: light die odd, the first six cells; even, the last six; the dark die picks the cell. A dash: take the first cell of that row that is not a dash. Write them down as own fillers 1, 2 and 3.</li>
+<li><b>Own fronts.</b> For each kind of ending (a, e, o, y) throw once, and again if the dice make 7. Fronts table, row “anywhere else”, that kind’s block. A dash means no front. Write the four down.</li>
+</ul>
+</div>
+<div>
+<h2>First throw: what comes next. Read the light die.</h2>
+<table class="t" style="font-size: 15.5px; line-height: 20px">
+<thead><tr><th scope="col" style="width: 13%">Light die</th><th scope="col" style="width: 87%">Write</th></tr></thead>
+<tbody>
+<tr><th scope="row" style="background: #efefef">5 or 6</th><td style="background: #efefef">The <b>next note</b>. Its ending is on the word list. On the last vord of a line, or once the notes have run out, 5 counts as 4 and 6 as 3.</td></tr>
+<tr><th scope="row">4</th><td>A <b>filler</b>: filler table, this place’s row, the first six cells. The dark die picks the cell.</td></tr>
+<tr><th scope="row" style="background: #efefef">3</th><td style="background: #efefef">The same, the last six cells.</td></tr>
+<tr><th scope="row">2</th><td>Look at the vord in the same place in the <b>line above</b> (that line’s last vord if it is shorter). If the first ending the reader finds in it is one of the ten fillers, take that ending. If not, or on the page’s first line, as 4. At a paragraph’s first vord, as 4.</td></tr>
+<tr><th scope="row" style="background: #efefef">1</th><td style="background: #efefef">One of <b>this page’s own fillers</b>: dark 1 or 2 the first, 3 or 4 the second, 5 or 6 the third. At a paragraph’s first vord, as 3.</td></tr>
+<tr><th scope="row">A dash</th><td>A dash in the filler table is a <b>bare vord</b>. Throw again: the dark die picks one of the six bare vords. Write it. Nothing else applies to it, and nothing closes up onto it.</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin-top: auto; font-size: 14px; color: #555555">Page 2: the front, the space and reading back. Page 3: a worked example, throw by throw.</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rules, part 2</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+body{margin:0;background:#fff}
+a{color:#1a1a1a}a:hover{color:#444}
+h2{margin:0 0 4px;font-size:17px;line-height:21px;font-weight:700}
+h3{margin:0 0 2px;font-size:15px;line-height:19px;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding-left:20px}li{margin-bottom:3px}
+.t{border-collapse:separate;border-spacing:0;overflow:clip;width:100%}
+.t th,.t td{text-align:left;vertical-align:top;border-bottom:1px solid #bdbdbd;padding:3px 5px}
+.t thead th{border-bottom:2px solid #1a1a1a;font-weight:600}
+.d th,.d td{padding:1px 2px;white-space:nowrap}
+.v u{font-weight:700;text-decoration-thickness:2px;text-underline-offset:2px}
+</style>
+</helmet>
+<div style="width: 794px; height: 1123px; box-sizing: border-box; padding: 40px 56px; background: #ffffff; color: #1a1a1a; font-family: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif; font-size: 14.5px; line-height: 19.1px; display: flex; flex-direction: column; gap: 9px">
+<div style="display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid #1a1a1a; padding-bottom: 4px"><h1 style="margin: 0; font-size: 24px; line-height: 29px; font-weight: 700">The front, the space, reading back</h1><div style="font-size: 13px">Page 2 of 28 · Rules, part 2</div></div>
+<div><h2>Second throw: the front. Read both dice.</h2>
+<p>Fronts table, this place’s row, the block for the ending’s first letter (a, e, o or y). The light die picks the third of the block (1 or 2, 3 or 4, 5 or 6), the dark die the cell. A dash means no front. Then, in this order:</p>
+<ol style="margin-top: 4px">
+<li><b>Last vord of a line.</b> If the ending finishes in r and the dark die shows 1 to 4, write m for that r.</li>
+<li><b>The dice make 7.</b> At a paragraph’s first vord, and on the first and the last vord of any line, turn the dark die over (1 and 6, 2 and 5, 3 and 4) and read that cell. Anywhere else, take this page’s own front for that kind.</li>
+<li><b>A double, from the second vord of a line on.</b> Take instead the front of the vord just written: all of it before the first ending the reader finds. Not if that writes the vord just written again, or if that vord was bare.</li>
+<li><b>First vord of a line, not of a paragraph,</b> and not on the page’s first line. Look at the first vord of the line above.
+<ul style="margin-top: 3px">
+<li><b>Light die 1:</b> if the vord above opens with q, the front is ch (dark odd) or sh (even); with y, d (odd) or ok (even), but never d before an ending in e or o; with d, o, ch or sh, qok (odd) or qot (even). Then go to the space.</li>
+<li><b>Same house:</b> otherwise, if the vord you would write opens in the same house as the vord above and the dark die is even, throw for the front again. Houses: q t · d o · ch sh · s y.</li>
+<li><b>q out of place:</b> if the light die is not 1 and you have not thrown again: the vord you would write opens with q, the vord above does not open with d, o, ch, sh or s, and the dark die is even. Then throw for the front again.</li>
+</ul></li>
+<li><b>Second vord of a line on.</b> Look at the last letter of the vord just written.
+<ul style="margin-top: 3px">
+<li><b>After r or s,</b> an ending that starts with a stands bare (no front) when the light die shows 1, 2 or 3.</li>
+<li><b>Otherwise, the two-line card.</b> After y, l or n the vord must not open with a. After r or s it must not open with q, d, k, t, p or f. If it does, throw for the front again.</li>
+</ul></li>
+<li><b>Throwing again</b> is read like the second throw: same row, same block. If those dice make 7, turn the dark die over. Nothing else is applied after it.</li>
+</ol></div>
+<div><h2>The space: closing up</h2>
+<p>Write front and ending as one vord. Leave out the space before it, writing it onto the vord just written, only if all of these hold:</p>
+<ul style="margin-top: 4px">
+<li>the vord just written is in this line, was not bare, and is not already a closed-up pair;</li>
+<li>this is not the second vord of a paragraph, and not a last vord that took an m;</li>
+<li>the two together are seven glyphs or fewer;</li>
+<li>and one of these: <b>(a)</b> this vord opens with a bench or tall sign, and the vord just written is a filler (not a note) of one to four glyphs ending in o, l, r or y; or <b>(b)</b> this vord does not open with a bench or tall sign, is a filler of five glyphs or fewer, the ending of the vord just written finishes in l or r, and reading the joined vord gives that ending first and this whole vord after it.</li>
+</ul>
+<p style="margin-top: 4px">If they all hold, throw the <b>light die alone</b>: 1 to 4, leave out the space; 5 or 6, keep it.</p></div>
+<div><h2>Reading back</h2>
+<p>In each vord find the last bench or tall sign. The ending starts at the next a, o, e or y and stops after the first l, r, n, m, s, y or g. On the word list: a note. One of the ten fillers, or no ending at all: nothing. Letters left after the ending: read them the same way. The last vord of a line is always a filler: skip it.</p></div>
+<div><h2>Not on these pages</h2>
+<p>Labels: the baseline writes running text only; a name list for labels is not built yet. Rules tried and dropped are listed in the baseline’s RULES_FOR_THE_SCRIBE.md.</p></div>
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: auto"><div style="border-bottom: 1px solid #1a1a1a; height: 30px">Section</div><div style="border-bottom: 1px solid #1a1a1a; height: 30px">Started</div><div style="border-bottom: 1px solid #1a1a1a; height: 30px">Stopped</div><div style="border-bottom: 1px solid #1a1a1a; height: 30px">Vords written</div></div>
+<p style="color: #555555; font-size: 14px">Write 20 to 30 vords and note the time. The question is yours to answer: could a trained scribe keep this up for a whole page?</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
