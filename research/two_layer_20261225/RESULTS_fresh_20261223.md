@@ -2535,3 +2535,33 @@ P(survives 60d): printed rules write the frozen build exactly 95% (any later han
 **The claim from now on:** "Baseline v1 is a two-dice procedure with a sheet for each of nine sections, fitted to the manuscript section by section. About a third of its vords carry a word. It matches the manuscript's place, neighbour and repeat habits better than the three Naibbe texts tested, which mostly have no rule for them. Whether it is as easy to write as Naibbe has not been shown."
 Predictions: (a) yes, (b) no (missed by 0.04), (c) yes, (d) pooled yes, (e) yes, (f) yes. P(survives 60d): apparatus clause false 97%; the narrowed claim 85%; shuffled gap under 2 combined SD in the median run 60%.
 **What would put the second half of the goal back in play:** one sheet for the whole book with nine word lists. T100 (older build) found one sheet for the book worse than own sheets by 2 SD in all five sections tested, a pair (languages A and B) close behind own sheets. The present rules have not been tried on either.
+
+## T134 · ONE SHEET FOR THE BOOK, OR TWO (Ed, 13:30: "How you gonna fix it?") · registered 13:31 before any table is counted
+**Record read first:** T100 (older build, herbal words everywhere): one sheet worse than own sheets by 2 SD in five of five sections and behind the nearer Naibbe in two; a pair by language close. T101: a shared sheet misses the sections' own endings. T112 round 2: whole filler vords off a table are worse (not re-proposed). Not tried: today's rules on a shared sheet with each section's own word list.
+**What changes for the scribe:** nothing but the sheet. Same rules, dice, places and nine word lists. The strip of 60 endings, ten fillers, filler table, fronts table and bare vords are one set for the book (ONE), or one for language A and one for B (TWO). A word's place on its section's list picks the ending, as now.
+**Tables:** counted on the same other halves as the baseline, all sections pooled as they fall, same code and settings, no retune. TWO: Herbal A, Pharmaceutical and Text (mostly A) on sheet A; Herbal B, Baths, Rosettes and Stars on B, by the ZL3b headers; Astronomy and Zodiac have no language there, so each goes to the sheet nearer in endings and fronts on the counted halves.
+**Texts:** 20 books each, seeds 4000 to 4019, same passages and dice as the baseline's.
+**The lead over Naibbe SURVIVES ONE SHEET if** ONE uses 414 entries or fewer for the whole book AND holds at least four rows more than the best Naibbe (6) AND is nearer on the 42 measures than the best Naibbe by 2 combined SD, nine sections together. Reported beside it: the same section by section against the nearest of all three Naibbe versions, and any section where Naibbe is nearer by 2 SD is named in the first lines.
+**ONE IS GOOD ENOUGH TO REPLACE NINE SHEETS if**, besides, it loses no more than two of the baseline's 19 rows and is not worse than the baseline by 2 combined SD on the 42 measures together. **TWO** is judged on the same lines with 828 entries, and cannot support "no more entries than Naibbe".
+**Every note must read back.**
+**Predictions (unverified):** lead survives one sheet 70%; ONE good enough to replace nine 25%; TWO good enough 55%; Naibbe nearer by 2 SD in at least one section against ONE 40%.
+
+### T134 · RESULT, 13:46 (scripts t134_*.py, sim/test/t134_books.js; T134_25_checks.csv, T134_42_measures.csv; tables work/t134_ONE.json, t134_A.json, t134_B.json)
+**THE LEAD OVER NAIBBE SURVIVES ON ONE SHEET, by the registered rule. One sheet is not as good as nine, so it does not replace them. TWO SHEETS ARE AS GOOD AS NINE, by the registered rule.**
+| Build | Entries for the book | Rows held of 25 | 42 measures, nine sections together | Lead over the best Naibbe (refitted, 3.03) | Against nine sheets | Order shuffled |
+|---|---|---|---|---|---|---|
+| nine sheets (baseline) | 3,550 | 19 | 1.69 (0.17) | 1.33, SD 0.22, ratio 6.0 | | 1.43 (0.16) |
+| two sheets, A and B | 824 | 20 | 1.81 (0.15) | 1.22, SD 0.21, ratio 5.9 | 0.11 worse, ratio 0.5 | 1.56 (0.15) |
+| one sheet | 412 | 17 | 2.29 (0.22) | 0.73, SD 0.26, ratio 2.8 | 0.60 worse, SD 0.28, ratio 2.1 | 1.89 (0.14) |
+| Naibbe, published | 414 | 5 | 3.32 (0.18) | | | 2.30 (0.22) |
+| Naibbe, refitted | nine sets of 414 | 5 | 3.03 (0.14) | | | 1.87 (0.17) |
+Like for like, one set of tables each: one sheet 2.29 against published Naibbe 3.32, gap 1.03, combined SD 0.28, ratio 3.6.
+**Section by section, against the nearest of the three Naibbes:** no section where Naibbe is nearer by 2 SD. One sheet is ahead by 2 SD in two of nine (Stars 3.3, Baths 2.6); level in Herbal A (0.1); Naibbe a little nearer in Zodiac (0.8 SD). Two sheets ahead by 2 SD in four (Baths, Stars, Herbal A, Pharmaceutical).
+**Rows one sheet loses:** family shared on a side (1.15; manuscript 1.55; nine sheets 1.50) and house after q, ch or sh (2.5; 4.1; 3.2). Two sheets lose none and gain p over f at a paragraph start (0.19; manuscript 0.20), which hangs on a few cells and may not last.
+**With order shuffled, one sheet's vords are no nearer the manuscript than the best Naibbe's** (1.89 against 1.85). So on one sheet the lead is all order.
+**Checks:** the pooled counting code gives the baseline's own Stars tables back exactly; the baseline books come out byte for byte; 0 of 13,500 sides read back wrong.
+**Astronomy** went to sheet A (0.210 against 0.232), **Zodiac** to B (0.258 against 0.286): neither choice is clear.
+**Look-ups and throws are unchanged** (1.67 a vord by my count, Naibbe 1.53): the sheets are cut, the hand work is not.
+**Replaces T100's "one table for the whole book is OUT"** for today's rules: still worse than own sheets, but ahead of Naibbe.
+Predictions: lead survives 70% yes; one replaces nine 25% no; two good enough 55% yes; Naibbe nearer by 2 SD somewhere 40% no. P(survives 60d): one sheet ahead of the best Naibbe on the 42 80%; two sheets level with nine 80%; p over f on two sheets 50%.
+**Idea for the next step, not tested:** two half-size sheets, 414 entries in all: one strip of endings shared, a filler table and a smaller fronts table for each language. T112's run-off had a 246-cell version of a sheet at 3.51 against 3.30 on its own score, so small tables cost something, not everything.
