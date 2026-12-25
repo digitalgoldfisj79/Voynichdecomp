@@ -1,0 +1,25 @@
+"""T138: what fell out of the 1,000 books -> T138_measures.csv, T138_books.csv, T138_vords.csv, work/t138/sum.json"""
+import json,glob,csv,collections,re,numpy as np
+B='/home/claude/fresh_20261223/'; W=B+'work/t138/'; Q=sorted((json.loads(l) for f in ('a','b') for l in open(W+f+'.jsonl')),key=lambda r:r['i']); A=[json.load(open(W+f+'.json')) for f in ('a','b')]; ms=json.load(open(W+'ms.json')); F=json.load(open(W+'fair.json')); N=len(Q); print('books',N,'| notes',sum(a['notes'] for a in A),'| sides read back wrong',sum(a['bad'] for a in A))
+K=[k for k in ms]; ONE={8,9,11,12,13,14,15,19,20}      # places (from 0) whose no-effect value is 1
+def held(j,v,m):
+    if j<2: return v<=5
+    if j in(6,7): return abs(v)<=.02
+    if j==10: return abs(v-1)<=.1
+    b=1 if j in ONE else 0; return 2/3<=(v-b)/(m-b)<=1.5
+H=np.array([sum(held(j,q['rules'][k],ms[k]) for j,k in enumerate(K)) for q in Q]); print('rows held, single books: middle',np.median(H),'range',H.min(),H.max(),'mean %.2f SD %.2f'%(H.mean(),H.std(ddof=1)),'| counts',dict(sorted(collections.Counter(H.tolist()).items())))
+rows=[]
+for j,k in enumerate(K): v=np.array([q['rules'][k] for q in Q]); rows.append((k,'grammar',ms[k],*np.percentile(v,[2.5,50,97.5]),v.min(),v.max(),v.mean(),v.std(ddof=1),float((v<ms[k]).mean()),float(np.mean([held(j,x,ms[k]) for x in v]))))
+V=np.array(F['V']); 
+for j,k in enumerate(F['names']): v=V[:,j]; m=F['ms'][j]; rows.append((k,'general',m,*np.percentile(v,[2.5,50,97.5]),v.min(),v.max(),v.mean(),v.std(ddof=1),float((v<m).mean()),''))
+ins=lambda r:r[3]<=r[2]<=r[5]; w=csv.writer(open(B+'T138_measures.csv','w')); w.writerow('measure,kind,manuscript,books 2.5%,books middle,books 97.5%,lowest,highest,mean,SD,share of books below the manuscript,share of books holding the check,manuscript inside the middle 95%,manuscript inside the whole range'.split(','))
+for r in rows: w.writerow([*r[:2],*[round(x,5) for x in r[2:11]],r[11],int(ins(r)),int(r[6]<=r[2]<=r[7])]); print(f"{'IN ' if ins(r) else 'out'} {r[0][:48]:48s} ms {r[2]:8.3f} | {r[3]:8.3f} {r[4]:8.3f} {r[5]:8.3f} | SDs off {(r[2]-r[8])/r[9]:+.1f}")
+print('inside the middle 95%:',sum(map(ins,rows)),'of',len(rows),'| grammar',sum(ins(r) for r in rows if r[1]=='grammar'),'general',sum(ins(r) for r in rows if r[1]=='general'),'| inside the whole range',sum(r[6]<=r[2]<=r[7] for r in rows))
+c=collections.Counter(); [c.update(q['c']) for q in Q]; n=sum(q['n'] for q in Q); th=sum(v for k,v in c.items() if k.startswith('throw')); lk=sum(v for k,v in c.items() if k.startswith('look')); print('vords',n,'begun',c['begun'],'| throws a vord %.3f'%(th/n),'look-ups a vord %.3f'%(lk/n),'| special rule on %.3f of vords begun'%(c['special 1']/c['begun'])); print({k:round(v/n*1000,1) for k,v in sorted(c.items())})
+print('a book: different vords',[int(x) for x in np.percentile([q['types'] for q in Q],[0,50,100])],'(7554) once',[int(x) for x in np.percentile([q['once'] for q in Q],[0,50,100])],'(5164) | text that is real vords',np.round(np.percentile([q['real'] for q in Q],[0,50,100]),3))
+R=np.array([q['runs'] for q in Q]); D=np.array(A[0]['dealt']); print('runs a book of length n, build:',np.round(R.mean(0)[2:9],3),'dealt by place:',np.round(D.mean(0)[2:9],3)); b=max(A,key=lambda a:a['rec']['n']); print('longest, build',[a['rec'] for a in A],'dealt',A[0]['recp'])
+tot=collections.Counter(); [tot.update(dict(a['tot'])) for a in A]; OK=re.compile('[a-wyz]+'); M=collections.Counter(w for p in json.load(open('/home/claude/sim/test/t121_ms.json'))['pages'] for l in p for w in l if OK.fullmatch(w)); mn=sum(M.values()); print('different vords in all',len(tot),'| real different vords ever written',sum(w in tot for w in M),'of',len(M),'| their share of the manuscript text %.3f'%(sum(v for w,v in M.items() if w in tot)/mn))
+print('commonest made-up:',[(w,round(v/n*1000,2)) for w,v in tot.most_common(4000) if w not in M][:15]); print('commonest never written:',[(w,v) for w,v in M.most_common() if w not in tot][:20]); print('commonest of the manuscript, per 1,000 (books):',[(w,round(v/mn*1000,1),round(tot[w]/n*1000,1)) for w,v in M.most_common(16)])
+csv.writer(open(B+'T138_books.csv','w')).writerows([['book','vords','different vords','vords seen once','share of text that is real vords','checks held of 25']+K+F['names']]+[[q['i'],q['n'],q['types'],q['once'],round(q['real'],5),int(h)]+[round(q['rules'][k],5) for k in K]+[round(x,5) for x in v] for q,h,v in zip(Q,H,V)])
+csv.writer(open(B+'T138_vords.csv','w')).writerows([['vord','manuscript count','manuscript in 1,000','books in 1,000']]+[[w,M[w],round(M[w]/mn*1000,3),round(tot[w]/n*1000,4)] for w in sorted(set(M)|{w for w,_ in tot.most_common(5000)},key=lambda w:-M[w]-tot[w]/n*mn)])
+json.dump(dict(N=N,n=n,held=[int(np.median(H)),int(H.min()),int(H.max())],rows=[[r[0],r[2],r[3],r[5],r[4],int(ins(r))] for r in rows],th=th/n,lk=lk/n,sp=c['special 1']/c['begun'],real=float(np.median([q['real'] for q in Q])),types=[int(x) for x in np.percentile([q['types'] for q in Q],[2.5,50,97.5])]),open(W+'sum.json','w'))

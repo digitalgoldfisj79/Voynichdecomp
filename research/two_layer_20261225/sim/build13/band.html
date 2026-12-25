@@ -1,0 +1,13 @@
+<style>
+#fell .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(46%,210px),1fr));gap:18px 22px;margin:4px 0 22px}#fell .big b{display:block;font:500 40px/1 "EB Garamond",Georgia,serif}#fell .big span{font-size:16px;line-height:1.35;display:block;margin-top:4px;max-width:30ch}
+#fell .big.live b{font-size:32px}.two{display:grid;gap:6px 36px;grid-template-columns:minmax(0,1fr)}@media(min-width:900px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}.two h3{margin:14px 0 2px}
+.rg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 14px;align-items:center;border-bottom:1px solid #33241a2b;padding:4px 0;font-size:16px;line-height:1.25}.rg .track{height:22px;margin:0 8px}.rg .track::before{top:10px;height:1px}.rg .b{position:absolute;top:5px;height:12px;border-radius:6px;background:#2f6b4c99;min-width:4px}.rg .mk.m{height:20px}
+#lv{border-top:2px solid var(--ink);margin-top:30px;padding-top:18px}#bar{height:8px;border-radius:4px;background:#33241a22;overflow:hidden;margin:8px 0 16px}#bar i{display:block;height:100%;width:0;background:var(--green)}
+.vb{display:grid;grid-template-columns:86px minmax(0,1fr) 92px;gap:10px;align-items:center;padding:3px 0;border-bottom:1px solid #33241a22}.vb .v{font-size:20px;line-height:1.3;padding-left:6px}.vb div{display:grid;gap:3px}.vb div i{display:block;height:8px;border-radius:0 4px 4px 0}.vb small{font-size:15px}
+@media(max-width:480px){#fell .big b{font-size:34px}#fell .big.live b{font-size:28px}}
+</style>
+<section class="band" id="fell"><div class="in"><h2>What fell out of 1,000 books</h2><p class="lead" id="fl"></p><div class="big" id="fb"></div>
+<div class="key"><span><i class="mk" style="width:28px;border-radius:6px;background:#2f6b4c99"></i>Middle 95% of the 1,000 books</span><span><i class="mk m"></i>The manuscript</span></div>
+<div class="two"><div><h3 id="fo"></h3><div id="fout"></div></div><div><h3 id="fi"></h3><div id="fin"></div></div></div>
+<div id="lv"><h2>Run 1,000 pages yourself</h2><p class="lead">Fresh dice, fresh German, the same rules. It takes a few seconds, longer on an old phone.</p><div class="ctl"><button id="go1000" class="go" type="button">Run 1,000 pages</button><select id="where" aria-label="Which section to write"></select><span id="lvs" aria-live="polite"></span></div><div id="bar"><i></i></div><div class="big live" id="lb"></div>
+<div id="lw" hidden><h3>The manuscript’s twelve commonest vords here, in every 1,000</h3><div class="key"><span><i class="mk" style="background:var(--ink)"></i>The manuscript</span><span><i class="mk" style="background:var(--green)"></i>Your 1,000 pages</span></div><div id="lwv"></div></div></div></div></section>

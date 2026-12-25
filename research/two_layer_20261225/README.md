@@ -1,7 +1,7 @@
 # Two-layer strand: can a scribe write text like this from tables and dice?
-Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional: no fresh-chat attack has been made on it yet.**
+Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional. A fresh chat attacked it on 25 Dec (`review_v1/`, log T132 and T133): one part fell and two were narrowed.**
 
-**Baseline v1 (frozen 25 Dec 2026): `baseline_v1/BASELINE.md`.** Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T129). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
+**Baseline v1 (frozen 25 Dec 2026): `baseline_v1/BASELINE.md`.** Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T138). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
 
 ## Where things are
 | folder | what |
@@ -16,7 +16,9 @@ Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional: no fresh
 | `sim/build12/`, `sim/test/t127_*.js`, `work/t122_*_R10.json` | T127 and T128, the length-rhythm rules and the tie test (NOT adopted; build11 stays the best) |
 | `results/` | every results table |
 | `sheets/` | hand-trial sheets and the two-pager (OLD rules) |
-| `sim/Voynich_scribe_simulator.html` | the simulator page (OLD rules) |
+| `sim/Voynich_scribe_simulator.html`, `sim/build13/` | the simulator page and its source, on Baseline v1, with the 1,000-book results (T138) |
+| `sim/test/t138_run.js`, `scripts/t138_*.py`, `work/t138/`, `results/T138_*.csv` | the 1,000 whole books: writing them, measuring them, the tables. The manuscript fits on 14 of 41 measures; a book of the build's own fits on 33 to 41 |
+| `one_sheet_v1/`, `materials_v1/`, `review_v1/` | the cut-down single sheet; the printed sheets and hand trial; the fresh-chat review packs |
 | `film/` | the film, phone size, and its source (OLD rules; its "close" verdicts are withdrawn in the log, T120) |
 | `earlier_T1_T50/` | the brief, log and scripts of the chat before |
 
