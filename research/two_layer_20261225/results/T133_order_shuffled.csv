@@ -1,0 +1,25 @@
+run,texts,n,distance,SD,gap to build,combined SD,ratio
+shuffle 1,build,20,1.389,0.153,0.000,0.216,0.00
+shuffle 1,dealt_by_place,20,0.601,0.111,-0.788,0.189,-4.18
+shuffle 1,ms,10,0.418,0.161,-0.971,0.222,-4.37
+shuffle 1,naibbe_A_recipe,20,1.771,0.128,0.382,0.200,1.91
+shuffle 1,naibbe_published,10,2.261,0.156,0.872,0.219,3.99
+shuffle 1,naibbe_refitted,20,1.905,0.173,0.515,0.231,2.24
+shuffle 2,build,20,1.455,0.123,0.000,0.175,0.00
+shuffle 2,dealt_by_place,20,0.568,0.178,-0.887,0.216,-4.10
+shuffle 2,ms,10,0.402,0.055,-1.053,0.135,-7.81
+shuffle 2,naibbe_A_recipe,20,1.910,0.164,0.455,0.205,2.22
+shuffle 2,naibbe_published,10,2.285,0.163,0.830,0.205,4.06
+shuffle 2,naibbe_refitted,20,1.896,0.121,0.440,0.173,2.55
+shuffle 3,build,20,1.455,0.188,0.000,0.265,0.00
+shuffle 3,dealt_by_place,20,0.594,0.082,-0.861,0.205,-4.21
+shuffle 3,ms,10,0.416,0.075,-1.039,0.202,-5.14
+shuffle 3,naibbe_A_recipe,20,1.869,0.169,0.414,0.253,1.64
+shuffle 3,naibbe_published,10,2.358,0.312,0.902,0.364,2.48
+shuffle 3,naibbe_refitted,20,1.807,0.197,0.351,0.272,1.29
+three shuffles pooled,build,60,1.431,0.161,0.000,0.228,0.00
+three shuffles pooled,dealt_by_place,60,0.577,0.121,-0.854,0.202,-4.23
+three shuffles pooled,ms,30,0.422,0.111,-1.009,0.196,-5.15
+three shuffles pooled,naibbe_A_recipe,60,1.846,0.158,0.416,0.226,1.84
+three shuffles pooled,naibbe_published,30,2.298,0.221,0.868,0.273,3.17
+three shuffles pooled,naibbe_refitted,60,1.867,0.167,0.436,0.232,1.88

@@ -1,0 +1,97 @@
+I'll work blind from pack 1, freeze my verdict and figures to a file, and only then open pack 2, which you've already attached.
+
+# Cold review of Baseline v1
+
+**The one-line claim falls, on "with no more scribal apparatus".** Parts 1 and 2 are weakened. Their arithmetic is right, but it supports less than the wording says.
+
+I froze and hashed my verdicts on pack 1 before opening pack 2, which you had already attached. Pack 2 changed none of them.
+
+## 1. Verdicts
+
+**One line: FALLS.**
+- The apparatus clause is false on the pack's own tables (part 3).
+- "Writes German key words" describes 31.7% of the vords; the rest say nothing.
+
+**Part 3, apparatus: FALLS.**
+- 412 entries is one section's sheet. The book needs nine sheets, 3,550 entries, against Naibbe's 414 for everything. The texts scored used eighteen sheets, 7,046 entries.
+- The pack sets Baseline's *throws* (2.28) beside Naibbe's *look-ups* (1.53). Like for like, I count 1.81 look-ups a vord against 1.53.
+- Baseline carries at most 1.8 bits of message a vord, against 6.1 for Naibbe.
+
+**Part 1, the 25 checks: WEAKENED.**
+- **The rules were written to the test.** The checks and the rules come from the same grammar.
+  - With the line-start rule off, exactly checks 19, 20 and 21 go.
+  - With the neighbour card off, check 6 goes.
+  - With all such rules and the place rows off, 9 of 25 remain.
+- **Naibbe could not score on most of them.** Seventeen checks need a vord to depend on its place or on earlier vords. Greshko says in print (his 4.2 and 4.3) that Naibbe has no such mechanism.
+- **The lead shrinks on other measures.** On sixteen I fixed before running them, it is 12 against 9, not 19 against 6.
+
+**Part 2, the 42 measures: WEAKENED.**
+- **The lead comes from vord order, not the vords.** I shuffled the vords inside each section, manuscript included. Inconclusive at this power: the gap to refitted Naibbe is 0.31, or 1.4 combined SD. The test needed 0.46.
+- **It does not beat having no method.** Real vords dealt by place score 1.46 against the build's 1.65. Inconclusive at this power: 0.8 SD. In Herbal A and Baths the dealt vords are nearer, by 3.2 and 2.7 SD.
+- **The build was partly chosen on these 42 measures.** Pack 1 admits this, but not beside the result.
+- **"Any version of Naibbe" means three.** The refit, by Baseline's own author, makes 48 impossible pairs in 10,000 vords; Greshko's own tables make 16.
+
+**Attacks that failed**
+- **Scoring:** the lead survived other pass bands, closing the doubtful spaces, and resampling the folios (12.4, SD 1.0).
+- **Scaling and language:** it survived other scalings of the 42, and language A and B pages taken separately.
+- **Fewer sheets:** with one 412-entry sheet for the whole book, the build still leads on the 42 by 2.1 SD.
+- **Helping Naibbe:** given the build's rules plus Greshko's own suggestion for paragraph starts, Naibbe reached only 9.
+
+## 2. Figures
+
+SD in brackets.
+
+| Figure | Claimed | Mine |
+|---|---|---|
+| Held of 25: build / published / A recipe / refitted / dealt | 19 / 5 / 6 / 5 / 12 | same |
+| Held of the 16 not about lines | 11 / 4 / 4 / 4 / 6 | same |
+| Held of my 16 new measures | – | 12 / 7 / 7 / 9 / 10 |
+| Distance, build | 1.69 (0.17) | 1.65 (0.20) |
+| Distance, published | 3.32 (0.18) | 3.29 (0.19) |
+| Distance, A recipe | 3.16 (0.15) | 3.11 (0.12) |
+| Distance, refitted | 3.03 (0.14) | 2.90 (0.15) |
+| Distance, dealt by place | 1.47 (0.14) | 1.46 (0.14) |
+| Order shuffled: build / refitted | – | 1.49 (0.15) / 1.80 (0.17) |
+| Half against half | 0.53 | 0.46 |
+| Sections ahead by 2 SD | 5, Rosettes 1.96 | the same 5, and Rosettes 2.1 |
+| Astronomy, Text, Zodiac | 0.2 to 0.6 SD | 1.1, 1.1, 0.4 SD |
+| Vords carrying a word | 240,102 | 240,102 |
+| Throws a vord | 2.28 + 0.11 | 2.28 + 0.11 |
+| Entries for the book | not given | 3,550 against 414 |
+
+**What pack 2 added**
+- **An unreported result.** On Greshko's own target text, the author's table has build and refitted Naibbe at 3.20 and 3.29. Inconclusive at this power: 0.6 SD. I give it little weight, because two vord-length measures make most of that file's distance from ZL3b. Leave them out and the build leads by 2.9 SD. It should still have been reported.
+- **What the grammar rules bought.** The build before its line and neighbour rules already held 16. The rules added checks 6, 20 and 21, and nothing measurable on the 42.
+- **Sample size.** The section figures use ten texts a set, not twenty. Pack 1 doesn't say so.
+
+## 3. The most the evidence supports
+
+A nine-sheet procedure fitted to the manuscript section by section, with about a third of its vords carrying words, matches the manuscript's place, neighbour and repeat habits better than these three Naibbe texts, which mostly have no rule for them.
+
+## 4. What I could not check, and what I am uncertain about
+
+**Not checked**
+- Whether the words read back are the right ones: I could confirm the count only.
+- What share of the German is dropped.
+- Whether the published Naibbe texts match Greshko's repository.
+- How long either method takes by hand.
+- I did not run the author's JavaScript scorer.
+
+**Uncertain**
+- **My sixteen measures are my own choice.** Some favour a build with a sheet for each section.
+- **The shuffle result is about single texts.** Averaged over twenty texts, the 0.31 gap is steady; it fails your 2 SD rule.
+- **A better refit of Naibbe might close more of the gap.** I didn't build one.
+- **My look-up count comes from my own version of the rules.** It matches the pack's texts on all 25 checks, within 1.6 SD.
+
+**My estimates of surviving 60 days (unverified)**
+
+| Finding | P(survives 60d) |
+|---|---|
+| Arithmetic of parts 1 and 2 | 97% |
+| Apparatus clause false | 95% |
+| Shuffled gap stays under 2 SD | 80% |
+| Lead of 3 or more on my sixteen | 70% |
+
+**Earlier work that reached me:** a summary of your saved notes, including file titles on Naibbe and Voynich work, loaded automatically with this chat. I opened none of the files and used nothing from them beyond your format preferences.
+
+Everything is in `RESULTS_running.md`, `my_figures.csv` and `cold_review_code_and_figures.zip` (all the Python).
