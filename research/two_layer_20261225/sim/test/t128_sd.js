@@ -1,0 +1,6 @@
+// spread over texts of the rhythm and its parts, every arm of T128
+const fs=require('fs'); let s=fs.readFileSync('t128.js','utf8'); s=s.slice(0,s.indexOf("const m25=")); eval(s.replace(/process\.argv\[2\]/,"'all'").replace(/\+process\.argv\[3\]/,'20')+';globalThis.X={cl,MS,mean,sd}'); const {cl,MS,mean,sd}=X;
+const A={...JSON.parse(fs.readFileSync('/tmp/b4.json')),...JSON.parse(fs.readFileSync('/tmp/b12.json')),...JSON.parse(fs.readFileSync('/tmp/b13.json'))}, rows=[['arm','autocorrelation','sd','one back in the line','sd','front to front','sd','ending to front','sd','texts']];
+const mp=[E.five(cl(MS)).v[3],...parts(cl(MS)).slice(0,5)]; console.log('manuscript'.padEnd(22),'autoc',mp[0].toFixed(3),'one back',mp[1].toFixed(3),'f>f',mp[3].toFixed(3),'e>f',mp[4].toFixed(3)); rows.push(['manuscript',mp[0],'',mp[1],'',mp[3],'',mp[4],'',1]);
+for(const k in A){const v=A[k].map((P,i)=>[E.five(cl(P),E.rng(i)).v[3],...parts(cl(P))]);const q=j=>[mean(v.map(x=>x[j])),sd(v.map(x=>x[j]))];const r=[q(0),q(1),q(3),q(4)];console.log(k.padEnd(22),r.map(([a,b],i)=>['autoc','one back','f>f','e>f'][i]+' '+a.toFixed(3)+' ('+b.toFixed(3)+')').join('  '));rows.push([k,...r.flat(),v.length])}
+fs.writeFileSync('/home/claude/fresh_20261223/T128_tie_and_rhythm.csv',rows.map(r=>r.map(x=>typeof x==='number'?+x.toFixed(4):'"'+x+'"').join(',')).join('\n')+'\n');

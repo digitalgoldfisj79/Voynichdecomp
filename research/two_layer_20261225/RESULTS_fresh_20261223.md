@@ -2423,3 +2423,28 @@ Two thirds of the manuscript's: reached on the kept-out sides (0.112 against 0.0
 Predictions: two thirds reached 40% (missed on half 1, reached on the kept-out sides); a held row lost 40% (yes, three); closing up part of the trouble 60% (yes, a little).
 Failure mode: falsifier of "the ending-to-front tie is the missing piece", a build that reaches the manuscript's ending-to-front tie and still has half the rhythm; weakest link, 34 variants on one half; survives, T124's rhythm comes from one rule (same front on a double) and the rest needs an ending-to-front tie that no tried scribal rule supplies at full size.
 P(survives 60d): T127 rules not adopted 85%; rule (h) moves the ending-to-front tie on a rerun 75%; "same front on a double" carries T124's rhythm 95%.
+
+## T128 · THE ENDING-TO-FRONT TIE AT FULL SIZE: DOES THE RHYTHM FOLLOW? (Ed, 08:31: "Sure") · registered 08:33 before anything is counted or built
+**Question.** T127 found the build lacks a tie from a vord's ending to the next vord's front (manuscript +0.045, T124 -0.024, inside the line, side and place means off). If the tie is there at full size, does the length rhythm come with it, or does it need something else?
+**Arithmetic first, said now:** the one-back rhythm is close to the sum of four parts (front to front, ending to front, front to ending, ending to ending; manuscript 0.096 + 0.045 - 0.018 + 0.003 = 0.126 against 0.127). So if the tie is reached and front to front stays, the rhythm follows by sums alone. What this settles is whether the two can be had TOGETHER.
+**Arms, whole book, 20 texts each:** T124 (rows: after y / other); BAG BY PLACE (real vords, as before); BAG BY PLACE AND LAST ENDING: real vords from the other half of the section, inside the line drawn by what the vord before ends in (dy; n; other y; l; r, s or o; anything else), the line's first and last as before. A bound, not a scribe. Same with three classes (dy or n; l, r, s or o; other). BUILD R12: T124's rules, with the fronts table chosen by the same six endings (tables counted the same way). BUILD R13: same with the three classes.
+**Not within the golden rule as it stands:** R12 has about 700 entries, R13 about 480 (Naibbe 414). These two are to find out what is POSSIBLE; a version within 414 comes only if one works.
+**Reading rule.** The tie is AT FULL SIZE in an arm if ending to front is 0.030 to 0.068 (two thirds to one and a half of 0.045). The rhythm FOLLOWS if, in every arm where the tie is at full size, the five-figure autocorrelation reaches 0.100 (two thirds of 0.150). It DOES NOT FOLLOW if the tie is at full size and the rhythm stays under 0.100. NOT TESTED if no arm reaches the tie.
+**Also reported:** the four parts, the 25 checks, read-back, entries.
+**Predictions:** bag by last ending reaches the tie 70%, its rhythm reaches 0.100: 30% (bags have little front to front); R12 reaches the tie 50%; if it does, its rhythm reaches 0.100: 70%; R13 reaches the tie 30%.
+### T128 · RESULT, 08:41 (scripts t128.js, t128_sd.js, t128_why.js; tables R12, R13; T128_tie_and_rhythm.csv; 20 whole books an arm, SD over texts in brackets)
+**DOES NOT FOLLOW, by the registered rule.** The only arm with the tie at full size has under two fifths of the manuscript's rhythm, because it has no front-to-front habit. The builds with rows by the last ending never reach the tie.
+| arm | rhythm (five-figure) | front to front | ending to front | entries | rows held of 25 |
+|---|---|---|---|---|---|
+| manuscript | 0.150 | 0.096 | 0.045 | | |
+| T124 | 0.069 (0.004) | 0.117 (0.004) | -0.026 (0.003) | 412 | 19 |
+| real vords by place | 0.037 (0.005) | 0.035 (0.003) | -0.010 (0.003) | | 12 |
+| real vords by place and last ending, 6 classes | 0.059 (0.005) | 0.028 (0.005) | 0.027 (0.003) | | 14 |
+| real vords by place and last ending, 3 classes | 0.056 (0.006) | 0.018 (0.005) | **0.035 (0.004)** | | 12 |
+| build, fronts by last ending, 6 rows (R12) | 0.078 (0.004) | 0.101 (0.004) | -0.006 (0.004) | 700 | 19 |
+| build, fronts by last ending, 3 rows (R13) | 0.069 (0.005) | 0.102 (0.006) | -0.006 (0.003) | 484 | 20 |
+**Reading.** The manuscript has both pieces at once; our build has the front habit (from "same front on a double", overshooting), real vords drawn by the last ending have the tie, and nothing tried has both. In the builds the rows move the tie from -0.026 to -0.006 (0.020, combined SD 0.005, ratio 4.0) but no further: the R12 table rows carry 0.59 of the manuscript's 0.95-sign spread in next-front length across the six classes (rounding to 18 cells loses most short fronts after l, r, s, o), and the build's rules (same front, join card, house) wash out more.
+**Side result, not asked:** R13 holds 20 of 25 (T124 19) and is nearer on entropy (2.114 against 2.080; manuscript 2.124) but further on Zipf (0.918 against 0.955) and has 484 entries, over Naibbe's 414. Not adopted.
+Predictions: bag reaches the tie 70%, yes with 3 classes (0.027 with 6, just under the bar); its rhythm reaches 0.100 30%, no; R12 reaches the tie 50%, no; R13 30%, no.
+Failure mode: falsifier, a build with front to front near 0.10 and ending to front near 0.045 whose rhythm stays under 0.10 (it would break the sum); weakest link, the 0.030 bar is mine and the 3-class bag clears it by 0.005; survives, the manuscript's rhythm is a front habit plus an ending-to-front tie, and no mechanism tried gives both.
+P(survives 60d): the tie alone does not bring the rhythm 85%; fronts tables chosen by the last ending do not build the tie 70%.

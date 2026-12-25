@@ -10,6 +10,7 @@ function reader(w){
 const kindOf=e=>'aey'.includes(e[0])?e[0]:'o';
 const ALLRULES={own:1,above:1,ownf:1,same:1,close:1,place:1,end:1,house:1,ends:1,last:0,join:1,bare2:1,wheel:1,back:0,seekq:0,lone:0,loneq:0,open:0,openset:0,nobare:0,ty:0,dyq:0,pclose:2/3,samemax:6};
 // The four houses of line openers (Super Grammar, SGT13)
+const ROWBY={R12:w=>/dy$/.test(w)?'y':/n$/.test(w)?'n':/y$/.test(w)?'yo':/l$/.test(w)?'l':/[rso]$/.test(w)?'rso':'other',R13:w=>/(dy|n)$/.test(w)?'y':/[lrso]$/.test(w)?'lrso':'other'};
 const HOUSE={q:1,t:1,d:2,o:2,ch:3,sh:3,s:4,y:4};
 // CONNECT: joins the scribe does not like. last sign of the vord before -> openers that send him back for one more throw
 const SHUN={y:'a',n:'alrktpf',l:'a',r:'qdlrktpf',s:'qdktpfs',o:'oCS',d:'ktpf'};
@@ -30,7 +31,7 @@ function* scribe(T,lines,notes,rules=ALLRULES,given=null){
   for(let y=0;y<lines.length;y++){
     const [para,n]=lines[y], up=out[out.length-1], line=[]; let last=null; out.push(line);
     while(line.length<n){
-      const i=line.length, end=i===n-1&&n>2, place=i===0&&para?'para':i===0?'line':rules.last&&end?'last':(rules.ty===3?/(dy|n)$/.test(line[i-1]):rules.ty===2?line[i-1].endsWith('dy'):rules.ty?(g=>g.at(-1)==='y'&&!['k','t','p','f'].includes(g.at(-2)))(glyphs(line[i-1])):line[i-1].endsWith('y'))?'y':'other', row=rules.place?place:'other';
+      const i=line.length, end=i===n-1&&n>2, place=i===0&&para?'para':i===0?'line':rules.last&&end?'last':rules.rowby?ROWBY[rules.rowby](line[i-1]):(rules.ty===3?/(dy|n)$/.test(line[i-1]):rules.ty===2?line[i-1].endsWith('dy'):rules.ty?(g=>g.at(-1)==='y'&&!['k','t','p','f'].includes(g.at(-2)))(glyphs(line[i-1])):line[i-1].endsWith('y'))?'y':'other', row=rules.place?place:'other';
       const [a0,b0]=yield {ask:'throw',step:'what',line:y,i,row}; let a=a0, b=b0, e=null, why='', note=-1, at=-1, forced='';
       if(a>=5&&!end&&nx<notes.length){ note=nx++; e=notes[note]; why='note' }
       else{

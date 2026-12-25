@@ -20,4 +20,6 @@ r("line[i-1].endsWith('y')?'y':'other'","(rules.ty===3?/(dy|n)$/.test(line[i-1])
 A_="        else if(rules.bare2&&k==='a'&&/[rs]$/.test(p)&&A<=3)"
 assert s.count(A_)==1
 s=s.replace(A_,"        else if(rules.dyq&&(rules.dyq===2?/[de]y$/:/dy$/).test(p)&&f&&f[0]==='o'&&A%2===0&&reader('q'+f+e)[1]===e){ f='q'+f; how='q set before' }\n"+A_)
+r("rules.last&&end?'last':","rules.last&&end?'last':rules.rowby?ROWBY[rules.rowby](line[i-1]):")
+r("const HOUSE={","const ROWBY={R12:w=>/dy$/.test(w)?'y':/n$/.test(w)?'n':/y$/.test(w)?'yo':/l$/.test(w)?'l':/[rso]$/.test(w)?'rso':'other',R13:w=>/(dy|n)$/.test(w)?'y':/[lrso]$/.test(w)?'lrso':'other'};\nconst HOUSE={")
 open('/home/claude/sim/build12/engine.js','w').write(s)
