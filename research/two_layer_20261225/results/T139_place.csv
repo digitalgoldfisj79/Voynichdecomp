@@ -1,0 +1,29 @@
+which vords and jars,cut,late plants,plants range low,plants range high,jars range low,jars range high,TIME MATTERS,SUBJECT MATTERS,sheet f87 to f90,sheet f93 to f96,"distance above the plants, in SDs"
+all vords,first 1,0.548,-0.746,0.678,0.1,1.909,0,0,0.644,0.457,1.7
+all vords,first 2,0.524,-0.422,0.456,0.375,1.43,1,0,0.657,0.392,2.4
+all vords,last 1,1.032,-0.861,1.092,-0.226,2.09,0,0,0.806,1.346,1.95
+all vords,last 2,0.768,-0.365,0.531,0.422,1.507,1,0,0.822,0.787,3.18
+all vords,last 3,0.831,-0.332,0.411,0.507,1.405,1,0,0.959,0.722,4.43
+all vords,whole vord,0.757,-0.09,0.449,0.619,1.269,1,0,0.836,0.689,4.46
+all vords,letter pairs,0.705,-0.394,0.341,0.519,1.44,1,0,0.853,0.529,4.14
+inside the line only,first 1,0.68,-0.864,0.74,0.008,1.965,0,0,0.873,0.447,1.92
+inside the line only,first 2,0.54,-0.415,0.49,0.405,1.491,1,0,0.752,0.347,2.31
+inside the line only,last 1,1.254,-1.071,1.32,-0.669,2.171,0,0,1.114,1.498,1.97
+inside the line only,last 2,0.903,-0.414,0.533,0.349,1.525,1,0,0.998,0.879,3.71
+inside the line only,last 3,0.837,-0.364,0.432,0.48,1.47,1,0,1.003,0.674,4.19
+inside the line only,whole vord,0.805,-0.122,0.459,0.588,1.293,1,0,0.923,0.647,4.56
+inside the line only,letter pairs,0.679,-0.384,0.34,0.528,1.473,1,0,0.882,0.424,4.03
+jars of quire S only,first 1,0.52,-0.648,0.589,0.118,1.819,0,0,0.598,0.433,1.85
+jars of quire S only,first 2,0.499,-0.358,0.417,0.293,1.328,1,0,0.618,0.398,2.52
+jars of quire S only,last 1,0.788,-0.467,0.808,0.1,1.825,0,0,0.615,1.005,2.01
+jars of quire S only,last 2,0.59,-0.274,0.46,0.502,1.496,1,0,0.63,0.636,2.82
+jars of quire S only,last 3,0.733,-0.255,0.386,0.539,1.384,1,0,0.831,0.675,4.33
+jars of quire S only,whole vord,0.718,-0.026,0.442,0.579,1.197,1,0,0.775,0.696,4.53
+jars of quire S only,letter pairs,0.626,-0.32,0.3,0.541,1.376,1,0,0.752,0.483,4.26
+jar sheet next door only,first 1,0.472,-0.769,0.831,,,0,,0.573,0.361,1.15
+jar sheet next door only,first 2,0.408,-0.224,0.471,,,0,,0.547,0.329,1.7
+jar sheet next door only,last 1,0.77,-0.955,1.116,,,0,,0.55,1.17,1.38
+jar sheet next door only,last 2,0.765,-0.336,0.562,,,1,,0.815,0.856,3.02
+jar sheet next door only,last 3,0.788,-0.246,0.431,,,1,,0.921,0.696,4.27
+jar sheet next door only,whole vord,0.777,0.022,0.543,,,1,,0.91,0.713,3.95
+jar sheet next door only,letter pairs,0.714,-0.403,0.376,,,1,,0.87,0.536,3.89

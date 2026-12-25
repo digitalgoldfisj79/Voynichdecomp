@@ -1,7 +1,7 @@
 # Two-layer strand: can a scribe write text like this from tables and dice?
 Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional. A fresh chat attacked it on 25 Dec (`review_v1/`, log T132 and T133): one part fell and two were narrowed.**
 
-**Baseline v1 (frozen 25 Dec 2026): `baseline_v1/BASELINE.md`.** Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T138). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
+**Baseline v1 (frozen 25 Dec 2026): `baseline_v1/BASELINE.md`.** Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T139). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
 
 ## Where things are
 | folder | what |
