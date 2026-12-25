@@ -2752,7 +2752,7 @@ P(survives 60d): nine sheets ahead of all three Naibbes on the sixteen 60%.
 **Second and last repair, registered 21:48:** each leaf is first straightened to its own top edge, gutter and outer edge, then the same choice on even leaves and the same bar on odd leaves (7 in 10). If it fails, no figure is claimed and the finding rests on the eye alone.
 **Second repair (21:47; s8_straight.py, s9_tuneS.py): NOT ACCEPTED** (odd leaves 8 of 23). By the rule set, NO FIGURE IS CLAIMED from the automatic comparison, for or against. T142_orders.csv from the first, rejected measure is kept for the record only.
 
-### T142 · RESULT (21:55, 25 Dec), BY EYE
+### T142 · RESULT (21:50, 25 Dec), BY EYE
 **Both spills reached the book when its leaves lay in today's order, today's nesting included. The stains hold no older order.** Rafaelo (voynich.ninja thread 6394) said so first; my reading agrees with his, and he sees two separate accidents as I do.
 **What carries it:**
 1. BACK, quire 20. The two halves of one sheet carry quite different stains (f104 small and green, f115 deep, brown, with a neck; f105 and f114, f106 and f113 likewise), and each matches the page it faces today. Sheets lying one after another, or nested another way, would bring the halves together. Picture: Stain_same_sheet_or_neighbour.jpg.
