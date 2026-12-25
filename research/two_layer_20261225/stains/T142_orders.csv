@@ -1,0 +1,7 @@
+edge,other arrangement,"today, mean likeness of facing pages","others, mean","others, SD",ratio,best of the others
+top,"sheets moved inside their own quire, still nested",0.565,0.507,0.0124,4.7,0.553
+top,whole quires in another order,0.565,0.553,0.0039,3.0,0.563
+top,"sheets one after another, unnested, any order in the quire",0.565,0.514,0.0072,6.9,0.539
+bot,"sheets moved inside their own quire, still nested",0.264,0.22,0.0163,2.6,0.274
+bot,whole quires in another order,0.264,0.256,0.0056,1.4,0.269
+bot,"sheets one after another, unnested, any order in the quire",0.264,0.23,0.0103,3.2,0.266
