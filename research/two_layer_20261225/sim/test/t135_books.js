@@ -1,0 +1,9 @@
+// T124: the missing rules, one at a time. node t124_books.js N  -> t124_books.json
+const LT='a b c d e f g h i j ONE TWO'.split(' '); const fs=require('fs'); let s=fs.readFileSync('/home/claude/sim/test/t122.js','utf8').replace('build10/engine.js','build11/engine.js').replace('+process.argv[2]||20','+process.argv[2]||10'); s=s.slice(0,s.indexOf('const RP=[]')); s=s.slice(0,s.indexOf("console.log(' '.repeat(38)"));
+s=s.replace('`t122_${s}_${t}.json`',"(LT.includes(t)?`t135_${t}_${s}.json`:`t122_${s}_${t}.json`)").replace("R5:load('R5')","R5:load('R5'),...Object.fromEntries(LT.map(t=>[t,load(t)]))");
+eval(s+`;const RP=[],RY=[]; for(const s of SEC) for(const h of TB.R0[s].halves) for(const [f,g,ls,tx] of h.pages){ RP.push(tx.map(l=>l.split(' '))); RY.push(ls) }
+const all=fs.readFileSync('/home/claude/sim/test/t122.js','utf8'), b=all.slice(all.indexOf('function bag('),all.indexOf('\\n',all.indexOf('function bag('))); eval(b+';globalThis.bag=bag');
+const off={seekq:0,join:0,bare2:0,wheel:0,back:0,house:1,end:1,ends:1,last:0}, V={a:{join:2,bare2:1,wheel:1},b:{join:2,bare2:1,wheel:1},c:{join:2,bare2:1,wheel:1},d:{join:2,bare2:1,wheel:1},e:{join:2,bare2:1,wheel:1},f:{join:2,bare2:1,wheel:1},g:{join:2,bare2:1,wheel:1},h:{join:2,bare2:1,wheel:1},i:{join:2,bare2:1,wheel:1},j:{join:2,bare2:1,wheel:1},ONE:{join:2,bare2:1,wheel:1},TWO:{join:2,bare2:1,wheel:1}}, B={};
+const names=(process.argv[3]||Object.keys(V).join()).split(','); B.byplace=[]; for(let i=0;i<N;i++) B.byplace.push(bag(E.rng(500+i),1)[0]);
+for(const n of names){ const chk={n:0,bad:0}; B[n]=[]; for(let i=0;i<N;i++) B[n].push(book(TB[n]||TB.R4,E.rng(+process.argv[4]+i),{...E.ALLRULES,...off,...V[n]},chk)[0]); console.log(n,chk.n,'notes,',chk.bad,'sides read back wrong') }
+fs.writeFileSync(process.argv[5],JSON.stringify(B))`);

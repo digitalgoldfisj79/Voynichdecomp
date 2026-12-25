@@ -2565,3 +2565,37 @@ Like for like, one set of tables each: one sheet 2.29 against published Naibbe 3
 **Replaces T100's "one table for the whole book is OUT"** for today's rules: still worse than own sheets, but ahead of Naibbe.
 Predictions: lead survives 70% yes; one replaces nine 25% no; two good enough 55% yes; Naibbe nearer by 2 SD somewhere 40% no. P(survives 60d): one sheet ahead of the best Naibbe on the 42 80%; two sheets level with nine 80%; p over f on two sheets 50%.
 **Idea for the next step, not tested:** two half-size sheets, 414 entries in all: one strip of endings shared, a filler table and a smaller fronts table for each language. T112's run-off had a 246-cell version of a sheet at 3.51 against 3.30 on its own score, so small tables cost something, not everything.
+
+## T135 · TWO SMALL SHEETS INSIDE 414 ENTRIES (Ed, 13:51: "Yes") · registered 13:53 before any small table is counted
+**The question.** Can a pair of sheets, one for each language, be cut so that the two together hold no more than Naibbe's 414 entries, and still do better than the one sheet of T134 and keep most of what two full sheets do?
+**What may shrink:** the strip of endings (shared by both languages, or one each; 48 to 60); the filler table (12 cells a place, or 6 read off the dark die alone); the fronts blocks (18 cells; 9, both dice read in pairs 1-2, 3-4, 5-6; or 6, dark die alone); the places (four, or three with "after y" folded into "anywhere else"); the kinds of ending (four, or three with y put with o). A shared strip leaves out the fillers of both languages. Nothing is added; every rule of the baseline stays; the nine word lists stay, cut to the length of the strip.
+**Ten shapes, all listed now, all 414 entries or fewer:** a shared strip 60, fronts of 6; b shared strip 52, fronts of 9, fillers of 6; c own strips 48, fronts of 6; d own strips 48, three places, fronts of 9; e shared strip 60, three places, fronts of 9; f own strips 60, three kinds, fronts of 9, fillers of 6; g own strips 60, fronts of 6, fillers of 6; h own strips 60, three places, three kinds, fronts of 9; i own strips 60, three places, fronts of 6; j ONE fronts table of 18 and one strip of 50 for the book, only the fillers by language (fillers of 6). Beside them ONE and TWO of T134.
+**Choosing:** ten books a shape, scored on the sides of half 0 only. The shape with the lowest distance on the 42 measures is taken; if others are within 1 combined SD of it, the one holding most of the 25 rows; then the one with fewest entries.
+**Judging, once, on the sides of half 1, 20 books on fresh dice (seeds 5000 on), with ONE, TWO and the three Naibbes on the same sides:**
+- **EARNS ITS PLACE** if nearer than ONE on the 42 measures by 2 combined SD and holding no fewer rows than ONE.
+- **KEEPS MOST OF TWO** if not worse than TWO by 2 combined SD.
+- **LEAD STANDS** if nearer than the best Naibbe by 2 combined SD and at least four rows ahead of it.
+All three, with every note read back: it becomes the working build in place of nine sheets, to be put beside Baseline v1, not over it. Otherwise it is reported and dropped.
+**Weakness said now:** half 1's text is what half 0's tables were counted on, so half 1 is unseen by the choice of shape, not by the tables' makers; Zipf and vord shares may gain nothing from any of this.
+**Predictions (unverified):** some shape earns its place over ONE 55%; keeps most of TWO 50%; lead stands 90%; all three 35%; the winner has fronts of 9 rather than 6 65%.
+**T135, the choice, 14:01, logged before half 1 is written:** on the half-0 sides the lowest distance is shape d (1.88, SD 0.14; ONE 2.47, TWO 1.84), but it holds only 12 of 25. Within 1 combined SD of it are a, c, e, f, h and i. Of these a holds most rows: 18 (c 17, i 17, h 15, e 14, f 14; ONE 16, TWO 17). **TAKEN: a.** One strip of 60 endings for the book; for each language ten fillers, a filler table of 12 cells a place, and a fronts table with blocks of 6 read off the dark die alone; one list of six bare vords. 374 entries for the whole book. (T135_shapes_half0.csv)
+
+### T135 · RESULT, 14:11 (scripts t135_*.py, sim/test/t135_books.js, t135_score25.js; T135_shapes_half0.csv, T135_judged_half1.csv; tables work/t135_a.json)
+**THE SMALL PAIR DOES NOT EARN ITS PLACE. By the registered rule it is dropped: it is no nearer the manuscript than one plain sheet.** On the half-1 sides, 20 books on fresh dice:
+| Build | Entries for the book | Rows held of 25 | 42 measures |
+|---|---|---|---|
+| small pair (374 entries, fronts read off the dark die alone) | 374 | 17 | 2.11 (0.23) |
+| one sheet | 412 | 16 | 2.15 (0.19) |
+| two full sheets | 824 | 18 | 1.80 (0.17) |
+| nine sheets (baseline) | 3,550 | 18 | 1.51 (0.17) |
+| Naibbe: refitted / A recipe / published | 3,726 / 414 / 414 | 5 / 5 / 5 | 2.83 (0.15) / 3.07 (0.14) / 3.36 (0.22) |
+- EARNS ITS PLACE over one sheet: **no.** 0.04 nearer, combined SD 0.29, ratio 0.1.
+- KEEPS MOST OF TWO: yes. 0.31 worse, combined SD 0.29, ratio 1.1.
+- LEAD STANDS: yes. 0.72 nearer than refitted Naibbe, combined SD 0.27, ratio 2.7, and twelve rows ahead.
+**The choosing half misled:** there the small pair stood 0.43 nearer than one sheet (ratio 1.7). It did not carry over, which is what the second half was for.
+**One sheet on these sides again leads the best Naibbe:** 0.68, combined SD 0.24, ratio 2.8, the same as at T134 (these sides are half of those).
+**Not used to rescue it:** the small pair does the same as one sheet with fewer entries and a simpler reading (dark die alone). If ease is ever the only question left, it is there.
+**Its worst faults:** t over k at a paragraph start (-0.02; manuscript 0.27) and p over f (-0.26; 0.19): six cells cannot hold the rare tall signs. CONNECT comes out too strong (0.243 against 0.187; still inside the band).
+**LOOK, not a test: where one sheet's vords go wrong (whole book).** The commonest vords are close: daiin 18.5 in a thousand (manuscript 22.5), ol 14.4 (15.0), chedy 15.6 (13.5), aiin 14.4 (13.5), shedy 11.3 (11.6). The misses are of one kind: qokeey 2.0 (8.2), qokeedy 1.4 (8.2), qokain 1.1 (7.5) and or 3.6 (10.4) too rare; okaiin 11.6 (5.6), okar 8.3 (3.6) and otaiin 7.5 (4.1) too common. The fronts table picks its block by the ending's first letter, so eey and eedy share a block with ey and edy, which want ch and sh, not qok. Different vords 5,108 (manuscript 7,554).
+Predictions: earns its place 55% no; keeps most of two 50% yes; lead stands 90% yes; all three 35% no; winner has fronts of nine 65% no. P(survives 60d): small pair level with one sheet 80%; one sheet ahead of the best Naibbe 85%.
+**Next idea, not tested:** one sheet again, with a block of its own for endings that begin ee. Reading the dice in pairs (blocks of 9) keeps it near 300 entries. The look above used the whole manuscript, so the test must be judged as here, on one half chosen and the other kept.
