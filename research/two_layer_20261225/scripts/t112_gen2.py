@@ -11,6 +11,15 @@ _s=open(BASE+'scripts/t112_gen.py').read(); exec(_s[_s.index("T9=pickle"):_s.ind
 DEF=dict(v=.6,k=8,m=0,fav=.2,nf=2,unit='folio',fm='w',rw=0.,ra=0.,re=0.,op=0.,opsrc='cell',rp=0.,n=78,loc=60,words='content',rows='R5',cols='K2',th='T11',fth='T11',reps=2,save=0,seed=0,wh=0,fop=0.,frp=0.,favr=0)
 TH={'T11':[(6-abs(s-7))/36 for s in range(2,13)],'P21':[1/36]*6+[2/36]*15,'F18':[1/18]*18,'D6':[1/6]*6,'F12':[1/12]*12,'P36':[1/36]*36}
 def rowf(s,prev,i,n,para):
+    if s=='R11':
+        if i==0: return 'para' if para else 'line'
+        return 'y' if prev.endswith('dy') or prev.endswith('n') else 'other'
+    if s=='R10':
+        if i==0: return 'para' if para else 'line'
+        return 'y' if prev.endswith('dy') else 'other'
+    if s=='R9':
+        if i==0: return 'para' if para else 'line'
+        g=glyphs(prev); return 'y' if g[-1]=='y' and (len(g)<2 or g[-2] not in ('k','t','p','f')) else 'other'
     if s!='R7' and s!='R4':
         if i==0: return 'para' if para else 'line'
         if s in('R5','R6','R8') and i==n-1 and n>2: return 'last'

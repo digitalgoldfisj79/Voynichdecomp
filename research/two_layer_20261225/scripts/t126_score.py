@@ -9,7 +9,7 @@ SEC=['herbalA','herbalB','astro','text','zodiac','baths','rosettes','pharma','st
 ms=lambda x:(float(np.mean(x)),float(np.std(x,ddof=1))); D=lambda k,t:[float(np.linalg.norm(x-t)) for x in V[k]]; f=lambda m:f'{m[0]:.2f} ({m[1]:.2f})'; rows=[]
 def comp(o,b): s=np.hypot(o[1],b[1]); return (b[0]-o[0])/s
 print('(1) HIS TARGET, EVA Basic, whole manuscript; measures',len(K),'reference texts',len(enc)); pub=ms([np.linalg.norm(v(r)/sd-HIS) for r in nb.values()]); print('  his 20 texts, his own figures',f(pub),'n',len(nb)); rows.append(['his target','his 20 texts, his own figures',*pub,len(nb)])
-A=['ours','T122D','byplace','published','hisA','refit','ms','mshalf0','mshalf1']
+A=['ours','frozen','T122D','byplace','published','hisA','refit','ms','mshalf0','mshalf1']
 for a in A:
     x=D(('whole',a),HIS)
     if len(x)>1: m=ms(x); print(f'  {a:10s}',f(m),'n',len(x),'nearer than',round(100*float(np.mean(corp>m[0])),1),'% of his reference texts'); rows.append(['his target',a,*m,len(x)])

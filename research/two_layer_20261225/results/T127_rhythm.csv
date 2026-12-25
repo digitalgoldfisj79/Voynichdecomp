@@ -1,0 +1,12 @@
+set,text,autocorrelation,SD,texts,rows held of 25
+half 1,manuscript,0.138,,,
+half 1,T124,0.0698,0.0074,20,18
+half 1,frozen T127,0.0861,0.0085,20,15
+kept-out sides,manuscript,0.1382,,,
+kept-out sides,T124,0.0779,0.0194,40,
+kept-out sides,frozen T127,0.1115,0.0215,40,
+whole book,manuscript,0.15,,,
+whole book,T124,0.072,,20,19
+whole book,frozen T127,0.096,,20,19
+"42 measures, whole book",T124,1.69,0.17,20,
+"42 measures, whole book",frozen T127,1.5,0.14,20,

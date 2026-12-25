@@ -1,0 +1,16 @@
+unseen sides, manuscript                 2.1110 (0.0000) 0.8011 (0.0000) 0.0614 (0.0000) 0.1382 (0.0000) 0.1520 (0.0000) 0.1528 (0.0000) 
+real vords by place, line end added      2.1169 (0.0105) 0.8092 (0.0052) 0.0620 (0.0050) 0.0354 (0.0174) 0.1181 (0.0114) 0.3227 (0.0266) 
+now (T119)                               2.0709 (0.0223) 0.8066 (0.0066) 0.0774 (0.0056) 0.0928 (0.0245) 0.0594 (0.0083) 0.3190 (0.0341) | 40207 notes, 0 pages wrong
+D  your line rules                       2.0661 (0.0232) 0.8029 (0.0066) 0.0744 (0.0076) 0.0703 (0.0197) 0.1169 (0.0121) 0.2333 (0.0322) | 39876 notes, 0 pages wrong
+G  with CONNECT and openers              2.0526 (0.0212) 0.8065 (0.0065) 0.0713 (0.0046) 0.0740 (0.0194) 0.1189 (0.0093) 0.1848 (0.0319) | 39885 notes, 0 pages wrong
+S  the two-line card                     2.0574 (0.0256) 0.8041 (0.0068) 0.0724 (0.0058) 0.0779 (0.0194) 0.1165 (0.0094) 0.1850 (0.0265) | 39912 notes, 0 pages wrong
+F  frozen T127                           2.0737 (0.0191) 0.8098 (0.0058) 0.0828 (0.0067) 0.1115 (0.0215) 0.1299 (0.0137) 0.1982 (0.0247) | 37897 notes, 0 pages wrong
+CONNECT across a space, bits                       0.179 byplace 0.065 (0.009)  S 0.128 (0.011)  F 0.150 (0.013)
+his 23 sought pairs, times chance                  1.332 byplace 1.224 (0.032)  S 1.194 (0.036)  F 1.207 (0.037)
+his 17 shunned pairs, times chance                 0.817 byplace 0.904 (0.033)  S 0.929 (0.030)  F 0.978 (0.037)
+after q, ch or sh: odds                            5.071 byplace 1.373 (1.241)  S 3.814 (1.778)  F 4.904 (1.899)
+after y, d or o: odds                              1.885 byplace 1.170 (0.501)  S 2.405 (1.154)  F 2.165 (0.883)
+line opens in the house of the line above          0.153 byplace 0.323 (0.027)  S 0.185 (0.027)  F 0.198 (0.025)
+same vord 2 to 5 back, times chance on the side    1.276 byplace 0.995 (0.135)  S 1.073 (0.136)  F 1.071 (0.145)
+family shared on a side, times across sides        1.466 byplace 1.486 (0.042)  S 1.584 (0.121)  F 1.545 (0.089)
+nearer than now, in SDs: -0.1  0.4  0.3  -0.7  3.9

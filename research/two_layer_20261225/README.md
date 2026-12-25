@@ -1,7 +1,7 @@
 # Two-layer strand: can a scribe write text like this from tables and dice?
 Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional: no fresh-chat attack has been made on it yet.**
 
-Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T126). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
+Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T127). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
 
 ## Where things are
 | folder | what |
@@ -13,6 +13,7 @@ Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_
 | `work/t122_*_R4.json` | the present tables, nine sections, two halves each |
 | `sim/test/t124_*.js`, `t125_score.js`, `scripts/t125_naibbe.py` | the 25 checks, and Naibbe through them |
 | `scripts/t126_*.py`, `work/t126/` | both on Greshko's 42 measures: the texts, his script's figures, the scoring |
+| `sim/build12/`, `sim/test/t127_*.js`, `work/t122_*_R10.json` | T127, the length-rhythm rules (tried and NOT adopted; build11 stays the best) |
 | `results/` | every results table |
 | `sheets/` | hand-trial sheets and the two-pager (OLD rules) |
 | `sim/Voynich_scribe_simulator.html` | the simulator page (OLD rules) |
