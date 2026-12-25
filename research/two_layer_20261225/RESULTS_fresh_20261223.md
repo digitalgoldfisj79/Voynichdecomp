@@ -2765,3 +2765,12 @@ P(survives 60d): nine sheets ahead of all three Naibbes on the sixteen 60%.
 **Record touched:** Supabase voynich_production_topology_v01_20260907 keeps f32v / f33r as "forbidden_adjacent at the spill". This reading speaks against that entry; the entry is NOT changed (Ed's to decide).
 **P(survives 60d):** quire 20 nested as now at the back spill 92%; front quires 2 to 6 in today's order at the front spill 85%; f32v to f33r no real break 75%.
 **What would break it:** a fresh pair of eyes given the stains shuffled and unlabelled who cannot put quire 20 back in order.
+
+## T143 · BLIND ORDER OF QUIRE 20's STAINS (Ed, 22:27: "Yes") · registered 22:30, 25 Dec, before anyone has answered
+**What is sent.** Two pictures, Set_1.png and Set_2.png, 22 details each, f103r to f115v (f116 left out: creased and torn, which gives it away). One set is the stain; the other is the same pages lower down, with no stain (THE TRAP). Straightened, all turned to the recto view, ink lifted, parchment brought to one colour, random letters, no file details. The solver is not told the book, that one set is a trap, or what order is expected.
+**First cut thrown away:** it showed the brown blot of f102v to f104 at the right edge and strips of other leaves along the top. Both cropped out, new letters dealt.
+**Leak check** (one figure per picture against page order, null SD .218): trap, lightness .07, red-green .29, yellow-blue .24, roughness −.31. Stain, yellow-blue .61, lightness −.49: that is the stain's own colour changing.
+**Key sealed**, not on GitHub: sha256 d74b03998576443dea610440d9292bd70a7cd7c3f52ff6b5c4752c3fa369cc79.
+**Rule (s13_score.py; correlation, either direction).** HOLDS if the stain order agrees with today's nested order at .8 or more AND beats both rivals by .2 or more (sheets one after another in today's order; sheets one after another in the order drawn from the text by Layfield and Davis and by Greshko) AND the trap stays under .5. FAILS under .5, or if a rival does better. Else undecided. For scale: the two rivals agree with today's order at .37 and .13; random answers stay under .47 in 97.5% of 5,000 tries.
+**Prediction (unverified):** holds 85%.
+**What it cannot show:** that the order of WRITING was the same.
