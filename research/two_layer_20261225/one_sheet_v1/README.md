@@ -1,6 +1,8 @@
-# One sheet v1: the proof of concept, frozen 25 December 2026
+# One sheet v1: the cut-down version, frozen 25 December 2026
 
-One dice sheet for the whole book, 412 entries. Two dice. Nine word lists of up to 60 German words, one a section. The rules are Baseline v1's, unchanged (`RULES_PRINTED.md`). Nothing here is to be retuned.
+**Not the proof of concept.** That is `../baseline_v1`, a sheet for each section. One sheet was chosen to stay under Naibbe's 414 entries, a limit Claude set and Ed never asked for (T137).
+
+One dice sheet for the whole book, 412 entries. Two dice. Word lists of up to 60 German words by section (Herbal A and B share one; Baths has three). The rules are Baseline v1's, unchanged (`RULES_PRINTED.md`). Nothing here is to be retuned.
 
 - `tables/t134_ONE.json`: the sheet, twice: half 0 writes the half-0 sides and was counted on the others, half 1 the other way round. `tables/t134_ONE_SECTION.json`: the same sheet with each section's word list and page layout.
 - `engine.js`, `settings.json`: the frozen engine and its settings (table paths in `settings.json` are the baseline's; here the tables are the ones in this folder).
