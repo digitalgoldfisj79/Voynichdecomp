@@ -1,0 +1,40 @@
+# the printed worked passage, Herbal A, as a trial file
+section herbalA
+layout P9 11 12
+notes oiin ain eor es ees e odol odan oy eor eody eod odan eo
+fillers al ey al
+fronts tch ok ch ok
+1 | 44 | 51 |  |  | ycheey
+1 | 64 | 36 |  |  | chkoiin
+1 | 25 | 13 |  |  | or
+1 | 11 | 16 |  | 5 | al
+1 | 14 | 62 |  | 4 | +kchey
+1 | 61 | 52 |  |  | tchain
+1 | 44 | 52 |  |  | tchaiin
+1 | 32 | 62 |  |  | chy
+1 | 43 | 14 |  | 5 | cthey
+1 | 61 | 26 |  |  | qokey
+2 | 63 | 16 |  |  | ykeor
+2 | 36 | 65 | 45 |  | cthor
+2 | 62 | 33 |  | 5 | cthes
+2 | 45 | 45 |  |  | cthor
+2 | 14 | 26 | 44 |  | ykey
+2 | 62 | 35 |  |  | chees
+2 | 66 | 63 |  |  | ckhe
+2 | 14 | 65 |  |  | key
+2 | 12 | 54 |  |  | qokal
+2 | 34 | 61 |  |  | cho
+2 | 41 | 36 |  | 5 | cthy
+3 | 55 | 46 | 22 |  | odol
+3 | 52 | 12 |  |  | chodan
+3 | 55 | 24 |  |  | shoy
+3 | 53 | 53 |  |  | ofcheor
+3 | 43 | 65 |  |  | okchy
+3 | 56 | 14 |  |  | ctheody
+3 | 65 | 25 |  |  | okeod
+3 | 52 | 41 |  |  | chodan
+3 | 43 | 55 |  |  | chy
+3 | 25 | 44 |  | 3 | +cho
+3 | 43 | 15 |  |  | ykchy
+3 | 55 | 53 |  |  | ofcheo
+3 | 45 | 12 |  |  | chom

@@ -18,7 +18,7 @@ def reader(w):
 HOUSE={'q':1,'t':1,'d':2,'o':2,'ch':3,'sh':3,'s':4,'y':4}
 TURN={1:6,2:5,3:4,4:3,5:2,6:1}
 import collections; FIRED=collections.Counter()   # how often each printed rule changed something (for the check only)
-def page(T,lines,notes,throw,close,log=None):
+def page(T,lines,notes,throw,close,log=None,force=None):   # force (T131 only): told the vord the rules give, returns what the hand scribe wrote, so later vords are judged on his own page
     ft,fr,bare,fill=T['ft'],T['fronts'],T['bare'],T['fillers']
     def cell(row,kind,a,b):
         x=fr[f'{row}|{kind}'][((a-1)//2)*6+b-1]; return '' if x in ('-','') else x
@@ -57,6 +57,7 @@ def page(T,lines,notes,throw,close,log=None):
             if e=='-':
                 line.append(bare[B-1]); prev=None; FIRED['bare vord']+=1
                 if log is not None: log.append(dict(line=y,j=j,place=place,note=False,end='-',front='',w=bare[B-1],closed=False,fired=FIRED-f0))
+                if force: line[-1]=force((y,j),bare[B-1],False)[0]
                 continue
             if last and e.endswith('r') and B<=4: e=e[:-1]+'m'; took_m=True; FIRED['m at the line end']+=1
             else: took_m=False
@@ -98,6 +99,9 @@ def page(T,lines,notes,throw,close,log=None):
                     _,pe,rest=reader(line[-1]+w); ok=(pe==prev['end'] and rest==w)
                 if ok: joined=close((y,j)); FIRED[('closed up (a)' if first(w) in BT else 'closed up (b)')+(' yes' if joined else ' no')]+=1
             if log is not None: log.append(dict(line=y,j=j,place=place,note=note,end=e,front=f,w=w,closed=joined,fired=FIRED-f0,last=last))
+            if force:
+                w2,joined=force((y,j),w,joined)
+                if w2!=w: w=w2; e=e if w.endswith(e) else reader(w)[1]
             if joined: line[-1]+=w; prev=dict(pair=True,note=False,n=0,end='')
             else: line.append(w); prev=dict(pair=False,note=note,n=len(glyphs(w)),end=e)
         out.append(line)

@@ -9,3 +9,6 @@ A printable set to write Voynich-like text by hand with two dice, using the Base
 - `scripts/`: `t130_scribe.py` (a scribe written from the printed rules only), `t130_check.py` (fed build11's dice by place: 570 page runs, 95,645 vords, 0 different; `T130_printed_rules_check.csv`), `t130_log.js` (makes the engine log, 6.8 MB, not kept here: rerun it), `t130_passages.py`, `t130_confirm.js` (build11 writes the same passage lines from the same dice), `t130_print.py`, `t130_make.py` (pages and PDF; every entry from the data, 4,112 entries read back from the pages, 0 wrong).
 
 Not checked: 46 of 203 glosses are new; the English of the passages has not been read by a German reader; nobody has yet worked the sheets by hand.
+
+## Hand trial (T131)
+`trial/Herbal_A_hand_trial.pdf`: the eight pages needed for the first trial. `scripts/t131_trial_check.py` replays a hand-written sheet from its own throws and flags each vord that breaks a printed rule (format at the top of the file; `trial/worked_passage_as_trial.txt` is an example). Pass mark, set before the trial: the scribe says it could be kept up for a page, and under 1 vord in 20 breaks a rule.

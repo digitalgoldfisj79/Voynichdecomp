@@ -2477,3 +2477,16 @@ P(survives 60d): the tie alone does not bring the rhythm 85%; fronts tables chos
 **Not checked:** 46 of 203 glosses are new and mine (baths women and water lists, two lemmas); the English of the passages is mine from earlier sessions, not read by a German reader; nobody has worked the sheets by hand.
 Predictions: passes first time 35%: no (failed, on the harness); passes after fixes 95%: yes.
 P(survives 60d): printed rules write the frozen build exactly 95% (any later hand-trial confusion would be wording, not mechanics).
+
+## T131 · ED'S HAND TRIAL OF BASELINE v1 (Ed, 11:09: "Yea") · registered 11:10 before he throws a die and before the checker is written
+**Question.** Can a person write Herbal A by the printed rules with relative ease (the golden rule)?
+**What he does.** The Herbal A passage of page 4 on the layout of f1v (9, 11, 12 vords) with his own dice: lines 1 and 2 to learn, line 3 timed. Every throw goes in the log.
+**Pass mark, UNCHANGED from the one set for the simulator-era sheets:** PASS if he says a trained scribe could keep it up for a page AND under 1 vord in 20 breaks a rule when his throws are replayed. FAIL if either is not so. His to judge. Reported besides, with no mark set: which rule each slip broke, notes read back, time for line 3.
+**Power, said now:** this is too short to prove a slip rate under 1 in 20. No slips in 32 vords still allows a true rate of up to 8.9% (95% upper bound, 1 - 0.05^(1/32)); it takes 59 clean vords in a row to bring that bound under 5%. So the trial can FAIL the build or find bad wording; it cannot by itself settle the 1 in 20.
+**The checker (t131_trial_check.py) is accepted only if,** on known answers before Ed's sheet is seen: (a) clean sheets give no slips; (b) one planted slip a sheet is flagged at the right vord, with nothing else flagged, 98% of the time or more; both also on a section it was not developed on (develop on Herbal A, hold out Stars).
+**Predictions (unverified):** he calls it easy enough 45%; 2 slips or fewer in 32 vords 40%; most slips fall on the first vord of a line or the two-line card 55%; every note reads back 75%.
+### T131 · CHECKER ACCEPTED, 11:12; Ed's sheet not yet seen (scripts/t131_trial_check.py; trial_v1/)
+**Passes its own test.** Clean sheets: 500 of 500 with no flag on Herbal A, 500 of 500 on the held-out Stars. One planted slip a sheet (wrong front, wrong ending, wrong space, throw again forgotten): 1,893 of 1,893 found on Herbal A and 1,976 of 1,976 on Stars, with nothing else flagged. The simulated scribe and the checker share the same page function (t130_scribe.py), so this proves the bookkeeping, not the rules; the rules were proved against build11 at T130 (rerun after today's edit: 95,645 vords, 0 different).
+**How it judges:** each vord against the page as he actually wrote it, so one slip is not counted again in the vords after it. If he looks at the wrong vord above, that is one slip there.
+**Text reader tested** on the printed worked passage as a trial file: 0 slips in 34 rows, 14 of 14 notes. With one vord altered in the file it flags that vord and also the first vord of the next line, because in that file the next line was still written from the unaltered vord.
+**Pack for him:** trial_v1/Herbal_A_hand_trial.pdf, 8 pages: pages 1, 2, 3, 4, 9, 10 of the set and two throw logs.
