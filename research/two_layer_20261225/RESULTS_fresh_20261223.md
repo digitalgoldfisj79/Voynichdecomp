@@ -2357,3 +2357,6 @@ Text by text: ours 17.6 of 25 (dice SD 0.7) against 5.6 (0.6) for his with the A
 Predictions: published 7 (got 5), A recipe 8 (6), refitted 9 (5), ahead on both 75% (yes), refitted with free rules 13 (6): I had him too high throughout.
 Failure mode: falsifier, a fresh recount giving Naibbe 12 or more, or a Naibbe with rows by place that still deciphers; weakest link, rows chosen from a grammar our build was fitted to; survives, Naibbe as published has no tie between neighbouring vords and no line places, and ours has both.
 P(survives 60d): ours ahead by ten rows or more on a recount 90%; ahead on rows not about lines 85%.
+
+### STORED 25 Dec 07:35 (Ed, 07:13: "put everything else in GitHub and keep a note in Supabase of where you put it")
+GitHub digitalgoldfisj79/Voynichdecomp, branch research/two-layer-20261225, folder research/two_layer_20261225, first commit 0c9669b. Location noted in Supabase row voynich_two_layer_claude_20261225_HANDOVER, version 2. Rerun from the committed copy: T124 and T125 tables the same byte for byte.
