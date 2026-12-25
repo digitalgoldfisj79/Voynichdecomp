@@ -1,0 +1,8 @@
+text,share copied %,"A: likeness then arrow, middle correlation with the true order",A: direction right,"B: arrow alone, middle correlation",B: direction right,texts,A: correlation ignoring direction,arrow at the true order,biggest arrow found
+copy,100,0.72,8,0.47,10,10,0.72,0.073,0.099
+copy,50,0.02,5,0.26,8,10,0.28,0.043,0.08
+copy,25,-0.14,3,0.05,7,10,0.32,0.022,0.063
+copy,0,0.03,6,-0.02,5,10,0.09,-0.003,0.053
+gart,0,-0.26,1,-0.02,2,5,0.26,0.003,0.04
+ortolf,0,0.32,3,0.13,3,5,0.32,0.009,0.041
+breslau,0,0.19,4,-0.17,2,5,0.22,0.002,0.045

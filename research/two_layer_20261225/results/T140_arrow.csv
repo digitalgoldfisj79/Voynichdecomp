@@ -1,0 +1,13 @@
+block,figure,bound order,"other orders, mean","other orders, SD",ratio,share of other orders that do as well
+Early plants,slope,0.0255,-0.0028,0.0379,0.75,0.23
+Early plants,arrow between sheets,0.0005,0.0021,0.0068,-0.24,0.596
+Early plants,"arrow, read sheet by sheet",-0.0023,-0.0025,0.008,0.02,0.491
+Early plants,arrow inside the page,-0.0002,0.0007,0.0047,-0.2,
+Baths,slope,-0.2556,-0.0554,0.1042,-1.92,0.975
+Baths,arrow between sheets,0.0108,0.0001,0.0112,0.96,0.16
+Baths,"arrow, read sheet by sheet",0.0058,-0.0036,0.0083,1.13,0.151
+Baths,arrow inside the page,-0.003,-0.0004,0.007,-0.37,
+Stars,slope,0.0267,0.0135,0.1422,0.09,0.419
+Stars,arrow between sheets,-0.0051,-0.0008,0.0043,-1.0,0.812
+Stars,"arrow, read sheet by sheet",-0.0017,0.004,0.0099,-0.58,0.705
+Stars,arrow inside the page,-0.0009,-0.0013,0.0056,0.07,
