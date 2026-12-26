@@ -2916,3 +2916,54 @@ Predictions: 42 better by 2 SD 45% no; four more checks 60% yes; as near as Base
 **Verdict T146: the die is dropped.** Prediction (passes 65%) wrong. P(survives 60d): no one-throw card of this kind beats the card without dice on half 0's 42 by 2 SD: 85%. The word costing 0.7 or more on the 42 in this kind of notation: 70%.
 **09:00 Supabase:** with Ed's yes (08:52), six new handoff_docs rows copied from GitHub commit 7895b40 by Supabase's own web-request queue; all six hashes match. HANDOVER and Kinds and Places HANDOFF rows updated. Still in neither place: the full source books.
 **09:00 Slip:** the version called '24 rows, 24 places' was run with 26 rows (h08_sec.py). Figures unchanged; the table now says 26.
+
+## T147 · LAST CHANGE TO THE JOINED CARD, FREEZE, UNSEEN HALF (Ed, 26 Dec 09:03: "Yes") · registered 09:03, before anything is built
+**Change.** The word sheet gives the ending itself (one list of endings, the same after every front; commonest word, commonest ending). The card then gives a front that suits it: its columns are the place on the line and the kind of ending (opening a, e, o or y). No dice, no padding. Fronts and endings still go in the manuscript's ORDER only (half 0), never by its shares.
+**Also:** 97 vords of T145 read back wrong because 40 rhymes shared 36 endings. The list must be as long as the rhymes.
+**Design step, half 0, one round only, six versions:** no blocks (control); four blocks; two blocks (a or o, against e or y); four blocks with 26 rows; four blocks with 54 words a kind; four blocks with a card each for A and B.
+**Which one is frozen:** among those that read back 100%, the nearest on the 42; if others lie within one combined SD of it, the one with the fewest cells on the card. If no version with blocks is nearer than the control, the control is frozen.
+**Unseen half, one run, 10 books.** Against Kinds and Places v1 and Baseline v1 on the same pages, with two controls: the same card with its fronts dealt out at random (does the order matter?), and whole real vords by place (the by-place baseline).
+**CONFIRMS** "the joined card is a better notation than Kinds and Places": holds at least 4 more of the 25, is not further on the 42 by 2 combined SD, and reads back 100%. **FALSIFIES:** fewer than 4 more, or further by 2 SD, or any vord that reads back wrong.
+**Not tested here:** a separate reader (the six unseen passages are used up), labels, the hand.
+**Predictions (unverified):** confirms 65%; blocks nearer than control by 2 SD on half 0 50%; within 0.5 of Baseline v1 on the 42 5%.
+**T147 design step, 09:06 (half 0, 5 books each). All six read back 100% (about 104,000 vords each, 0 wrong).**
+| version | 42 (SD) | checks | cells on the card |
+|---|---|---|---|
+| no blocks (control) | 2.74 (0.20) | 12 | 180 |
+| four blocks | 2.51 (0.16) | 10 | 720 |
+| two blocks | 3.32 (0.28) | 10 | 360 |
+| four blocks, 26 rows | 2.93 (0.19) | 12 | 520 |
+| four blocks, 54 words a kind | 2.50 (0.08) | 11 | 720 |
+| four blocks, cards A and B | 2.51 (0.18) | 11 | 2,160 |
+| Kinds and Places v1 | 2.82 (0.15) | 5 | |
+| Baseline v1 | 1.83 (0.22) | 17 | |
+**Frozen by the rule: four blocks, 36 rows, 36 words** (0.01 from the nearest, fewest cells and words among those within one combined SD; the control is 0.24 away, combined SD 0.22). **But** blocks against no blocks: 0.23 nearer, combined SD 0.26, ratio 0.9, Inconclusive at this power; and the tie across a space falls from .143 to .080. My prediction of 2 SD was wrong. So the plain card (180 cells) is frozen too and goes to the unseen half as a SECOND arm, named here before the run. The verdict is on the four-block card only.
+**Frozen 09:06, before the unseen half is touched:**
+- joined_card_v1 442cdd0228ad5d3bd468034a75d81d2acdeb5c43cf88f5f098288d199496435c cells 720
+- joined_card_v1_plain c18011bd0ef7282e25a7c5b9c1f2788eef198f7688ba545f40f8474e1b94a7dd cells 180
+- 6fbda86e250780c7f8f91dea64a98d19891d9634e282736f549c98f033f81630  kp7.py
+- ff364f3572d1181301069b76abef2270d6adb4ea62c12343aba9fdbeceb51988  kp4.py
+- 9cd3e1e6e144341a005dc23fa549c4321f3ed7d5500851f733cac25ba06a26d5  kp3.py
+- 4921ef4bf452dc4f0996b5216f453cac12a8e13c9b78ead08dd74332cda3ace6  kp.py
+- 7ac935cba55fc9e01793cae23512bcc760702cb5e8bc65d4c2022839b98cf708  g02_look.py
+- aa0cc6bddbfa93ee94596241eab8b98df0b33187d9b0808155dd0c7a5933ed32  g10_source.py
+- 9d92ae956ed4ce87e3fbb76304b2b4a94d90ef4445cc43d8435fb46028107ce3  g30_book.py
+- 0ad1af2ced2302d5c2b52d63f4271c6ee3499b261940de70f8e4b3f7db64b9c3  i01_design.py
+**T147 VERDICT, 09:12, unseen half (half 1), one run, 10 books: CONFIRMS by the registered line, but only just, and the bigger card earned nothing we can see.**
+| unseen half | 42 (SD) | checks of 25 (sets of 3 books) | throws / look-ups / decisions per 100 vords | card |
+|---|---|---|---|---|
+| **joined card, four blocks (main)** | 2.48 (0.14) | 11 (10 to 12) | 0 / 200 / 445 | 720 cells |
+| **joined card, plain (second arm)** | 2.64 (0.12) | 13 (11 to 13) | 0 / 200 / 345 | 180 cells |
+| same card dealt at random | 3.27 (0.43) | 8 (8 to 9) | | 720 |
+| Kinds and Places v1 | 2.69 (0.13) | 7 (6 to 9) | 0 / 59 / 333 | |
+| Baseline v1 | 1.57 (0.16) | 18 (16 to 18) | 239 / 181 / 475 | |
+| whole real vords by place | 1.46 (0.14) | 12 (11 to 13) | | |
+| Naibbe published / A recipe / refitted (T144, same pages) | 3.30 (0.15) / 3.06 (0.17) / 2.71 (0.10) | 5 / 6 / 5 | | |
+- Line 1, four more checks than Kinds and Places: 11 against 7, exactly four. Line 2, not further on the 42: 0.21 nearer, combined SD 0.19, ratio 1.1 (Inconclusive at this power, power not measured). Line 3, reads back: 204,084 of 204,084.
+- **Bound:** the card dealt at random already holds 8. So the manuscript's order of fronts is worth 3 checks, and 0.79 on the 42 (combined SD 0.45, ratio 1.7, Inconclusive at this power).
+- Four blocks against plain: 0.16 nearer, combined SD 0.18, ratio 0.9 (Inconclusive at this power); two checks fewer, 100 more decisions, four times the cells. The tie across a space is .077 against .143 (manuscript .187).
+- Against Naibbe on the same pages: plain card against the published one 0.66 nearer, combined SD 0.19, ratio 3.4; against the refitted one 0.07, ratio 0.4 (Inconclusive at this power). 13 checks against 5 or 6. **Not like for like in what is carried:** Naibbe gives back the full text letter by letter; the card gives back key words and small words, and about 7% of small words are lost.
+- By-place baseline: whole real vords by place hold 12 checks and lie at 1.46, so on the 42 the notation is far from what the manuscript's own vords do.
+- Wrong on every joined card: length rhythm (.00 against .14), different vords (1,900 against 4,628), a line start after q, ch or sh (odds 0.9 against 5.1), p against f at a paragraph start.
+Predictions: confirms 65% yes; blocks nearer by 2 SD on half 0 50% no; within 0.5 of Baseline v1 5% no. Step counts are by code; nobody has done it by hand.
+P(survives 60d): plain card holds at least 4 more checks than any Naibbe on these pages 90%; plain card nearer than published Naibbe on the 42 by 2 SD 88%; joined better than Kinds and Places by at least 4 checks 60%.

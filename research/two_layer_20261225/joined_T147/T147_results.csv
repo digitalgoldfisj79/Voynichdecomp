@@ -1,0 +1,10 @@
+version,role,greshko42_unseen_mean,sd,books,checks_of_25_held,sets_of_3_books_hold,throws_per_100_vords,look_ups_per_100,decisions_per_100,cells_on_card,reads_back
+"Joined card (four blocks)","main test, frozen",2.48,0.14,10,11,10 to 12,0,200,445,720,"100% (204,084 vords)"
+"Joined card, plain","second arm, frozen",2.64,0.12,10,13,11 to 13,0,200,345,180,"100% (210,298 vords)"
+"Joined card dealt at random",control,3.27,0.43,10,8,8 to 9,0,200,445,720,"100% (180,893 vords)"
+"Kinds and Places v1",comparator,2.69,0.13,10,7,6 to 9,0,59,333,,"100% (T144)"
+"Baseline v1","comparator, one vord in three carries a word",1.57,0.16,10,18,16 to 18,239,181,475,,"notes only"
+"Whole real vords by place","by-place baseline, counted on the design half",1.46,0.14,10,12,11 to 13,,,,,no
+"Naibbe published","T144 run, same pages",3.30,0.15,10,5,,,,,,full text
+"Naibbe A recipe","T144 run, same pages",3.06,0.17,10,6,,,,,,full text
+"Naibbe refitted","T144 run, same pages",2.71,0.10,10,5,,,,,,full text
