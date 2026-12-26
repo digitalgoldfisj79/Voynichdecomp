@@ -2915,3 +2915,4 @@ Predictions: 42 better by 2 SD 45% no; four more checks 60% yes; as near as Base
 **Bound on (1):** part of the 1.34 may be my way of filling boxes (whole forms to one row, 15% borrowed from the other sections of the same language), not the word itself. Not separated.
 **Verdict T146: the die is dropped.** Prediction (passes 65%) wrong. P(survives 60d): no one-throw card of this kind beats the card without dice on half 0's 42 by 2 SD: 85%. The word costing 0.7 or more on the 42 in this kind of notation: 70%.
 **09:00 Supabase:** with Ed's yes (08:52), six new handoff_docs rows copied from GitHub commit 7895b40 by Supabase's own web-request queue; all six hashes match. HANDOVER and Kinds and Places HANDOFF rows updated. Still in neither place: the full source books.
+**09:00 Slip:** the version called '24 rows, 24 places' was run with 26 rows (h08_sec.py). Figures unchanged; the table now says 26.
