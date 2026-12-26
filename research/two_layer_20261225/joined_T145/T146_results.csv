@@ -1,0 +1,16 @@
+version,carries_a_word,throws_per_vord,greshko42_half0_mean,greshko42_half0_sd,books,checks_of_25_held
+"Kinds and Places v1",yes,0,2.73,0.23,4,5
+"Joined card, no dice (36 rows, 36 endings)",yes,0,2.89,0.18,3,14
+"One card, exact shares (no cell limit)",yes,1,3.81,0.14,3,13
+"Cards A and B, exact shares",yes,1,4.02,0.26,3,11
+"One card, six cells",yes,1,5.63,0.39,3,12
+"Cards A and B, six cells",yes,1,6.54,0.36,3,12
+"Six cells, 28 rows, A and B",yes,1,7.19,0.34,3,12
+"Card per section, exact shares",yes,1,4.01,0.13,3,11
+"Card per section, six cells",yes,1,3.54,0.13,3,12
+"Card per section, six cells, 24 rows 24 places",yes,1,3.12,0.18,3,13
+"Card per section, six cells, 50 rows 54 places",yes,1,4.42,0.14,3,12
+"Free draw, ending by shape of front",no,n/a,2.67,0.08,3,12
+"Free draw, ending by exact front",no,n/a,2.16,0.13,3,11
+"Whole real vords by place",no,n/a,1.94,0.27,3,13
+"Baseline v1 (lowest and highest of today's runs)",one in three,2.4,1.64 to 1.91,0.14 to 0.29,3,17
