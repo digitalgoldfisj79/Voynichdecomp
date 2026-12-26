@@ -1,0 +1,5 @@
+// the 25 checks on some sides only: node h25.js ARMS.json SIDES.json
+const fs=require('fs'); const {rules,mean}=require('/home/claude/sim/test/t124_rules.js'); const T=JSON.parse(fs.readFileSync('/home/claude/sim/test/t121_ms.json')), I=JSON.parse(fs.readFileSync(process.argv[3]));
+const src=fs.readFileSync('/home/claude/sim/test/t125_score.js','utf8'); eval(src.split('\n').filter(l=>/^const (ONE|LINE|held)=/.test(l)).map(l=>l.replace(/^const /,'var ')).join('\n').replace(/, BAN=/,'; var BAN=').replace(/, NIL=/,'; var NIL=').replace(/, NEXT=/,'; var NEXT='));
+const lay=I.map(i=>T.lay[i]), M=rules(I.map(i=>T.pages[i]),lay,E.rng(1)), A=JSON.parse(fs.readFileSync(process.argv[2])), K=Object.keys(M).filter(k=>k[0]!=='_'), V={}, n={}; for(const a in A){V[a]=A[a].slice(0,3).map((P,i)=>rules(P,lay,E.rng(10+i)));n[a]=0}
+console.log('rule | manuscript | '+Object.keys(A).join(' | ')); for(const k of K) console.log(k.slice(0,46)+' | '+M[k].toFixed(3)+' | '+Object.keys(A).map(a=>{const v=mean(V[a].map(x=>x[k])),h=held(k,v,M[k]);n[a]+=h;return v.toFixed(3)+(h?' H':'')}).join(' | ')); console.log('HELD',JSON.stringify(n));
