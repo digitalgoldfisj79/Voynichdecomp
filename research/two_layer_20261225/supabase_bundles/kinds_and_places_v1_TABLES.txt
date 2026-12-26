@@ -1,0 +1,884 @@
+Kinds and Places v1 (T144): result tables, about 100 variants with their scores, unseen passages, answer key, prompts and reader outputs.
+
+Files (22), each between its own BEGIN and END line, with the SHA-256 of the file as on GitHub:
+  cbe08f07ea224443879f67e18720d34229c0045aac3a0c45d8cb99a472fbeafb  kinds_and_places_v1/results/T144_25_checks.csv
+  bf5af1833bf2fddb92124157a37b073823e70b0b2193f8692ede9684ca921f0d  kinds_and_places_v1/results/T144_25_checks_rules_off.csv
+  0f62d911936bcf52ab5b915a37d501120689162423a486f5386400857b806ee1  kinds_and_places_v1/results/T144_comparison.csv
+  e47aa7360696f800d0ddc8b3fe2c685a399d11d1c7f0f8d6e2c188caf6f1401b  kinds_and_places_v1/results/T144_crossed_runs.csv
+  7eaba21e9b41891f35f54e3ec84931f7600d0d93b05ca5e1b09b9bbf9f5bee7d  kinds_and_places_v1/results/T144_information.csv
+  a3d15577e3ba1f48d4837dc203c59a4c52a50dbcf7d74057dc0acf43c156a559  kinds_and_places_v1/results/T144_information_summary.csv
+  861c22a33b6316bbf982ae4fdda3043f11597557900509f6ef62b14fb0b77716  kinds_and_places_v1/results/T144_labels.csv
+  d610f5b3d0dcf8e2b4ddc472322c816785a42b5feca6c6eb84c76807dfbe5c79  kinds_and_places_v1/results/T144_rules_off_lines.csv
+  c08d99f031b6ea4f0d51524518a8534bae097588f35ca8975b54f30d10b9807b  kinds_and_places_v1/results/T144_sixteen_measures.csv
+  d8877d158a42fbc6055b2cfb669a7c1618deab6786018f8034c6d39cfe1a1cca  kinds_and_places_v1/results/T144_steps.csv
+  ff84ee27e9ab1c53a8beac3c36b425057ceb39cb88fac842b965a10591def3e1  kinds_and_places_v1/work/FROZEN_kp_v1.txt
+  c98d98985c7af12bac53804413f4bbd4cef00579f94e3d25c65c5761262e19af  kinds_and_places_v1/work/final.log
+  7aeff845daaa635c2c06d0b4b5baeb10a0c633749967d30a63d428caaa4cc3af  kinds_and_places_v1/work/judge.txt
+  682604eb16344070bc2ee8ac37b7b88ff790de43c020868cb4ed368fc2f8559d  kinds_and_places_v1/work/key.txt
+  1baa85da86d858264ebe38767ad29db121c4ef7c37b0deb85b80b03ef7bc03f6  kinds_and_places_v1/work/orders.json
+  136522a528747a42f2a493bea59d2a043be4760485cacd669ed6b9eb4c600103  kinds_and_places_v1/work/prompt_kp.txt
+  7ff54777b06739e63b66151974ffe8e2b2a839a9be4cb8863a23dfebabc5d3d9  kinds_and_places_v1/work/prompt_v1.txt
+  dbc1588e150addef27b906058ef95989c31433dc9cdc33cbb59c9f3c96119cec  kinds_and_places_v1/work/reader_outputs.txt
+  93827c8997614cedd6d7a7f6fb2940c15dc44c715453533111bee072b94427cf  kinds_and_places_v1/work/unseen.json
+  661fb636ccc4b2e19826696fd1df1e9afbbd5fb41fc334985b00697aa62d314c  kinds_and_places_v1/work/unseen_out.json
+  8c9b04f68b85c2636ce5aee64d3e27928dd6ad148190756f1ceb69ab2a45488f  kinds_and_places_v1/work/variants.csv
+  65786d56dffae905bf70eb05b6e784eb119d18a42326eded891b0da8d7a47357  kinds_and_places_v1/work/widths.json
+
+===== BEGIN kinds_and_places_v1/results/T144_25_checks.csv =====
+rule,about lines,manuscript,Kinds and Places,held,Baseline v1,held,Naibbe published,held,Naibbe A recipe,held,Naibbe refitted,held,real vords by place,held
+pairs that never occur; in 10;000 vords,0,0.267,11.021,0,0,1,16.395,0,15.761,0,48.65,0,0.214,1
+pairs avoided; in 10;000 vords,0,1.069,0,1,0.608,1,7.431,0,7.907,0,44.763,0,1.523,1
+k over t: after qo less after o,0,0.23,0.084,0,0.205,1,0.271,1,0.256,1,0.209,1,0.229,1
+run of i with what closes it; bits,0,0.099,0,0,0.076,1,0.089,1,0.076,1,0.105,1,0.104,1
+ed then y or a vowel sign: y share,0,0.865,1,1,0.814,1,0.753,1,0.713,1,0.735,1,0.863,1
+CONNECT across a space; bits,0,0.183,0.004,0,0.131,1,0.003,0,0.002,0,0,0,0.071,0
+CONNECT two vords back; bits,0,0.004,0.001,1,0,1,0,1,0,1,0,1,-0.001,1
+across a line break; bits,1,-0.004,0.007,1,0,1,0.002,1,0.001,1,-0.001,1,-0.003,1
+his 23 sought pairs; times chance,0,1.364,1.035,0,1.176,0,0.978,0,0.985,0,1.004,0,1.224,0
+his 17 shunned pairs; times chance,0,0.785,1.04,0,0.954,0,1.005,0,1.003,0,0.995,0,0.944,0
+same vord next door; times chance in the line,0,0.989,0.2,0,0.987,1,0.448,0,0.454,0,0.485,0,1.142,0
+same vord two back; times chance in the line,0,1.249,1.238,1,1.263,1,1.04,0,1.08,0,1.067,0,1.05,0
+same vord 2 to 5 back; times chance on the side,0,1.338,1.84,0,1.074,0,0.969,0,0.915,0,0.925,0,0.968,0
+same vord 6 to 16 back,0,1.183,1.587,0,1.153,1,1.002,0,1.007,0,0.974,0,1.005,0
+same vord 17 to 64 back,0,1.058,1.144,0,1.017,0,1.013,0,1.011,0,1.015,0,1.002,0
+family shared on a side; times across sides,0,1.553,1.275,0,1.501,1,1.019,0,1.019,0,1.31,0,1.346,0
+opening sign by place; bits,1,0.1,0.038,0,0.085,1,0.001,0,0.001,0,0.001,0,0.1,1
+closing sign by place; bits,1,0.05,0.072,1,0.052,1,0.001,0,0.001,0,0.001,0,0.052,1
+line opens in the house of the line above,1,0.195,0.457,0,0.188,1,0.295,0,0.287,1,0.298,0,0.299,0
+after q; ch or sh: odds,1,4.11,1.021,0,3.287,1,1.034,0,1.051,0,0.931,0,1.064,0
+after y; d or o: odds,1,1.84,1.019,0,1.951,1,1.002,0,0.976,0,1.014,0,1.119,0
+paragraph opens tall (k t p f),1,0.828,0.691,1,0.819,1,0.067,0,0.064,0,0.092,0,0.819,1
+paragraph start: t over k; less elsewhere,1,0.27,0.061,0,0.274,1,-0.047,0,0.011,0,-0.026,0,0.269,1
+paragraph start: p over f; less elsewhere,1,0.198,0.43,0,0.036,0,-0.006,0,0.033,0,0.019,0,0.216,1
+length rhythm (autocorrelation),0,0.15,0.079,0,0.072,0,-0.032,0,-0.037,0,0.002,0,0.035,0
+===== END kinds_and_places_v1/results/T144_25_checks.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_25_checks_rules_off.csv =====
+rule,about lines,manuscript,all rules,held,no head line,held,no m,held,no line rules at all,held,no said-already,held,nothing written together,held,no hooks,held,bare: none of these,held
+pairs that never occur; in 10;000 vords,0,0.267,10.274,0,0,1,10.274,0,0,1,9.676,0,9.886,0,0,1,0,1
+pairs avoided; in 10;000 vords,0,1.069,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1
+k over t: after qo less after o,0,0.23,0.091,0,0.088,0,0.091,0,0.088,0,0.094,0,0.089,0,NaN,0,NaN,0
+run of i with what closes it; bits,0,0.099,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ed then y or a vowel sign: y share,0,0.865,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+CONNECT across a space; bits,0,0.183,0.004,0,0.004,0,0.005,0,0.004,0,0.013,0,0.003,0,0.002,0,0.006,0
+CONNECT two vords back; bits,0,0.004,0.001,1,0.001,1,0.001,1,0.001,1,0.002,1,0.001,1,0.001,1,0.002,1
+across a line break; bits,1,-0.004,0.006,1,0.01,1,0.006,1,0.01,1,0.023,0,0.006,1,0.003,1,0.01,1
+his 23 sought pairs; times chance,0,1.364,1.037,0,1.017,0,1.005,0,0.985,0,1.019,0,1.025,0,1.041,0,0.965,0
+his 17 shunned pairs; times chance,0,0.785,1.041,0,1.018,0,1.039,0,1.016,0,1.015,0,1.042,0,1.02,0,0.984,0
+same vord next door; times chance in the line,0,0.989,0.204,0,0.208,0,0.201,0,0.206,0,0.213,0,0.199,0,0.24,0,0.249,0
+same vord two back; times chance in the line,0,1.249,1.253,1,1.241,1,1.241,1,1.231,1,0.861,0,1.114,0,1.179,1,0.967,0
+same vord 2 to 5 back; times chance on the side,0,1.338,1.826,0,1.817,0,1.837,0,1.825,0,1.661,0,1.746,0,1.82,0,1.693,0
+same vord 6 to 16 back,0,1.183,1.577,0,1.569,0,1.582,0,1.574,0,1.59,0,1.516,0,1.542,0,1.505,0
+same vord 17 to 64 back,0,1.058,1.148,0,1.157,0,1.148,0,1.157,0,1.145,0,1.158,0,1.136,0,1.164,0
+family shared on a side; times across sides,0,1.553,1.291,0,1.295,0,1.292,0,1.295,0,1.239,0,1.45,1,1.203,0,1.41,1
+opening sign by place; bits,1,0.1,0.037,0,0.003,0,0.037,0,0.003,0,0.037,0,0.035,0,0.028,0,0.003,0
+closing sign by place; bits,1,0.05,0.072,1,0.071,1,0.001,0,0,0,0.071,1,0.07,1,0.07,1,0.001,0
+line opens in the house of the line above,1,0.195,0.46,0,0.466,0,0.46,0,0.466,0,0.466,0,0.462,0,0.675,0,0.711,0
+after q; ch or sh: odds,1,4.11,1.016,0,1.049,0,1.016,0,1.049,0,1.007,0,1.206,0,NaN,0,NaN,0
+after y; d or o: odds,1,1.84,1.078,0,1.012,0,1.078,0,1.012,0,1.2,0,1.128,0,NaN,0,NaN,0
+paragraph opens tall (k t p f),1,0.828,0.684,1,0.086,0,0.684,1,0.086,0,0.722,1,0.69,1,0.961,1,0.255,0
+paragraph start: t over k; less elsewhere,1,0.27,0.057,0,0.011,0,0.057,0,0.011,0,0.072,0,0.023,0,0.063,0,-0.027,0
+paragraph start: p over f; less elsewhere,1,0.198,0.441,0,0,0,0.441,0,0,0,0.402,0,0.426,0,0.346,0,0,0
+length rhythm (autocorrelation),0,0.15,0.078,0,0.078,0,0.078,0,0.078,0,0.056,0,0.14,1,0.106,1,0.21,1
+===== END kinds_and_places_v1/results/T144_25_checks_rules_off.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_comparison.csv =====
+system,42 measures: half chosen on (half 0),SD,42: held-out half (half 1),SD,42: whole book,SD,42: five sections,SD,25 checks held,dice throws per 100 vords,look-ups,decisions,exceptions,facts recovered of 89,facts invented,gives back
+Kinds and Places,2.68,0.14,2.76,0.15,2.68,0.12,2.72,0.16,7,0,59.3,332.7,29.3,19 (medium effort); 10 (low),9; 1,"notes: listed words, spelled names, numbers, some small words"
+Baseline v1,1.8,0.13,1.53,0.17,1.53,0.15,1.85,0.17,19,239.4,181.5,475.3,55.2,3,0,key words from a list of 60
+Naibbe published,3.35,0.12,3.3,0.15,3.28,0.16,3.48,0.21,5,,,,,,,the full plain text
+Naibbe A recipe,3.13,0.1,3.06,0.17,3.1,0.11,3.14,0.1,6,,,,,,,the full plain text
+Naibbe refitted,3.04,0.11,2.71,0.1,2.86,0.09,2.97,0.12,5,,,,,,,the full plain text
+real vords by place,1.65,0.13,1.41,0.16,1.47,0.13,1.46,0.12,12,,,,,,,nothing
+Quimpu,,,,,,,1.37,0.12,,,,,,,,nothing
+===== END kinds_and_places_v1/results/T144_comparison.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_crossed_runs.csv =====
+system,what is held fixed,what changes,fronts,endings,vords,pairs
+manuscript,language B,section,0.074,0.078,0.134,3
+manuscript,language A,section,0.091,0.101,0.193,1
+manuscript,,"language, A against B",0.141,0.214,0.297,6
+Baseline v1,one setting,source,0.011,0.053,0.04,30
+Baseline v1,"one source, language B",section setting,0.137,0.189,0.27,9
+Baseline v1,one source,"setting, A against B",0.213,0.315,0.398,18
+Kinds and Places v1,"same source, another stretch",nothing else,0.008,0.004,0.006,5
+Kinds and Places v1,one card,source,0.058,0.017,0.149,10
+Kinds and Places v1,one source,card A against card B,0.002,0.176,0.289,5
+Kinds and Places v1,,source and card both,0.06,0.178,0.315,20
+===== END kinds_and_places_v1/results/T144_crossed_runs.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_information.csv =====
+fact,type,text,Baseline v1,"Kinds and Places, medium effort","Kinds and Places, low effort"
+F167-1,E,gout (podagra) is the ailment,0,2,0
+F167-2,E,rechbrede (plantain) is an ingredient,0,0,0
+F167-3,E,marsh-mallow roots are an ingredient,0,0,0
+F167-4,E,long hollow-wort (hoylwurtzel) is an ingredient,0,0,0
+F167-5,Q,these are taken in equal amounts,0,0,0
+F167-6,R,honey is mixed in,0,0,0
+F167-7,O,it is laid on the ailing part,1,1,1
+F167-8,R,it eases and lessens the pain,1,1,1
+F167-9,R,birthwort (osterlucie) is good for foul wounds,0,2,1
+F167-10,O,its powder is strewn into the wound,0,2,2
+F167-11,E,a horse sore from riding or carrying,0,0,0
+F167-12,O,horse dung is put on top,0,0,0
+F167-13,R,it heals at once,0,1,0
+F167-14,E,aloe is an ingredient,0,0,0
+F167-15,O,a plaster is made with rose honey,1,1,1
+F167-16,R,"the plaster is good for old sores (cancer, fistula, the wolf)",1,2,2
+F120-1,Q,"oil, 2 pounds",0,2,2
+F120-2,Q,"wax, 8 lot",1,2,2
+F120-3,Q,"gum, 4 lot",1,2,2
+F120-4,Q,"colophony, 4 lot",1,2,2
+F120-5,Q,"mastic, 2 lot",0,1,1
+F120-6,Q,"galbanum, olibanum or resin (gloriet), 2 lot each",0,1,1
+F120-7,O,the oil is put on the fire until it boils,1,1,1
+F120-8,R,the wax goes in after that,0,1,0
+F120-9,R,the colophony and the gum go in when the wax has melted,0,0,0
+F120-10,R,the powder of mastic and olibanum goes in last,0,0,0
+F120-11,O,it is stirred with a spatula over the fire,0,0,0
+F120-12,O,then it is kept,0,0,0
+F120-13,R,it cleans all wounds,0,0,0
+F120-14,R,it heals,1,1,0
+F120-15,O,for the next recipe something is pounded well,1,1,1
+F219-1,O,the prisoner slips out of the prison,0,0,0
+F219-2,R,you shall not take her (negation),0,0,0
+F219-3,R,your enemy can do you no harm,0,0,1
+F219-4,O,he comes at you only with words,0,0,0
+F219-5,R,your hope will not be fulfilled,0,0,0
+F219-6,R,whoever loves God from the heart has virtue,0,2,1
+F219-7,R,a share of all good luck comes to you,1,1,1
+F219-8,E,your honour,0,0,0
+F219-9,E,your heirs,0,0,0
+F219-10,R,God will govern the matter,0,1,1
+F219-11,R,it is settled without strife,0,0,2
+F219-12,E,what you have dreamed,0,0,0
+F219-13,O,take the purchase,0,0,0
+F219-14,R,luck goes with the purchase,0,0,0
+F219-15,R,grieve no more,0,0,0
+F219-16,R,your thing comes back to you,1,0,1
+F137-1,E,the art of hydromancy,0,0,0
+F137-2,E,a pure child sits there,0,1,1
+F137-3,E,a sorcerer,0,0,0
+F137-4,R,he stands behind the child,0,0,0
+F137-5,O,he speaks unknown words into its ears,1,1,1
+F137-6,R,after that he reads unknown words,0,0,0
+F137-7,O,he tells the child to repeat the words,1,1,1
+F137-8,R,no master has explained what the words mean,0,1,1
+F137-9,R,with such words a person takes himself away from God,1,1,1
+F137-10,R,and gives himself to the devil,0,1,0
+F137-11,O,a plea to God to have mercy on the child,0,1,1
+F137-12,E,a prince is addressed,0,1,1
+F137-13,O,the writer has seen the matter often,0,1,1
+F137-14,R,the children got infirmities from it,0,0,0
+F010-1,R,from point e to point h,0,0,0
+F010-2,E,the finial (flower) of the pinnacle's spire,0,0,0
+F010-3,Q,divide into three equal parts,1,2,2
+F010-4,O,put the two letters l and m there,0,1,1
+F010-5,E,a compass,0,2,2
+F010-6,O,set the compass on l,0,0,0
+F010-7,R,open it as far as b,0,0,0
+F010-8,R,put the same width on i,0,0,0
+F010-9,O,make a point below it on the centre line,0,2,1
+F010-10,O,make a k there,0,0,0
+F010-11,O,make a line across at k,0,2,1
+F010-12,R,then set the compass on the centre line in the ground plan,0,0,0
+F010-13,R,open it as far as i,0,0,0
+F002-1,E,a gold coin,0,2,0
+F002-2,Q,it costs 31 Regensburg pence,0,0,1
+F002-3,Q,sum of the hellers 14 pounds 5 shillings 1 heller,0,1,0
+F002-4,Q,7 pounds 27 pence,0,0,0
+F002-5,Q,sum of the pence 238 pounds 3 shillings 16 pence,0,2,1
+F002-6,Q,sum of everything 246 pounds 13 pence,0,2,1
+F002-7,Q,the year 1402,2,2,2
+F002-8,E,Letel Erhart,0,0,0
+F002-9,O,the writer entrusts the exchange to Letel again,0,0,0
+F002-10,R,on the Saturday after Easter week,2,0,1
+F002-11,Q,he gave him 28 pounds of heller,1,1,1
+F002-12,R,on the second Monday before St George's day,1,1,1
+F002-13,Q,he gave him 90 Hungarian guilders,1,2,1
+F002-14,R,on the second Friday before a feast (yeury),2,0,1
+F002-15,Q,he gave Letel 33 pounds,1,2,1
+===== END kinds_and_places_v1/results/T144_information.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_information_summary.csv =====
+system,facts,recovered,ambiguous,missing,share recovered,share at least pointed to,invented,invented for each recovered
+Baseline v1,89,3,20,66,0.034,0.258,0,0.0
+"Kinds and Places, reader at medium effort",89,19,25,45,0.213,0.494,9,0.47
+"Kinds and Places, reader at low effort",89,10,33,46,0.112,0.483,1,0.1
+===== END kinds_and_places_v1/results/T144_information_summary.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_labels.csv =====
+group,labels,names on the list,"score, new",SD,"score, T98","ok ot, manuscript","ok ot, new",glyphs ms,glyphs new,"different of all, ms","different of all, new",ten commonest text endings: ms labels,ms text,new labels,new text
+zodiac,291,792,0.904,0.005,0.79,0.54,0.68,5.72,5.22,0.84,0.47,0.31,0.51,0.56,0.66
+bathing,108,398,0.832,0.017,0.75,0.46,0.66,5.27,5.3,0.91,0.7,0.5,0.8,0.59,0.64
+stars,71,792,0.813,0.029,0.65,0.44,0.66,5.49,5.21,0.99,0.78,0.37,0.57,0.57,0.67
+cosmology,154,792,0.919,0.007,0.68,0.35,0.67,5.4,5.22,0.9,0.62,0.37,0.6,0.57,0.65
+pharma,224,347,0.937,0.004,0.8,0.34,0.63,5.66,5.38,0.93,0.58,0.29,0.61,0.49,0.64
+===== END kinds_and_places_v1/results/T144_labels.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_rules_off_lines.csv =====
+measure,manuscript,all rules,no head line,no m,no line rules at all,no said-already,nothing written together,no hooks,bare: none of these
+vords a line,8.596,8.001,8.023,8.001,8.023,7.496,8.409,8.456,8.609
+SD of vords a line,4.502,3.901,3.904,3.901,3.904,3.584,4.133,4.146,4.213
+"opening sign by place, bits",0.098,0.036,0.002,0.036,0.002,0.037,0.035,0.028,0.003
+"closing sign by place, bits",0.05,0.071,0.07,0.0,0.0,0.07,0.068,0.068,0.001
+"first vord longer than the middle, glyphs",0.497,0.604,0.479,0.604,0.479,0.48,0.654,0.63,0.432
+second vord,-0.135,0.112,0.096,0.112,0.096,0.038,0.125,0.112,0.143
+last vord,-0.083,0.075,0.078,0.075,0.078,0.044,0.138,0.108,0.153
+"lines closing in m, %",15.617,13.545,13.308,0.0,0.0,12.788,13.261,13.505,0.0
+"paragraph opens k t p f, %",82.027,68.432,8.595,68.432,8.595,72.189,68.973,96.081,25.486
+===== END kinds_and_places_v1/results/T144_rules_off_lines.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_sixteen_measures.csv =====
+held-out half: measure,manuscript,Kinds and Places,Baseline v1,Naibbe published,Naibbe A recipe,Naibbe refitted,real vords by place
+surprise,1.9455,2.1632,1.9649,2.1581,2.2355,2.2005,1.7765
+letter+3,0.5134,0.6594,0.4861,0.5356,0.5254,0.402,0.5271
+fresh letters,0.8878,0.8533,0.8715,0.8906,0.8852,0.8801,0.8876
+length and first,0.2489,0.2685,0.193,0.2055,0.2055,0.2081,0.2309
+neighbours,0.8524,0.9047,0.8851,0.9876,0.9878,0.9055,0.8536
+common and near,0.6347,0.6431,0.5912,0.3829,0.3876,0.5226,0.5013
+growth,0.727,0.5223,0.7178,0.5682,0.5558,0.7617,0.7035
+known words,0.8284,0.6069,0.8062,0.6956,0.664,0.6687,1.0
+next word,0.0639,0.0196,0.0224,0.0347,0.0328,0.0079,0.0216
+clustering,0.2207,0.187,0.2198,0.0062,0.0295,0.2166,0.2045
+parts,0.3151,0.3662,0.4077,0.0189,0.0598,0.2632,0.3322
+company,0.0834,0.0324,0.0551,-0.0106,-0.0091,0.0004,0.026
+first lines,0.0129,0.0056,0.0002,0.0,-0.0,0.0001,0.0001
+second word,0.417,0.5872,0.3295,0.0252,0.0271,0.0038,0.3888
+next side,0.0539,0.0646,0.0477,0.0438,0.0284,0.0402,0.0659
+full lines,-0.3244,-0.4574,0.0129,0.0102,-0.0076,0.0031,-0.0148
+===== END kinds_and_places_v1/results/T144_sixteen_measures.csv =====
+
+===== BEGIN kinds_and_places_v1/results/T144_steps.csv =====
+per 100 vords,Baseline v1,Kinds and Places v1
+throws,239.4,0
+lookups,181.5,59.3
+decisions,475.3,332.7
+exceptions,55.2,29.3
+all steps,951.4,421.3
+vords that carry something,31.9,100.0
+words or numbers written down,31.9,95.9
+"entries on the desk, one section",412,138
+"entries, whole book, counted from the manuscript",3550,0
+orders taken from the manuscript,0,3
+steps for each word written down,29.8,4.4
+===== END kinds_and_places_v1/results/T144_steps.csv =====
+
+===== BEGIN kinds_and_places_v1/work/FROZEN_kp_v1.txt =====
+4921ef4bf452dc4f0996b5216f453cac12a8e13c9b78ead08dd74332cda3ace6  kp.py
+aa0cc6bddbfa93ee94596241eab8b98df0b33187d9b0808155dd0c7a5933ed32  g10_source.py
+9d92ae956ed4ce87e3fbb76304b2b4a94d90ef4445cc43d8435fb46028107ce3  g30_book.py
+1baa85da86d858264ebe38767ad29db121c4ef7c37b0deb85b80b03ef7bc03f6  ../work/orders.json
+65786d56dffae905bf70eb05b6e784eb119d18a42326eded891b0da8d7a47357  ../work/widths.json
+f13f71b0c47eb62b0342cc82a3569b09c592beb7b4e6509774d286a8d554f7d3  ../work/T9.pkl
+===== END kinds_and_places_v1/work/FROZEN_kp_v1.txt =====
+
+===== BEGIN kinds_and_places_v1/work/final.log =====
+step counts, sum of 20 books {'decisions': 1935931, 'items': 667370, 'lookups': 412554, 'exceptions': 204086, 'vords': 696164, 'syllables': 190276, 'spelled': 112203, 'numbers': 15448, 'written together': 39828, 'same thing twice running, left out': 22844, 'said again': 127165, 'm': 11198, 'dropped': 128866, 'read': 24440, 'units read': 36801}
+sides for Quimpu 187 vords there 31320 {'Kinds and Places': 29603, 'Baseline v1': 31598, 'Naibbe published': 31598, 'Naibbe A recipe': 31598, 'Naibbe refitted': 31598, 'real vords by place': 31320, 'Quimpu': 31310}
+
+half 0  [175s]
+Kinds and Places     42: 2.68 (0.14) | 16: 5.44, within 2 units 3
+Baseline v1          42: 1.80 (0.13)  ours nearer by -0.89, SD 0.19, ratio -4.6 | 16: 3.06, within 2 units 5, ours wins 3 losses 7 FAILS
+Naibbe published     42: 3.35 (0.12)  ours nearer by +0.67, SD 0.19, ratio +3.6 | 16: 6.47, within 2 units 3, ours wins 6 losses 5 UNDECIDED
+Naibbe A recipe      42: 3.13 (0.10)  ours nearer by +0.45, SD 0.18, ratio +2.5 | 16: 6.59, within 2 units 2, ours wins 9 losses 5 UNDECIDED
+Naibbe refitted      42: 3.04 (0.11)  ours nearer by +0.36, SD 0.18, ratio +2.0 | 16: 5.20, within 2 units 3, ours wins 4 losses 6 FAILS
+real vords by place  42: 1.65 (0.13)  ours nearer by -1.03, SD 0.19, ratio -5.3 | 16: 3.90, within 2 units 6, ours wins 2 losses 7 FAILS
+
+half 1  [416s]
+Kinds and Places     42: 2.76 (0.15) | 16: 5.24, within 2 units 3
+Baseline v1          42: 1.53 (0.17)  ours nearer by -1.23, SD 0.23, ratio -5.4 | 16: 3.51, within 2 units 7, ours wins 4 losses 6 FAILS
+Naibbe published     42: 3.30 (0.15)  ours nearer by +0.54, SD 0.21, ratio +2.5 | 16: 6.66, within 2 units 3, ours wins 9 losses 5 UNDECIDED
+Naibbe A recipe      42: 3.06 (0.17)  ours nearer by +0.30, SD 0.23, ratio +1.3 | 16: 6.84, within 2 units 3, ours wins 10 losses 4 HOLDS
+Naibbe refitted      42: 2.71 (0.10)  ours nearer by -0.05, SD 0.18, ratio -0.3 | 16: 5.78, within 2 units 2, ours wins 7 losses 4 UNDECIDED
+real vords by place  42: 1.41 (0.16)  ours nearer by -1.34, SD 0.22, ratio -6.2 | 16: 3.63, within 2 units 8, ours wins 3 losses 6 FAILS
+
+whole  [633s]
+Kinds and Places     42: 2.68 (0.12) | 16: 6.45, within 2 units 2
+Baseline v1          42: 1.53 (0.15)  ours nearer by -1.15, SD 0.19, ratio -6.0 | 16: 4.62, within 2 units 5, ours wins 4 losses 9 FAILS
+Naibbe published     42: 3.28 (0.16)  ours nearer by +0.60, SD 0.20, ratio +3.0 | 16: 7.36, within 2 units 3, ours wins 9 losses 4 HOLDS
+Naibbe A recipe      42: 3.10 (0.11)  ours nearer by +0.42, SD 0.16, ratio +2.5 | 16: 7.40, within 2 units 2, ours wins 10 losses 4 HOLDS
+Naibbe refitted      42: 2.86 (0.09)  ours nearer by +0.18, SD 0.15, ratio +1.2 | 16: 6.31, within 2 units 4, ours wins 6 losses 6 FAILS
+real vords by place  42: 1.47 (0.13)  ours nearer by -1.21, SD 0.17, ratio -7.0 | 16: 4.55, within 2 units 7, ours wins 4 losses 9 FAILS
+
+five sections  [830s]
+Kinds and Places     42: 2.72 (0.16) | 16: 5.42, within 2 units 3
+Baseline v1          42: 1.85 (0.17)  ours nearer by -0.88, SD 0.23, ratio -3.8 | 16: 3.67, within 2 units 6, ours wins 5 losses 8 FAILS
+Naibbe published     42: 3.48 (0.21)  ours nearer by +0.76, SD 0.26, ratio +2.9 | 16: 6.65, within 2 units 3, ours wins 9 losses 4 HOLDS
+Naibbe A recipe      42: 3.14 (0.10)  ours nearer by +0.42, SD 0.19, ratio +2.2 | 16: 6.94, within 2 units 2, ours wins 10 losses 4 HOLDS
+Naibbe refitted      42: 2.97 (0.12)  ours nearer by +0.24, SD 0.20, ratio +1.2 | 16: 5.61, within 2 units 5, ours wins 6 losses 3 UNDECIDED
+real vords by place  42: 1.46 (0.12)  ours nearer by -1.27, SD 0.20, ratio -6.4 | 16: 3.75, within 2 units 7, ours wins 3 losses 8 FAILS
+Quimpu               42: 1.37 (0.12)  ours nearer by -1.35, SD 0.20, ratio -6.8 | 16: 1.74, within 2 units 11, ours wins 2 losses 10 FAILS
+done 830s
+===== END kinds_and_places_v1/work/final.log =====
+
+===== BEGIN kinds_and_places_v1/work/judge.txt =====
+F167-1 0 2 0
+F167-2 0 0 0
+F167-3 0 0 0
+F167-4 0 0 0
+F167-5 0 0 0
+F167-6 0 0 0
+F167-7 1 1 1
+F167-8 1 1 1
+F167-9 0 2 1
+F167-10 0 2 2
+F167-11 0 0 0
+F167-12 0 0 0
+F167-13 0 1 0
+F167-14 0 0 0
+F167-15 1 1 1
+F167-16 1 2 2
+F120-1 0 2 2
+F120-2 1 2 2
+F120-3 1 2 2
+F120-4 1 2 2
+F120-5 0 1 1
+F120-6 0 1 1
+F120-7 1 1 1
+F120-8 0 1 0
+F120-9 0 0 0
+F120-10 0 0 0
+F120-11 0 0 0
+F120-12 0 0 0
+F120-13 0 0 0
+F120-14 1 1 0
+F120-15 1 1 1
+F219-1 0 0 0
+F219-2 0 0 0
+F219-3 0 0 1
+F219-4 0 0 0
+F219-5 0 0 0
+F219-6 0 2 1
+F219-7 1 1 1
+F219-8 0 0 0
+F219-9 0 0 0
+F219-10 0 1 1
+F219-11 0 0 2
+F219-12 0 0 0
+F219-13 0 0 0
+F219-14 0 0 0
+F219-15 0 0 0
+F219-16 1 0 1
+F137-1 0 0 0
+F137-2 0 1 1
+F137-3 0 0 0
+F137-4 0 0 0
+F137-5 1 1 1
+F137-6 0 0 0
+F137-7 1 1 1
+F137-8 0 1 1
+F137-9 1 1 1
+F137-10 0 1 0
+F137-11 0 1 1
+F137-12 0 1 1
+F137-13 0 1 1
+F137-14 0 0 0
+F010-1 0 0 0
+F010-2 0 0 0
+F010-3 1 2 2
+F010-4 0 1 1
+F010-5 0 2 2
+F010-6 0 0 0
+F010-7 0 0 0
+F010-8 0 0 0
+F010-9 0 2 1
+F010-10 0 0 0
+F010-11 0 2 1
+F010-12 0 0 0
+F010-13 0 0 0
+F002-1 0 2 0
+F002-2 0 0 1
+F002-3 0 1 0
+F002-4 0 0 0
+F002-5 0 2 1
+F002-6 0 2 1
+F002-7 2 2 2
+F002-8 0 0 0
+F002-9 0 0 0
+F002-10 2 0 1
+F002-11 1 1 1
+F002-12 1 1 1
+F002-13 1 2 1
+F002-14 2 0 1
+F002-15 1 2 1
+===== END kinds_and_places_v1/work/judge.txt =====
+
+===== BEGIN kinds_and_places_v1/work/key.txt =====
+F167|1|E|gout (podagra) is the ailment
+F167|2|E|rechbrede (plantain) is an ingredient
+F167|3|E|marsh-mallow roots are an ingredient
+F167|4|E|long hollow-wort (hoylwurtzel) is an ingredient
+F167|5|Q|these are taken in equal amounts
+F167|6|R|honey is mixed in
+F167|7|O|it is laid on the ailing part
+F167|8|R|it eases and lessens the pain
+F167|9|R|birthwort (osterlucie) is good for foul wounds
+F167|10|O|its powder is strewn into the wound
+F167|11|E|a horse sore from riding or carrying
+F167|12|O|horse dung is put on top
+F167|13|R|it heals at once
+F167|14|E|aloe is an ingredient
+F167|15|O|a plaster is made with rose honey
+F167|16|R|the plaster is good for old sores (cancer, fistula, the wolf)
+F120|1|Q|oil, 2 pounds
+F120|2|Q|wax, 8 lot
+F120|3|Q|gum, 4 lot
+F120|4|Q|colophony, 4 lot
+F120|5|Q|mastic, 2 lot
+F120|6|Q|galbanum, olibanum or resin (gloriet), 2 lot each
+F120|7|O|the oil is put on the fire until it boils
+F120|8|R|the wax goes in after that
+F120|9|R|the colophony and the gum go in when the wax has melted
+F120|10|R|the powder of mastic and olibanum goes in last
+F120|11|O|it is stirred with a spatula over the fire
+F120|12|O|then it is kept
+F120|13|R|it cleans all wounds
+F120|14|R|it heals
+F120|15|O|for the next recipe something is pounded well
+F219|1|O|the prisoner slips out of the prison
+F219|2|R|you shall not take her (negation)
+F219|3|R|your enemy can do you no harm
+F219|4|O|he comes at you only with words
+F219|5|R|your hope will not be fulfilled
+F219|6|R|whoever loves God from the heart has virtue
+F219|7|R|a share of all good luck comes to you
+F219|8|E|your honour
+F219|9|E|your heirs
+F219|10|R|God will govern the matter
+F219|11|R|it is settled without strife
+F219|12|E|what you have dreamed
+F219|13|O|take the purchase
+F219|14|R|luck goes with the purchase
+F219|15|R|grieve no more
+F219|16|R|your thing comes back to you
+F137|1|E|the art of hydromancy
+F137|2|E|a pure child sits there
+F137|3|E|a sorcerer
+F137|4|R|he stands behind the child
+F137|5|O|he speaks unknown words into its ears
+F137|6|R|after that he reads unknown words
+F137|7|O|he tells the child to repeat the words
+F137|8|R|no master has explained what the words mean
+F137|9|R|with such words a person takes himself away from God
+F137|10|R|and gives himself to the devil
+F137|11|O|a plea to God to have mercy on the child
+F137|12|E|a prince is addressed
+F137|13|O|the writer has seen the matter often
+F137|14|R|the children got infirmities from it
+F010|1|R|from point e to point h
+F010|2|E|the finial (flower) of the pinnacle's spire
+F010|3|Q|divide into three equal parts
+F010|4|O|put the two letters l and m there
+F010|5|E|a compass
+F010|6|O|set the compass on l
+F010|7|R|open it as far as b
+F010|8|R|put the same width on i
+F010|9|O|make a point below it on the centre line
+F010|10|O|make a k there
+F010|11|O|make a line across at k
+F010|12|R|then set the compass on the centre line in the ground plan
+F010|13|R|open it as far as i
+F002|1|E|a gold coin
+F002|2|Q|it costs 31 Regensburg pence
+F002|3|Q|sum of the hellers 14 pounds 5 shillings 1 heller
+F002|4|Q|7 pounds 27 pence
+F002|5|Q|sum of the pence 238 pounds 3 shillings 16 pence
+F002|6|Q|sum of everything 246 pounds 13 pence
+F002|7|Q|the year 1402
+F002|8|E|Letel Erhart
+F002|9|O|the writer entrusts the exchange to Letel again
+F002|10|R|on the Saturday after Easter week
+F002|11|Q|he gave him 28 pounds of heller
+F002|12|R|on the second Monday before St George's day
+F002|13|Q|he gave him 90 Hungarian guilders
+F002|14|R|on the second Friday before a feast (yeury)
+F002|15|Q|he gave Letel 33 pounds
+===== END kinds_and_places_v1/work/key.txt =====
+
+===== BEGIN kinds_and_places_v1/work/orders.json =====
+{
+"all": {
+"tall": [
+"y",
+"aiin",
+"eey",
+"edy",
+"ain",
+"eedy",
+"ar",
+"al",
+"ey",
+"ol",
+"or",
+"eol",
+"eody",
+"o",
+"ody",
+"eeody",
+"eeo",
+"eeol",
+"eo",
+"eor",
+"eeor",
+"eal",
+"ear",
+"eear",
+"eain",
+"eeal",
+"eaiin",
+"dy",
+"eeain",
+"eeaiin"
+],
+"bench": [
+"edy",
+"ey",
+"y",
+"ol",
+"eey",
+"or",
+"eol",
+"o",
+"eedy",
+"eody",
+"ody",
+"eor",
+"eo",
+"ar",
+"al",
+"ear",
+"eal",
+"aiin",
+"eeo",
+"eeol",
+"ain",
+"eeody",
+"eeor",
+"eaiin",
+"eear",
+"eeal",
+"eain",
+"eeaiin",
+"dy",
+"eeain"
+],
+"d": [
+"aiin",
+"ar",
+"y",
+"al",
+"ain",
+"ol",
+"or",
+"o",
+"ody",
+"dy"
+]
+},
+"A": {
+"tall": [
+"y",
+"ol",
+"or",
+"eey",
+"aiin",
+"ey",
+"eol",
+"o",
+"al",
+"eody",
+"ody",
+"eor",
+"ar",
+"eo",
+"eeol",
+"ain",
+"eeody",
+"eeor",
+"eeo",
+"eedy",
+"ear",
+"eear",
+"eaiin",
+"eal",
+"dy",
+"edy",
+"eeal",
+"eain",
+"eeain",
+"eeaiin"
+],
+"bench": [
+"ol",
+"y",
+"or",
+"ey",
+"o",
+"eol",
+"ody",
+"eey",
+"eor",
+"eody",
+"aiin",
+"ar",
+"eo",
+"ear",
+"eeol",
+"eeor",
+"al",
+"ain",
+"edy",
+"eedy",
+"eeody",
+"eal",
+"eaiin",
+"eeo",
+"eeal",
+"dy",
+"eear",
+"eain",
+"eeain",
+"eeaiin"
+],
+"d": [
+"aiin",
+"y",
+"ain",
+"ar",
+"ol",
+"al",
+"or",
+"o",
+"ody",
+"dy"
+]
+},
+"B": {
+"tall": [
+"aiin",
+"edy",
+"ain",
+"eey",
+"eedy",
+"y",
+"ar",
+"al",
+"ey",
+"ol",
+"eody",
+"or",
+"eol",
+"eeo",
+"eeody",
+"ody",
+"eeol",
+"o",
+"eo",
+"eor",
+"eal",
+"eeor",
+"ear",
+"eain",
+"eear",
+"eeal",
+"eaiin",
+"dy",
+"eeain",
+"eeaiin"
+],
+"bench": [
+"edy",
+"ey",
+"eey",
+"y",
+"eol",
+"eedy",
+"ol",
+"eody",
+"or",
+"eo",
+"al",
+"ody",
+"ar",
+"eor",
+"ear",
+"o",
+"eal",
+"eeo",
+"eeol",
+"ain",
+"eeody",
+"aiin",
+"eeor",
+"eear",
+"eain",
+"eeal",
+"eaiin",
+"eeaiin",
+"dy",
+"eeain"
+],
+"d": [
+"aiin",
+"ar",
+"al",
+"y",
+"ain",
+"ol",
+"or",
+"o",
+"dy",
+"ody"
+]
+}
+}
+===== END kinds_and_places_v1/work/orders.json =====
+
+===== BEGIN kinds_and_places_v1/work/prompt_kp.txt =====
+You are the reader of a set of notes written in a shorthand. The signs have already been turned back into words with the shorthand's own word list, exactly, by a mechanical lookup; the sense is left to you. You read Early New High German.
+
+How this shorthand works:
+- German words (dictionary form) stand for listed words, in the order of the text.
+- [and] [in] [of] [for] [if] [not] [or] before a word is the small word that stood before it: [in] also covers on, at, to, under; [of] also from, out of; [for] also against, before, so that; [if] also when, then, after that, until, as.
+- {first sound - vowel - what follows} is one spelled syllable of a word that is not on the list. A word has at most its first two syllables, so one or two such groups in a row are one word (a name, a thing, an ingredient, a part of the body, an ailment). The sounds are rough: d/t, b/p, s/z, k/c are not told apart. A long word is cut after two syllables, and a prefix like ge-, be-, ver- may be missing. A single letter of the alphabet is spelled as one group.
+- Numbers are exact. Articles, pronouns and most rarer verbs and adjectives are left out.
+
+The notes were made from six stretches of about 120 words each, taken at random from six different German books of the 14th to early 16th century. Each stretch may begin and end in mid sentence. You do not have the books and must not try to identify or recall them; work from the notes alone.
+
+For EACH of the six passages write what the passage said, as a list of short separate facts in plain English: things named, quantities with what they measure, actions with their objects, relations (in, of, with, for, if/when, not, before/after). After each fact put a confidence: sure / likely / guess. Give only facts the notes support; do not pad and do not invent. If the notes do not allow a fact, leave it out.
+Output only lines of the form  PASSAGE|fact|confidence
+
+PASSAGE 1: [for] {b/p-o|u} , {d/t-a-t/d/k/g/b/p} , nehmen , {r-e|i|ei-s/z/sch/ch/f} , {r-e|i|ei} , {h-o|u-l} , {w-o|u-r} , {m-e|i|ei-n/m} , {g/j-e|i|ei} , legen , {b/p-e|i|ei} , {g/j-e|i|ei-n/m} , {b/p-e|i|ei-n/m} , {(vowel)-o|u-s/z/sch/ch/f} , {d/t-e|i|ei-r} , gut , {w-o|u-n/m} , {d/t-e|i|ei-n/m} , pulver , pulver , [in] wunde , {m-e|i|ei-s/z/sch/ch/f} , nehmen , {(vowel)-o|u-s/z/sch/ch/f} , {(vowel)-a} , {l-o|u} , {m-e|i|ei-n/m} , [in] rose , machen , {b/p-a-s/z/sch/ch/f} , {d/t-e|i|ei-r} , pflaster , gut , nutzen , alt , schaden , [if] {k/c-e|i|ei-s/z/sch/ch/f} , {w-o|u-l} , {s/z-e|i|ei-n/m} , [not] {(vowel)-e|i|ei} , {n-e|i|ei-n/m}
+
+PASSAGE 2: nehmen , {b/p-o|u} , {m-o|u-l} , 2 , pfund , {w-a-s/z/sch/ch/f} , 8 , loth , {b/p-e|i|ei} , {r-e|i|ei-t/d/k/g/b/p} , {n-a} , {l-e|i|ei-s/z/sch/ch/f} , [for] {s/z-e|i|ei} , {g/j-e|i|ei-n/m} , {g/j-o|u} , {m-e|i|ei} , {(vowel)-e|i|ei-t/d/k/g/b/p} , {r-e|i|ei} , {(vowel)-e|i|ei-t/d/k/g/b/p} , 4 , loth , {k/c-o|u} , {l-o|u} , 4 , loth , {m-a-s/z/sch/ch/f} , {d/t-e|i|ei-t/d/k/g/b/p} , {g/j-a-l} , {b/p-a} , {(vowel)-a} , {l-e|i|ei} , {g/j-o|u} , {r-e|i|ei-t/d/k/g/b/p} , {(vowel)-e|i|ei-t/d/k/g/b/p} , 2 , loth , thun , [for] {(vowel)-o|u-l} , {g/j-o|u-t/d/k/g/b/p} , [if] sieden , {w-a-s/z/sch/ch/f} , [if] {g/j-a-n/m} , {g/j-e|i|ei-n/m} , [if] {k/c-o|u} , {l-o|u} , {b/p-e|i|ei} , {r-e|i|ei} , {g/j-o|u} , {g/j-o|u} , {l-e|i|ei-s/z/sch/ch/f} , [for] {b/p-o|u} , {l-o|u-r} , {m-a-s/z/sch/ch/f} , {(vowel)-a} , {l-e|i|ei} , {(vowel)-o|u-s/z/sch/ch/f} , {s/z-a} , {d/t-o|u} , [if] {f/v-e|i|ei-r} , [if] {g/j-e|i|ei} , {d/t-e|i|ei-n/m} , gut , gut , {b/p-e|i|ei-r} , {b/p-e|i|ei} , nehmen , {b/p-e|i|ei} , {r-e|i|ei-l} , stoszen
+
+PASSAGE 3: {k/c-e|i|ei-r} , {k/c-e|i|ei-r} , {f/v-e|i|ei-n/m} , {w-o|u-r} , geben , gott , [of] herz , {r-e|i|ei-s/z/sch/ch/f} , {d/t-o|u-n/m} , {d/t-o|u} , {g/j-e|i|ei-n/m} , {(vowel)-e|i|ei-n/m} , {d/t-a-t/d/k/g/b/p} , {g/j-o|u} , {k/c-e|i|ei-s/z/sch/ch/f} , theil , kommen , {h-e|i|ei-l} , {(vowel)-e|i|ei-t/d/k/g/b/p} , {r-e|i|ei} , [not] {(vowel)-e|i|ei-t/d/k/g/b/p} , {b/p-a-r} , gott , ding , [not] krieg , {w-e|i|ei-s/z/sch/ch/f} , {s/z-e|i|ei} , {w-e|i|ei-r} , {d/t-e|i|ei-n/m} , {g/j-e|i|ei-s/z/sch/ch/f} , {k/c-a} , {f/v-e|i|ei} , [for] {l-a} , {f/v-e|i|ei-n/m} , {d/t-o|u} , {r-e|i|ei} , [not] ding , {w-e|i|ei-t/d/k/g/b/p} , {d/t-e|i|ei-r} , {g/j-a-n/m}
+
+PASSAGE 4: [for] {s/z-e|i|ei-s/z/sch/ch/f} , {f/v-o|u-n/m} , {k/c-a} , {b/p-e|i|ei} , [for] kind , {k/c-o|u-n/m} , {(vowel)-e|i|ei-t/d/k/g/b/p} , {r-o|u} , [if] kind , [if] {st/sch-a-t/d/k/g/b/p} , {s/z-a} , {b/p-e|i|ei-r} , sprechen , {w-o|u-r} , {(vowel)-o|u-t/d/k/g/b/p} , {w-o|u-r} , heiszen , [for] kind , {w-o|u-r} , {w-o|u-r} , [not] meister , [if] mensch , {w-o|u-r} , gott , {n-e|i|ei-t/d/k/g/b/p} , {m-e|i|ei-n/m} , böse , {d/t-e|i|ei} , {f/v-e|i|ei-l} , geben , herr , gott , kind , {g/j-a} , {b/p-e|i|ei} , {f/v-o|u-r} , [for] sagen , sehen , merken , {w-o|u-r} , treiben , [for] kind , {g/j-e|i|ei-t/d/k/g/b/p} , {r-e|i|ei-s/z/sch/ch/f} , [of] {f/v-a-n/m} , {g/j-e|i|ei-n/m} , {w-a-r} , {l-e|i|ei-s/z/sch/ch/f} , herr
+
+PASSAGE 5: [if] theilen , [of] {(vowel)-e|i|ei} , [if] {h-e|i|ei} , {b/p-o|u} , {m-e|i|ei} , {r-e|i|ei-s/z/sch/ch/f} , {f/v-e|i|ei} , {l-e|i|ei} , 3 , theil , setzen , 2 , {b/p-o|u-s/z/sch/ch/f} , {d/t-a-t/d/k/g/b/p} , {l-e|i|ei} , {m-e|i|ei} , [if] setzen , {s/z-e|i|ei-r} , {k/c-e|i|ei-l} , {l-e|i|ei} , [if] {b/p-e|i|ei} , {w-e|i|ei} , {d/t-e|i|ei} , setzen , {(vowel)-e|i|ei} , machen , {b/p-o|u-n/m} , {m-e|i|ei-t/d/k/g/b/p} , {d/t-e|i|ei-l} , {r-e|i|ei-s/z/sch/ch/f} , {f/v-e|i|ei} , machen , {k/c-e|i|ei} , machen , {l-e|i|ei} , {n-e|i|ei} , [if] setzen , {s/z-e|i|ei-r} , {m-e|i|ei-t/d/k/g/b/p} , {g/j-o|u-n/m} , {l-e|i|ei} , {(vowel)-e|i|ei-t/d/k/g/b/p} , {k/c-e|i|ei} , {(vowel)-e|i|ei}
+
+PASSAGE 6: {b/p-e|i|ei-n/m} , {n-e|i|ei-t/d/k/g/b/p} , {g/j-o|u-l} , {d/t-e|i|ei-l} , 31 , {b/p-e|i|ei-n/m} , {s/z-o|u-n/m} , {m-e|i|ei} , {h-e|i|ei-l} , {l-e|i|ei-r} , 14 , {st/sch-e|i|ei-l} , {l-e|i|ei-n/m} , 1 , {h-e|i|ei-l} , {b/p-e|i|ei-n/m} , 7 , 27 , {b/p-e|i|ei-n/m} , {s/z-e|i|ei} , {m-a} , {b/p-e|i|ei-n/m} , 238 , 3 , {st/sch-e|i|ei-l} , 16 , {b/p-e|i|ei-n/m} , {s/z-o|u-n/m} , {b/p-e|i|ei-n/m} , 238 , 3 , {st/sch-e|i|ei-l} , 16 , {b/p-e|i|ei-n/m} , {s/z-o|u-n/m} , 246 , 13 , {b/p-e|i|ei-n/m} , 1402 , jahr , {l-e|i|ei} , {d/t-e|i|ei-l} , {(vowel)-e|i|ei-r} , {h-a-r} , {l-e|i|ei} , {g/j-a-t/d/k/g/b/p} , [if] {(vowel)-o|u-s/z/sch/ch/f} , {d/t-e|i|ei-r} , geben , 28 , {h-e|i|ei-l} , [for] {s/z-a-n/m} , {(vowel)-e|i|ei-r} , {g/j-e|i|ei-n/m} , tag , geben , 90 , {f/v-e|i|ei} , {g/j-o|u-l} , {d/t-e|i|ei-n/m} , [for] {(vowel)-e|i|ei} , {r-e|i|ei} , geben , {l-e|i|ei} , 33
+===== END kinds_and_places_v1/work/prompt_kp.txt =====
+
+===== BEGIN kinds_and_places_v1/work/prompt_v1.txt =====
+You are the reader of a set of notes written in a shorthand. The signs have already been turned back into words with the shorthand's own word list, exactly, by a mechanical lookup; the sense is left to you. You read Early New High German.
+
+How this shorthand works:
+- German words (dictionary form) stand for listed words, in the order of the text. The list has 60 words. Everything that is not on the list is left out: small words, numbers, names, other nouns, verbs and adjectives.
+
+The notes were made from six stretches of about 120 words each, taken at random from six different German books of the 14th to early 16th century. Each stretch may begin and end in mid sentence. You do not have the books and must not try to identify or recall them; work from the notes alone.
+
+For EACH of the six passages write what the passage said, as a list of short separate facts in plain English: things named, quantities with what they measure, actions with their objects, relations (in, of, with, for, if/when, not, before/after). After each fact put a confidence: sure / likely / guess. Give only facts the notes support; do not pad and do not invent. If the notes do not allow a fact, leave it out.
+Output only lines of the form  PASSAGE|fact|confidence
+
+PASSAGE 1: nehmen , legen , gut , nehmen , machen , pflaster , gut , nutzen
+
+PASSAGE 2: nehmen , loth , loth , loth , loth , thun , sieden , gut , gut , nehmen , stoszen
+
+PASSAGE 3: geben , theil , kommen , ding , ding
+
+PASSAGE 4: sprechen , heiszen , mensch , böse , geben , sagen
+
+PASSAGE 5: theil , machen , machen , machen
+
+PASSAGE 6: jahr , samstag , geben , montag , tag , geben , freitag , geben
+===== END kinds_and_places_v1/work/prompt_v1.txt =====
+
+===== BEGIN kinds_and_places_v1/work/reader_outputs.txt =====
+Readers' lines, as given to the judge. Reader model google/gemini-3.1-pro-preview, judge and key drafter openai/gpt-5.1, 26 Dec 2026.
+P = Baseline v1, model default effort. 1: someone takes something; something is laid or put; it is good; someone takes something; a medical plaster or poultice is made; the plaster is good; something is used or useful. 2: someone takes ingredients; quantities are measured in loth; four distinct measurements in loth are made; things are put or added together; something is boiled; the result is good; someone takes something; something is pounded or crushed. 3: something is given; a part or share is involved; something comes; things are mentioned. 4: someone speaks; someone is called or commanded; a person is involved; someone or something is evil or bad; a person is evil; something is given; someone says something. 5: a part or share is involved; something is made or done; things are made or done multiple times. 6: a year is specified; Saturday is specified; something is given; Monday is specified; a day is specified; something is given; Friday is specified; something is given; things are given on specific days of the week.
+Q = Kinds and Places, medium effort, three calls. 1: used against gout (Podagra); take birthwort (Hohlwurz); good for wounds; put powder in wound; take with rose (water/oil); make a plaster; good to use for old sores or wounds; do not ingest (einnehmen) [guess]. 2: take 2 pounds of olive oil (Baumöl); 8 loth of wax; 4 loth of gum; 4 loth of colophony (rosin); take mastic; take galbanum; take aloe; 2 loth of an ingredient; boil the wax; when on fire (Feuer) or heated [guess]; crush or pound ingredients. 3: give to God from the heart; wealth / riches; virtue; partake / receive a share; holiness; God's things / divine things; not war; wisdom [guess]; become; further; whole / entirely. 4: boy; for / before a child; speak; word; call / command; not a master; if / when human; God; nobody [guess]; evil devil; Lord God gives child a gift; predict / say before; see; notice / mark; drive / do; truly; lord. 5: divides into 3 parts; sets 2; sets a compass (zirkel); makes a point (punct); makes a line (Linie); sets at a corner or edge (ecke) [guess]. 6: involves money in denominations of pfennig, heller, schilling, and gulden; 14 schilling; 238 [units], 3 schilling, 16 pfennig; 246 [units], 13 pfennig; dates to the year 1402; gives 28 heller; payment or event is for Saint George's day; gives 90 gulden; gives 33 [units].
+R = Kinds and Places, low effort, two calls. 1: take ingredients; lay or put ingredient; good for wounds; put powder in wound; put in rose; make a plaster; plaster is good; use for old sores or damage. 2: 2 pounds of an ingredient; 8 loth; 4 loth; another 4 loth; 2 loth of an ingredient; boil ingredients; pound or crush ingredients. 3: give to God; from the heart; a part comes; God is named; things or matters are not war. 4: something is for or against a child; speaking occurs; someone is called or named; not a master; if or when a human; God is mentioned; something is evil; the Lord God gives something to a child; saying, seeing, and noticing occur; driving or doing something. 5: if or when dividing; there are 3 parts; setting or placing 2 of something; making something; if or when setting or placing. 6: the numbers 31, 14, 1, 7, 27, 238 twice, 3 twice, 16 twice, 246, 13; the year is 1402; giving 28 of something; a day; giving 90 of something; giving 33 of something.
+Invented, by the judge: P none. Q 9: rose water/oil for rose honey; do not ingest; aloe in F120; boiling the wax not the oil; Lord God gives the child a gift; the child as a boy; setting at a corner; 14 schilling; 28 heller for 28 pounds. R 1: Lord God gives something to the child.
+===== END kinds_and_places_v1/work/reader_outputs.txt =====
+
+===== BEGIN kinds_and_places_v1/work/unseen.json =====
+[{"book": "F167", "genre": "herbal", "title": "Herbal and recipes, Cologne area, 1511", "start": 5588, "tokens": [["vor", "APPR", "Fur"], ["der", "DDART", "das"], ["", "FM", "podagran"], ["nehmen", "VVIMP", "Nym"], ["", "NA", "rechbrede"], ["", "$_", "."], ["", "ADJA", "ybyschwurtzeln"], ["und", "KON", "ind"], ["lang", "ADJA", "lange"], ["hoylwurzel", "NA", "hoylwurtzel"], ["ygleich", "KOKOM", "yglich"], ["gleich", "ADJA", "glyche"], ["viel", "ADJS", "vill"], ["", "$_", "."], ["und", "KON", "ind"], ["menge", "NA", "menge"], ["darunter", "PAVDAP", "darvnder"], ["", "ADJD", "hoynich"], ["", "$_", "."], ["und", "KON", "ind"], ["legen", "VVIMP", "lege"], ["der", "DDS", "das"], ["auf", "APPR", "vp"], ["der", "DIA", "dy"], ["gebregen", "NA", "gebregen"], ["es", "PPER", "es"], ["", "VVFIN", "senfftichet"], ["und", "KON", "ind"], ["mindern", "VVFIN", "myndert"], ["der", "DDART", "dye"], ["pein", "NA", "pyn"], ["", "SYM", "//"], ["der", "DDART", "Dy"], ["", "NA", "osterlucie"], ["er", "VAFIN", "is"], ["gut", "ADJD", "guot"], ["der", "DDART", "den"], ["", "ADJA", "fuoylen"], ["", "NA", "wuntden"], ["der", "DDART", "des"], ["pulver", "NA", "puluers"], ["darin", "PAVDAP", "daryn"], ["", "VVPP", "gestreuwet"], ["", "DIS", "Willycher"], ["", "VAFIN", "perdt"], ["wunden", "VVPP", "gewunt"], ["sein", "PW", "wer"], ["von", "APPR", "uan"], ["viel", "ADJS", "vil"], ["retten", "VVINF", "ryden"], ["oder", "KON", "ader"], ["dreigen", "VVINF", "draygen"], ["", "$_", "."], ["der", "DRELS", "der"], ["", "VVFIN", "streuwe"], ["der", "DDART", "des"], ["pulver", "NA", "puluers"], ["ein", "APPR", "in"], ["der", "DDART", "dye"], ["wunde", "NA", "wunden"], ["und", "KON", "ind"], ["", "VVFIN", "slaech"], ["darauf", "PAVDAP", "darvp"], ["", "VVFIN", "pertz"], ["", "NE", "mystz"], ["sein", "VAFIN", "yt"], ["", "VVPP", "heyllet"], ["zuhand", "AVD", "tzohant"], ["", "SYM", "//"], ["nehmen", "VVIMP", "Nym"], ["", "FM", "osterlucie"], ["und", "KON", "ind"], ["", "FM", "aloepaticun"], ["jeglich", "DIS", "yglichs"], ["", "AVD", "gliche"], ["viel", "AVD", "vil"], ["", "$_", "."], ["und", "KON", "ind"], ["menge", "NA", "menge"], ["darunter", "PAVDAP", "darvnder"], ["rose", "NA", "rosen"], ["", "ADJD", "hoynich"], ["", "$_", "."], ["und", "KON", "ind"], ["machen", "VVIMP", "mache"], ["", "PPER", "darvyß"], ["ein", "DIART", "eyn"], ["", "NA", "plaester"], ["", "DDA", "Dyß"], ["pflaster", "NA", "plaster"], ["er", "VAFIN", "is"], ["gut", "ADJD", "gut"], ["nutzen", "VVPP", "genutz"], ["auf", "APPR", "vp"], ["all", "DIA", "allen"], ["alt", "ADJA", "alden"], ["schaden", "NA", "schaeden"], ["als", "KOUS", "Als"], ["dann", "AVD", "dan"], ["er", "VAFIN", "is"], ["der", "DDART", "der"], ["", "NA", "kreyffs"], ["", "VVINF", "fystelen"], ["", "$_", "."], ["der", "DRELS", "der"], ["wolf", "NA", "wolff"], ["wie", "KOKOM", "wye"], ["der", "DDART", "dye"], ["sein", "NA", "syn"], ["", "VVINF", "muoygen"], ["ohne", "APPR", "aen"], ["der", "DDART", "den"], ["", "NA", "beynen"], ["und", "KON", "ind"], ["ander", "AVD", "anders"], ["wo", "AVW", "wa"], ["", "VVFIN", "heyllet"], ["es", "PPER", "es"], ["", "AVD", "senfftelich"], ["darauf", "PAVDAP", "darvp"]]}, {"book": "F120", "genre": "wound recipes", "title": "Ulm book of wounds, late 15th c.", "start": 3922, "tokens": [["nehmen", "VVIMP", "Nym"], ["", "", "bomoel"], ["zwei", "CARDA", "ij"], ["", "FM", "lb{10}"], ["", "$_", "."], ["wachs", "NA", "wachs"], ["acht", "CARDA", "viij"], ["loth", "NA", "lot"], ["", "", "peric{3}"], ["", "FM", "naualis"], ["dasz", "KOUS", "Dz"], ["", "", "gesigen"], ["sie", "PPER", "sy"], ["und", "KON", "vnd"], ["", "FM", "gumi"], ["", "FM", "Edri"], ["", "", "yedz"], ["", "$_", "."], ["vier", "CARDA", "iiij"], ["", "$_", "."], ["loth", "NA", "lot"], ["und", "KON", "vnd"], ["", "FM", "colosomiun"], ["vier", "CARDA", "iiij"], ["loth", "NA", "lot"], ["und", "KON", "vnd"], ["", "FM", "mastix"], ["", "FM", "galbani"], ["", "$_", "."], ["", "FM", "alibani"], ["und", "KON", "vnd"], ["", "", "gloriet"], ["", "", "yedz"], ["zwei", "CARDA", "ij"], ["loth", "NA", "lot"], ["", "$_", "."], ["thun", "VVIMP", "thuo"], ["dasz", "KOUS", "das"], ["ol", "", "oel"], ["auf", "APPR", "vff"], ["ein", "DIART", "ain"], ["", "", "gluot"], ["bis", "APPR", "bis"], ["er", "PPER", "es"], ["sieden", "VVIMP", "sied"], ["danach", "PAVDAP", "Darnach"], ["du", "PPER", "tuo"], ["dasz", "KOUS", "Das"], ["wachs", "NA", "wachs"], ["darin", "PAVDAP", "darin"], ["und", "KON", "vnd"], ["so", "AVD", "so"], ["dasz", "KOUS", "das"], ["auch", "AVD", "och"], ["", "", "zergangen"], ["sie", "PPER", "sy"], ["so", "AVD", "So"], ["du", "PPER", "tuo"], ["der", "DDART", "den"], ["", "FM", "colofomiun"], ["und", "KON", "vnd"], ["", "FM", "peregula"], ["und", "KON", "vnd"], ["der", "DDART", "den"], ["der", "DDART", "den"], ["", "FM", "gumi"], ["und", "KON", "vnd"], ["", "", "gloriet"], ["auch", "AVD", "och"], ["darin", "PAVDAP", "DarIn"], ["und", "KON", "VnD"], ["zum", "APPRDDART", "zum"], ["", "", "lest{3}"], ["dasz", "KOUS", "Das"], ["", "", "buluer"], ["", "FM", "mastix"], ["und", "KON", "vnd"], ["", "FM", "aliobani"], ["und", "KON", "vnd"], ["rühren", "VVIMP", "ruer"], ["er", "PPER", "es"], ["", "", "uast"], ["wohl", "AVD", "wol"], ["mit", "APPR", "mit"], ["ein", "DIART", "ainer"], ["", "FM", "spatula"], ["ob", "KOUS", "ob"], ["der", "DDART", "dem"], ["feuer", "NA", "feür"], ["bis", "APPR", "bis"], ["er", "PPER", "es"], ["wohl", "AVD", "wol"], ["", "", "getemperirt"], ["", "$_", "."], ["werden", "VAFIN", "werd"], ["dann", "AVD", "Dan"], ["behalten", "VVIMP", "behalt"], ["er", "PPER", "es"], ["und", "KON", "vnd"], ["sein", "VAFIN", "ist"], ["gut", "ADJD", "guot"], ["und", "KON", "vnd"], ["reinigen", "VVFIN", "rainiget"], ["all", "DIS", "all"], ["wund", "ADJD", "wund{2}"], ["und", "KON", "vnd"], ["heilen", "VVFIN", "hailt"], ["ein", "DIART", "ain"], ["gut", "ADJD", "guot"], ["", "FM", "perperopuliun"], ["mögen", "VMFIN", "Mach"], ["also", "AVD", "also"], ["nehmen", "VVIMP", "Nym"], ["", "", "pereldenzapffen"], ["und", "KON", "vnd"], ["stoszen", "VVIMP", "stoß"], ["der", "DDART", "Die"], ["gar", "AVD", "gar"], ["wohl", "AVD", "wol"], ["und", "KON", "vnd"]]}, {"book": "F219", "genre": "moon book", "title": "Mondbuch, c. 1400-20", "start": 7378, "tokens": [["der", "DDART", "Der"], ["kerker", "NA", "kerker"], ["der", "DRELS", "der"], ["", "VVFIN", "entwichet"], ["der", "DRELS", "der"], ["fangen", "VVPP", "gefangen"], ["dannen", "AVD", "dannen"], ["", "VVFIN", "slichet"], ["der", "PPER", "Du"], ["sollen", "VMFIN", "solt"], ["sie", "PPER", "ir"], ["nicht", "PTKNEG", "nit"], ["einnehmen", "VVINF", "nemen"], ["auch", "AVD", "auch"], ["sollen", "VMFIN", "solt"], ["du", "PPER", "u"], ["du", "PPER", "dich"], ["er", "PPER", "ir"], ["immer", "AVD", "yemer"], ["schein", "VVPP", "scheinen"], ["dein", "DPOSA", "Din"], ["", "NA", "vient"], ["mögen", "VMFIN", "mag"], ["du", "PPER", "dir"], ["nicht", "PTKNEG", "nit"], ["", "VVINF", "getun"], ["doch", "AVD", "doch"], ["damit", "APPR", "mit"], ["wort", "NA", "worten"], ["geben", "VVFIN", "git"], ["ihr", "PPER", "er"], ["du", "PPER", "dir"], ["zu", "PTKZU", "zuo"], ["dein", "DPOSA", "Din"], ["hoffen", "VVINF", "hoffen"], ["sein", "VAFIN", "ist"], ["du", "PPER", "dir"], ["nicht", "PTKNEG", "nit"], ["", "VVFIN", "gezeme"], ["wan", "KOUS", "wan"], ["er", "PPER", "ez"], ["wirt", "VAFIN", "wirt"], ["tier", "PPER", "dir"], ["nicht", "PTKNEG", "nit"], ["", "VVFIN", "geneme"], ["wehr", "PW", "Wer"], ["gott", "NA", "got"], ["von", "APPR", "von"], ["herz", "NA", "herczen"], ["liebe", "ADJD", "liep"], ["haben", "VAFIN", "hat"], ["", "NA", "richtun"], ["und", "KON", "vnd"], ["tugend", "NA", "tugent"], ["der", "DDART", "dem"], ["", "NA", "enstat"], ["all", "DIA", "allez"], ["", "NA", "gluckes"], ["ein", "DIART", "ein"], ["theil", "NA", "teil"], ["du", "PPER", "dir"], ["kommen", "VVFIN", "komet"], ["und", "KON", "vnd"], ["auch", "AVD", "auch"], ["all", "DIA", "allez"], ["", "NA", "heil"], ["dein", "DPOSA", "Din"], ["ehre", "NA", "ere"], ["gar", "AVD", "gar"], ["An", "APPR", "an"], ["all", "DIA", "allen"], ["nicht", "PTKNEG", "nit"], ["an", "APPR", "an"], ["du", "DPOSA", "dinen"], ["ehrbar", "NA", "erben"], ["zu", "APPR", "zu"], ["mal", "NA", "male"], ["licht", "VVFIN", "lit"], ["gott", "NA", "Got"], ["wollen", "VMFIN", "wil"], ["der", "DDART", "dez"], ["ding", "NA", "dinges"], ["walt", "VVPP", "walten"], ["ohne", "AVD", "ane"], ["krieg", "NA", "krieg"], ["wirt", "VAFIN", "wirt"], ["er", "PPER", "ez"], ["ob", "PTKVZ", "of"], ["anhalten", "VVPP", "gehalten"], ["all", "DIA", "allez"], ["der", "KOUS", "daz"], ["du", "PPER", "dir"], ["", "VVPP", "getromet"], ["haben", "VAFIN", "hat"], ["weisze", "NA", "wisze"], ["der", "KOUS", "daz"], ["der", "DDART", "daz"], ["werden", "NA", "wart"], ["", "VVFIN", "enstat"], ["", "NA", "Grif"], ["zu", "APPR", "zu"], ["der", "DDART", "dem"], ["", "NA", "kaufe"], ["", "AVD", "selde"], ["Sol", "VMFIN", "sol"], ["dasz", "AVD", "da"], ["mit", "APPR", "mit"], ["", "NA", "laufen"], ["", "NA", "Trure"], ["nicht", "PTKNEG", "nit"], ["", "VAFIN", "vorbaz"], ["sider", "AVD", "sider"], ["dein", "DPOSA", "din"], ["ding", "NA", "ding"], ["sein", "VAFIN", "wirt"], ["du", "PPER", "dir"], ["all", "DIA", "allez"], ["widder", "NA", "wider"], ["", "FM", "Gram"], ["sein", "VAFIN", "ist"]]}, {"book": "F137", "genre": "forbidden arts", "title": "Hartlieb, Book of all forbidden arts, 1465", "start": 10192, "tokens": [["dasz", "KOUS", "Das"], ["", "", "sechsvnfünftzigist"], ["capitel", "NA", "Capitel"], ["wie", "AVW", "wie"], ["dasz", "KOUS", "das"], ["kind", "NA", "kind"], ["sitzen", "VVFIN", "sitzt"], ["zu", "APPR", "zu"], ["der", "DDART", "der"], ["kunst", "NA", "kunst"], ["", "FM", "Ydromancia"], ["wann", "KON", "WAnn"], ["nun", "AVD", "nun"], ["dasz", "KOUS", "das"], ["rein", "AVD", "rain"], ["kind", "NA", "kind"], ["da", "AVD", "da"], ["sitzen", "VVFIN", "sitzt"], ["so", "AVD", "so"], ["stadt", "NA", "stavt"], ["der", "DDART", "der"], ["", "", "zaubermaister"], ["hinter", "APPR", "hinder"], ["er", "PPER", "im"], ["und", "KON", "vnd"], ["sprechen", "VVFIN", "spricht"], ["er", "PPER", "im"], ["etlich", "DIS", "etliche"], ["unerkannt", "ADJA", "vnerkannte"], ["wort", "NA", "wort"], ["in", "APPR", "in"], ["der", "DDART", "die"], ["ohr", "NA", "oren"], ["", "$_", "/"], ["danach", "PAVDAP", "Darnach"], ["lesen", "VVFIN", "lißt"], ["er", "PPER", "er"], ["unerkannt", "ADJA", "vnerkannte"], ["wort", "NA", "wort"], ["und", "KON", "vnd"], ["heiszen", "VVFIN", "haißt"], ["er", "PPER", "jm"], ["dasz", "KOUS", "das"], ["rein", "AVD", "rain"], ["kind", "NA", "kind"], ["der", "DDART", "die"], ["wort", "NA", "wort"], ["nach", "APPR", "nach"], ["nachsprechen", "VVINF", "sprechen"], ["", "$_", "/"], ["sein", "VAFIN", "was"], ["der", "DDART", "die"], ["wort", "NA", "wort"], ["bedeuten", "VVINF", "bedeüten"], ["können", "VMFIN", "kan"], ["noch", "AVD", "noch"], ["kein", "DNEGA", "kain"], ["meister", "NA", "Maister"], ["aus", "APPR", "vß"], ["aus", "", "gelegen"], ["dann", "AVD", "Dann"], ["dasz", "KOUS", "das"], ["der", "DDART", "der"], ["mensch", "NA", "mensch"], ["mit", "APPR", "mit"], ["solch", "DIA", "solichen"], ["verbergen", "ADJD", "verporgen"], ["wort", "NA", "worten"], ["sich", "PRF", "sich"], ["selb", "DDN", "selb"], ["gott", "NA", "got"], ["nehmen", "", "benymbt"], ["und", "KON", "vnd"], ["sich", "PRF", "sich"], ["der", "DDART", "dem"], ["böse", "ADJA", "bösen"], ["teufel", "NA", "tewfel"], ["geben", "VVFIN", "gibt"], ["o", "ITJ", "O"], ["herr", "NA", "here"], ["gott", "NA", "got"], ["", "$_", "/"], ["erbarmen", "VVIMP", "erparm"], ["du", "PPER", "dich"], ["über", "APPR", "vber"], ["dasz", "KOUS", "das"], ["unschuldig", "ADJD", "vnschuldig"], ["rein", "AVD", "rain"], ["kind", "NA", "kind"], ["", "$_", "/"], ["glaube", "NA", "Gelaub"], ["ich", "PPER", "mir"], ["hochgelobt", "ADJA", "hochgelobter"], ["fürst", "NA", "fürst"], ["dasz", "KOUS", "das"], ["ich", "PPER", "ich"], ["der", "DDART", "der"], ["sagen", "VVFIN", "sach"], ["gar", "AVD", "gar"], ["viel", "AVD", "vil"], ["haben", "VAFIN", "hab"], ["sehen", "VVPP", "gesehen"], ["und", "KON", "vnd"], ["merken", "VVPP", "gemerckt"], ["haben", "VAFIN", "hab"], ["wann", "KON", "wann"], ["man", "PI", "man"], ["der", "DDART", "die"], ["wort", "NA", "wort"], ["treiben", "VVFIN", "traib"], ["dasz", "KOUS", "das"], ["der", "DDART", "die"], ["kind", "NA", "kind"], ["merklich", "AVD", "mercklich"], ["gebrech", "NA", "geprechen"], ["davon", "PAVDAP", "dauon"], ["fangen", "", "empfiengen"], ["", "$_", "/"], ["", "", "Wärlich"], ["herr", "NA", "herr"]]}, {"book": "F010", "genre": "building craft", "title": "Roritzer, On the right making of pinnacles, 1486", "start": 3582, "tokens": [["danach", "PAVDAP", "Darnach"], ["theilen", "VVIMP", "tail"], ["von", "APPR", "von"], ["der", "DDART", "dem"], ["", "$_", "."], ["e", "NE", "e"], ["", "$_", "."], ["bis", "APPR", "pis"], ["zu", "APPR", "zv"], ["der", "DDART", "dem"], ["", "$_", "."], ["h", "NE", "h"], ["", "$_", "."], ["an", "APPR", "an"], ["der", "DDART", "der"], ["blume", "NA", "plumen"], ["der", "DDART", "des"], ["risz", "NA", "risen"], ["der", "DDART", "der"], ["fiale", "NA", "fialen"], ["in", "APPR", "jn"], ["drei", "CARDA", "drew"], ["gleich", "ADJA", "gleiche"], ["theil", "NA", "tail"], ["da", "AVD", "da"], ["setzen", "VVIMP", "secz"], ["der", "DDART", "dy"], ["zwei", "CARDA", "cwen"], ["buchstab", "NA", "puhstaben"], ["", "$_", "."], ["l", "NE", "l"], ["", "$_", "."], ["m", "NE", "m"], ["", "$_", "."], ["danach", "PAVDAP", "Darnach"], ["setzen", "VVIMP", "secz"], ["der", "DDART", "den"], ["zirkel", "NA", "zirkel"], ["auf", "APPR", "auf"], ["derselbige", "DDA", "dasselbig"], ["", "$_", "."], ["l", "NE", "l"], ["", "$_", "."], ["und", "KON", "vnd"], ["aufziehen", "VVIMP", "zuich"], ["er", "PPER", "jn"], ["auf", "PTKVZ", "auf"], ["bis", "APPR", "pis"], ["zu", "APPR", "zw"], ["der", "DDART", "dem"], ["", "$_", "."], ["b", "NE", "b"], ["", "$_", "."], ["derselbige", "DDA", "dyselbig"], ["weite", "NA", "weiten"], ["setzen", "VVIMP", "secz"], ["oben", "AVD", "oben"], ["auf", "APPR", "auf"], ["der", "DDART", "das"], ["", "$_", "."], ["i", "NE", "i"], ["", "$_", "."], ["und", "KON", "vnd"], ["machen", "VVIMP", "mach"], ["unter", "APPR", "vnter"], ["sich", "PRF", "sich"], ["ein", "DIART", "ain"], ["punkt", "NA", "punckt"], ["auf", "APPR", "auf"], ["der", "DDART", "dem"], ["mittelrisz", "NA", "mittelris"], ["der", "DDART", "des"], ["risz", "NA", "risens"], ["der", "DDART", "der"], ["fiale", "NA", "fialen"], ["da", "AVD", "do"], ["machen", "VVIMP", "mach"], ["ein", "DIART", "ain"], ["", "$_", "."], ["k", "NE", "k"], ["", "$_", "."], ["in", "APPR", "jn"], ["derselbe", "DDA", "demselben"], ["", "$_", "."], ["k", "NE", "k"], ["", "$_", "."], ["machen", "VVIMP", "mach"], ["auch", "AVD", "auch"], ["ein", "DIART", "ain"], ["linie", "NA", "linj"], ["überzwerch", "AVD", "vberzwerch"], ["danach", "PAVDAP", "Darnach"], ["setzen", "VVIMP", "secz"], ["der", "DDART", "den"], ["zirkel", "NA", "zirkel"], ["auf", "APPR", "auf"], ["der", "DDART", "den"], ["mittelrisz", "NA", "mittelris"], ["in", "APPR", "jn"], ["der", "DDART", "dem"], ["grund", "NA", "grunt"], ["auf", "APPR", "auf"], ["der", "DDART", "der"], ["linie", "NA", "linj"], ["", "$_", "."], ["ik", "NE", "i"], ["k", "NE", ".k"], ["", "$_", "."], ["und", "KON", "vnd"], ["aufziehen", "VVIMP", "zuich"], ["er", "PPER", "jn"], ["auf", "PTKVZ", "auf"], ["bis", "APPR", "pis"], ["zu", "APPR", "zv"], ["der", "DDART", "dem"], ["", "$_", "."], ["i", "NE", "i"], ["", "$_", "."], ["oder", "KON", "oder"], ["", "$_", "."]]}, {"book": "F002", "genre": "merchant book", "title": "Runtinger, trade book, 1383-1407", "start": 8907, "tokens": [["r", "NE", "R."], ["", "FM", "Iten"], ["ein", "DIART", "ain"], ["", "", "goldel"], ["kosten", "VVFIN", "chost"], ["einundzwanzigste", "CARDA", "xxxj"], ["reden", "VVFIN", "R{3}"], ["summe", "NA", "svma"], ["der", "DDART", "der"], ["", "", "hel-b-"], ["vierzehn", "CARDA", "xiiij"], ["", "", "l-b-"], ["du", "PPER", "v"], ["er", "PPER", "ß"], ["in", "APPR", "j"], ["", "", "hel-b-"], ["brett", "", "pr{3}"], ["", "$_", "."], ["sieben", "CARDA", "vij"], ["", "$_", "."], ["", "", "l-b-"], ["siebzehn", "CARDS", "xxvij"], ["reden", "VVFIN", "R{3}"], ["", "", "syma"], ["der", "DDART", "der"], ["reden", "VVFIN", "R{3}"], ["", "$_", "."], ["zwei", "CARDA", "jj"], ["", "$_", "."], ["c", "NE", "C"], ["achtundzwanzigste", "CARDS", "xxxviij"], ["", "", "l-b-"], ["", "$_", "."], ["drei", "CARDA", "iij"], ["", "$_", "."], ["er", "PPER", "ß"], ["sechzehn", "CARDA", "xvj"], ["reden", "VVFIN", "R{3}"], ["summe", "NA", "svma"], ["der", "DDART", "der"], ["reden", "VVFIN", "R{3}"], ["", "$_", "."], ["zwei", "CARDA", "ij"], ["", "$_", "."], ["c", "NE", "C"], ["achtundzwanzigste", "CARDS", "xxxviij"], ["", "", "l-b-"], ["", "$_", "."], ["drei", "CARDA", "iij"], ["", "$_", "."], ["er", "PPER", "ß"], ["sechzehn", "CARDA", "xvj"], ["r", "NE", "R{3}"], ["summe", "NA", "Svma"], ["überall", "AVD", "vberal"], ["", "$_", "."], ["zwei", "CARDA", "ij"], ["", "$_", "."], ["c", "NE", "C"], ["fünfundvierzig", "CARDA", "xlvj"], ["", "", "l-b-"], ["dreizehn", "CARDA", "xiij"], ["reden", "VVFIN", "R{3}"], ["", "", "xiiijCij"], ["", "$_", "."], ["jahr", "NA", "jar"], ["Letel", "NE", "letel"], ["erhard", "NE", "erhart"], ["", "FM", "Iten"], ["ich", "PPER", "ich"], ["enpfehlen", "VVFIN", "enpfalch"], ["der", "DDART", "dem"], ["Letel", "NE", "letel"], ["der", "DDART", "den"], ["gnaw", "NA", "wegsel"], ["wi(e)der", "AVD", "wider"], ["der", "DDART", "dez"], ["samstag", "NA", "samcztag"], ["nach", "APPR", "nach"], ["der", "DDART", "der"], ["", "", "osterbochen"], ["", "FM", "Iten"], ["ich", "PPER", "ich"], ["geben", "VVFIN", "gab"], ["er", "PPER", "ym"], ["achtundzwanzigste", "CARDS", "xxviij"], ["", "", "l-b-"], ["", "", "hel-b-"], ["der", "DDART", "dez"], ["ander", "DIA", "andern"], ["montag", "NA", "mantag"], ["vor", "APPR", "vor"], ["sankt", "NE", "sand"], ["", "", "yurgen"], ["tag", "NA", "tag"], ["", "FM", "Iten"], ["ich", "PPER", "ich"], ["geben", "VVFIN", "gab"], ["er", "PPER", "ym"], ["", "$_", "."], ["achtzigste", "CARDS", "lxxxx"], ["", "$_", "."], ["", "", "vng{3}"], ["gulden", "NA", "gulden"], ["der", "DDART", "dez"], ["ander", "DIA", "andern"], ["freitag", "NA", "freitag"], ["vor", "APPR", "vor"], ["", "", "yeury"], ["", "FM", "Iten"], ["ich", "PPER", "ich"], ["geben", "VVFIN", "gab"], ["der", "DDART", "dem"], ["Letel", "NE", "letel"], ["", "$_", "."], ["", "", "xxxiij"], ["", "$_", "."], ["", "", "l-b-"], ["und", "KON", "vnd"], ["", "$_", "."]]}]
+===== END kinds_and_places_v1/work/unseen.json =====
+
+===== BEGIN kinds_and_places_v1/work/unseen_out.json =====
+[{"book": "F167", "sheet": "herbalA", "items": [["name", "podagran", "for", null], ["doing", "nehmen", "", null], ["name", "rechbrede", "", null], ["quality", "ybyschwurtzeln", "", null], ["quality", "lang", "and", null], ["thing", "hoylwurzel", "", null], ["quality", "gleich", "", null], ["thing", "menge", "and", null], ["quality", "hoynich", "in", null], ["doing", "legen", "and", null], ["thing", "gebregen", "in", null], ["doing", "senfftichet", "", null], ["doing", "mindern", "and", null], ["thing", "pein", "", null], ["name", "osterlucie", "", null], ["quality", "gut", "", null], ["quality", "fuoylen", "", null], ["name", "wuntden", "", null], ["thing", "pulver", "", null], ["doing", "gestreuwet", "in", null], ["doing", "wunden", "", null], ["doing", "retten", "of", null], ["doing", "dreigen", "or", null], ["doing", "streuwe", "", null], ["thing", "pulver", "", null], ["trouble", "wunde", "in", null], ["doing", "slaech", "and", null], ["doing", "pertz", "in", null], ["name", "mystz", "", null], ["doing", "heyllet", "", null], ["doing", "nehmen", "", null], ["name", "osterlucie", "", null], ["name", "aloepaticun", "and", null], ["thing", "menge", "and", null], ["thing", "rose", "in", null], ["quality", "hoynich", "", null], ["doing", "machen", "and", null], ["name", "plaester", "", null], ["thing", "pflaster", "", null], ["quality", "gut", "", null], ["doing", "nutzen", "", null], ["quality", "alt", "in", null], ["trouble", "schaden", "", null], ["name", "kreyffs", "if", null], ["doing", "fystelen", "", null], ["thing", "wolf", "", null], ["thing", "sein", "", null], ["doing", "muoygen", "", null], ["name", "beynen", "not", null], ["doing", "heyllet", "and", null]], "kp": [["plchokchar", "shokchody", "cheedy", "chocthy", "chocthol", "chotchom"], ["cholal", "shokedy", "sholol", "cheol", "chokchol", "sholedy"], ["chokchedy", "chokaiin", "shokchey", "shedy", "choleor", "shokchedy"], ["kchaiin", "aiin", "oteody", "shoky", "cheedy", "chokaiin", "chokeal"], ["shotar", "shokedy", "okcho", "chey", "chokcheo", "shokchey", "kchyshedy"], ["cheey", "shar", "teeody", "ychockhy", "cholor", "chotedy", "alchokol"], ["shockhedy"]], "read": [["syllable", "for", "b|o"], ["syllable", "", "d|at"], ["ch", "", "nehmen"], ["syllable", "", "r|es"], ["syllable", "", "r|e"], ["syllable", "", "h|ol"], ["syllable", "", "w|or"], ["syllable", "", "m|en"], ["syllable", "", "g|e"], ["ch", "", "legen"], ["syllable", "", "b|e"], ["syllable", "", "g|en"], ["syllable", "", "b|en"], ["syllable", "", "-|os"], ["syllable", "", "d|er"], ["sh", "", "gut"], ["syllable", "", "w|on"], ["syllable", "", "d|en"], ["k", "", "pulver"], ["again", "", "pulver"], ["t", "in", "wunde"], ["syllable", "", "m|es"], ["ch", "", "nehmen"], ["syllable", "", "-|os"], ["syllable", "", "-|a"], ["syllable", "", "l|o"], ["syllable", "", "m|en"], ["k", "in", "rose"], ["ch", "", "machen"], ["syllable", "", "b|as"], ["syllable", "", "d|er"], ["k", "", "pflaster"], ["sh", "", "gut"], ["ch", "", "nutzen"], ["sh", "", "alt"], ["t", "", "schaden"], ["syllable", "if", "k|es"], ["syllable", "", "w|ol"], ["syllable", "", "s|en"], ["syllable", "not", "-|e"], ["syllable", "", "n|en"]], "steps": {"decisions": 108, "items": 31, "exceptions": 19, "syllables": 25, "spelled": 15, "vords": 40, "lookups": 13, "dropped": 19, "m": 1, "said again": 3, "written together": 1}, "v1words": ["sprechen", "gut", "kraut", "machen", "meister", "capitel", "nennen", "benehmen", "nutzen", "sieden", "wurzel", "wein", "legen", "trinken", "buch", "nehmen", "wasser", "saft", "mischen", "same", "blatt", "grad", "natur", "mensch", "trocken", "heisz", "beschreiben", "leib", "lassen", "essen", "böse", "frau", "kalt", "grosz", "stoszen", "weisz", "blume", "bringen", "wachsen", "öl", "honig", "kommen", "magen", "essich", "gehen", "tugend", "geschwür", "heilen", "frucht", "hitze", "arznei", "baum", "thun", "helfen", "weh", "heiszen", "vermengen", "auge", "pflaster", "bauch"], "v1": [["posheey", "chckholchy", "ody", "eykchy", "chokchy", "sheey", "shoy", "daldo", "sheey"], ["scheody", "teoldar", "shody", "kycphaiin", "ckho", "chychol", "choy", "chtol", "dam"], ["key", "shodaiin", "ckhorsor", "okol", "ctheeb", "tcheol", "dair", "aiin", "ol"]], "v1read": ["nehmen", "legen", "gut", "nehmen", "machen", "pflaster", "gut", "nutzen"]}, {"book": "F120", "sheet": "pharma", "items": [["doing", "nehmen", "", null], ["name", "bomoel", "", null], ["number", "n", "", 2], ["measure", "pfund", "", null], ["thing", "wachs", "", null], ["number", "n", "", 8], ["measure", "loth", "", null], ["name", "peric", "", null], ["name", "naualis", "", null], ["name", "gesigen", "for", null], ["name", "gumi", "and", null], ["name", "edri", "", null], ["name", "yedz", "", null], ["number", "n", "", 4], ["measure", "loth", "", null], ["name", "colosomiun", "and", null], ["number", "n", "", 4], ["measure", "loth", "", null], ["name", "mastix", "and", null], ["name", "galbani", "", null], ["name", "alibani", "", null], ["name", "gloriet", "and", null], ["name", "yedz", "", null], ["number", "n", "", 2], ["measure", "loth", "", null], ["doing", "thun", "", null], ["thing", "ol", "for", null], ["name", "gluot", "in", null], ["doing", "sieden", "if", null], ["thing", "wachs", "if", null], ["name", "zergangen", "if", null], ["name", "colofomiun", "if", null], ["name", "peregula", "and", null], ["name", "gumi", "and", null], ["name", "gloriet", "and", null], ["name", "lest", "in", null], ["name", "buluer", "for", null], ["name", "mastix", "", null], ["name", "aliobani", "and", null], ["doing", "rühren", "and", null], ["name", "uast", "", null], ["name", "spatula", "and", null], ["thing", "feuer", "if", null], ["name", "getemperirt", "if", null], ["doing", "behalten", "if", null], ["quality", "gut", "and", null], ["doing", "reinigen", "and", null], ["quality", "wund", "", null], ["doing", "heilen", "and", null], ["quality", "gut", "", null], ["name", "perperopuliun", "", null], ["doing", "nehmen", "", null], ["name", "pereldenzapffen", "", null], ["doing", "stoszen", "and", null]], "kp": [["pchedy", "chokchar", "shokor", "sardain", "choleo", "so", "dal"], ["chokchol", "choctheey", "shockheal", "shoty", "lchotol", "sholedy"], ["sholar", "shokol", "chokeey", "chocthol", "chokeey", "sal", "al"], ["chockhar", "shotar", "sal", "al", "shokeo", "shokcheey", "sholeedy"], ["chokcheal", "chokeal", "shotol", "sholar", "choctheey", "chokeey"], ["sar", "al", "cho", "lchokor", "sholear", "ychol", "choleo", "ysholeol"], ["sholedy", "ychockhar", "shotar", "chokchol", "chocthol", "sholam"], ["sholar", "shoty", "lchokchar", "shotal", "shokeo", "chokeal", "shotol"], ["chokaiin", "choteal", "shokchar", "yshotchey", "ysholol", "shokchedy"], ["shedy", "shedy", "chokchey", "chokchol", "chedy", "chokchol", "choctho"], ["char"]], "read": [["ch", "", "nehmen"], ["syllable", "", "b|o"], ["syllable", "", "m|ol"], ["number", "", "2"], ["d", "", "pfund"], ["syllable", "", "w|as"], ["number", "", "8"], ["d", "", "loth"], ["syllable", "", "b|e"], ["syllable", "", "r|et"], ["syllable", "", "n|a"], ["syllable", "", "l|es"], ["syllable", "for", "s|e"], ["syllable", "", "g|en"], ["syllable", "", "g|o"], ["syllable", "", "m|e"], ["syllable", "", "-|et"], ["syllable", "", "r|e"], ["syllable", "", "-|et"], ["number", "", "4"], ["again", "", "loth"], ["syllable", "", "k|o"], ["syllable", "", "l|o"], ["number", "", "4"], ["again", "", "loth"], ["syllable", "", "m|as"], ["syllable", "", "d|et"], ["syllable", "", "g|al"], ["syllable", "", "b|a"], ["syllable", "", "-|a"], ["syllable", "", "l|e"], ["syllable", "", "g|o"], ["syllable", "", "r|et"], ["syllable", "", "-|et"], ["number", "", "2"], ["again", "", "loth"], ["ch", "", "thun"], ["syllable", "for", "-|ol"], ["syllable", "", "g|ot"], ["ch", "if", "sieden"], ["syllable", "", "w|as"], ["syllable", "if", "g|an"], ["syllable", "", "g|en"], ["syllable", "if", "k|o"], ["syllable", "", "l|o"], ["syllable", "", "b|e"], ["syllable", "", "r|e"], ["syllable", "", "g|o"], ["syllable", "", "g|o"], ["syllable", "", "l|es"], ["syllable", "for", "b|o"], ["syllable", "", "l|or"], ["syllable", "", "m|as"], ["syllable", "", "-|a"], ["syllable", "", "l|e"], ["syllable", "", "-|os"], ["syllable", "", "s|a"], ["syllable", "", "d|o"], ["syllable", "if", "f|er"], ["syllable", "if", "g|e"], ["syllable", "", "d|en"], ["sh", "", "gut"], ["sh", "", "gut"], ["syllable", "", "b|er"], ["syllable", "", "b|e"], ["ch", "", "nehmen"], ["syllable", "", "b|e"], ["syllable", "", "r|el"], ["ch", "", "stoszen"]], "steps": {"decisions": 140, "items": 49, "lookups": 9, "exceptions": 34, "syllables": 47, "spelled": 27, "vords": 68, "numbers": 5, "written together": 1, "said again": 8, "m": 1, "dropped": 5}, "v1words": ["nehmen", "gut", "geben", "mensch", "wasser", "machen", "wein", "sieden", "harn", "trinken", "kommen", "hitze", "legen", "thun", "haupt", "helfen", "leib", "lassen", "heiszen", "siech", "öl", "feuchte", "gehen", "siechtum", "blut", "sucht", "auge", "kalt", "tag", "saft", "salben", "warm", "essen", "vertreiben", "grosz", "natur", "stoszen", "merken", "heisz", "trocken", "magen", "rot", "loth", "rose", "pulver", "kälte", "nutzen", "weh", "leber", "böse", "ding", "bedeuten", "same", "milch", "mischen", "arznei", "pflaster", "speise", "treiben", "pfund"], "v1": [["qor", "aiin", "eoraiin", "daiin", "raiin", "daiir", "ytol", "daiin", "y"], ["tchor", "chkaiir", "al", "qotey", "daiir", "aiin", "daiin", "chokaiin", "l"], ["tachsor", "qockhol", "olchol", "shey", "keody", "daiin", "s", "aiiry", "ykol"], ["yshod", "cheos", "qo", "qey", "okaiin", "chkaiin", "sholchol", "ol", "sol"], ["oko", "daiin", "qockhol", "qockheor", "aiin", "chey", "daiin", "odain", "dy"]], "v1read": ["nehmen", "loth", "loth", "loth", "loth", "thun", "sieden", "gut", "gut", "nehmen", "stoszen"]}, {"book": "F219", "sheet": "zodiac", "items": [["thing", "kerker", "", null], ["doing", "entwichet", "", null], ["doing", "fangen", "", null], ["doing", "slichet", "", null], ["doing", "einnehmen", "not", null], ["doing", "schein", "and", null], ["name", "vient", "", null], ["doing", "getun", "not", null], ["thing", "wort", "and", null], ["doing", "geben", "", null], ["doing", "hoffen", "in", null], ["doing", "gezeme", "not", null], ["doing", "geneme", "not", null], ["body", "gott", "", null], ["body", "herz", "of", null], ["quality", "liebe", "", null], ["name", "richtun", "", null], ["thing", "tugend", "and", null], ["name", "enstat", "", null], ["name", "gluckes", "", null], ["measure", "theil", "", null], ["doing", "kommen", "", null], ["name", "heil", "and", null], ["thing", "ehre", "", null], ["thing", "ehrbar", "not", null], ["time", "mal", "in", null], ["doing", "licht", "", null], ["body", "gott", "", null], ["thing", "ding", "", null], ["doing", "walt", "", null], ["thing", "krieg", "not", null], ["doing", "anhalten", "if", null], ["doing", "getromet", "", null], ["thing", "weisze", "", null], ["thing", "werden", "", null], ["doing", "enstat", "", null], ["name", "grif", "", null], ["name", "kaufe", "in", null], ["name", "laufen", "for", null], ["name", "trure", "", null], ["thing", "ding", "not", null], ["thing", "widder", "", null], ["name", "gram", "", null]], "kp": [["pchockhey", "chockhey", "shotchedy", "cholal", "cheodyto", "olteeo"], ["chocthy", "shokcheor", "shokchar", "sholedy", "chokedy", "shokchody"], ["sholar", "chockhy", "dychol", "chotcho", "chokeey", "chocthol"], ["alchokeey", "chokcheody", "o", "kain", "alkcheeo", "choly", "chotol"], ["choley", "shokchedy", "sholy", "chockheal", "shotchol", "lshoteal"], ["shotchedy", "shokchar", "chocthol", "alkain", "choleey", "shokchey"], ["sholeol"]], "read": [["syllable", "", "k|er"], ["syllable", "", "k|er"], ["syllable", "", "f|en"], ["syllable", "", "w|or"], ["ch", "", "geben"], ["t", "", "gott"], ["t", "of", "herz"], ["syllable", "", "r|es"], ["syllable", "", "d|on"], ["syllable", "", "d|o"], ["syllable", "", "g|en"], ["syllable", "", "-|en"], ["syllable", "", "d|at"], ["syllable", "", "g|o"], ["syllable", "", "k|es"], ["d", "", "theil"], ["ch", "", "kommen"], ["syllable", "", "h|el"], ["syllable", "", "-|et"], ["syllable", "", "r|e"], ["syllable", "not", "-|et"], ["syllable", "", "b|ar"], ["again", "", "gott"], ["k", "", "ding"], ["k", "not", "krieg"], ["syllable", "", "w|es"], ["syllable", "", "s|e"], ["syllable", "", "w|er"], ["syllable", "", "d|en"], ["syllable", "", "g|es"], ["syllable", "", "k|a"], ["syllable", "", "f|e"], ["syllable", "for", "l|a"], ["syllable", "", "f|en"], ["syllable", "", "d|o"], ["syllable", "", "r|e"], ["k", "not", "ding"], ["syllable", "", "w|et"], ["syllable", "", "d|er"], ["syllable", "", "g|an"]], "steps": {"decisions": 98, "items": 27, "exceptions": 19, "syllables": 31, "spelled": 18, "vords": 38, "dropped": 16, "lookups": 8, "written together": 2, "said again": 1}, "v1words": ["gut", "mensch", "zeichen", "natur", "tag", "blut", "machen", "gehen", "ader", "böse", "leib", "thun", "zeit", "kalt", "planet", "glied", "sprechen", "kommen", "sonne", "leute", "nehmen", "wissen", "ding", "speise", "wasser", "himmel", "meister", "mond", "auge", "heiszen", "arm", "baden", "geben", "hitze", "bad", "statt", "essen", "theil", "trocken", "luft", "leber", "haupt", "merken", "siechtag(e)", "bringen", "gott", "gebären"], "v1": [["aiin", "yotoeeeo", "chol", "aiin", "chel", "ochy", "okeody", "okeeos", "chey"], ["chaiin", "alol", "sheey", "teody", "cheokedy", "tedar", "otchey", "otchol", "shey"], ["qokal", "qokedar", "chedy", "teody", "teey", "ytey", "taiin", "chedy", "sheody"]], "v1read": ["geben", "theil", "kommen", "ding", "ding"]}, {"book": "F137", "sheet": "text", "items": [["name", "sechsvnfünftzigist", "for", null], ["thing", "capitel", "", null], ["body", "kind", "for", null], ["doing", "sitzen", "", null], ["thing", "kunst", "in", null], ["name", "ydromancia", "", null], ["body", "kind", "if", null], ["doing", "sitzen", "", null], ["thing", "stadt", "if", null], ["name", "zaubermaister", "", null], ["doing", "sprechen", "in", null], ["quality", "unerkannt", "", null], ["thing", "wort", "", null], ["body", "ohr", "in", null], ["doing", "lesen", "if", null], ["quality", "unerkannt", "", null], ["thing", "wort", "", null], ["doing", "heiszen", "and", null], ["body", "kind", "for", null], ["thing", "wort", "", null], ["doing", "nachsprechen", "if", null], ["thing", "wort", "", null], ["doing", "bedeuten", "", null], ["body", "meister", "not", null], ["body", "mensch", "if", null], ["quality", "verbergen", "and", null], ["thing", "wort", "", null], ["body", "gott", "", null], ["thing", "nehmen", "", null], ["quality", "böse", "and", null], ["thing", "teufel", "", null], ["doing", "geben", "", null], ["body", "herr", "", null], ["body", "gott", "", null], ["doing", "erbarmen", "", null], ["quality", "unschuldig", "for", null], ["body", "kind", "", null], ["thing", "glaube", "", null], ["quality", "hochgelobt", "", null], ["body", "fürst", "", null], ["doing", "sagen", "for", null], ["doing", "sehen", "", null], ["doing", "merken", "and", null], ["thing", "wort", "if", null], ["doing", "treiben", "", null], ["body", "kind", "for", null], ["trouble", "gebrech", "", null], ["thing", "fangen", "of", null], ["name", "wärlich", "", null], ["body", "herr", "", null]], "kp": [["plchoty", "shotcheor", "chockheal", "chokchol", "ltcheedy"], ["chockheor", "chokeey", "chocthar", "ytcheedy", "yshocthody"], ["choteal", "chokchey", "chol", "cholal", "chokear", "cholal", "chey"], ["ltcheedy", "cholal", "cholal", "altar", "yty", "cholal", "tal"], ["shockheey", "shokedy", "shy", "shokchol", "shotcho", "cheedy"], ["tchaltal", "tcheedy", "sholeal", "chokchol", "shotchal", "lcheom"], ["cheal", "cheo", "cholal", "chdol", "ltcheedy", "sholeey", "chocthy"], ["olshotcheol", "sholedy", "choleody", "shoty", "tchal"]], "read": [["syllable", "for", "s|es"], ["syllable", "", "f|on"], ["syllable", "", "k|a"], ["syllable", "", "b|e"], ["t", "for", "kind"], ["syllable", "", "k|on"], ["syllable", "", "-|et"], ["syllable", "", "r|o"], ["t", "if", "kind"], ["syllable", "if", "st|at"], ["syllable", "", "s|a"], ["syllable", "", "b|er"], ["ch", "", "sprechen"], ["syllable", "", "w|or"], ["syllable", "", "-|ot"], ["syllable", "", "w|or"], ["ch", "", "heiszen"], ["t", "for", "kind"], ["syllable", "", "w|or"], ["syllable", "", "w|or"], ["t", "not", "meister"], ["t", "if", "mensch"], ["syllable", "", "w|or"], ["t", "", "gott"], ["syllable", "", "n|et"], ["syllable", "", "m|en"], ["sh", "", "böse"], ["syllable", "", "d|e"], ["syllable", "", "f|el"], ["ch", "", "geben"], ["t", "", "herr"], ["t", "", "gott"], ["t", "", "kind"], ["syllable", "", "g|a"], ["syllable", "", "b|e"], ["syllable", "", "f|or"], ["ch", "for", "sagen"], ["ch", "", "sehen"], ["ch", "", "merken"], ["syllable", "", "w|or"], ["ch", "", "treiben"], ["t", "for", "kind"], ["syllable", "", "g|et"], ["syllable", "", "r|es"], ["syllable", "of", "f|an"], ["syllable", "", "g|en"], ["syllable", "", "w|ar"], ["syllable", "", "l|es"], ["t", "", "herr"]], "steps": {"decisions": 115, "items": 39, "exceptions": 22, "syllables": 25, "spelled": 15, "vords": 48, "lookups": 19, "dropped": 11, "said again": 5, "written together": 1, "m": 1}, "v1words": ["feucht", "tag", "zeit", "theil", "gut", "zeichen", "frisch", "sonne", "heiszen", "jahr", "mensch", "kalt", "gehen", "mond", "mittwoche", "freitag", "böse", "sonntag", "sprechen", "natur", "montag", "machen", "windig", "planet", "monat", "samstag", "dienstag", "wissen", "stunde", "vierteil", "leib", "donnerstag", "kommen", "geben", "blut", "himmel", "mittag", "thun", "stern", "sagen", "warm", "nehmen", "meister", "wasser"], "v1": [["kshaiin", "qokal", "shar", "ar", "okedy", "daral", "dar", "otal", "shokar"], ["tar", "al", "shal", "opy", "oparshal", "oparshodaiin", "ykeshol", "shal", "char"], ["dtodal", "otal", "qoky", "shees", "shalshar", "al", "daral", "olke", "shar"], ["shodaiir", "chorcheod", "arshol", "qoky", "qokar", "al", "chokedy", "ytar", "shar"]], "v1read": ["sprechen", "heiszen", "mensch", "böse", "geben", "sagen"]}, {"book": "F010", "sheet": "text", "items": [["doing", "theilen", "if", null], ["name", "e", "of", null], ["name", "h", "if", null], ["thing", "blume", "in", null], ["thing", "risz", "", null], ["thing", "fiale", "", null], ["number", "n", "in", 3], ["quality", "gleich", "", null], ["measure", "theil", "", null], ["doing", "setzen", "", null], ["number", "n", "", 2], ["thing", "buchstab", "", null], ["name", "l", "", null], ["name", "m", "", null], ["doing", "setzen", "if", null], ["thing", "zirkel", "", null], ["name", "l", "in", null], ["doing", "aufziehen", "and", null], ["name", "b", "if", null], ["thing", "weite", "", null], ["doing", "setzen", "", null], ["name", "i", "in", null], ["doing", "machen", "and", null], ["thing", "punkt", "in", null], ["thing", "mittelrisz", "in", null], ["thing", "risz", "", null], ["thing", "fiale", "", null], ["doing", "machen", "", null], ["name", "k", "", null], ["name", "k", "in", null], ["doing", "machen", "", null], ["thing", "linie", "and", null], ["doing", "setzen", "if", null], ["thing", "zirkel", "", null], ["thing", "mittelrisz", "in", null], ["thing", "grund", "in", null], ["thing", "linie", "in", null], ["name", "ik", "", null], ["name", "k", "", null], ["doing", "aufziehen", "and", null], ["name", "i", "if", null]], "kp": [["cphychdor", "olchokol", "ychotchol", "chokchar", "shokol", "chocthy"], ["shotchol", "shotol", "sydain", "chddysar", "chokchaiin", "shokchody"], ["shotol", "shokol", "ychddy", "chotey", "chockho", "shotol", "ychokchol"], ["cholol", "shokchol", "chddy", "chokol", "chy", "chokcheor", "shokeey"], ["shokcho", "chocthy", "shotchol", "chy", "chockhol", "chy", "shotol"], ["shockhol", "ychddy", "chotey", "shokeey", "sholeor", "shotol", "chokeey"], ["chockhol", "chokol"]], "read": [["ch", "if", "theilen"], ["syllable", "of", "-|e"], ["syllable", "if", "h|e"], ["syllable", "", "b|o"], ["syllable", "", "m|e"], ["syllable", "", "r|es"], ["syllable", "", "f|e"], ["syllable", "", "l|e"], ["number", "", "3"], ["d", "", "theil"], ["ch", "", "setzen"], ["number", "", "2"], ["syllable", "", "b|os"], ["syllable", "", "d|at"], ["syllable", "", "l|e"], ["syllable", "", "m|e"], ["ch", "if", "setzen"], ["syllable", "", "s|er"], ["syllable", "", "k|el"], ["syllable", "", "l|e"], ["syllable", "if", "b|e"], ["syllable", "", "w|e"], ["syllable", "", "d|e"], ["ch", "", "setzen"], ["syllable", "", "-|e"], ["ch", "", "machen"], ["syllable", "", "b|on"], ["syllable", "", "m|et"], ["syllable", "", "d|el"], ["syllable", "", "r|es"], ["syllable", "", "f|e"], ["ch", "", "machen"], ["syllable", "", "k|e"], ["ch", "", "machen"], ["syllable", "", "l|e"], ["syllable", "", "n|e"], ["ch", "if", "setzen"], ["syllable", "", "s|er"], ["syllable", "", "m|et"], ["syllable", "", "g|on"], ["syllable", "", "l|e"], ["syllable", "", "-|et"], ["syllable", "", "k|e"], ["syllable", "", "-|e"]], "steps": {"decisions": 104, "items": 37, "lookups": 9, "exceptions": 27, "syllables": 25, "spelled": 18, "vords": 42, "numbers": 2, "dropped": 3, "written together": 2, "said again": 8, "same thing twice running, left out": 1}, "v1words": ["feucht", "tag", "zeit", "theil", "gut", "zeichen", "frisch", "sonne", "heiszen", "jahr", "mensch", "kalt", "gehen", "mond", "mittwoche", "freitag", "böse", "sonntag", "sprechen", "natur", "montag", "machen", "windig", "planet", "monat", "samstag", "dienstag", "wissen", "stunde", "vierteil", "leib", "donnerstag", "kommen", "geben", "blut", "himmel", "mittag", "thun", "stern", "sagen", "warm", "nehmen", "meister", "wasser"], "v1": [["pdaiin", "ol", "okar", "okedy", "ody", "chedal", "otar", "okaiin", "daiin"], ["toleeshaiin", "okal", "okar", "chedal", "otedal", "okarar", "ytashy", "qotar", "qoky"]], "v1read": ["theil", "machen", "machen", "machen"]}, {"book": "F002", "sheet": "text", "items": [["thing", "pfennig", "", null], ["name", "goldel", "", null], ["doing", "kosten", "", null], ["number", "n", "", 31], ["thing", "pfennig", "", null], ["thing", "summe", "", null], ["thing", "heller", "", null], ["number", "n", "", 14], ["measure", "pfund", "", null], ["thing", "schilling", "", null], ["number", "n", "", 1], ["thing", "heller", "", null], ["thing", "pfennig", "", null], ["number", "n", "", 7], ["measure", "pfund", "", null], ["number", "n", "", 27], ["thing", "pfennig", "", null], ["name", "syma", "", null], ["thing", "pfennig", "", null], ["number", "n", "", 238], ["measure", "pfund", "", null], ["number", "n", "", 3], ["thing", "schilling", "", null], ["number", "n", "", 16], ["thing", "pfennig", "", null], ["thing", "summe", "", null], ["thing", "pfennig", "", null], ["number", "n", "", 238], ["measure", "pfund", "", null], ["number", "n", "", 3], ["thing", "schilling", "", null], ["number", "n", "", 16], ["thing", "pfennig", "", null], ["thing", "summe", "", null], ["number", "n", "", 246], ["measure", "pfund", "", null], ["number", "n", "", 13], ["thing", "pfennig", "", null], ["number", "n", "", 1402], ["time", "jahr", "", null], ["name", "letel", "", null], ["name", "erhard", "", null], ["doing", "enpfehlen", "", null], ["name", "letel", "", null], ["thing", "gnaw", "", null], ["time", "samstag", "for", null], ["name", "osterbochen", "if", null], ["doing", "geben", "", null], ["number", "n", "", 28], ["measure", "pfund", "", null], ["thing", "heller", "", null], ["time", "montag", "", null], ["name", "sankt", "for", null], ["name", "yurgen", "", null], ["time", "tag", "", null], ["doing", "geben", "", null], ["number", "n", "", 90], ["name", "vng", "", null], ["thing", "gulden", "", null], ["time", "freitag", "", null], ["name", "yeury", "for", null], ["doing", "geben", "", null], ["name", "letel", "", null], ["number", "n", "", 33], ["measure", "pfund", "", null]], "kp": [["pchokchedy", "shockheey", "sholor", "shokcho", "sysaiin", "chokchedy"], ["choteor", "shokol", "chotcho", "shotey", "saiinsal", "shoctho"], ["shotedy", "saiin", "chotcho", "chokchedy", "sor", "sarsor", "chokchedy"], ["chotol", "shokeal", "chokchedy", "sarsyso", "sy", "shoctho"], ["saiinsol", "chokchedy", "choteor", "chokchedy", "sarsyso", "sy"], ["shoctho", "saiinsol", "chokchedy", "choteor", "sarsalsol"], ["saiinsy", "chokchedy", "saiinsalsdysar", "dal", "shotol", "shokcho"], ["chokey", "chotcheody", "shotol", "sholody", "ychokaiin", "shokchey"], ["cheedy", "sarso", "chotcho", "lchoteol", "chokey", "sholedy", "daiin"], ["cheedy", "sodysdy", "shotchol", "sholor", "shokchedy", "lchokol"], ["chocthol", "cheedy", "shotol", "sysy"]], "read": [["syllable", "", "b|en"], ["syllable", "", "n|et"], ["syllable", "", "g|ol"], ["syllable", "", "d|el"], ["number", "", "31"], ["syllable", "", "b|en"], ["syllable", "", "s|on"], ["syllable", "", "m|e"], ["syllable", "", "h|el"], ["syllable", "", "l|er"], ["number", "", "14"], ["syllable", "", "st|el"], ["syllable", "", "l|en"], ["number", "", "1"], ["syllable", "", "h|el"], ["syllable", "", "b|en"], ["number", "", "7"], ["number", "", "27"], ["syllable", "", "b|en"], ["syllable", "", "s|e"], ["syllable", "", "m|a"], ["syllable", "", "b|en"], ["number", "", "238"], ["number", "", "3"], ["syllable", "", "st|el"], ["number", "", "16"], ["syllable", "", "b|en"], ["syllable", "", "s|on"], ["syllable", "", "b|en"], ["number", "", "238"], ["number", "", "3"], ["syllable", "", "st|el"], ["number", "", "16"], ["syllable", "", "b|en"], ["syllable", "", "s|on"], ["number", "", "246"], ["number", "", "13"], ["syllable", "", "b|en"], ["number", "", "1402"], ["d", "", "jahr"], ["syllable", "", "l|e"], ["syllable", "", "d|el"], ["syllable", "", "-|er"], ["syllable", "", "h|ar"], ["syllable", "", "l|e"], ["syllable", "", "g|at"], ["syllable", "if", "-|os"], ["syllable", "", "d|er"], ["ch", "", "geben"], ["number", "", "28"], ["syllable", "", "h|el"], ["syllable", "for", "s|an"], ["syllable", "", "-|er"], ["syllable", "", "g|en"], ["d", "", "tag"], ["ch", "", "geben"], ["number", "", "90"], ["syllable", "", "f|e"], ["syllable", "", "g|ol"], ["syllable", "", "d|en"], ["syllable", "for", "-|e"], ["syllable", "", "r|e"], ["ch", "", "geben"], ["syllable", "", "l|e"], ["number", "", "33"]], "steps": {"decisions": 123, "items": 53, "exceptions": 32, "syllables": 27, "spelled": 15, "vords": 65, "dropped": 12, "numbers": 17, "said again": 16, "lookups": 5}, "v1words": ["feucht", "tag", "zeit", "theil", "gut", "zeichen", "frisch", "sonne", "heiszen", "jahr", "mensch", "kalt", "gehen", "mond", "mittwoche", "freitag", "böse", "sonntag", "sprechen", "natur", "montag", "machen", "windig", "planet", "monat", "samstag", "dienstag", "wissen", "stunde", "vierteil", "leib", "donnerstag", "kommen", "geben", "blut", "himmel", "mittag", "thun", "stern", "sagen", "warm", "nehmen", "meister", "wasser"], "v1": [["tocphear", "al", "eain", "chodaiir", "okes", "darshol", "oteor", "odaiir", "ar"], ["dar", "ckhy", "qokshd", "shar", "okeodaiin", "chodaiir", "al", "tchy", "otam"]], "v1read": ["jahr", "samstag", "geben", "montag", "tag", "geben", "freitag", "geben"]}]
+===== END kinds_and_places_v1/work/unseen_out.json =====
+
+===== BEGIN kinds_and_places_v1/work/variants.csv =====
+round,variant,"sixteen measures, score",within 2,"42 measures, distance",lookups,decisions,exceptions,items per 100 vords,different vords,worst
+r5,30 places,5.16,4,5.1,63,135,19,87,1657,wordlen_autocorr-1.9 wordchange_skew-1.8 wordunique_skew-1.6 unique_words-1.4 wordbias_lines_mean-1.3 charbias_std+1.3
+r5,18 places,5.05,5,5.6,56,131,22,84,1291,unique_words-1.9 wordunique_skew-1.7 wordlen_autocorr-1.7 wordchange_skew-1.7 wordbias_lines_mean-1.7 wordbias_mean-1.5
+r5,18 all together,5.72,3,4.8,60,141,24,91,2299,wordlen_autocorr-1.7 unique_words-1.5 wordbias_lines_mean-1.4 charbias_std+1.4 wordunique_skew-1.3 wordbias_lines_std+1.2
+r5,18 all cap8,5.78,3,4.41,63,148,25,95,3066,wordlen_autocorr-1.6 charbias_std+1.4 unique_words-1.3 wordbias_lines_mean-1.2 wordbias_lines_std+1.2 worddist_shape+1.1
+r5,30 names only,4.59,5,4.38,75,152,13,94,1826,wordlen_autocorr-1.7 wordunique_skew-1.5 wordchange_skew-1.4 charbias_std+1.3 unique_words-1.2 wordbias_lines_mean-1.0
+r5,18 names only,4.54,8,5.08,73,154,13,94,1467,wordlen_autocorr-1.7 wordchange_skew-1.6 unique_words-1.6 wordunique_skew-1.5 wordbias_lines_mean-1.4 wordbias_mean-1.4
+r5,18 names only all,4.71,5,3.96,81,172,15,105,2835,wordlen_autocorr-1.8 charbias_std+1.4 wordbias_lines_std+1.1 wordchange_skew-1.0 unique_words-0.9 wordbias_lines_mean-0.9
+r5,18 none spelled,4.62,7,4.39,88,168,7,101,1538,wordchange_skew-1.7 wordlen_autocorr-1.5 wordunique_skew-1.5 charbias_std+1.3 unique_words-1.3 wordbias_lines_skew+1.0
+r5,18 two consonants,5.59,5,6.06,51,117,20,76,1216,unique_words-2.0 wordbias_lines_mean-1.9 wordlen_autocorr-1.8 wordunique_skew-1.8 wordchange_skew-1.8 wordbias_mean-1.7
+r6,base,4.71,5,4.01,81,172,15,105,2835,wordlen_autocorr-1.8 charbias_std+1.5 wordbias_lines_std+1.2 wordchange_skew-1.0 unique_words-0.9 wordbias_lines_mean-0.9
+r6,no again,4.56,6,5.59,88,146,20,99,2864,wordunique_skew-2.4 wordchange_skew-2.2 wordlen_autocorr-2.0 charbias_std+1.4 wordbias_lines_std+1.4 worddist_shape+1.2
+r6,clauses sorted,5.03,2,4.09,82,171,15,105,2890,wordlen_autocorr-1.9 charbias_std+1.4 wordbias_lines_std+1.1 wordchange_skew-0.9 wordunique_skew-0.9 unique_words-0.9
+r6,A card and B card,4.78,4,4.19,80,172,15,104,2920,wordlen_autocorr-1.8 charbias_std+1.4 wordunique_skew-1.1 wordbias_lines_std+1.1 wordchange_skew-1.1 unique_words-1.0
+r6,hooks on names,4.94,4,3.8,81,176,15,105,2905,wordlen_autocorr-2.0 charbias_std+1.5 wordbias_lines_std+0.9 wordunique_skew-0.9 unique_words-0.8 wordchange_skew-0.8
+r6,cap 8,5.17,2,3.75,88,185,17,113,3940,wordlen_autocorr-1.6 charbias_std+1.5 charbias_words_mean-1.3 wordbias_lines_std+1.2 worddist_max+0.9 charbias_words_std-0.8
+r6,24 places,4.74,4,3.85,82,169,15,104,2950,wordlen_autocorr-2.0 charbias_std+1.5 wordbias_lines_std+1.1 wordunique_skew-0.9 wordchange_skew-0.9 unique_words-0.8
+r6,no small words,5.73,2,4.87,89,188,17,115,2697,wordlen_autocorr-1.7 unique_words-1.5 wordbias_lines_mean-1.4 charbias_std+1.3 wordbias_lines_std+1.3 worddist_shape+1.3
+r6,AB cap8,4.98,4,4.02,86,184,16,112,4092,wordlen_autocorr-1.5 charbias_std+1.4 charbias_words_mean-1.3 wordbias_lines_std+1.2 wordchange_skew-1.1 worddist_max+0.9
+r7,base,4.94,4,3.69,81,176,15,105,2905,wordlen_autocorr-2.0 charbias_std+1.3 wordunique_skew-0.9 wordbias_lines_std+0.9 unique_words-0.8 wordchange_skew-0.8
+r7,kind once,4.7,4,4.88,89,155,20,100,3080,wordlen_autocorr-2.2 wordunique_skew-1.9 wordchange_skew-1.6 charbias_std+1.4 wordbias_lines_std+1.2 worddist_max+1.0
+r7,kind once + again,4.85,4,3.77,82,180,15,106,3004,wordlen_autocorr-2.0 charbias_std+1.3 wordbias_lines_std+1.0 unique_words-0.8 worddist_shape+0.7 wordbias_lines_mean-0.7
+r7,"kind once, bare apart",5.02,4,4.49,88,154,20,99,2877,wordlen_autocorr-2.2 wordchange_skew-1.4 charbias_std+1.4 wordunique_skew-1.4 wordbias_lines_std+1.1 worddist_max+0.9
+r7,"kind once, qnd",5.23,5,5.42,80,141,18,91,1640,wordunique_skew-1.9 wordchange_skew-1.9 wordlen_autocorr-1.9 unique_words-1.5 charbias_std+1.3 wordbias_lines_mean-1.3
+r7,"kind once, qndv 8",5.37,4,5.0,84,147,18,95,2218,wordlen_autocorr-2.0 wordunique_skew-1.8 wordchange_skew-1.6 charbias_std+1.4 unique_words-1.2 wordbias_lines_std+1.1
+r7,"kind once, bare apart 8",5.15,3,4.4,95,166,21,107,3976,wordlen_autocorr-1.8 charbias_std+1.4 charbias_words_mean-1.3 wordbias_lines_std+1.3 worddist_max+1.3 worddist_shape+1.1
+r7,"kind once, none joined",5.03,8,5.57,77,135,17,87,1153,wordchange_skew-2.3 wordunique_skew-2.0 unique_words-1.6 wordlen_autocorr-1.5 worddist_shape+1.4 wordbias_mean-1.4
+r7,"kind once, things spelled",5.59,4,4.99,65,133,28,86,2357,wordlen_autocorr-2.3 wordunique_skew-1.7 wordchange_skew-1.5 charbias_std+1.4 unique_words-1.2 wordbias_lines_std+1.2
+r8,r to m,4.49,6,3.25,86,186,12,111,2981,wordlen_autocorr-1.6 charbias_skew+1.3 wordbias_std+0.9 wordbias_mean-0.7 unique_words-0.6 charbias_words_mean-0.6
+r8,head,4.09,7,2.93,86,186,12,111,3038,wordlen_autocorr-1.6 charbias_skew+0.8 wordbias_std+0.8 charbias_words_mean-0.6 wordunique_std-0.6 wordbias_mean-0.6
+r8,head2,4.01,7,3.0,86,186,12,111,3077,wordlen_autocorr-1.6 wordbias_std+0.8 charbias_skew+0.7 wordunique_skew-0.7 charbias_words_mean-0.6 wordunique_std-0.6
+r8,onto kt,5.0,4,4.41,77,167,10,99,1738,wordbias_mean-1.4 wordlen_autocorr-1.4 unique_words-1.3 wordunique_skew-1.2 wordchange_skew-1.2 wordbias_std+1.1
+r8,onto ktd,4.98,6,4.39,78,169,10,101,1901,wordlen_autocorr-1.5 wordbias_mean-1.3 unique_words-1.3 charbias_skew+1.2 wordbias_std+1.1 wordchange_skew-1.1
+r8,onto ktdao,4.9,6,4.26,79,171,11,102,2131,wordlen_autocorr-1.5 wordchange_skew-1.3 wordunique_skew-1.3 wordbias_mean-1.2 unique_words-1.2 wordbias_std+1.0
+r8,ktdao cap 8,4.22,6,3.97,83,179,11,107,2758,wordlen_autocorr-1.4 charbias_skew+1.2 wordbias_std+1.1 wordbias_mean-1.1 unique_words-1.1 wordchange_skew-0.9
+r8,ktdao 8 head,3.94,7,3.61,83,179,11,107,2800,wordlen_autocorr-1.4 wordbias_std+1.0 wordbias_mean-1.0 unique_words-0.9 wordbias_lines_std+0.9 wordchange_skew-0.9
+r8,ktdao 8 head things,4.99,3,4.22,62,155,21,93,2318,wordlen_autocorr-1.8 wordbias_mean-1.2 unique_words-1.2 wordunique_skew-1.1 wordbias_lines_mean-1.0 wordbias_std+1.0
+r8,ktdao 9 head,4.04,7,3.54,86,187,11,112,3386,wordlen_autocorr-1.2 wordlen_skew+1.1 wordbias_std+0.9 wordbias_mean-0.9 charbias_words_mean-0.9 unique_words-0.8
+r9,cho names,3.88,7,3.34,93,196,12,120,3096,wordlen_autocorr-2.0 charbias_words_mean-1.0 worddist_max+0.9 wordlen_unique_skew-0.8 wordbias_std+0.7 wordlen_skew-0.7
+r9,cho things,4.34,3,3.31,77,180,25,115,2796,wordlen_autocorr-2.0 charbias_words_mean-0.9 wordchange_skew-0.8 repeated_words-0.8 wordunique_skew-0.7 wordlen_unique_skew-0.7
+r9,cho things 2 syl,4.34,6,3.04,68,155,23,100,2591,wordlen_autocorr-1.1 wordlen_unique_skew-0.9 charbias_words_mean-0.9 wordlen_skew-0.8 repeated_words-0.8 charbias_skew+0.8
+r9,cho things 30,4.0,7,3.14,82,178,22,114,3216,wordlen_autocorr-2.1 repeated_words-0.9 charbias_words_mean-0.8 charbias_skew+0.6 wordlen_unique_skew-0.6 wordunique_std-0.6
+r9,cho things 30 2syl,4.39,5,3.06,74,158,20,101,3010,wordlen_autocorr-1.4 repeated_words-1.0 charbias_skew+0.8 wordlen_mean+0.8 charbias_words_mean-0.7 wordlen_unique_skew-0.7
+r9,cho 30 cap 8,4.52,6,3.63,88,191,23,122,4108,wordlen_autocorr-2.0 charbias_words_mean-1.3 repeated_words-1.0 wordlen_mean+0.9 wordlen_unique_skew-0.8 charbias_skew+0.8
+r9,cho all kinds 30,4.72,4,3.47,69,165,34,110,2750,wordlen_autocorr-2.2 repeated_words-1.1 wordlen_mean+0.7 charbias_words_mean-0.7 charbias_skew+0.7 wordlen_unique_skew-0.7
+r9,old spelling 30,4.46,5,3.25,71,162,19,98,2939,wordlen_autocorr-1.9 repeated_words-1.1 wordunique_skew-0.9 wordunique_std-0.7 charbias_skew+0.6 wordunique_mean-0.6
+r9,cho things yo,4.36,3,3.22,77,180,25,115,2788,wordlen_autocorr-1.9 charbias_words_mean-0.8 wordchange_skew-0.8 repeated_words-0.7 wordlen_unique_skew-0.7 wordunique_skew-0.7
+r10,base,4.41,5,2.97,75,159,20,102,3090,wordlen_autocorr-1.4 repeated_words-1.0 charbias_words_mean-0.8 wordlen_unique_skew-0.7 wordlen_mean+0.7 charbias_skew+0.7
+r10,cap 6,4.65,5,2.66,71,150,19,96,2431,repeated_words-1.0 wordunique_skew-0.9 wordlen_autocorr-0.7 wordchange_skew-0.7 wordunique_std-0.6 wordunique_mean-0.6
+r10,nothing joined,4.98,5,3.22,67,142,18,91,1841,wordunique_skew-1.3 wordchange_skew-1.3 repeated_words-1.0 wordbias_mean-0.7 wordbias_std+0.7 unique_words-0.7
+r10,no said-again,5.13,5,4.72,79,141,24,98,3017,wordunique_skew-2.6 wordchange_skew-2.3 wordlen_autocorr-1.4 repeated_words-1.1 wordunique_std-1.0 wordlen_mean+0.9
+r10,no line hook,4.26,7,2.95,75,159,18,102,3074,wordlen_autocorr-1.3 repeated_words-1.1 charbias_words_mean-0.8 charbias_skew+0.7 wordlen_mean+0.7 wordunique_std-0.7
+r10,no head line,4.77,4,3.36,75,158,18,102,2779,wordlen_autocorr-1.4 charbias_skew+1.1 repeated_words-1.0 wordunique_skew-0.8 charbias_words_mean-0.8 wordlen_mean+0.7
+r10,only first vord tall,4.89,5,3.33,75,159,20,102,3037,wordlen_autocorr-1.5 charbias_skew+1.3 repeated_words-1.0 charbias_words_mean-0.8 wordlen_unique_skew-0.8 wordlen_mean+0.7
+r10,no m,4.45,5,3.01,75,159,18,102,2948,wordlen_autocorr-1.4 repeated_words-1.0 charbias_words_mean-0.8 wordlen_unique_skew-0.7 wordlen_mean+0.7 charbias_mean-0.7
+r10,no small words,5.06,5,3.37,80,169,22,108,2795,wordlen_autocorr-1.5 wordlen_unique_skew-0.9 repeated_words-0.9 charbias_skew+0.8 wordlen_mean+0.7 wordunique_skew-0.7
+r10,none of the line rules,4.73,5,3.79,75,159,15,102,2652,charbias_skew-1.7 wordlen_autocorr-1.5 charbias_std-1.2 repeated_words-1.0 charbias_words_mean-0.8 charbias_mean-0.8
+r11,"18, two pages k t",4.53,6,2.97,64,147,21,95,2056,wordchange_skew-1.3 wordunique_skew-0.9 repeated_words-0.8 charbias_skew+0.6 wordunique_mean-0.6 wordlen_autocorr-0.6
+r11,"30, two pages k t",4.54,7,2.86,70,149,18,96,2487,wordchange_skew-1.0 repeated_words-1.0 wordunique_skew-0.8 wordlen_autocorr-0.8 charbias_skew+0.7 wordunique_std-0.7
+r11,30 one page,4.95,5,3.28,64,146,21,95,2102,wordchange_skew-1.4 wordunique_skew-1.3 repeated_words-0.9 charbias_skew+0.8 wordlen_autocorr-0.7 wordunique_std-0.7
+r11,24 one page,5.33,4,2.98,62,145,22,94,1975,wordunique_skew-1.0 wordchange_skew-0.9 repeated_words-0.8 charbias_skew+0.7 wordbias_mean-0.7 unique_words-0.6
+r11,18 one page,5.45,6,3.61,58,143,24,94,1798,wordchange_skew-1.6 wordunique_skew-1.2 unique_words-0.9 wordbias_mean-0.9 charbias_skew+0.8 wordbias_skew+0.8
+r11,"30 one page, no s",4.88,7,3.07,63,144,21,94,2005,wordchange_skew-1.1 wordunique_skew-1.1 repeated_words-0.9 charbias_skew+0.7 wordunique_std-0.6 wordbias_mean-0.6
+r11,"30 one, no hook on names",4.95,5,3.17,64,156,21,95,2102,wordunique_skew-1.3 wordchange_skew-1.3 repeated_words-0.8 charbias_skew+0.7 wordunique_std-0.7 wordlen_autocorr-0.7
+r11,"30 one, A and B cards",5.44,4,3.12,63,146,21,94,2108,wordchange_skew-1.3 wordunique_skew-1.1 repeated_words-0.9 wordlen_autocorr-0.8 charbias_skew+0.8 wordunique_std-0.7
+r11,"30 one, spell all kinds",5.71,4,3.58,50,124,30,86,1792,wordunique_skew-1.1 repeated_words-1.0 wordchange_skew-0.9 entropy-0.9 wordlen_mean+0.8 unique_words-0.8
+r12,as in round 11,4.88,5,3.06,62,147,21,94,2003,wordchange_skew-1.1 wordunique_skew-1.0 repeated_words-0.9 wordlen_autocorr-0.7 zipf+0.7 charbias_skew+0.6
+r12,figures,5.05,4,3.02,60,145,21,94,1984,wordchange_skew-0.9 repeated_words-0.9 wordunique_skew-0.9 wordlen_autocorr-0.8 zipf+0.7 wordbias_mean-0.6
+r12,"figures, hooks on spelled",4.93,5,2.82,60,145,21,94,2355,repeated_words-0.9 wordchange_skew-0.9 wordunique_skew-0.8 wordlen_autocorr-0.7 charbias_skew+0.7 charbias_words_mean-0.7
+r12,+ chd shd pages,5.04,5,2.7,62,146,20,95,2433,repeated_words-0.9 wordchange_skew-0.8 wordlen_autocorr-0.8 charbias_skew+0.8 wordunique_skew-0.7 charbias_words_mean-0.6
+r12,"+ chd shd, spell all",5.55,3,3.39,45,121,31,84,2198,repeated_words-1.1 zipf+1.0 wordlen_mean+0.9 wordunique_skew-0.9 wordchange_skew-0.9 charbias_skew+0.8
+r12,spell all,5.8,2,3.69,41,117,33,82,2080,repeated_words-1.1 wordunique_skew-1.0 wordchange_skew-1.0 wordlen_mean+1.0 zipf+0.9 entropy-0.9
+r12,"+ chd shd, spell body",5.06,4,2.87,59,142,23,93,2417,repeated_words-1.0 wordchange_skew-0.9 wordlen_autocorr-0.8 charbias_skew+0.8 wordunique_skew-0.8 wordlen_mean+0.6
+r12,chd shd cap 7,4.87,5,3.05,65,154,22,100,3097,wordlen_autocorr-1.4 charbias_words_mean-1.0 repeated_words-0.9 wordlen_mean+0.8 charbias_skew+0.7 wordchange_skew-0.7
+===== END kinds_and_places_v1/work/variants.csv =====
+
+===== BEGIN kinds_and_places_v1/work/widths.json =====
+{"glyph": {"o": 0.79, "a": 0.9, "y": 0.92, "e": 0.76, "i": 0.59, "n": 1.19, "r": 1.12, "l": 1.02, "d": 0.88, "s": 1.12, "k": 1.1, "t": 1.23, "p": 1.14, "f": 1.11, "q": 1.2, "m": 1.14, "ch": 1.55, "sh": 1.68, "ckh": 2.66, "cth": 2.59, "cph": 2.56, "cfh": 2.36, "g": 0.99}, "space": 0.81, "free": [[32.7, 36.5, 40.7, 41.1, 44.8, 47.3, 48.1, 45.9, 47.4, 46.7], [22.0, 24.1, 24.1, 23.8, 24.1, 24.1, 23.0, 23.4, 24.1, 27.6, 29.8, 30.8, 46.5, 45.8, 44.2, 47.1, 47.7, 46.4, 46.1, 47.7], [31.6, 32.0, 32.3, 32.2, 32.4, 32.4, 31.7, 31.7, 31.3, 32.1, 31.9, 30.9, 30.8, 30.7], [43.7, 43.7, 44.1, 44.2, 43.8, 43.9, 43.9], [43.3, 43.7, 43.8, 43.7, 43.7, 43.8], [39.9, 40.3, 39.8, 37.3, 38.1, 36.5, 40.1, 40.0, 40.0, 40.1], [43.2, 44.0, 44.0, 43.7, 43.9, 44.0, 44.0, 40.4, 43.8], [43.7, 43.6, 42.9, 47.4, 47.2, 49.1, 47.0, 51.2, 41.3, 51.6], [52.6, 48.8, 47.3, 52.6, 48.8, 43.5, 39.1, 41.9, 43.8, 34.0, 33.3, 21.0], [41.6, 41.0, 41.6, 41.7, 41.1, 40.4, 40.7], [37.4, 38.3, 38.8, 39.4, 38.3, 39.6], [27.3, 28.5, 28.5, 27.3, 24.0, 24.3, 42.3, 42.3, 36.0, 36.9, 36.6, 36.7, 41.7], [39.1, 39.6, 39.3, 39.1, 39.1, 38.4, 37.1, 34.9, 35.7], [48.3, 42.8, 53.2, 51.9, 32.9, 32.6, 32.9, 32.9, 33.0, 33.0, 32.5, 33.0, 33.0], [27.3, 29.7, 29.7, 27.4, 28.5, 36.3, 35.9, 36.7, 36.3, 35.9, 36.4, 35.9, 17.8], [40.5, 40.7, 41.2, 52.1, 52.1, 34.8, 32.4, 29.0, 34.3, 33.9, 25.6, 25.6, 25.6, 25.6], [33.1, 33.9, 33.9, 33.1, 32.6, 32.6, 32.3, 32.6, 32.5, 32.3], [39.2, 39.7, 39.7, 39.9, 39.9, 39.1, 40.0, 40.0, 39.6, 40.0, 40.0, 39.6, 39.7], [40.4, 40.5, 41.3, 40.5, 39.7, 40.1, 36.3, 39.5, 37.7, 27.1, 30.5], [48.8, 48.8, 49.1, 47.1, 49.9, 51.9, 43.8, 51.5, 51.4, 52.3, 52.3, 39.8, 52.3], [36.9, 36.8, 38.1, 36.8, 47.5, 47.2, 29.4, 30.9, 31.5, 19.1, 30.8, 31.5, 24.4, 23.6, 20.5, 23.2], [25.8, 27.0, 26.9, 26.6, 26.6, 25.5, 25.5, 25.3, 26.4, 26.4, 24.9, 26.4, 26.4, 21.9, 21.9, 21.9, 21.2, 21.9, 21.9, 21.0], [47.4, 47.8, 48.1, 47.8, 27.3, 25.9, 19.7, 18.8, 23.4, 29.1, 29.6, 29.6, 29.1, 29.5, 29.5, 19.7], [39.0, 39.0, 38.6, 39.0, 39.0, 36.4, 35.0, 36.4, 36.4, 35.0, 33.0, 26.7, 26.7], [40.8, 41.8, 41.8, 38.0, 36.7, 31.3, 35.1, 42.1], [39.0, 39.3, 36.6, 39.1, 36.7, 37.9, 38.5, 38.2, 38.2], [42.0, 41.4, 42.8, 43.8, 42.0, 40.1, 40.8, 42.2, 42.2, 37.5, 32.6, 37.3], [38.5, 39.4, 41.0, 33.0, 42.2, 42.2, 17.3, 12.9, 12.7, 12.7, 20.9, 21.3, 21.3, 21.1, 21.3, 21.3, 17.8, 13.6, 11.5], [38.4, 38.4, 39.0, 39.1, 44.5, 44.7, 43.9, 43.8, 44.4, 44.4, 38.1], [43.0, 44.5, 44.5, 43.0, 43.8, 34.3, 36.8, 42.0, 41.5], [45.0, 45.0, 42.3, 42.3, 44.4, 44.4, 22.3, 23.0, 23.0, 22.1, 21.6, 21.4, 16.2, 14.5], [36.2, 36.0, 37.0, 37.4, 36.4, 36.3], [42.2, 42.3, 42.4, 43.1, 42.0, 43.3, 42.4, 43.5], [34.9, 35.4, 38.4, 38.0, 38.0, 38.5, 39.7, 39.9, 39.9, 38.6, 38.7], [44.3, 45.1, 45.5, 44.6, 45.1, 45.1, 44.3, 42.6, 43.9, 44.3, 31.5, 31.9, 32.2], [33.4, 34.2, 33.3, 41.0, 41.0, 40.4, 41.0, 41.0, 40.2, 40.2, 38.9], [31.6, 32.8, 32.7, 31.7, 34.1, 31.1, 32.7, 38.7, 38.7, 37.6, 37.7, 36.6, 35.5, 37.0], [29.4, 30.1, 30.5, 32.4, 32.4, 32.9, 34.8, 34.3, 36.4, 38.2, 37.9, 38.2, 38.2, 38.0, 37.9], [46.3, 47.6, 46.6, 47.4, 48.9, 49.3, 48.5, 53.5, 53.5, 30.9, 22.4, 19.7, 18.7], [14.5, 21.4, 45.5, 45.5, 46.0, 46.1, 45.5, 46.0, 45.6], [33.9, 34.8, 34.8, 33.9, 36.9, 37.2, 36.7, 36.9, 37.2, 36.7, 36.3, 23.7, 23.3], [36.9, 37.0, 37.2, 32.1, 37.0, 37.0, 25.4, 26.1, 26.0, 25.5, 26.1, 26.0, 25.3, 23.8, 24.7, 25.5, 25.5, 24.1, 25.5], [33.7, 33.7, 34.0, 29.8, 33.3, 32.6, 25.1, 25.9, 26.6, 27.4, 27.4, 26.6, 28.1, 28.1, 26.3, 27.4], [35.4, 54.8, 55.4, 54.4, 55.2, 55.0, 55.2, 55.2, 54.2], [43.4, 50.1, 49.5, 47.7, 44.8, 50.2], [49.9, 49.8, 51.1, 51.1, 50.4, 50.5, 50.9, 50.4], [59.1, 62.9, 62.6, 60.6, 57.3, 60.0, 58.1, 54.8, 56.3, 52.8, 56.6], [39.6, 41.6, 41.7, 39.6, 37.9, 36.4, 36.3, 38.8, 38.2, 41.1, 41.1, 38.2, 40.8], [51.3, 48.6, 45.4, 51.9, 51.4, 26.2, 26.2, 20.5, 17.9, 19.2, 19.2, 18.1, 18.1], [44.1, 36.9, 36.3, 37.7, 39.5, 49.5, 52.7, 50.3, 50.3, 49.1, 51.0, 52.1, 51.2], [37.1, 39.2, 42.4, 42.5, 35.8, 42.7, 42.7, 41.3], [42.5, 42.6, 35.6, 42.8, 42.4, 26.8, 22.5, 21.2, 21.7, 21.8, 21.4, 19.5, 18.2], [35.6, 37.4, 36.9, 37.8, 38.3, 42.3, 42.2, 27.6, 30.2, 32.0, 32.0, 31.2, 31.7, 31.7], [40.6, 40.4, 39.0, 41.5, 41.1, 35.8, 33.0, 32.9, 26.3, 26.5, 26.5, 26.6, 21.2, 19.8], [41.8, 42.7, 41.8, 38.2, 42.1, 42.7, 30.6, 20.6, 20.6, 20.0, 20.6, 21.2, 20.8, 20.6, 21.2, 21.2, 20.0, 20.6, 20.6, 17.1, 20.0], [42.6, 35.3, 31.6, 42.1, 42.5, 41.4, 42.4, 42.4, 42.4, 41.7, 42.4, 43.2, 43.6, 43.7, 43.6, 43.6, 43.7, 44.7, 43.6, 44.7, 44.7], [41.4, 41.1, 42.5, 40.3, 30.1, 31.3, 32.1, 32.8, 34.1, 34.1, 42.5, 41.3, 43.2, 43.2, 41.6, 41.8, 41.8], [40.4, 42.0, 42.0, 40.4, 40.9, 40.7, 40.0, 39.5, 39.4, 39.5, 33.5, 35.5], [42.0, 42.8, 42.8, 42.0, 42.4, 42.4, 41.5], [40.2, 40.6, 40.7, 40.2, 39.8, 39.2, 39.2, 37.3, 34.3, 38.4], [28.5, 36.0, 35.7, 40.1, 40.1, 39.8, 40.6, 40.3, 39.4, 39.9], [26.5, 35.0, 36.0, 30.2, 27.7, 28.6, 27.4, 28.2, 29.9, 34.4, 34.6, 34.1, 35.0, 33.7, 34.8], [23.9, 26.4, 26.4, 24.8, 25.6, 25.3, 25.3, 25.6, 24.8, 24.6, 24.1, 22.9], [47.6, 49.7, 50.2, 42.7, 43.3, 49.6, 44.9, 40.1, 39.5, 25.6, 22.9, 24.9], [32.1, 31.6, 28.9, 32.1, 32.9, 28.3, 27.4, 29.5, 29.5, 27.4, 30.2, 30.2, 30.2, 31.7, 32.1, 30.9, 31.8, 32.1, 34.9, 35.1, 31.6, 34.7, 35.1], [41.1, 41.8, 41.8, 41.1, 25.0, 25.0, 26.0, 25.9, 25.2, 25.9, 25.9, 25.2, 23.0], [32.5, 31.1, 32.9, 32.5, 30.3, 27.1, 26.3, 26.4, 28.6, 30.3, 33.3, 33.4, 30.3, 33.2], [42.7, 43.6, 43.6, 42.7, 42.3, 42.3, 41.5, 41.5, 42.1, 42.1, 41.5, 41.6], [40.4, 40.4, 40.4, 40.4, 40.1, 38.9, 30.5, 30.6], [55.1, 56.6, 56.6, 55.1, 55.4, 55.4, 54.8, 52.6, 50.9, 45.2, 55.0], [47.1, 47.0, 47.4, 34.5, 47.0, 40.7, 41.8, 41.9, 39.0, 35.8, 35.9, 46.6], [45.1, 45.3, 44.9, 45.1, 45.1, 44.2, 44.2], [42.0, 42.8, 42.9, 42.9, 42.9, 42.4, 40.6], [41.5, 43.4, 43.4, 42.6, 40.6, 40.1, 41.4, 42.1, 41.2], [41.1, 41.7, 41.7, 41.6, 43.3, 43.3, 42.2, 43.1, 43.3], [41.1, 42.3, 42.3, 41.1, 40.1, 40.9, 40.9, 39.7, 42.1, 42.8, 42.0, 42.8, 43.2], [43.4, 43.6, 42.0, 43.4, 43.1, 31.1, 25.4, 25.3, 24.7, 24.3, 23.2], [30.0, 31.1, 32.2, 32.2, 30.8, 31.5, 31.8, 31.7, 42.7, 42.6, 43.4, 44.2, 43.0, 43.4, 44.2], [18.4, 19.3, 21.2, 24.5, 26.3, 26.3, 24.3, 26.3, 26.3, 24.1, 18.5, 18.5, 18.5, 17.9, 18.5, 20.1, 20.5, 21.9, 21.9, 20.5, 21.9], [46.0, 45.9, 47.0, 43.2, 47.4, 37.7, 48.1, 47.3, 46.6, 45.0, 47.8], [26.2, 30.9, 30.9, 27.5, 24.6, 23.0, 23.0, 22.5, 23.2, 23.2, 22.1, 23.1, 23.7, 23.5, 23.3, 23.3, 22.0, 22.2, 22.2, 21.1, 20.6, 20.6, 20.7], [25.9, 26.5, 26.4, 25.9, 31.0, 31.2, 31.0, 39.6, 40.1, 39.2, 39.2, 39.1, 39.1, 39.0, 36.6, 34.3, 31.9, 32.0, 31.4, 31.3, 30.9, 30.2, 29.9], [42.0, 41.8, 42.4, 40.9, 39.3, 36.6, 30.0, 44.4, 43.2, 44.4, 44.4, 42.5, 42.4, 41.5, 41.5, 41.1], [47.0, 48.2, 48.7, 48.9, 49.2, 48.4, 48.7, 48.8, 47.9, 47.8, 45.2], [49.0, 45.4, 44.9, 49.3, 45.4, 42.3, 47.0, 46.5, 33.8, 31.2, 36.4], [36.5, 40.9, 36.8, 36.5, 33.5, 22.2, 22.4, 22.5, 22.2, 23.9, 24.1, 25.6, 26.0, 25.7, 31.3, 31.3, 31.6, 31.6, 30.5, 31.1, 31.1], [22.4, 24.3, 24.3, 22.4, 22.4, 19.0, 19.0, 20.3, 20.3, 27.3, 34.0, 37.4, 39.9, 40.3, 40.3, 40.7, 43.5, 43.5, 41.8, 43.5, 43.5, 41.8, 42.4, 42.4, 39.1, 37.9], [48.5, 45.8, 43.5, 43.1, 42.9, 43.9, 47.8, 48.2], [36.3, 37.6, 37.9, 37.7, 31.8, 39.0, 37.7, 26.9, 26.2, 25.5, 25.5, 24.6, 24.0, 22.3], [36.4, 40.0, 41.0, 49.1, 51.0, 51.0, 50.8, 46.7, 50.1, 50.8, 49.9, 51.4], [41.9, 43.5, 43.5, 41.9, 36.9, 33.3, 32.6, 32.2, 30.6, 31.7, 31.6, 30.0, 24.0, 24.0, 18.1, 23.6], [41.3, 42.2, 40.7, 41.3, 41.3, 39.4, 39.5, 39.5, 32.5, 34.8, 34.7, 36.6, 38.1, 36.7, 35.2, 36.5], [38.5, 43.3, 39.9, 26.9, 30.5, 32.3, 33.5, 47.0, 51.2, 45.7, 47.5, 40.7, 38.7, 35.0, 35.7, 43.4], [54.4, 54.5, 49.6, 41.8, 35.1, 55.0, 54.2, 23.7, 25.8, 26.0, 23.8, 25.9, 26.0, 23.0, 20.5, 20.0, 19.5, 18.8, 18.3, 19.8, 19.8, 19.6, 20.8, 20.8, 19.6, 20.6, 21.7, 21.2, 21.4, 21.1, 20.5, 20.2], [56.3, 54.3, 54.7, 55.2, 55.1, 49.0, 53.3, 54.6, 57.5, 58.0], [52.7, 54.3, 59.9, 58.1, 59.4, 60.9, 60.4, 58.0, 55.6, 57.8], [60.2, 59.6, 59.5, 60.3, 59.6, 58.7, 60.2, 60.2, 58.7], [62.2, 62.5, 62.8, 63.3, 62.5, 62.8, 62.8], [42.4, 47.8, 51.5, 54.9, 64.6, 64.9, 63.3, 62.3, 57.3, 61.2, 61.2], [60.8, 60.9, 59.1, 61.5, 61.5, 60.0, 60.8, 60.8, 60.6, 60.0, 56.7, 56.8, 56.0, 55.8, 55.7, 55.7], [59.1, 59.5, 59.7, 59.3, 59.5, 59.9, 51.6, 53.3, 52.8, 52.1, 50.4, 48.3, 44.5, 57.1], [54.5, 55.6, 56.5, 61.7, 54.2, 56.0, 60.5, 61.2, 58.0, 58.8, 71.0], [64.9, 68.2, 66.9, 64.1, 57.5, 51.9, 68.6], [61.5, 62.3, 62.3, 62.1, 62.3, 62.1, 63.2, 63.2, 62.3, 63.2, 63.0, 61.3, 61.3, 60.1, 46.3], [66.0, 66.6, 66.2, 66.0, 65.7, 65.2, 65.1, 64.8, 64.7, 28.8, 28.0, 28.0, 28.0], [54.1, 54.2, 55.0, 54.8, 54.9, 54.8, 54.5, 54.5, 41.9, 33.4], [57.7, 57.7, 57.3, 57.7, 57.7, 56.7, 56.6, 57.0, 47.8, 43.3, 56.1], [53.9, 55.0, 55.0, 53.9, 54.1, 54.4, 48.1, 46.3, 48.4, 43.4, 54.3], [58.0, 57.6, 58.3, 58.0, 57.3, 57.3, 50.3, 48.4, 56.5], [52.0, 48.0, 47.8, 48.2, 50.4, 51.6, 56.4, 52.4, 53.9, 54.9, 55.6, 55.4], [38.4, 41.8, 34.3, 43.1, 45.3, 45.5], [42.6, 41.7, 42.4, 45.3, 47.7, 47.4, 45.0, 47.7, 47.7, 46.0, 45.5, 47.1, 47.1, 33.4, 31.1, 27.2], [58.2, 59.4, 59.4, 60.5, 60.5, 59.9, 60.5, 60.5, 59.6, 59.2, 58.6], [49.3, 51.7, 54.3, 52.7, 50.8, 48.4, 48.3, 49.5, 52.1, 31.7, 49.4, 57.0, 56.0, 55.8, 54.5], [59.0, 59.0, 59.1, 59.8, 59.9, 59.0, 59.2, 59.4, 58.1, 57.8, 57.8], [51.0, 54.8, 52.7, 51.9, 49.1, 47.3, 48.2, 49.5, 51.7, 52.2, 58.3], [20.5, 20.4, 20.8, 21.7, 21.6, 22.1, 21.6, 26.6, 28.3, 28.3, 62.0, 62.8, 44.3, 45.3, 46.9, 47.8, 47.5, 48.3, 60.5], [64.7, 64.7, 64.5, 65.8, 66.5, 67.1, 67.5, 66.5, 67.1, 65.7, 65.0, 65.2, 64.9, 64.9], [54.8, 55.6, 55.6, 55.8, 55.8, 56.1, 56.3, 55.9, 57.4, 57.4, 56.9, 57.4, 57.5, 56.5, 55.6, 56.4], [65.5, 66.1, 66.1, 65.5, 65.9, 66.5, 65.8, 64.3, 65.9], [67.7, 62.9, 60.2, 57.1, 58.8, 60.8, 61.9, 64.5, 65.6, 65.5, 65.1], [49.3, 50.0, 49.6, 49.6, 50.2, 50.2, 48.8, 50.2, 50.2, 48.8, 48.9, 48.6, 48.5], [37.5, 40.9, 43.7, 44.9, 48.0, 53.3, 47.8, 52.3, 52.7, 51.9, 51.8, 51.1], [50.7, 50.8, 50.9, 51.0, 51.3, 51.2, 51.8, 51.8, 50.6, 51.2, 51.2, 49.3, 49.2], [55.2, 54.5, 55.1, 55.4, 55.4, 54.2, 55.4, 55.4, 54.3, 54.3, 53.8], [52.0, 51.1, 52.0, 52.0, 51.0, 51.0, 51.2, 49.9, 49.9], [55.7, 55.4, 55.8, 56.1, 51.8, 46.2, 53.0], [55.8, 56.3, 56.3, 56.6, 57.4, 57.2, 57.5, 57.5, 56.9, 57.3, 56.9, 56.9, 56.9], [195.9, 127.1, 120.1, 86.1, 6.8, 8.0, 6.0, 10.5], [57.4, 57.1, 42.8, 10.9, 6.0, 6.0, 9.0, 25.6], [51.8, 47.5, 44.0, 48.9, 29.2, 39.0, 46.6], [233.9, 28.5, 29.1, 25.0, 32.3, 28.5, 28.9, 28.4, 27.3, 50.0], [78.2, 75.3, 57.0, 17.3, 253.5, 39.9, 22.8, 42.3, 28.2, 37.2, 19.4, 37.2, 17.8, 70.0, 19.4, 21.1, 16.8], [46.3, 48.4, 49.2, 47.5, 45.0, 191.8, 9.3, 10.5, 12.7, 10.9, 13.2, 11.5, 12.7, 11.6, 11.8, 11.0, 12.6, 10.6], [199.5, 189.7, 13.4, 11.3, 11.3, 9.0, 13.7, 15.6, 13.3, 11.1], [18.0, 191.3, 175.3, 8.0, 10.0, 12.0, 9.3, 11.6, 11.0, 8.7, 9.5, 9.8, 71.9, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0], [43.7, 39.2, 41.3, 39.5, 37.7, 35.9, 33.5, 31.1, 29.8, 29.1, 27.9, 27.5, 28.1, 20.4, 188.6, 172.3, 170.2, 162.9, 45.0], [48.5, 48.2, 47.4, 42.6, 200.8, 189.3, 176.7, 6.0, 6.0, 6.0, 8.4, 6.2, 8.2, 7.8, 6.4, 6.1, 8.3, 8.3, 6.0], [16.9, 13.6, 18.9, 14.9, 14.2, 15.4, 11.5, 9.5, 14.1, 12.4, 6.0, 14.1, 12.3, 9.9, 8.6, 18.7, 13.6, 12.0, 11.7, 13.4, 12.9, 11.4, 15.7, 13.8, 15.1, 14.5, 14.9, 11.0, 13.2, 11.0, 8.6, 6.0, 66.9, 56.6, 65.9], [24.0, 19.4, 14.5, 19.6, 17.8, 20.8, 19.4, 22.7, 15.5, 12.6, 15.2, 13.0, 14.8, 14.0, 13.0, 11.9], [19.1, 16.7, 14.4, 13.4, 21.7, 14.7, 20.5, 25.4, 23.1, 21.8, 20.4, 18.7, 21.8, 16.2, 18.6, 15.2, 9.5], [48.6, 46.4, 46.2, 39.2, 12.0, 12.8, 12.5, 16.2, 11.7, 16.2, 15.5, 11.8, 13.0, 15.3, 14.3, 16.2, 15.4, 14.6, 11.0, 14.0, 15.7, 15.2, 17.1, 14.1, 11.0, 13.8, 50.9], [182.4, 166.4, 149.4, 8.3, 6.1, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.0, 6.9, 6.0, 6.0, 6.0, 6.0, 6.2, 7.6], [45.7, 45.6, 45.4, 45.7, 45.4, 44.1, 43.6, 43.5, 43.6, 43.9, 44.1, 44.5, 44.6, 44.1, 44.6, 44.6, 43.8, 43.7, 43.7, 42.2, 44.3, 41.8, 43.4, 43.4, 43.0, 43.0, 42.5, 42.1], [56.4, 56.4, 56.9, 56.9, 56.8, 57.0, 55.8, 55.9, 56.2, 56.5, 56.1, 56.2, 56.5, 56.5, 55.8, 56.1, 56.2, 56.0, 56.1, 55.6, 55.9, 56.0, 55.3, 56.0, 56.0, 55.3, 55.9, 55.9, 55.2, 55.8, 55.6, 55.4, 55.6, 55.6, 53.5, 55.4, 55.1, 53.2, 53.0], [45.6, 51.1, 51.8, 52.0, 51.9, 53.4, 53.5, 52.5, 53.4, 53.4, 52.6, 52.3, 52.5, 53.1, 53.1, 52.8, 53.7, 54.4, 54.2, 53.7, 54.4, 54.2, 53.1, 52.4, 52.4, 51.6, 51.8, 51.7, 50.8, 51.8, 52.5, 51.6, 50.8, 51.2, 51.5, 51.8, 51.1, 51.5, 51.8, 51.1, 50.5], [52.9, 56.0, 56.0, 52.9, 55.8, 55.8, 53.5, 54.1, 54.1, 54.5, 54.5, 56.4, 56.4, 54.5, 56.4, 56.4, 55.0, 55.0, 56.3, 56.3, 55.0, 56.3, 56.3, 57.1, 57.1, 54.1, 57.1, 57.1, 53.6, 51.1, 48.9, 48.9], [238.4, 181.6, 103.7], [196.7, 138.0, 53.3], [218.5, 145.2, 66.7], [257.5, 210.9, 137.1, 51.4], [202.1, 157.6, 67.5], [203.4, 126.8, 48.6], [206.2, 127.8], [198.6, 139.5, 62.5], [201.8, 137.1, 68.4], [252.9, 175.3, 73.4], [230.5, 130.6, 54.5], [195.3, 121.0, 55.1], [38.8, 42.8, 44.4, 45.3, 45.4, 47.3, 47.0, 49.3, 50.4, 50.2, 50.9, 51.9, 53.6, 56.0, 55.4, 55.8, 54.1, 43.6, 40.9, 40.8, 42.0, 42.7, 44.6, 44.1, 43.6, 43.4, 59.5, 60.7, 63.8, 63.3, 62.6, 62.5, 49.3, 49.3, 47.3, 44.5, 42.3, 39.8, 40.7, 40.7, 39.4, 61.6, 61.6, 58.7, 60.3, 61.1, 58.7, 49.8, 6.7, 6.6, 6.6, 6.0, 6.0], [57.2, 57.2, 58.0, 58.0, 59.2, 59.2, 58.0, 59.2, 59.2, 61.9, 61.9, 61.1, 62.4, 62.4, 61.1, 62.4, 62.4, 61.8, 60.7, 61.8, 61.8, 60.7, 60.7, 60.0, 35.2, 35.2, 32.3, 35.2, 35.2, 32.3, 32.3, 27.8, 25.9, 26.4, 26.4, 25.9, 26.4], [52.7, 54.8, 54.8, 53.8, 53.3, 53.8, 53.8, 53.3, 53.3, 53.3, 52.6, 53.3, 53.3, 50.6, 48.5, 48.1, 48.1, 41.7, 41.7, 39.5, 38.5, 38.3, 44.0, 50.5, 50.5, 50.2, 50.5, 50.5, 50.2, 47.7, 46.9, 46.9, 42.5, 41.6, 43.5, 43.5, 40.3, 43.5, 43.5, 39.1], [60.1, 60.5, 60.5, 60.1, 59.4, 59.2, 59.2, 56.2, 59.2, 59.2, 54.6, 43.8, 43.8, 39.8, 44.6, 44.6, 44.0, 47.0, 48.0, 48.0, 47.9, 52.0, 52.0, 47.9, 52.0, 52.0, 45.8, 45.5, 48.5, 48.5, 47.6, 50.6, 50.6, 52.5, 52.5, 50.6, 52.5], [52.8, 53.0, 52.1, 52.8, 52.9, 52.1, 51.4, 51.6, 51.4, 51.4, 51.4, 51.4, 51.4, 51.7, 51.8, 52.8, 52.8, 51.8, 52.8, 52.8, 51.8, 52.3, 52.3, 51.9, 51.9, 50.8, 51.4, 51.4, 49.9, 50.7, 50.7, 47.8, 48.0, 47.3, 47.2, 45.7, 45.7, 45.7, 45.8, 46.0, 46.7, 46.0, 45.3, 46.0], [47.2, 47.4, 47.7, 47.7, 47.4, 48.0, 48.2, 49.3, 48.7, 51.8, 52.5, 52.0, 51.8, 52.5, 52.2, 52.2, 52.2, 52.2, 52.9, 52.9, 52.1, 52.5, 52.2, 51.5, 51.8, 52.1, 52.1, 51.3, 52.1, 52.1, 51.5, 51.3, 50.5, 51.3, 51.6, 51.4, 51.2, 52.2, 52.2, 50.9, 51.8, 51.8], [38.2, 42.3, 42.3, 40.4, 35.6, 34.2, 35.7, 32.6, 31.9, 31.9, 31.7, 31.9, 33.1, 39.0, 37.9, 36.4, 39.0, 38.2, 37.1, 37.0, 36.0, 37.5, 38.6, 38.3, 37.7, 38.4, 39.3, 38.6, 48.7, 48.7, 38.4], [50.1, 52.6, 52.6, 50.1, 48.1, 48.1, 46.7, 48.1, 51.8, 51.8, 50.9, 51.8, 51.8, 50.9, 50.9, 49.6, 50.5, 50.5, 49.6, 50.5, 50.5, 48.9, 51.8, 51.8, 48.9, 51.8, 51.8], [54.8, 54.8, 55.3, 55.3, 57.5, 57.5, 55.4, 57.5, 57.5, 55.4, 57.1, 57.1, 56.8, 57.1, 57.1, 56.8, 56.1, 54.8, 58.6, 58.6, 56.7, 58.6, 58.6, 56.7, 54.1, 35.9, 35.9, 33.8, 31.2, 31.2, 25.8, 25.8, 25.1, 25.8, 25.8, 25.1, 25.6, 25.6, 25.1, 24.2, 24.2, 24.0, 24.2, 24.2, 24.0, 19.4, 21.1, 21.7, 21.7, 21.1, 21.7], [56.3, 57.2, 57.2, 57.2, 57.2, 57.2, 57.2, 60.5, 60.5, 58.7, 60.5, 60.5, 58.7, 57.7, 57.5, 57.5, 55.3, 57.5, 57.5, 45.7, 40.5, 39.6, 38.6, 37.6, 36.0, 36.0, 34.1, 34.1, 33.8, 33.8, 27.1], [64.1, 64.9, 66.7, 66.7, 65.7, 66.7, 66.7, 65.7, 65.3, 64.7, 65.6, 65.2, 65.2, 65.2, 65.6, 65.8, 65.1, 65.4, 65.6, 64.6, 64.6, 64.8, 64.4, 63.8, 65.1, 65.1, 64.2, 65.1, 65.1, 63.7, 63.9, 64.1, 64.8, 64.7, 64.3, 64.8, 65.4, 64.9, 64.3, 64.9, 64.6, 64.1, 64.0, 64.9, 64.9, 63.7, 63.1], [59.2, 62.1, 62.4, 61.0, 60.7, 60.2, 62.7, 62.6, 61.9, 62.9, 62.9, 61.2, 61.3, 61.4, 61.3, 60.7, 60.9, 61.2, 60.2, 60.9, 60.7, 59.7, 60.9, 60.0, 59.0, 59.0, 59.0, 58.1, 58.4, 58.1, 58.1, 58.4, 58.7, 57.4, 57.9, 56.5, 56.1, 56.0, 56.0, 55.4, 55.4], [39.3, 45.2, 45.6, 45.6, 45.2, 45.6, 45.6, 44.1, 45.5, 45.5, 44.5, 45.5, 45.5, 44.5, 44.5, 27.2, 27.2, 26.0, 27.1, 28.1, 28.6, 33.6, 33.6, 49.2, 49.2, 49.8, 49.8, 49.2, 49.8, 49.8, 48.0, 48.0, 47.0, 46.6, 45.4, 40.8, 25.6, 26.1, 26.1, 25.6, 24.1], [49.7, 51.1, 51.5, 50.1, 49.7, 49.9, 49.9, 48.5, 48.8, 48.8, 48.2, 48.1, 49.2, 48.7, 48.5, 45.4, 48.5, 48.3, 47.7, 47.3, 47.5, 47.5, 48.0, 48.7, 48.9, 49.0, 49.3, 51.3, 51.3, 49.7, 50.6, 50.6], [65.1, 65.1, 64.8, 65.3, 69.9, 69.9, 65.4, 69.9, 69.9, 65.4, 65.4, 61.9, 61.6, 63.1, 63.1, 61.6, 63.1, 63.1, 55.0, 55.0, 48.5, 59.1, 61.4, 61.9, 63.0, 63.0, 61.9, 63.0, 63.0, 60.3, 46.1, 46.1, 44.5, 44.5, 50.5, 50.5, 48.7, 50.5, 50.5, 52.7, 52.7, 48.7, 52.7], [44.5, 46.0, 47.5, 48.1, 49.6, 50.6, 50.7, 51.1, 51.5, 50.8, 51.1, 51.5, 51.4, 50.9, 51.7, 51.7, 52.1, 52.1, 51.1, 48.4, 50.8, 52.3, 52.2, 52.8, 55.0, 55.6, 54.8, 54.6, 54.6, 53.8, 50.8, 50.8, 49.7, 50.2, 50.1, 51.4, 52.1, 52.9, 52.5, 52.5, 52.5, 52.1, 51.3, 47.8], [47.9, 45.4, 47.9, 49.2, 50.2, 51.8, 51.8, 50.2, 51.8, 51.8, 49.3, 51.0, 51.4, 51.4, 56.5, 56.5, 51.4, 56.5, 56.5, 52.1, 55.3, 55.3, 52.1, 55.3, 55.3, 54.6, 53.5, 54.6, 54.6, 53.5, 50.8, 48.7], [56.1, 56.1, 55.7, 56.1, 56.1, 55.7, 55.7, 55.1, 55.5, 55.5, 57.8, 57.8, 57.7, 57.8, 57.8, 57.7, 48.0, 51.2, 51.2, 47.7, 47.3, 47.9, 47.9, 48.2, 48.4, 48.4, 53.5, 53.5, 53.1, 53.5, 53.5, 53.1, 53.1, 52.9], [66.3, 65.4, 69.4, 69.4, 65.4, 69.4, 69.4, 71.0, 71.0, 67.4, 71.0, 71.0, 66.9, 65.2, 65.2, 63.2, 63.2, 63.2, 63.2, 62.4, 62.4, 64.1, 64.1, 58.8, 64.1, 64.1, 42.2, 42.2, 37.6, 37.6, 36.5, 35.9, 35.7, 35.9], [59.1, 59.0, 58.5, 59.1, 37.9, 37.4, 39.2, 40.5, 43.4, 50.0, 58.6, 59.9, 60.0, 60.4, 61.1, 60.2, 61.5, 61.5, 59.7, 61.2, 61.3, 59.7, 58.7, 58.5, 40.8, 37.7, 36.4, 35.6, 37.5, 40.1, 48.0, 52.3, 54.7, 55.1, 55.1, 54.9, 55.1, 55.2, 56.3, 66.3, 66.6, 67.8, 67.1, 6.0, 7.5, 6.8, 6.5, 6.1, 6.7, 6.4, 6.0], [62.5, 62.7, 59.7, 62.7, 63.0, 63.0, 62.4, 62.6, 63.1, 63.0, 62.2, 63.0, 63.0, 62.6, 64.3, 64.3, 64.0, 64.8, 64.8, 64.2, 65.2, 65.1, 64.4, 66.0, 65.8, 65.6, 66.0, 65.8, 66.0, 66.0, 65.2, 65.8, 65.5, 65.0, 62.7], [164.1, 179.2, 175.7, 93.7, 16.2, 14.8, 168.3, 207.3, 174.6, 174.8, 11.6, 9.4, 164.9, 154.9, 16.2, 29.8, 17.9, 17.3, 18.1, 16.0, 20.6, 22.6, 11.8], [66.1, 64.8, 62.5, 64.3, 59.3, 60.2, 59.8, 58.3, 53.7, 56.2, 58.5, 27.3, 64.3, 55.4, 58.2, 55.7, 62.2, 59.5, 41.5, 60.1, 61.1, 60.1, 62.0, 63.5, 59.2, 61.7, 65.2, 66.5, 49.8, 62.8, 58.4, 58.1, 59.1, 53.3, 53.1, 55.3, 54.2, 56.8, 58.3, 57.4, 54.7, 48.7, 50.8, 51.9, 45.6], [43.7, 40.5, 36.6, 38.3, 39.6, 40.6, 34.5, 17.1, 65.3, 71.2, 66.9, 68.3, 66.4, 38.7, 42.5, 42.2, 29.1, 45.0, 51.1, 49.2, 49.8, 20.1, 52.9, 51.4, 53.7, 50.4, 48.6, 33.7, 35.6, 36.5, 36.5, 33.1, 32.7, 32.0, 29.7, 25.4], [27.9, 204.3, 204.3, 27.9, 29.7, 36.4, 37.1, 38.0, 38.0, 37.1, 38.0, 38.0, 22.9, 23.5, 23.5, 25.3, 30.7, 34.9, 34.9, 34.1, 34.9, 63.9, 63.9, 34.1], [222.1, 186.2, 177.5, 172.1, 44.8, 58.9, 49.4, 57.2, 13.2], [61.2, 59.9, 54.7, 55.5, 52.5, 41.2, 54.6, 54.4, 52.5, 51.9, 48.9, 54.6, 50.5, 51.0, 50.9, 49.9, 46.1, 55.2, 51.8, 49.8, 53.7, 49.5, 48.9, 47.0, 29.8, 56.1, 54.5, 55.4, 49.1, 50.7, 51.4, 50.4, 49.1, 45.0, 48.2, 45.8, 44.1, 43.0, 24.6], [52.4, 49.0, 52.4, 52.4, 47.2, 47.2, 44.5, 44.8, 44.8, 44.5, 44.5, 41.5, 41.7, 41.7, 41.5, 41.5], [50.7, 49.8, 50.7, 50.7, 49.8, 48.6, 48.3, 48.6, 48.6, 47.8, 47.8, 46.8, 47.3, 47.3, 46.8, 46.8, 44.6], [54.5, 50.1, 54.5, 54.5, 53.3, 51.3, 58.0, 58.0, 53.7, 58.0, 58.0, 53.7, 53.7, 48.5, 45.1, 48.5, 48.5, 45.1], [49.5, 49.5, 54.9, 55.4, 55.8, 55.8, 55.4, 55.8, 55.8, 53.8, 53.0, 53.8, 53.8, 34.4, 34.4, 46.1, 46.1, 33.9, 46.1], [78.7, 81.8, 81.8, 79.3, 79.5, 78.8, 79.0, 79.5, 78.8, 76.6], [112.6, 121.0, 123.0, 123.0, 121.0, 123.0, 123.0, 114.0, 114.2, 114.2], [52.6, 52.8, 52.8, 52.6, 50.2, 50.2, 47.6, 50.2, 50.2, 48.4, 48.4, 47.9, 48.4, 48.4], [88.9, 87.4, 88.9, 88.9, 87.4, 87.4, 85.1, 85.1, 81.4, 81.4, 78.7, 81.4, 81.4, 78.3], [73.9, 79.5, 79.5, 73.9, 71.3, 63.2, 75.8, 77.7, 77.7, 75.8, 77.7, 77.7], [50.6, 53.2, 53.2, 51.9, 51.9, 50.7, 52.5, 52.5, 51.6, 52.5, 52.5, 51.6, 51.3, 50.8, 50.8, 49.6], [55.7, 56.5, 56.5, 58.4, 58.4, 56.2, 58.4, 58.4, 56.2, 56.2], [51.4, 54.3, 54.3, 51.4, 52.1, 52.1, 49.0, 52.1, 52.1], [52.1, 52.1, 51.0, 52.1, 52.1, 47.9, 48.3, 49.9, 49.9, 48.3, 49.9, 49.9, 48.2], [36.9, 36.9, 43.5, 45.6, 49.5, 49.5, 55.0, 55.0, 52.9, 55.0, 55.0, 54.4, 54.5, 54.5, 54.4], [42.8, 63.5, 63.5, 60.2, 63.5, 63.5, 60.2, 60.2, 51.2, 51.2, 51.6, 51.6, 48.8, 51.6, 51.6, 47.6, 47.6], [52.7, 52.7, 48.7, 52.7, 52.7, 48.7, 48.7, 50.1, 50.1, 46.1, 50.1, 50.1, 46.1, 46.8], [67.5, 68.2, 68.2, 67.8, 65.0, 60.2, 67.8, 66.4, 66.3, 65.7, 65.4, 64.9, 64.0, 64.9, 64.9, 64.4, 64.2, 63.6, 64.2, 64.2, 63.2, 64.5, 64.7, 63.9, 64.5, 64.5, 63.6, 64.1, 64.1, 63.1, 62.0, 62.0, 60.3, 60.2, 61.7, 61.7, 60.8, 62.4, 63.2, 62.7, 62.5, 62.6, 62.7, 62.5, 62.0, 63.2, 63.2, 63.1, 63.2, 64.0, 64.0, 62.2, 64.0, 64.0], [56.0, 56.9, 57.2, 57.2, 56.9, 57.2, 57.2, 57.5, 57.4, 57.3, 57.5, 57.7, 57.7, 57.4, 57.7, 57.8, 57.6, 56.3, 56.7, 56.0, 56.2, 56.3, 56.3, 55.8, 55.3, 55.8, 52.5, 55.5, 55.7, 55.0, 55.1, 55.9, 54.9, 54.4, 55.2, 54.5, 55.3, 55.3, 53.8, 54.5, 54.5, 53.5, 53.3, 52.9, 52.9, 52.4], [68.1, 68.9, 68.9, 68.5, 68.9, 68.4, 67.4, 67.8, 67.4, 63.7, 66.3, 67.4, 67.3, 65.5, 67.0, 67.0, 66.3, 68.3, 68.3, 66.7, 68.3, 67.7, 67.5, 67.7, 67.1, 66.9, 67.1, 66.5, 66.4, 66.4, 64.7, 64.6, 65.9, 65.9, 62.9, 65.4, 65.9], [63.7, 64.7, 64.9, 65.0, 63.9, 65.3, 65.6, 64.5, 65.2, 65.4, 64.7, 65.2, 65.2, 64.0, 63.8, 64.1, 63.9, 64.5, 64.5, 63.3, 64.5, 64.5, 63.4, 63.8, 63.8, 63.5, 64.6, 64.6, 63.6, 65.2, 65.2, 63.8, 64.7, 64.7, 64.7, 64.8, 63.7, 64.2], [64.1, 63.5, 64.6, 64.1, 63.0, 63.0, 62.4, 62.3, 62.2, 62.2, 61.6, 62.0, 61.4, 61.6, 61.6, 62.4, 62.7, 62.3, 63.1, 63.8, 62.8, 62.4, 62.8, 62.3, 62.6, 62.9, 62.2, 63.5, 63.5, 62.7, 63.5, 61.3, 61.5, 62.8, 62.4, 62.2, 61.9, 61.6, 61.7, 61.7, 60.8, 60.2, 60.8, 61.1, 60.5, 60.8, 61.0, 61.4, 61.3, 60.9, 59.9], [61.4, 61.4, 60.7, 61.4, 61.4, 61.3, 61.4, 61.1, 60.4, 60.9, 61.1, 60.8, 60.9, 61.1, 61.1, 60.9, 61.7, 61.7, 60.6, 60.8, 60.6, 60.3, 60.3, 60.7, 61.1, 60.5, 60.3, 60.7, 61.3, 60.8, 60.7, 60.0, 60.7, 61.0, 61.2, 61.2, 61.2, 61.5, 62.1, 61.5, 61.7, 61.9, 62.3, 62.0, 61.7, 62.0, 61.6, 61.7, 61.3], [66.6, 67.1, 67.1, 67.3, 67.7, 67.9, 67.9, 67.4, 67.6, 67.1, 66.6, 66.6, 66.4, 66.5, 66.7, 66.5, 66.8, 66.8, 65.1, 67.8, 66.9, 67.9, 68.2, 67.2, 66.8, 67.2, 67.2, 66.8, 66.6, 66.5, 66.5, 65.1, 65.1, 65.5, 65.8, 65.3, 66.7, 66.7, 66.0, 66.9, 66.1, 67.8, 68.2, 68.5, 68.1, 67.8, 68.7, 69.5, 69.0, 68.7, 69.3, 69.3, 68.7, 68.5], [62.9, 62.6, 63.2, 63.2, 62.2, 62.2, 62.5, 63.6, 64.0, 64.0, 63.6, 64.0, 63.8, 63.5, 63.4, 63.1, 63.1, 63.1, 61.9, 62.0, 62.7, 62.2, 61.9, 62.7, 62.2, 61.2, 61.8, 62.0, 61.9, 61.8, 62.0, 62.2, 62.4, 62.2, 62.5, 62.8, 62.5, 61.6, 61.2, 61.5, 61.5, 61.3, 62.7, 62.3, 62.5, 63.1, 63.1, 62.5, 62.2, 62.2, 60.4], [69.1, 70.3, 29.1, 70.2, 70.4, 70.0, 70.2, 70.2, 69.8, 69.5, 69.1, 69.4, 69.4, 64.4, 68.5, 68.2, 66.7, 67.1, 66.8, 63.5, 67.3, 67.1, 66.8, 67.4, 67.2, 67.9, 67.9, 66.6, 67.7, 67.6, 66.4, 67.4, 67.4, 66.8, 67.4, 67.4, 68.0, 68.0, 66.9, 68.0, 68.0, 66.9, 67.3, 67.3, 67.9, 68.3, 68.3, 67.6, 68.2, 68.2, 66.0], [70.4, 71.1, 71.1, 70.4, 70.6, 70.6, 69.1, 69.1, 69.1, 68.1, 68.8, 68.8, 67.0, 68.1, 68.2, 67.4, 67.4, 67.7, 67.9, 68.0, 66.9, 67.4, 67.5, 66.9, 66.5, 67.1, 67.1, 66.7, 66.9, 66.8, 66.9, 66.9, 65.6, 66.1, 66.1, 65.6, 65.9, 65.4, 65.5, 65.9, 65.3, 64.4, 64.1, 64.1, 64.8, 64.9, 65.3, 65.1, 64.9], [64.2, 65.8, 66.4, 66.2, 64.7, 66.2, 66.2, 64.9, 64.7, 64.6, 64.6, 65.2, 64.9, 65.9, 66.4, 64.9, 65.9, 65.2, 63.5, 65.2, 65.2, 64.8, 65.2, 65.9, 66.1, 66.0, 66.5, 66.5, 66.0, 65.8, 65.8, 64.5, 66.1, 66.1, 64.5, 63.5, 63.5, 63.9, 63.9, 62.3, 63.9, 63.9, 61.4, 61.1, 61.2], [61.0, 61.5, 61.1, 61.3, 61.3, 60.8, 61.8, 61.4, 61.2, 60.8, 61.4, 61.7, 60.6, 61.2, 61.2, 59.8, 60.1, 58.9, 60.9, 60.9, 59.3, 60.2, 60.7, 59.7, 59.2, 59.2, 58.9, 58.5, 58.6, 58.6, 58.0, 58.6, 58.6, 57.3, 56.8, 57.4, 56.6, 56.1, 56.1, 55.2, 55.1, 54.2, 55.1, 55.1, 54.0], [67.1, 68.1, 66.7, 69.0, 69.0, 66.0, 68.0, 68.0, 66.1, 64.9, 65.6, 65.6, 65.0, 65.0, 63.8, 64.7, 63.5, 62.6, 62.1, 63.9, 63.9, 63.3, 64.7, 64.7, 64.1, 64.8, 64.8, 62.9, 64.2, 63.6, 63.4, 64.3, 64.3, 64.0, 64.7, 64.3, 63.9, 63.9, 62.6, 63.8, 63.8, 62.7, 62.6, 62.3, 62.3], [66.4, 67.2, 67.3, 67.6, 67.6, 66.6, 67.6, 67.6, 66.6, 66.6, 66.3, 65.4, 66.4, 66.5, 66.5, 66.4, 66.6, 66.9, 66.4, 66.6, 66.6, 64.9, 64.7, 64.9, 66.1, 66.1, 64.2, 66.0, 65.9, 65.0, 65.0, 64.5, 65.3, 65.3, 64.8, 65.0, 64.9, 64.8, 64.9, 63.8, 63.5, 62.7, 62.8, 61.8], [64.2, 66.3, 66.3, 65.1, 65.1, 64.4, 65.1, 65.1, 63.9, 63.9, 61.5, 61.5, 60.3, 61.5, 61.5, 67.1, 67.1, 65.2, 67.1, 67.1, 65.2, 60.5, 63.9, 63.9, 60.1, 60.6, 60.6, 57.6, 60.0, 60.0, 59.8, 60.7, 60.7, 59.8, 60.7, 60.7, 59.8, 57.1, 59.8, 59.8, 58.8, 58.8, 57.9, 58.8, 58.8, 56.2, 56.8], [61.8, 62.4, 62.8, 62.3, 63.1, 63.4, 62.3, 63.4, 63.1, 61.8, 61.8, 61.5, 61.5, 61.7, 61.8, 61.5, 61.8, 61.7, 61.4, 61.4, 60.5, 61.5, 61.5, 60.5, 61.5, 61.5, 61.5, 61.1, 61.5, 61.5, 60.4, 61.4, 61.4, 61.1, 61.4, 61.4, 61.1, 61.4, 61.4, 60.4, 59.8, 59.6, 59.6, 59.7, 59.6, 59.1, 59.5], [65.1, 64.0, 65.4, 65.1, 63.9, 64.8, 64.8, 64.1, 64.4, 65.5, 65.3, 65.9, 65.9, 66.1, 66.2, 66.0, 64.7, 64.0, 63.9, 63.0, 62.8, 64.5, 64.5, 63.0, 65.9, 65.9, 63.7, 64.6, 64.6, 65.9, 65.9, 61.3, 66.5, 66.5, 66.4, 66.7, 66.5, 66.5, 66.4, 65.6, 66.1, 65.2, 65.9, 65.9, 64.0, 67.3, 67.3, 66.1, 67.3, 67.3], [68.5, 68.2, 68.8, 68.7, 68.7, 68.1, 68.2, 67.8, 68.4, 68.3, 67.5, 68.4, 68.4, 67.9, 66.5, 67.9, 67.9, 66.7, 66.6, 65.9, 66.8, 66.8, 65.6, 66.4, 66.4, 65.9, 66.6, 66.4, 65.9, 65.9, 65.9, 65.9, 64.2, 66.0, 66.0, 64.8, 66.1, 66.1, 64.6, 65.3, 65.4, 64.4, 64.6, 64.6, 64.6, 64.6, 65.7, 66.1, 65.9, 66.9, 66.1, 65.9, 66.4], [44.1, 52.5, 52.5, 44.5, 45.7, 47.5, 48.3, 47.2, 48.0, 49.2, 49.5, 49.4, 49.8, 51.2, 51.7, 50.5, 51.2, 51.2, 50.1, 49.4, 58.1, 58.8, 58.2, 57.4, 58.3, 59.5, 61.5, 61.5, 59.7, 62.2, 62.2, 60.0, 60.2, 60.7, 59.3, 58.6, 58.2, 58.8, 58.8, 58.5, 59.5, 60.0, 59.3, 59.2, 60.0], [49.6, 49.6, 49.8, 50.4, 49.9, 49.8, 50.7, 49.9, 54.5, 54.5, 54.0, 55.0, 55.2, 55.1, 54.8, 55.8, 55.8, 56.5, 56.8, 58.1, 58.7, 59.4, 59.8, 59.9, 58.6, 59.9, 60.0, 60.6, 60.7, 61.2, 61.2, 62.4, 62.6, 62.2, 61.8, 61.3, 61.4, 62.2, 62.6, 62.6, 62.2, 62.6, 62.8, 62.8, 62.7, 62.1, 62.1], [68.7, 71.7, 71.7, 69.9, 71.7, 71.9, 71.7, 71.5, 71.5, 71.7, 71.5, 71.1, 70.7, 71.0, 71.7, 71.6, 72.0, 72.7, 71.2, 71.0, 71.5, 70.0, 69.1, 68.7, 69.1, 69.9, 68.7, 68.1, 68.4, 68.4, 67.4, 68.4, 67.8, 67.8, 66.3, 67.5, 69.2, 68.4, 68.5, 69.9, 69.9, 68.1, 69.9, 69.9, 66.9], [60.9, 62.4, 62.4, 61.2, 61.6, 62.4, 62.4, 61.7, 62.4, 62.5, 61.3, 61.0, 61.2, 60.7, 61.0, 61.0, 60.4, 60.3, 59.8, 59.2, 60.2, 60.2, 60.1, 60.5, 60.2, 59.9, 60.6, 60.8, 60.1, 59.8, 60.6, 59.7, 58.9, 59.6, 59.6, 58.8, 57.8, 58.1, 57.7, 57.2, 57.2], [56.2, 57.6, 57.6, 57.3, 58.2, 58.2, 57.0, 60.0, 59.6, 60.0, 60.0, 59.2, 60.0, 60.0, 59.4, 60.3, 60.3, 60.1, 60.8, 61.1, 61.1, 60.8, 61.0, 59.9, 59.7, 60.1, 59.9, 60.1, 59.9, 59.7, 60.1, 59.9, 58.9, 58.7, 58.8, 58.3, 57.9, 58.2, 57.9, 55.9, 56.0, 56.0, 55.3, 57.1, 57.1, 56.4, 57.0, 56.8, 56.4, 56.4]], "sides": ["f1v", "f3r", "f3v", "f5r", "f5v", "f7r", "f7v", "f9r", "f9v", "f11r", "f11v", "f14r", "f14v", "f16r", "f16v", "f18r", "f18v", "f20r", "f20v", "f22r", "f22v", "f24r", "f24v", "f27r", "f27v", "f29r", "f29v", "f32r", "f32v", "f36r", "f36v", "f38r", "f38v", "f44r", "f44v", "f47r", "f47v", "f51r", "f51v", "f53r", "f53v", "f56r", "f56v", "f90r1", "f90r2", "f90v2", "f90v1", "f96r", "f96v", "f2r", "f2v", "f4r", "f4v", "f6r", "f6v", "f8r", "f8v", "f10r", "f10v", "f13r", "f13v", "f15r", "f15v", "f17r", "f17v", "f19r", "f19v", "f21r", "f21v", "f23r", "f23v", "f25r", "f25v", "f28r", "f28v", "f30r", "f30v", "f35r", "f35v", "f37r", "f37v", "f42r", "f42v", "f45r", "f45v", "f49r", "f49v", "f52r", "f52v", "f54r", "f54v", "f87r", "f87v", "f93r", "f93v", "f26r", "f26v", "f33r", "f33v", "f39r", "f39v", "f41r", "f41v", "f46r", "f46v", "f50r", "f50v", "f57r", "f94r", "f94v", "f65v", "f31r", "f31v", "f34r", "f34v", "f40r", "f40v", "f43r", "f43v", "f48r", "f48v", "f55r", "f55v", "f66v", "f95r1", "f95r2", "f95v2", "f95v1", "f57v", "f68r1", "f68r2", "f68r3", "f68v3", "f68v2", "f68v1", "f70r1", "f70r2", "f67r1", "f67r2", "f67v2", "f67v1", "f69r", "f69v", "f1r", "f58v", "f58r", "f66r", "f70v2", "f71r", "f72r1", "f72r3", "f72v2", "f73r", "f70v1", "f71v", "f72r2", "f72v3", "f72v1", "f73v", "f75r", "f75v", "f77r", "f77v", "f79r", "f79v", "f81r", "f81v", "f83r", "f83v", "f76r", "f76v", "f78r", "f78v", "f80r", "f80v", "f82r", "f82v", "f84r", "f84v", "f85r1", "f86v9", "f86v6", "f86v3", "f85r2", "f86v4", "f86v5", "f88r", "f88v", "f99r", "f99v", "f101r", "f101v", "f89r1", "f89r2", "f89v2", "f89v1", "f100r", "f100v", "f102r1", "f102r2", "f102v2", "f102v1", "f103r", "f103v", "f105r", "f105v", "f107r", "f107v", "f111r", "f111v", "f113r", "f113v", "f115r", "f115v", "f104r", "f104v", "f106r", "f106v", "f108r", "f108v", "f112r", "f112v", "f114r", "f114v", "f116r"]}
+===== END kinds_and_places_v1/work/widths.json =====

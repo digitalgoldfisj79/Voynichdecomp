@@ -1,0 +1,269 @@
+Baseline v1 (frozen 25 Dec 2026), unchanged: rules, scorecard, settings, hashes. The engine and tables are in the zip.
+
+Files (8), each between its own BEGIN and END line, with the SHA-256 of the file as on GitHub:
+  d14db02acaf11a840203972ebb10f5c78062283a2b116f61e5bedb9b4ea925b3  baseline_v1/BASELINE.md
+  c5467485a5251defa3ec17dd926bbf132f1cca1db3cdfb1b7909999134993b42  baseline_v1/CORRECTIONS.md
+  e4114c25651f75cce57978f37f3501218d9a3d08120cdeb8e624b14562337a89  baseline_v1/RULES_FOR_THE_SCRIBE.md
+  76183dee0c080f53595dcd095cd27d249f9167c0bb2dfc562c97f88ab46d462b  baseline_v1/SCORECARD.csv
+  969ad6e01cbddfd9b7dc51dfbf4bbcb60cddacab697b5d346f1ee45f2b32af89  baseline_v1/SHA256SUMS.txt
+  9668149f8929b3a42a1c8280a44307270428026c4c05f91e3b8a2c155405abda  baseline_v1/check_baseline.py
+  64d4a193f2f74af90c1fa561b5c216fb61a97595ecc475ad520544457066aa62  baseline_v1/reproduce.sh
+  a44572fd34e7cdd996962aca6220bef8563b93574806d659a1e5ca43aea69575  baseline_v1/settings.json
+
+===== BEGIN baseline_v1/BASELINE.md =====
+# Two-layer strand: Baseline v1 (frozen 25 December 2026)
+
+**What it is.** This is the reference build that every later change is judged against: the T124 build (engine `../sim/build11/engine.js`, settings `settings.json`, tables `../work/t122_*_R4.json`). A scribe with one sheet per section and two dice writes German key words into vords, and fills the rest of each line with fillers that say nothing. Every note reads back. **Provisional:** no hand trial yet, no fresh-chat attack yet, and not yet re-derived in a later session.
+
+**Where it stands** (all figures in `SCORECARD.csv`, each with its source):
+- **Ed's Super Grammar, 25 checks:** the baseline holds 19. Real vords dealt out by place hold 12. The best Naibbe holds 6.
+- **Greshko's own 42 measures,** distance from the same pages (lower is nearer): baseline 1.69 (SD 0.17), best Naibbe 3.03 (0.14), real vords by place 1.47 (0.14). Half of the manuscript against the other half: 0.53.
+- **Five figures, whole book (manuscript / baseline):**
+  - Entropy: 2.124 / 2.081
+  - Zipf slope: 1.032 / 0.953
+  - Near repeats: 7.0% / 6.6%
+  - Length rhythm: 0.150 / 0.072
+  - Line as a unit: 0.148 / 0.135
+- **Nine sides kept out of all table counts:** CONNECT 0.128 (0.011) against the manuscript's 0.179. Real vords by place give 0.065.
+- **Size:** 412 table entries a section at most. Naibbe has 414.
+
+**Rules in words:** `RULES_FOR_THE_SCRIBE.md`.
+
+**Gate for any change.** A change replaces this baseline only if, on sides not used to choose it, all six hold:
+1. No held row of the 25 is lost.
+2. The figure it aims at gains by 2 combined SD or more.
+3. Greshko's 42-measure distance on the same pages is not worse by 2 SD.
+4. Every note reads back.
+5. No section has more than 414 entries.
+6. It passes the golden rule: a scribe can do it with relative ease.
+
+The change must be registered before it is run.
+
+**Known gaps:**
+- Length rhythm is half the manuscript's. It needs a front habit and an ending-to-front tie together, and no rule tried gives both (T127, T128).
+- The same vord coming back two to five vords later is too rare.
+- p over f at a paragraph's start is missing.
+- Ed's sought and shunned pairs across a space are only partly there.
+- On entropy and Zipf, real vords by place are nearer than the baseline.
+- Only about one vord in three carries a note. One ending per content word does not lean like the manuscript's endings (T109).
+
+**Out of date:** the simulator page, the hand-trial sheets, the two-pager and the film all use older rules.
+
+**Rebuild and check it:** run `bash reproduce.sh /an/empty/folder`. It writes the 20 books again from the frozen files and compares every value with `SCORECARD.csv`. Run on 25 December 2026, it printed ALL SAME. Hashes of every frozen file: `SHA256SUMS.txt`. The frozen files are pinned by commit 9dfeb19712cb24837a0e2fcf31d256a04cd0d9ac on branch research/two-layer-20261225. GitHub refused a tag pushed from this session (HTTP 403), so there is no tag.
+===== END baseline_v1/BASELINE.md =====
+
+===== BEGIN baseline_v1/CORRECTIONS.md =====
+# Corrections to Baseline v1's figures
+
+The frozen files are left as they were. Read these with them.
+
+- **25 December 2026, T126.** `SCORECARD.csv`, row "distance, Rosettes", gives the best Naibbe as 3.21 (refitted). The published Naibbe texts are nearer there: 2.86 (0.17). The build stands at 2.02 (0.40), so its lead in Rosettes is 1.96 combined SD, not 2.7, and it is ahead by 2 combined SD in five of nine sections, not six. The nine sections together are unchanged: 1.69 against 3.03.
+- **25 December 2026, fresh-chat review (T133).** "At most 412 entries, Naibbe 414" compares one section's sheet with Naibbe's tables for the whole book. The baseline needs nine sheets, 3,550 entries. It takes more look-ups a vord than Naibbe (1.67 to 1.81 against 1.53) and carries about 1.8 bits a vord against 6.1. No claim that it is as easy as Naibbe, or easier, should be made from these files. The 19 of 25 stands, but the checks and the rules come from the same grammar: with the line-start rules off it holds 16, with the neighbour card off 18, with all of them off 13. Most of the lead on the 42 measures comes from vord order. See `../review_v1/REVIEW_1_answer.txt` and T133 in the log.
+- **25 December 2026, T137.** The gate in `BASELINE.md` that a change must stay within 414 entries a section was Claude's, not Ed's. His test is that a scribe can do it with relative ease. Baseline v1 is the proof of concept; ease waits on the hand trial. On the sixteen general measures of T136 it is ahead of published Naibbe (9 wins, 4 losses), the A recipe (10, 3) and the refit (8, 3), less surely than those counts suggest: see T137.
+===== END baseline_v1/CORRECTIONS.md =====
+
+===== BEGIN baseline_v1/RULES_FOR_THE_SCRIBE.md =====
+# Baseline v1: what the scribe does
+
+Frozen 25 December 2026. Every rule here is in `../sim/build11/engine.js` with the settings in `settings.json`, and nothing else is. Where these words and the code differ, the code is what was scored. Provisional: nobody has worked it by hand yet.
+
+## On the desk, one sheet for each section
+- A **strip** of up to 60 German words, each with an ending. Fewer in Text and Marginalia (42), Zodiac (44) and Baths (56).
+- Ten **filler endings**, which say nothing.
+- A **filler table**: four rows of 12 cells.
+- A **fronts table**: four rows. Each row has four blocks, one for each kind of ending (an ending starting a, e, o or y). Each block has 18 cells.
+- Six **bare vords**.
+- In all 412 entries or fewer. Naibbe has 414.
+- Two dice, one **light** and one **dark**. "Light die first, then dark" whenever a cell is read.
+
+The four rows are chosen by place: **first vord of a paragraph**, **first vord of a line**, **after a vord ending in y**, and **anywhere else**.
+
+## At the top of each page
+1. **Three fillers of the page's own.** Throw three times. Light die odd: the first six cells of the "after y" filler row; even: the last six. The dark die picks the cell. A dash means take the first cell that is not a dash.
+2. **A front of the page's own for each kind of ending** (a, e, o, y). Throw for each, again if the dice make 7, and read the "anywhere else" fronts row.
+
+## For each vord
+**First throw: what comes next.** Read the light die.
+- **5 or 6:** the next note. Its ending is on the strip. On the line's last vord (in a line of three or more), or when the notes run out, 5 counts as 4 and 6 as 3.
+- **4:** a filler from the first six cells of this place's filler row. The dark die picks the cell.
+- **3:** the same, from the last six cells.
+- **2:** the ending of the vord above, in the same place in the line above, if that is a filler; otherwise as 4. At a paragraph's start, as 4.
+- **1:** one of the page's three fillers. The dark die picks it: 1 or 2 the first, 3 or 4 the second, 5 or 6 the third. At a paragraph's start, as 3.
+- **A dash** in the filler table means a bare vord. The dark die of the second throw picks one of the six.
+
+**Second throw: the front.** Read this place's row, in the block for the ending's kind. The light die picks the third of the block (1 or 2, 3 or 4, 5 or 6), the dark die the cell. A dash means no front. Then:
+1. **On a 7:** the page's own front for that kind. At a paragraph's start, and on the first and the last vord of any line, turn the dark die over instead (6 for 1, 5 for 2, and so on) and read that cell.
+2. **On a double, from the second vord of a line on:** the front of the vord just written, unless that writes the same vord twice.
+3. **The line's last vord:** if its ending finishes in r and the dark die shows 1 to 4, write m for that r.
+4. **First vord of a line, not of a paragraph** (two looks at the vord above):
+   - **Light die 1:** open with what the vord above calls for. Under q: ch on an odd dark die, sh on even. Under y: d on odd, ok on even, but never d before an ending in e or o. Under d, o, ch or sh: qok on odd, qot on even. Under anything else: no change.
+   - **Same house:** if the front opens in the same house as the vord above, and the dark die is even, throw for the front once more. The houses are q and t; d and o; ch and sh; s and y.
+   - **q out of place:** if the front opens with q, the vord above does not open with d, o, ch, sh or s, and the dark die is even, throw for the front once more. This is not done if the same-house rule has already given a second throw.
+5. **Inside the line** (one look at the last sign written):
+   - **After r or s,** an ending that starts with a stands bare (no front) when the light die shows 1 to 3.
+   - **Otherwise, the two-line card.** After y, l or n, do not open with a. After r or s, do not open with q, d, or a bare k, t, p or f. If the front does that, throw for it once more and take what comes.
+   - A second throw is read the same way. If its dice make 7, turn the dark die over.
+
+**Closing up.** Two vords are written as one, two times in three; in the tests this is decided at random. All four conditions must hold:
+- The joined vord is seven glyphs or fewer.
+- It is not the first two vords of a paragraph.
+- It never makes three in one.
+- Neither vord is a line-end vord that closed in m.
+
+The two vords must also be one of these two pairs:
+- A vord opening with a bench or tall sign, after a short filler of one to four glyphs that ends in o, l, r or y.
+- A filler of five glyphs or fewer, after a vord whose ending finishes in l or r, where the joined vord still reads back to the same two endings.
+
+## To read it
+Take each vord in turn. Find the last bench or tall sign (ch, sh, ckh, cth, cph, cfh, k, t, p, f). The ending starts at the next a, o, e or y, and stops at the first l, r, n, m, s, y or g. If the ending is on the strip, it is that word. If it is a filler, or there is no ending, it says nothing. A closed-up vord is read twice: what is left after the first ending is read the same way. **The last vord of a line of three or more is always a filler.**
+
+## Not in the baseline (tried and dropped; see the log)
+- Writing a whole vord again from two to five back (T124).
+- q before ok or ot after every y (T124).
+- The seven-line join card (T124).
+- A row for the line's last vord (T122).
+- The length-rhythm rules (T127).
+- Fronts rows chosen by the last ending (T128).
+===== END baseline_v1/RULES_FOR_THE_SCRIBE.md =====
+
+===== BEGIN baseline_v1/SCORECARD.csv =====
+part,measure,manuscript,baseline,baseline SD,real vords by place,by place SD,best Naibbe,best Naibbe SD,source
+"five figures, whole book","entropy (bits a glyph, given the one before)",2.1242,2.0809,0.0051,2.1206,0.0031,,,"T124 texts, seeds 4000-4019; recounted 25 Dec"
+"five figures, whole book",Zipf slope,1.032,0.9526,0.0044,1.0055,0.0033,,,"T124 texts, seeds 4000-4019; recounted 25 Dec"
+"five figures, whole book",near repeats (share also in the line above),0.0704,0.0661,0.0015,0.0542,0.0011,,,"T124 texts, seeds 4000-4019; recounted 25 Dec"
+"five figures, whole book",length rhythm (autocorrelation of vord length),0.1499,0.0718,0.0067,0.0353,0.0063,,,"T124 texts, seeds 4000-4019; recounted 25 Dec"
+"five figures, whole book",line as a unit (place against first and last glyph),0.148,0.1345,0.0026,0.1486,0.0038,,,"T124 texts, seeds 4000-4019; recounted 25 Dec"
+25 checks of the Super Grammar,"pairs that never occur, in 10,000 vords",0.2672,0.0,0.0,0.2271,0.2779,16.1045 (his with A recipe),1.9185,T125; held by the baseline: yes
+25 checks of the Super Grammar,"pairs avoided, in 10,000 vords",1.0688,0.5553,0.3081,1.4028,0.7142,7.4306 (published),1.6515,T125; held by the baseline: yes
+25 checks of the Super Grammar,k over t: after qo less after o,0.2298,0.1973,0.0207,0.2324,0.0103,0.2072 (refitted),0.01,T125; held by the baseline: yes
+25 checks of the Super Grammar,"run of i with what closes it, bits",0.0991,0.0741,0.0085,0.1061,0.0057,0.1061 (refitted),0.0065,T125; held by the baseline: yes
+25 checks of the Super Grammar,ed then y or a vowel sign: y share,0.8649,0.8137,0.0099,0.8617,0.0045,0.7526 (published),0.0046,T125; held by the baseline: yes
+25 checks of the Super Grammar,"CONNECT across a space, bits",0.1834,0.1309,0.0037,0.0697,0.0026,0.0030 (published),0.0006,T125; held by the baseline: yes
+25 checks of the Super Grammar,"CONNECT two vords back, bits",0.0035,0.0004,0.0009,-0.0006,0.001,0.0001 (his with A recipe),0.0005,T125; held by the baseline: yes
+25 checks of the Super Grammar,"across a line break, bits",-0.0044,-0.0004,0.003,-0.0018,0.0034,-0.0007 (refitted),0.0059,T125; held by the baseline: yes
+25 checks of the Super Grammar,"his 23 sought pairs, times chance",1.3639,1.1726,0.009,1.2251,0.0112,1.0015 (refitted),0.0079,T125; held by the baseline: no
+25 checks of the Super Grammar,"his 17 shunned pairs, times chance",0.7853,0.9541,0.0115,0.9437,0.0135,0.9972 (refitted),0.0119,T125; held by the baseline: no
+25 checks of the Super Grammar,"same vord next door, times chance in the line",0.9886,0.9805,0.0667,1.1495,0.0577,0.4569 (his with A recipe),0.0643,T125; held by the baseline: yes
+25 checks of the Super Grammar,"same vord two back, times chance in the line",1.2492,1.2651,0.0901,1.0598,0.0735,1.0766 (his with A recipe),0.0639,T125; held by the baseline: yes
+25 checks of the Super Grammar,"same vord 2 to 5 back, times chance on the side",1.3384,1.0865,0.046,0.9764,0.0261,0.9687 (published),0.0404,T125; held by the baseline: no
+25 checks of the Super Grammar,same vord 6 to 16 back,1.1827,1.1524,0.0203,1.0068,0.0241,1.0031 (his with A recipe),0.0252,T125; held by the baseline: yes
+25 checks of the Super Grammar,same vord 17 to 64 back,1.0582,1.015,0.0112,1.0002,0.0103,1.0127 (published),0.0104,T125; held by the baseline: no
+25 checks of the Super Grammar,"family shared on a side, times across sides",1.5534,1.4966,0.0152,1.3442,0.009,1.3091 (refitted),0.0135,T125; held by the baseline: yes
+25 checks of the Super Grammar,"opening sign by place, bits",0.0998,0.0848,0.002,0.0997,0.0029,0.0014 (refitted),0.0003,T125; held by the baseline: yes
+25 checks of the Super Grammar,"closing sign by place, bits",0.0503,0.0512,0.0016,0.051,0.0024,0.0008 (refitted),0.0002,T125; held by the baseline: yes
+25 checks of the Super Grammar,line opens in the house of the line above,0.1945,0.1862,0.0068,0.3033,0.0091,0.2914 (his with A recipe),0.0106,T125; held by the baseline: yes
+25 checks of the Super Grammar,"after q, ch or sh: odds",4.1099,3.2467,0.4498,1.0336,0.1455,1.0342 (published),0.1001,T125; held by the baseline: yes
+25 checks of the Super Grammar,"after y, d or o: odds",1.8402,1.9655,0.1934,1.128,0.1137,1.0255 (refitted),0.1648,T125; held by the baseline: yes
+25 checks of the Super Grammar,paragraph opens tall (k t p f),0.8284,0.8167,0.0168,0.8179,0.0134,0.0902 (refitted),0.0126,T125; held by the baseline: yes
+25 checks of the Super Grammar,"paragraph start: t over k, less elsewhere",0.2704,0.2659,0.0317,0.2758,0.0311,0.0076 (his with A recipe),0.0722,T125; held by the baseline: yes
+25 checks of the Super Grammar,"paragraph start: p over f, less elsewhere",0.1976,0.039,0.0281,0.2102,0.0259,0.0201 (his with A recipe),0.0809,T125; held by the baseline: no
+25 checks of the Super Grammar,length rhythm (autocorrelation),0.1499,0.0718,0.0067,0.0353,0.0063,0.0001 (refitted),0.0059,T125; held by the baseline: no
+25 checks of the Super Grammar,rows held of 25,,19,,12,,6,,T125
+Greshko's 42 measures,"distance from the same pages, nine sections together (lower is nearer)",0.45 (one run against its own average),1.6946,0.1734,1.4716,0.1373,3.03 (refitted),0.1396,T126; half of the manuscript against the other 0.53
+Greshko's 42 measures,"distance, Herbal A",0.39 (runs against their average),2.1496,0.1622,1.4076,0.2355,2.81 (refitted),0.1298,T126
+Greshko's 42 measures,"distance, Herbal B",0.35 (runs against their average),1.6516,0.3816,1.6194,0.2921,2.58 (refitted),0.2077,T126
+Greshko's 42 measures,"distance, Astronomy",0.33 (runs against their average),2.7316,0.3352,2.8103,0.2153,2.80 (refitted),0.2483,T126
+Greshko's 42 measures,"distance, Text and marginalia",0.26 (runs against their average),2.735,0.5614,2.4879,0.259,3.08 (refitted),0.2661,T126
+Greshko's 42 measures,"distance, Zodiac",0.26 (runs against their average),2.9009,0.5119,3.4841,0.5162,3.18 (refitted),0.2543,T126
+Greshko's 42 measures,"distance, Baths",0.34 (runs against their average),2.5094,0.2994,1.6827,0.1823,4.92 (refitted),0.1331,T126
+Greshko's 42 measures,"distance, Rosettes",0.31 (runs against their average),2.0209,0.3953,1.8033,0.1487,3.21 (refitted),0.2002,T126
+Greshko's 42 measures,"distance, Pharmaceutical",0.32 (runs against their average),1.5582,0.1368,1.8406,0.1702,2.88 (A recipe),0.1753,T126
+Greshko's 42 measures,"distance, Stars",0.38 (runs against their average),2.105,0.1896,1.9666,0.1325,2.70 (refitted),0.152,T126
+nine kept-out sides,"entropy (bits a glyph, given the one before)",2.111,2.0574,0.0256,2.1169,0.0105,,,"t124_hold.log, 40 texts"
+nine kept-out sides,Zipf slope,0.8011,0.8041,0.0068,0.8092,0.0052,,,"t124_hold.log, 40 texts"
+nine kept-out sides,near repeats (share also in the line above),0.0614,0.0724,0.0058,0.062,0.005,,,"t124_hold.log, 40 texts"
+nine kept-out sides,length rhythm (autocorrelation of vord length),0.1382,0.0779,0.0194,0.0354,0.0174,,,"t124_hold.log, 40 texts"
+nine kept-out sides,line as a unit (place against first and last glyph),0.152,0.1165,0.0094,0.1181,0.0114,,,"t124_hold.log, 40 texts"
+nine kept-out sides,"CONNECT across a space, bits",0.179,0.128,0.011,0.065,0.009,,,t124_hold.log
+read-back,notes read back wrong,,0,,,,,,"T124: 240,102 notes in 20 books; 39,912 on the kept-out sides"
+size,table entries a section (largest),,412,,,,414,,Naibbe 414
+===== END baseline_v1/SCORECARD.csv =====
+
+===== BEGIN baseline_v1/SHA256SUMS.txt =====
+0f2220ee51325b8d4643f2dcc0caded27657b041714277c67c67c1a85ffe8a95  sim/build11/engine.js
+b01f2ccf28633844de358b45881f58b6883ca449de5ee61a12ef26b6ed5814ba  work/t122_astro_R4.json
+b5e6f319a73eaf1d261bd4d92314bf4bbe5f41d6aaa2622eaf869054f2cfcbe5  work/t122_baths_R4.json
+b92e1d5061da7b7d72f91ed46c932f766b79ee344ac753d04350ff0f335af92e  work/t122_herbalA_R4.json
+d89a4169528770f97c60fb838ad2bb0b3149119f46c47f23296d1fdc3f87a083  work/t122_herbalB_R4.json
+fe0e02dc6b0e42402cdc11ae01d34ea6de1361a79c51443d0ea44d949b716638  work/t122_pharma_R4.json
+0b7abd99058a2d5dcc87a825fc777cc6cd01b25fc80a6f6abac460da2aecfd3a  work/t122_rosettes_R4.json
+ea17f143f0ad56fa4bb146c0cd15edc653793729348f66fa5385a92a09f35f66  work/t122_stars_R4.json
+e3cfa3d08f5a2b5331d7fb05a488781bce7a2216814ff276360c888ac4d0b09a  work/t122_text_R4.json
+b71bb2334bd9191719ed184f11720b9f1ad6482001fb4e4e9e77996ea7452dea  work/t122_zodiac_R4.json
+b30a0f42c748f10187bd84ac41091fceb77bbd037cc5267da962c6967d90b12c  work/t122hold_baths.json
+ebfea8e16fa447ace8c7fe4d5bf541d5e83c1850f28e7bf83e45d477240fd489  work/t122hold_herbalA.json
+0686dfb63647245a4a8ef2e0546dedfd8904d611a13420471b3f2b51a980778a  work/t122hold_herbalB.json
+2dd5364bf70d1b5440085c368b57809b4cf2d371e98a821a5e764fce7dc5718c  work/t122hold_rosettes.json
+cf02a3a28304b54e505da15dfb96d85ed2b806e009c9c70c6c4b5394f1f1db5b  sim/test/t124_books.js
+cc6d814a5fa648456ff0b4b92ff3d2d98bb13a07d1915068dfcd967d59fb1e17  sim/test/t122.js
+77c251b29f520e80b3a6eff1671dab46f5a0316b5a644ad1b572a30b670e8abf  sim/test/t124_rules.js
+f33121f4f59e970625b829193690ec79cb7f84ff23eaa60da639483780c78824  sim/test/t121_ms.json
+fb3efe1052586e3b2fe1a48e9d3e2992497b108908e1e902f59cb6a6aef5ed04  scripts/t126_score.py
+fafcc4c438ff8010da53f5860de2c5735cd9e776692c6c1b066717e7e4550a3e  scripts/t122_tables.py
+7c0777354820d04cdfd480464f273d063ec384ccfdbc2307118246e33ca3eabc  scripts/t119_tables.py
+a44572fd34e7cdd996962aca6220bef8563b93574806d659a1e5ca43aea69575  baseline_v1/settings.json
+e4114c25651f75cce57978f37f3501218d9a3d08120cdeb8e624b14562337a89  baseline_v1/RULES_FOR_THE_SCRIBE.md
+76183dee0c080f53595dcd095cd27d249f9167c0bb2dfc562c97f88ab46d462b  baseline_v1/SCORECARD.csv
+9668149f8929b3a42a1c8280a44307270428026c4c05f91e3b8a2c155405abda  baseline_v1/check_baseline.py
+64d4a193f2f74af90c1fa561b5c216fb61a97595ecc475ad520544457066aa62  baseline_v1/reproduce.sh
+d14db02acaf11a840203972ebb10f5c78062283a2b116f61e5bedb9b4ea925b3  baseline_v1/BASELINE.md
+===== END baseline_v1/SHA256SUMS.txt =====
+
+===== BEGIN baseline_v1/check_baseline.py =====
+"""Compare a fresh run of the baseline with SCORECARD.csv. Run after reproduce.sh; prints every 25-check value and the five figures, and SAME or DIFFERENT."""
+import csv,json,sys,os
+R=sys.argv[1]; H=os.path.dirname(os.path.abspath(__file__)); S=list(csv.reader(open(R+'/sim/test/T124_rule_check.csv'))); hd=S[0]; i=hd.index('S')
+card={r[1]:r for r in csv.reader(open(H+'/SCORECARD.csv')) if r[0]=='25 checks of the Super Grammar'}; bad=0
+for r in S[1:]:
+    k=r[0].strip('"'); a=float(r[i]); b=float(card[k][3]); ok=abs(a-b)<6e-5; bad+=not ok; print(f"{k:50s} now {a:.4f} card {b:.4f} {'SAME' if ok else 'DIFFERENT'}")
+f=json.load(open(R+'/five.json')); card5=[r for r in csv.reader(open(H+'/SCORECARD.csv')) if r[0]=='five figures, whole book']
+for (m,s),r in zip(f,card5): ok=abs(m-float(r[3]))<6e-5; bad+=not ok; print(f"{r[1]:50s} now {m:.4f} card {float(r[3]):.4f} {'SAME' if ok else 'DIFFERENT'}")
+print('ALL SAME' if not bad else f'{bad} DIFFERENT')
+===== END baseline_v1/check_baseline.py =====
+
+===== BEGIN baseline_v1/reproduce.sh =====
+#!/bin/bash
+# Rebuild the baseline's 20 books from the frozen files and check them against SCORECARD.csv.   bash reproduce.sh EMPTY_FOLDER
+set -e; [ -n "$1" ] || { echo "usage: bash reproduce.sh EMPTY_FOLDER"; exit 1; }
+H="$(cd "$(dirname "$0")" && pwd)"; bash "$H/../restore.sh" "$1"; R="$(cd "$1" && pwd)"; cd "$R/sim/test"
+node t124_books.js 20 S; node t124_rules.js t124_books.json > /dev/null
+node -e "const fs=require('fs');eval(fs.readFileSync('$R/sim/build11/engine.js','utf8')+';globalThis.E={five,rng}');const ok=w=>/^[a-wyz]+\$/.test(w),cl=P=>P.map(p=>p.map(l=>l.filter(ok))),m=x=>x.reduce((a,b)=>a+b,0)/x.length,s=x=>Math.sqrt(x.reduce((a,b)=>a+(b-m(x))**2,0)/(x.length-1));const v=JSON.parse(fs.readFileSync('t124_books.json')).S.map((P,i)=>E.five(cl(P),E.rng(i)).v);fs.writeFileSync('$R/five.json',JSON.stringify(v[0].map((_,j)=>[m(v.map(x=>x[j])),s(v.map(x=>x[j]))])))"
+python3 "$H/check_baseline.py" "$R"
+===== END baseline_v1/reproduce.sh =====
+
+===== BEGIN baseline_v1/settings.json =====
+{
+ "engine": "sim/build11/engine.js",
+ "rules": {
+  "own": 1,
+  "above": 1,
+  "ownf": 1,
+  "same": 1,
+  "close": 1,
+  "place": 1,
+  "end": 1,
+  "house": 1,
+  "ends": 1,
+  "last": 0,
+  "join": 2,
+  "bare2": 1,
+  "wheel": 1,
+  "back": 0,
+  "seekq": 0
+ },
+ "tables": "work/t122_<section>_R4.json",
+ "kept_out_tables": "work/t122hold_<section>.json",
+ "sections": [
+  "herbalA",
+  "herbalB",
+  "astro",
+  "text",
+  "zodiac",
+  "baths",
+  "rosettes",
+  "pharma",
+  "stars"
+ ],
+ "texts_scored": "20 books, seeds 4000-4019 (sim/test/t124_books.js, arm S)"
+}
+===== END baseline_v1/settings.json =====

@@ -1,0 +1,533 @@
+The joined card (T145) and the joined card with a die (T146, DROPPED): code. Design half only, nothing frozen. Results are in the log.
+
+Files (15), each between its own BEGIN and END line, with the SHA-256 of the file as on GitHub:
+  ace36aa65a0be7a500b53048ae79ddf0947968a0f15fbedb8c93373736b9d859  joined_T145/h01_forms.py
+  a68819c37f83f32bbcfada9ded398b016c649508c3f512edd3782634ca057509  joined_T145/h02_try.py
+  3b0ebe0cdcef33fc39f5bddf6729d246c3d2491aeca52e1f351b313abb00e399  joined_T145/h03_where.py
+  a713488d6205aceec1b4aa3c5dff15d3483c0a6cee4397d4d868f02ef7f4aba4  joined_T145/h04_card.py
+  07121ee112b8e44d148ced3dfd4e0d2963513060617f66268c943d3a522e92ca  joined_T145/h05_more.py
+  a6bbb7b8103f3dda312a6d740cfbb0f238e9476f03eb927b9365ba9bd079f91f  joined_T145/h06_read.py
+  2c5d4acbeaf9f853c633b3a19d1a259c43110ba6e4d84185e3e755c8d78c4aed  joined_T145/h07_dice.py
+  d11d78ddf34bfbe97621e3bc16a2d02f79e743b7a8d1e8d8055bfc7fdb3ba2d5  joined_T145/h08_sec.py
+  e74bd08997b54a105d3060e0b780c688fd5205f6b9f5691de640779eae1a9653  joined_T145/h09_why.py
+  643435b64bbda97445b3736a584cf949b32543bed81dfec24f0e51e491434df3  joined_T145/h25.js
+  b200f4f6cee640504a9676dd96b8247832177c1ee9e47e7a4ce8c37b4e18385f  joined_T145/kp2.py
+  9cd3e1e6e144341a005dc23fa549c4321f3ed7d5500851f733cac25ba06a26d5  joined_T145/kp3.py
+  ff364f3572d1181301069b76abef2270d6adb4ea62c12343aba9fdbeceb51988  joined_T145/kp4.py
+  086c03961271b9a9dc2425d069bd762eb6eac07108d6ae019d9dee0d0e046fca  joined_T145/kp5.py
+  14f6fda99a95181173947e1aed4ff41eefe209da62002b47fbdc7b9f5331e202  joined_T145/kp6.py
+
+===== BEGIN joined_T145/h01_forms.py =====
+"""T145: which form of the front does each place take? half 0 only. Families: k (k ok qok yk lk olk...), t, ch, sh, bare/d"""
+import sys,collections,re; sys.path.insert(0,'/home/claude/gen2/scripts'); from g12_dev import MS,H,F; from g02_look import cut
+C=collections.Counter; T=collections.defaultdict(C); cl=lambda c:'y' if c=='y' else 'nlr' if c in 'nlr' else 'os' 
+for i in H[0]:
+    for y,l in enumerate(MS[i]):
+        for j,w in enumerate(l):
+            f,e=cut(w); m=re.match('(.*?)(kch|tch|ckh|cth|k|t|ch|sh)$',f)
+            fam=m[2] if m else 'none'; op=m[1] if m else f
+            pl=('para' if F.SIDES[i]['para'][y] else 'line') if j==0 else 'after '+cl(l[j-1][-1])
+            T[{'kch':'k','tch':'t'}.get(fam,fam),pl][op or '-']+=1; T['ALL',pl][{'none':'none'}.get(fam,fam)]+=1
+for fam in('k','t','ch','sh','none','ALL'):
+    for pl in('line','after y','after nlr','after os'):
+        c=T[fam,pl]; n=sum(c.values()); print(f'{fam:5s}{pl:10s}{n:5d}',' '.join(f'{a}:{100*v/n:.0f}' for a,v in c.most_common(9)))
+===== END joined_T145/h01_forms.py =====
+
+===== BEGIN joined_T145/h02_try.py =====
+from g30_book import *; import kp2, g42, g12_dev as V, numpy as np, json, sys
+LANG=dict(herbalA='A',pharma='A',herbalB='B',baths='B',stars='B',rosettes='B',astro='all',zodiac='all',text='all')
+def book2(st,sh,seed,sw={},cap=7,pick=None):
+    R=random.Random(seed); ct=C(); at={}; pages=[]
+    for i,S in enumerate(F.SIDES):
+        s=SEC[i]
+        if pick is not None and i not in pick: pages.append([[] for _ in S['para']]); continue
+        v=st[s]; at.setdefault(s,R.randrange(len(v)))
+        def feed():
+            while True: x=v[at[s]%len(v)]; at[s]+=1; yield x
+        pages.append(kp2.write_side2(feed(),sh[s],S['para'],kp.WD['free'][i],ct,sw,cap))
+    return pages,ct
+if __name__=='__main__':
+    st=sources(); one={s:Sheet(v) for s,v in st.items()}; two={s:Sheet(v,LANG[s]) for s,v in st.items()}; h=V.H[0]
+    A={'K&P v1 (as frozen)':lambda i:book(st,one,60+i,pick=h),'form by place':lambda i:book2(st,one,60+i,{},pick=h),'form + lone not after y':lambda i:book2(st,one,60+i,dict(lone=1),pick=h),'form, two cards':lambda i:book2(st,two,60+i,{},pick=h),'form + lone, two cards':lambda i:book2(st,two,60+i,dict(lone=1),pick=h),'form + lone, cap 8':lambda i:book2(st,one,60+i,dict(lone=1),cap=8,pick=h)}
+    B={k:[f(i) for i in range(4)] for k,f in A.items()}; a=json.load(open(F.B+'work/t134_books.json'))['S'][:4]; Rr=g42.raw(dict({k:[b[0] for b in v] for k,v in B.items()},ms=[V.MS]*6,**{'Baseline v1':a}),'h02',h); T=Rr['ms'].mean(0); D=g42.dist(Rr,T); json.dump({k:[[p for i,p in enumerate(b[0]) if i in h] for b in v] for k,v in B.items()}|{'Baseline v1':[[p for i,p in enumerate(b) if i in h] for b in a]},open('/home/claude/gen2/work/h02.json','w')); json.dump(sorted(h),open('/home/claude/gen2/work/half0.json','w'))
+    for k in list(B)+['Baseline v1']:
+        bs=[b[0] for b in B[k]] if k in B else a; d=np.mean([V.dev(b)[1] for b in bs[:2]],0); g=Rr[k].mean(0)-T; print(f"{k:26s} 42: {D[k].mean():.2f} ({D[k].std(ddof=1):.2f})  16: {np.minimum(abs(d),10).mean():.2f}",'|',' '.join(f'{g42.K[j]}{g[j]:+.1f}' for j in np.argsort(-abs(g))[:6]))
+    print(' / '.join(' '.join(l) for l in B['form + lone not after y'][0][0][sorted(h)[10]][:5]))
+===== END joined_T145/h02_try.py =====
+
+===== BEGIN joined_T145/h03_where.py =====
+"""T145: what holds it back? (a) spelled words left out; (b) free vords mixed in: real vords dealt by place put in at a share, the best any padding could do"""
+from h02_try import *; import kp
+if __name__=='__main__':
+    st=sources(); one={s:Sheet(v) for s,v in st.items()}; h=V.H[0]; sw=dict(lone=1)
+    def nospell(i):
+        s=kp2.SPELL; kp2.SPELL=(); r=book2(st,one,60+i,sw,pick=h); kp2.SPELL=s; return r
+    bp=json.load(open(F.B+'work/t134_books.json'))['byplace']
+    pool={}
+    for b in bp[:6]:
+        for i in h:
+            for y,l in enumerate(b[i]):
+                for j,w in enumerate(l): pool.setdefault((SEC[i],'P' if j==0 and F.SIDES[i]['para'][y] else 'L' if j==0 else 'E' if j==len(l)-1 else kp2.place(l[j-1],False,False)),[]).append(w)
+    def mix(q): 
+        def f(i):
+            b=book2(st,one,60+i,sw,pick=h)[0]; R=random.Random(i); o=[]
+            for k,p in enumerate(b):
+                P=[]
+                for y,l in enumerate(p):
+                    t=[]
+                    for j,w in enumerate(l):
+                        if R.random()<q: w=R.choice(pool[SEC[k],'P' if j==0 and F.SIDES[k]['para'][y] else 'L' if j==0 else 'E' if j==len(l)-1 else kp2.place(t[-1],False,False)])
+                        t.append(w)
+                    P.append(t)
+                o.append(P)
+            return o,C()
+        return f
+    A={'joined':lambda i:book2(st,one,60+i,sw,pick=h),'no spelled words':nospell}|{f'{int(100*q)}% free vords':mix(q) for q in(.15,.33,.5,.67,.85,1.)}
+    B={k:[f(i) for i in range(3)] for k,f in A.items()}; Rr=g42.raw(dict({k:[b[0] for b in v] for k,v in B.items()},ms=[V.MS]*6),'h03',h); T=Rr['ms'].mean(0); D=g42.dist(Rr,T); json.dump({k:[[p for i,p in enumerate(b[0]) if i in h] for b in v] for k,v in B.items()},open('/home/claude/gen2/work/h03.json','w'))
+    for k in B:
+        d=np.mean([V.dev(b[0])[1] for b in B[k][:2]],0); g=Rr[k].mean(0)-T; print(f"{k:20s} 42: {D[k].mean():.2f} ({D[k].std(ddof=1):.2f})  16: {np.minimum(abs(d),10).mean():.2f}",'|',' '.join(f'{g42.K[j]}{g[j]:+.1f}' for j in np.argsort(-abs(g))[:5]))
+===== END joined_T145/h03_where.py =====
+
+===== BEGIN joined_T145/h04_card.py =====
+from h02_try import *; import kp3
+def book3(st,sh,card,seed,pick=None):
+    R=random.Random(seed); ct=C(); at={}; pages=[]
+    for i,S in enumerate(F.SIDES):
+        s=SEC[i]
+        if pick is not None and i not in pick: pages.append([[] for _ in S['para']]); continue
+        v=st[s]; at.setdefault(s,R.randrange(len(v)))
+        def feed():
+            while True: x=v[at[s]%len(v)]; at[s]+=1; yield x
+        pages.append(kp3.write_side3(feed(),sh[s],card[s] if isinstance(card,dict) else card,S['para'],kp.WD['free'][i],ct))
+    return pages,ct
+LA=dict(A=('Herbal A','Pharmaceutical'),B=('Herbal B','Baths','Stars','Rosettes'))
+if __name__=='__main__':
+    st=sources(); sh={s:kp3.number(Sheet(v)) for s,v in st.items()}; h=V.H[0]; O={'all':kp3.orders(h),'A':kp3.orders(h,secs=LA['A']),'B':kp3.orders(h,secs=LA['B'])}
+    c1={n:kp3.Card(sh,st,*O['all'],n) for n in(25,32,40,50)}; two={s:(lambda k:kp3.Card(sh,st,*O[k],40))(LANG[s]) for s in sh}
+    print('rows',len(c1[40].rows),[('/'.join(m),{p:c1[40].R[p][i] for p in 'PLyno'}) for i,m in enumerate(c1[40].rows[:14])]); print({k:v for k,v in c1[40].E.items()})
+    A={'joined, first form':lambda i:book2(st,sh,60+i,dict(lone=1),pick=h)}|{f'one card, {n} rows':(lambda n:lambda i:book3(st,sh,c1[n],60+i,h))(n) for n in c1}|{'two cards, 40 rows':lambda i:book3(st,sh,two,60+i,h)}
+    B={k:[f(i) for i in range(3)] for k,f in A.items()}; a=json.load(open(F.B+'work/t134_books.json'))['S'][:3]; Rr=g42.raw(dict({k:[b[0] for b in v] for k,v in B.items()},ms=[V.MS]*6,**{'Baseline v1':a}),'h04',h); T=Rr['ms'].mean(0); D=g42.dist(Rr,T); json.dump({k:[[p for i,p in enumerate(b[0]) if i in h] for b in v] for k,v in B.items()},open('/home/claude/gen2/work/h04.json','w'))
+    for k in list(B)+['Baseline v1']:
+        bs=[b[0] for b in B[k]] if k in B else a; d=np.mean([V.dev(b)[1] for b in bs[:2]],0); g=Rr[k].mean(0)-T; p=V.plain(bs[0]); print(f"{k:22s} 42: {D[k].mean():.2f} ({D[k].std(ddof=1):.2f})  16: {np.minimum(abs(d),10).mean():.2f} types {p['types']} once {p['once']} len {p['length']}",'|',' '.join(f'{g42.K[j]}{g[j]:+.1f}' for j in np.argsort(-abs(g))[:6]),dict(B[k][0][1]) if k=='one card, 40 rows' else '')
+    print(' / '.join(' '.join(l) for l in B['one card, 40 rows'][0][0][sorted(h)[10]][:5]))
+===== END joined_T145/h04_card.py =====
+
+===== BEGIN joined_T145/h05_more.py =====
+from h02_try import *; import kp4
+def book4(st,Y,seed,pick=None):
+    R=random.Random(seed); ct=C(); at={}; pages=[]
+    for i,S in enumerate(F.SIDES):
+        s=SEC[i]
+        if pick is not None and i not in pick: pages.append([[] for _ in S['para']]); continue
+        v=st[s]; at.setdefault(s,R.randrange(len(v)))
+        def feed():
+            while True: x=v[at[s]%len(v)]; at[s]+=1; yield x
+        pages.append(kp4.write4(feed(),s,Y[s] if isinstance(Y,dict) else Y,S['para'],kp.WD['free'][i],ct))
+    return pages,ct
+LA=dict(A=('Herbal A','Pharmaceutical'),B=('Herbal B','Baths','Stars','Rosettes'))
+if __name__=='__main__':
+    st=sources(); h=V.H[0]; mk=lambda **k:kp4.Sys(st,h,**k)
+    Ys={'36 rows, 18 endings':mk(rows=36,ne=18,places=18),'36 rows, 36 endings':mk(rows=36,ne=36,places=36),'36 rows, 54 endings':mk(rows=36,ne=54,places=54),'50 rows, 54 endings':mk(rows=50,ne=54,places=54),'28 rows, 54 endings':mk(rows=28,ne=54,places=54)}
+    t={k:kp4.Sys(st,h,rows=36,ne=54,places=54,secs=LA.get(k)) for k in('A','B','all')}; Ys['two cards, 36 rows, 54']={s:t[LANG[s]] for s in st}
+    B={k:[book4(st,Y,60+i,h) for i in range(3)] for k,Y in Ys.items()}; a=json.load(open(F.B+'work/t134_books.json'))['S'][:3]; Rr=g42.raw(dict({k:[b[0] for b in v] for k,v in B.items()},ms=[V.MS]*6,**{'Baseline v1':a}),'h05',h); T=Rr['ms'].mean(0); D=g42.dist(Rr,T); json.dump({k:[[p for i,p in enumerate(b[0]) if i in h] for b in v] for k,v in B.items()},open('/home/claude/gen2/work/h05.json','w'))
+    for k in list(B)+['Baseline v1']:
+        bs=[b[0] for b in B[k]] if k in B else a; d=np.mean([V.dev(b)[1] for b in bs[:2]],0); g=Rr[k].mean(0)-T; p=V.plain(bs[0]); print(f"{k:24s} 42: {D[k].mean():.2f} ({D[k].std(ddof=1):.2f})  16: {np.minimum(abs(d),10).mean():.2f} types {p['types']} once {p['once']} len {p['length']} He {p['Hend']}",'|',' '.join(f'{g42.K[j]}{g[j]:+.1f}' for j in np.argsort(-abs(g))[:6]),dict(B[k][0][1]) if k=='36 rows, 54 endings' else '')
+    Y=Ys['36 rows, 54 endings']; print(len(Y.rh),list(Y.rh)[:12],{k:len(v) for k,v in Y.E.items()}); print(' / '.join(' '.join(l) for l in B['36 rows, 54 endings'][0][0][sorted(h)[10]][:5]))
+===== END joined_T145/h05_more.py =====
+
+===== BEGIN joined_T145/h06_read.py =====
+"""T145: does the one card read back? and what does it cost the scribe? 36 rows, 36 endings, half 0"""
+from h05_more import *; from kp3 import shp,place
+st=sources(); Y=kp4.Sys(st,V.H[0],rows=36,ne=36,places=36); good=bad=0; ex=C(); inv={p:{f:i for i,f in enumerate(Y.R[p][:len(Y.rows)])} for p in Y.R}; steps=C(); nv=0
+for i in sorted(V.H[0]):
+    s=SEC[i]; v=st[s]; a=random.Random(i).randrange(len(v)); fed=[]
+    def feed():
+        k=a
+        while True: x=v[k%len(v)]; k+=1; yield x
+    para=F.SIDES[i]['para']; out=kp4.write4(feed(),s,Y,para,kp.WD['free'][i],C()); want=Y.mean(feed(),s)
+    for y,l in enumerate(out):
+        for j,w in enumerate(l):
+            m,k,rel=next(want); m=m if m in Y.ix else (m[0],m[1],''); pl=place(l[j-1] if j else '',j==0,para[y]); w2=re.sub('m$','r',w) if j==len(l)-1 and w[-1]=='m' else w; prev=l[j-1] if j else ''
+            c=[(Y.rows[inv[pl][w2[:q]]],Y.E[shp(w2[:q])].index(w2[q:])) for q in range(len(w2)) if w2[:q] in inv[pl] and w2[q:] in Y.E[shp(w2[:q])]]
+            ok=len(c)==1 and c[0]==(m,k); good+=ok; bad+=not ok; nv+=1
+            if not ok: ex[(w2,len(c))]+=1
+            steps['decisions']+=2+(rel!='')+(m[0] in 'KA'); steps['lookups']+=2+(m[0]=='K'); steps['spelled']+=m[0]=='S'; steps['decisions']+=2*(m[0]=='S')
+print('vords',nv,'read back right',good,'wrong or two ways',bad,ex.most_common(8)); print({k:round(100*v/nv) for k,v in steps.items()}); print('card entries: fronts',len(Y.rows)*5,'endings',36*4,'words',sum(len(x) for x in Y.W['stars'].values()),'finer rhymes',len(Y.rh)); C2=[(m,[Y.R[p][i] for p in 'Lyno']) for i,m in enumerate(Y.rows[:8])]; [print(x) for x in C2]
+===== END joined_T145/h06_read.py =====
+
+===== BEGIN joined_T145/h07_dice.py =====
+from h02_try import *; import kp5
+def book5(st,Y,seed,pick=None):
+    R=random.Random(seed); ct=C(); at={}; pages=[]
+    for i,S in enumerate(F.SIDES):
+        s=SEC[i]
+        if pick is not None and i not in pick: pages.append([[] for _ in S['para']]); continue
+        v=st[s]; at.setdefault(s,R.randrange(len(v)))
+        def feed():
+            while True: x=v[at[s]%len(v)]; at[s]+=1; yield x
+        pages.append(kp5.write5(feed(),s,Y[s] if isinstance(Y,dict) else Y,S['para'],kp.WD['free'][i],ct,R))
+    return pages,ct
+LA=dict(A=('Herbal A','Pharmaceutical'),B=('Herbal B','Baths','Stars','Rosettes'))
+def panel5(tag,Ys,nb=3,extra=None,h=0):
+    st=sources(); P=V.H[h]; B={k:[book5(st,Y,60+i,P) for i in range(nb)] for k,Y in Ys.items()}; a=json.load(open(F.B+'work/t134_books.json'))['S'][:3]; Rr=g42.raw(dict({k:[b[0] for b in v] for k,v in B.items()},ms=[V.MS]*6,**{'Baseline v1':a}),tag,P); T=Rr['ms'].mean(0); D=g42.dist(Rr,T); json.dump({k:[[p for i,p in enumerate(b[0]) if i in P] for b in v] for k,v in B.items()},open(f'/home/claude/gen2/work/{tag}.json','w'))
+    for k in list(B)+['Baseline v1']:
+        bs=[b[0] for b in B[k]] if k in B else a; d=np.mean([V.dev(b,h)[1] for b in bs[:2]],0); g=Rr[k].mean(0)-T; p=V.plain(bs[0],h); print(f"{k:26s} 42: {D[k].mean():.2f} ({D[k].std(ddof=1):.2f})  16: {np.minimum(abs(d),10).mean():.2f} types {p['types']} once {p['once']} len {p['length']} Hf {p['Hfront']} He {p['Hend']}",'|',' '.join(f'{g42.K[j]}{g[j]:+.1f}' for j in np.argsort(-abs(g))[:5]))
+    return B
+if __name__=='__main__':
+    st=sources(); h=V.H[0]; t={k:kp5.Dice(st,h,secs=LA.get(k),cells=0) for k in('A','B','all')}; t6={k:kp5.Dice(st,h,secs=LA.get(k),cells=6) for k in('A','B','all')}
+    B=panel5('h07',{'ceiling, one card':t['all'],'ceiling, cards A and B':{s:t[LANG[s]] for s in st},'six cells, one card':t6['all'],'six cells, cards A and B':{s:t6[LANG[s]] for s in st},'six cells, 28 rows, A B':{s:kp5.Dice(st,h,secs=LA.get(LANG[s]),cells=6,rows=28) for s in ('herbalA','herbalB','astro')} and {s:q for s in st for q in [{'A':0}] and [kp5.Dice(st,h,secs=LA.get(LANG[s]),cells=6,rows=28)]}})
+    print(' / '.join(' '.join(l) for l in B['six cells, cards A and B'][0][0][sorted(h)[10]][:5]))
+===== END joined_T145/h07_dice.py =====
+
+===== BEGIN joined_T145/h08_sec.py =====
+from h07_dice import *; import kp6, pickle, sys
+st=sources(); h=V.H[0]
+if __name__=='__main__':
+    mk=lambda **k:{s:kp6.Sec(s,st,h,**k) for s in st}
+    Ys={'true shares, by section':mk(cells=0),'six cells, by section':mk(cells=6),'six cells, 24 rows 24 places':mk(cells=6,rows=26,places=24),'six cells, 50 rows 54 places':mk(cells=6,rows=50,places=54)}
+    B=panel5('h08',Ys); pickle.dump(Ys,open('/home/claude/gen2/work/h08_cards.pkl','wb'))
+    Y=Ys['six cells, by section']['herbalA']; [print(m,{p:Y.F[p][m] for p in 'Lyn'}) for m in Y.rows[:5]]; print({i:Y.G['bare'][i] for i in range(6)}); print(' / '.join(' '.join(l) for l in B['six cells, by section'][0][0][sorted(h)[10]][:5]))
+===== END joined_T145/h08_sec.py =====
+
+===== BEGIN joined_T145/h09_why.py =====
+"""T146 diagnostic: no word carried; same writer, same half-0 counts by section and place. What does front/ending dependence cost?"""
+from h07_dice import *; import kp6
+h=V.H[0]
+def counts():
+    P=collections.defaultdict(C); E1=collections.defaultdict(C); E2=collections.defaultdict(C); W_=collections.defaultdict(C)
+    for i in h:
+        s=SEC[i]
+        for y,l in enumerate(V.MS[i]):
+            for j,w in enumerate(l):
+                f,e=kp6.cut(w)
+                if not e: continue
+                pl=kp6.place(l[j-1] if j else '',j==0,F.SIDES[i]['para'][y]); e=re.sub('m$','r',e) ; P[s,pl][f]+=1; E1[s,kp6.shp(f)][e]+=1; E2[s,f][e]+=1; W_[s,pl][(f,e)]+=1
+    return P,E1,E2,W_
+import re; P,E1,E2,W_=counts(); alls={}
+def dr(c,R): return R.choices(list(c),weights=list(c.values()))[0]
+def free(mode,seed):
+    R=random.Random(seed); pages=[]
+    for i,S in enumerate(F.SIDES):
+        s=SEC[i]
+        if i not in h: pages.append([[] for _ in S['para']]); continue
+        out=[]
+        for y,pa in enumerate(S['para']):
+            o=[]; x=0.
+            while True:
+                pl=kp6.place(o[-1] if o else '',not o,pa); c=P[s,pl] or P[s,'o']
+                if mode=='whole': f,e=dr(W_[s,pl] or W_[s,'o'],R)
+                else: f=dr(c,R); e=dr(E1[s,kp6.shp(f)] if mode=='shape' else E2[s,f],R)
+                t=f+e; w=kp6.wd(t)+(kp6.SP if o else 0)
+                if x+w>kp.WD['free'][i][y] and o: break
+                o.append(t); x+=w
+            if len(o)>2 and o[-1][-2:] in('ar','or'): o[-1]=o[-1][:-1]+'m'
+            out.append(o)
+        pages.append(out)
+    return pages
+A={'free, ending by shape':'shape','free, ending by exact front':'exact','whole vords by place':'whole'}; B={k:[free(m,90+i) for i in range(3)] for k,m in A.items()}
+a=json.load(open(F.B+'work/t134_books.json'))['S'][:3]; Rr=g42.raw(dict(B,ms=[V.MS]*6,**{'Baseline v1':a}),'h09',h); T=Rr['ms'].mean(0); D=g42.dist(Rr,T); json.dump({k:[[p for i,p in enumerate(b) if i in h] for b in v] for k,v in B.items()},open('/home/claude/gen2/work/h09.json','w'))
+for k in list(B)+['Baseline v1']:
+    g=Rr[k].mean(0)-T; p=V.plain((B.get(k) or a)[0]); print(f"{k:28s} 42: {D[k].mean():.2f} ({D[k].std(ddof=1):.2f}) types {p['types']} once {p['once']} len {p['length']} Hf {p['Hfront']} He {p['Hend']} |",' '.join(f'{g42.K[j]}{g[j]:+.1f}' for j in np.argsort(-abs(g))[:7]))
+p=V.plain(V.MS); print('ms',p)
+===== END joined_T145/h09_why.py =====
+
+===== BEGIN joined_T145/h25.js =====
+// the 25 checks on some sides only: node h25.js ARMS.json SIDES.json
+const fs=require('fs'); const {rules,mean}=require('/home/claude/sim/test/t124_rules.js'); const T=JSON.parse(fs.readFileSync('/home/claude/sim/test/t121_ms.json')), I=JSON.parse(fs.readFileSync(process.argv[3]));
+const src=fs.readFileSync('/home/claude/sim/test/t125_score.js','utf8'); eval(src.split('\n').filter(l=>/^const (ONE|LINE|held)=/.test(l)).map(l=>l.replace(/^const /,'var ')).join('\n').replace(/, BAN=/,'; var BAN=').replace(/, NIL=/,'; var NIL=').replace(/, NEXT=/,'; var NEXT='));
+const lay=I.map(i=>T.lay[i]), M=rules(I.map(i=>T.pages[i]),lay,E.rng(1)), A=JSON.parse(fs.readFileSync(process.argv[2])), K=Object.keys(M).filter(k=>k[0]!=='_'), V={}, n={}; for(const a in A){V[a]=A[a].slice(0,3).map((P,i)=>rules(P,lay,E.rng(10+i)));n[a]=0}
+console.log('rule | manuscript | '+Object.keys(A).join(' | ')); for(const k of K) console.log(k.slice(0,46)+' | '+M[k].toFixed(3)+' | '+Object.keys(A).map(a=>{const v=mean(V[a].map(x=>x[k])),h=held(k,v,M[k]);n[a]+=h;return v.toFixed(3)+(h?' H':'')}).join(' | ')); console.log('HELD',JSON.stringify(n));
+===== END joined_T145/h25.js =====
+
+===== BEGIN joined_T145/kp2.py =====
+"""T145: the two joined. Word -> ending and kind (Kinds and Places v1); place -> which form of the front says 'nothing', 'and', 'in' (the idea of Baseline v1's rows by place). No dice."""
+import sys; sys.path.insert(0,'/home/claude/gen2/scripts'); import kp; from kp import *
+# place: P first of a paragraph, L first of a line, y after a vord ending in y, n after n l r (m), o after anything else. Order: no small word, and, in
+FORM={'k':dict(P=('','qo','o'),L=('qo','o',''),y=('qo','o',''),n=('o','qo',''),o=('o','','qo')),'t':dict(P=('','qo','o'),L=('','o','qo'),y=('o','qo',''),n=('o','qo',''),o=('o','','qo')),
+      'c':dict(P=('','',''),L=('d','',''),y=('','',''),n=('','',''),o=('','','')),'s':dict(P=('','',''),L=('','d','d'),y=('','',''),n=('','',''),o=('','',''))}
+REST={'of':'ol','for':'l','if':'y','not':'al','or':'or'}; IX={'':0,'and':1,'in':2}
+def fam(g): return g[0] if g[0] in 'kt' else 'c' if g[:2]=='ch' else 's' if g[:2]=='sh' else None
+def form(g,rel,pl,on=True):
+    f=fam(g)
+    if f is None: return {'of':'ol','if':'y','not':'al','or':'or'}.get(rel,'')
+    if rel in REST: return REST[rel]
+    if not on: return kp.HOOK['tall' if f in 'kt' else 'bench'].get(rel,'') if rel else ''
+    return FORM[f][pl][IX[rel]]
+def place(prev,first,para): return 'P' if first and para else 'L' if first else 'y' if prev[-1]=='y' else 'n' if prev[-1] in 'nlrm' else 'o'
+def units2(items,S,ct,sw):
+    """-> (kind, rel, [('w',sign,ending) or ('x',literal) or ('a',sign,ending,full?)])"""
+    said={}; named={}; last=None
+    for k,l,rel,num in items:
+        if (k,l)==last and k!='number': continue
+        last=(k,l); ct['decisions']+=1+(rel!='')
+        if k=='number': ct['numbers']+=1; ct['items']+=1; yield 'number',rel,[('x','sdy' if num==0 else ''.join('s'+FIG[x] for x in str(num)))]; continue
+        m=KIND.get(k); p=S.pl.get((m,l)) if m else None
+        if p is None:
+            if k not in SPELL: ct['dropped']+=1; continue
+            ct['items']+=1; ct['exceptions']+=1; ct['decisions']+=1
+            if l in named: ct['said again']+=1; yield 'spelled',rel,[('x',named[l])]; continue
+            u=spelled(l,S.P); u[0]=kp.HOOK['bench'].get(rel,'')+u[0]; ct['syllables']+=len(u); ct['decisions']+=2*len(u); named[l]=u[0]; yield 'spelled',rel,[('x',x) for x in u]; continue
+        g,e=p; ct['items']+=1; again=False
+        if e[0] in 'ao': ct['decisions']+=1; again=said.get(e)==p and rel!='not'
+        said[e]=p
+        if again: yield 'again',rel,[('a',g,e,rel)]
+        else: ct['lookups']+=1; yield k,rel,[('w',g,e,rel)]
+def vords2(items,S,ct,sw,cap):
+    """writing together; -> list of parts, only the first part takes a front by place"""
+    v=None; vk=None; ln=0
+    for k,rel,us in units2(items,S,ct,sw):
+        for j,t in enumerate(us):
+            plain=t[1] if t[0]=='x' else t[1]+t[2]
+            if v is not None and j==0 and rel=='' and k not in('spelled','again') and vk not in('spelled','again') and not(k==vk=='number') and ln_end!='o':
+                ct['decisions']+=1
+                if ln+n(plain)<=cap: v.append(('x',plain)); ln+=n(plain); ln_end=plain[-1]; vk=k; ct['written together']+=1; continue
+            if v is not None: yield v
+            v=[t]; vk=k; ln=n(plain); ln_end=plain[-1]
+    if v is not None: yield v
+def say(v,pl,prev,sw,ct=None):
+    t=v[0]; tail=''.join(x[1] for x in v[1:])
+    if t[0]=='x': return t[1]+tail
+    if t[0]=='a':
+        if not(sw.get('lone') and pl in('P','L','y')) and prev!=t[2]:
+            if ct is not None: ct['said again']+=1
+            return t[2]+tail
+        if ct is not None: ct['lookups']+=1
+    return form(t[1],t[3],pl,sw.get('form',True))+t[1]+t[2]+tail
+def write_side2(items,S,para,free,ct,sw={},cap=7):
+    out=[[] for _ in para]; y=0; x=0.; g=vords2(items,S,ct,sw,cap); v=None
+    while y<len(para):
+        if v is None:
+            v=next(g,None)
+            if v is None: break
+        o=out[y]; pl=place(o[-1] if o else '',not o,para[y]); t=say(v,pl,o[-1] if o else '',sw)
+        if para[y]: h=head(t,not o); t=h
+        w=wd(t)+(SP if o else 0)
+        if x+w<=free[y] or not o:
+            say(v,pl,o[-1] if o else '',sw,ct); ct['decisions']+=(1 if para[y] else 0)+(v[0][0]!='x' and fam(v[0][1]) is not None and sw.get('form',True)); ct['exceptions']+=bool(para[y] and t!=say(v,pl,o[-1] if o else '',sw)); o.append(t); x+=w; v=None; ct['vords']+=1; continue
+        ct['decisions']+=1
+        if len(o)>2 and o[-1][-2:] in('ar','or'): o[-1]=o[-1][:-1]+'m'; ct['exceptions']+=1
+        y+=1; x=0.
+    return out
+===== END joined_T145/kp2.py =====
+
+===== BEGIN joined_T145/kp3.py =====
+"""T145: ONE CARD. Row = what the front says (from the source), column = where the vord stands (from the manuscript, order only). Ending = place on the list, or rhyme, or figure. No dice, no padding."""
+import sys,re,collections,json; sys.path.insert(0,'/home/claude/gen2/scripts'); import kp; from kp import *; from g02_look import cut
+import g12_dev as V, t136_fair as F
+def place(prev,first,para): return 'P' if first and para else 'L' if first else 'y' if prev[-1]=='y' else 'n' if prev[-1] in 'nlrm' else 'o'
+shp=lambda f: 'bare' if f=='' else 'tall' if re.search('(k|t|p|f)h?$',f) or re.search('[ktpf]ch$|c[ktpf]h$',f) else 'bench' if re.search('[cs]h$',f) else 'd'
+GOODF=re.compile('^[a-z]*$')
+def orders(sides,nf=60,ne=18,secs=None):
+    """half 0 only: per place the fronts in order; per shape of front the endings in order"""
+    fr=collections.defaultdict(C); en=collections.defaultdict(C)
+    for i in sides:
+        if secs and F.SIDES[i]['section'] not in secs: continue
+        for y,l in enumerate(V.MS[i]):
+            for j,w in enumerate(l):
+                f,e=cut(w); pl=place(l[j-1] if j else '',j==0,F.SIDES[i]['para'][y])
+                if e: fr[pl][f]+=1
+                if e and f+e==w and cut(f+e)==(f,e): en[shp(f)][e]+=1
+    ends={s:[e for e,_ in c.most_common(200) if e[-1]!='m' and cut({'bare':'','tall':'k','bench':'ch','d':'d'}[s]+e)[1]==e][:ne] for s,c in en.items()}
+    tot=sum((fr[p] for p in fr),C()); R={}
+    for p in 'PLyno':
+        ok=lambda f: (p=='P' or not re.search('[pf]',f)) and cut(f+'aiin')==(f,'aiin') and cut(f+'y')==(f,'y') and cut(f+'ol')==(f,'ol')
+        o=[f for f,_ in fr[p].most_common() if ok(f)]; o+=[f for f,_ in tot.most_common() if ok(f) and f not in o]; R[p]=o[:nf]
+    return R,ends
+class Card:
+    def __init__(s,sheets,streams,R,E,n=40):
+        """rows: commonest meanings of the sources taken together"""
+        s.R=R; s.E=E; c=C(); s.n=n
+        for k,v in streams.items():
+            q=C(m[0] for m in meanings(v[:12000],sheets[k],None)); t=sum(q.values()); [c.update({a:b/t}) for a,b in q.items()]
+        rows=[m for m,_ in c.most_common()]; must=[('K',g,'') for g in('k','kch','t','tch','ch','chd','sh','shd','d')]+[('S',x) for x in CON]+[('A',),('N',)]
+        keep=[m for m in rows if m in must]+[m for m in rows if m not in must][:max(0,n-len(must))]; s.rows=sorted(keep,key=lambda m:-c[m]); s.ix={m:i for i,m in enumerate(s.rows)}; s.share=c
+def meanings(items,S,card):
+    """items -> (what the front says, place number, for 'said already' the full vord too)"""
+    said={}; named={}; last=None; n_=0
+    for k,l,rel,num in items:
+        if (k,l)==last and k!='number': continue
+        last=(k,l)
+        if k=='number':
+            for x in str(num): yield (('N',),int(x),None)
+            continue
+        m=KIND.get(k); p=S.no.get((m,l)) if m else None
+        if p is None:
+            if k not in SPELL: continue
+            sy=syllables(l)[:2]
+            if l in named: sy=sy[:1]
+            named[l]=1
+            for a,b,c in sy: yield (('S',con(a)),RHY.index(rhyme(b,c)),None)
+            continue
+        g,i=p
+        if said.get(i)==p and rel!='not': yield (('A',),i,None); continue
+        said[i]=p; yield (('K',g,rel),i,None)
+def number(S):
+    S.no={}
+    for m in S.words:
+        c=C()
+        for w,g,e in S.words[m]: S.no[m,w]=(g,c[g]); c[g]+=1
+    return S
+def write_side3(items,S,card,para,free,ct,fig=None):
+    out=[[] for _ in para]; y=0; x=0.; g=meanings(items,S,card); it=None
+    while y<len(para):
+        if it is None: it=next(g,None)
+        if it is None: break
+        m,i,_=it; o=out[y]; pl=place(o[-1] if o else '',not o,para[y])
+        if m not in card.ix: ct['small word lost']+=1; m=(m[0],m[1],'')
+        f=card.R[pl][card.ix[m]]; E_=card.E[shp(f)]; t=f+E_[i%len(E_)]
+        if o and t==o[-1]: ct['same twice']+=1
+        w=wd(t)+(SP if o else 0)
+        if x+w<=free[y] or not o: o.append(t); x+=w; it=None; ct['vords']+=1; ct[m[0]]+=1; continue
+        if len(o)>2 and o[-1][-2:] in('ar','or'): o[-1]=o[-1][:-1]+'m'
+        y+=1; x=0.
+    return out
+===== END joined_T145/kp3.py =====
+
+===== BEGIN joined_T145/kp4.py =====
+"""T145, third step: one card as kp3, but one page a kind with many endings, and finer rhymes ranked by how common they are. Card row = kind with small word, first sound, said already, number."""
+import kp3; from kp3 import *; import re
+VO=lambda v:'a' if v[0] in 'aäâ' and v[:2] not in('ai','ay','au') else 'i' if v[:2] in('ei','ai','ay','ie') or v[0] in 'iyî' else 'u' if v[0] in 'uüû' or v[:2] in('au','eu') else 'o' if v[0] in 'oöô' else 'e'
+CO=lambda c:'' if not c else 'n' if c[0] in 'nm' else 'r' if c[0]=='r' else 'l' if c[0]=='l' else 's' if c[0] in 'szS' else 'h' if c[0] in 'Xhf' else 't' if c[0] in 'td' else 'k'
+def fine(v,c): return VO(v)+CO(c)
+class Sys:
+    def __init__(s,streams,sides,rows=36,ne=36,places=54,secs=None,join=0):
+        s.R,s.E=orders(sides,nf=80,ne=ne,secs=secs); s.join=join; s.P={}; s.W={}
+        for k,v in streams.items():
+            c=collections.defaultdict(C); [c[KIND[x[0]]].update([x[1]]) for x in v if x[0] in KIND]; s.W[k]={m:[w for w,_ in c[m].most_common(places if m!='d' else 18)] for m in c}; s.P[k]={(m,w):i for m in c for i,w in enumerate(s.W[k][m])}
+        r=C()
+        for k,v in streams.items():
+            q=C(fine(b,c) for x in v[:9000] if x[0] in SPELL and (KIND.get(x[0]),x[1]) not in s.P[k] for a,b,c in syllables(x[1])[:2]); t=sum(q.values()) or 1; [r.update({a:b/t}) for a,b in q.items()]
+        s.rh={a:i for i,(a,_) in enumerate(r.most_common())}
+        c=C()
+        for k,v in streams.items():
+            q=C(m[0] for m in s.mean(v[:9000],k)); t=sum(q.values()); [c.update({a:b/t}) for a,b in q.items()]
+        must=[('K',g,'') for g in('k','t','ch','sh','d')]+[('S',x) for x in CON]+[('A',),('N',)]; keep=must+[m for m,_ in c.most_common() if m not in must][:max(0,rows-len(must))]; s.rows=sorted(keep,key=lambda m:-c[m]); s.ix={m:i for i,m in enumerate(s.rows)}
+    def mean(s,items,sec):
+        said={}; named={}; last=None
+        for k,l,rel,num in items:
+            if (k,l)==last and k!='number': continue
+            last=(k,l)
+            if k=='number':
+                for x in str(num): yield (('N',),int(x),rel)
+                continue
+            m=KIND.get(k); i=s.P[sec].get((m,l)) if m else None
+            if i is None:
+                if k not in SPELL: continue
+                sy=syllables(l)[:2]; sy=sy[:1] if l in named else sy; named[l]=1
+                for a,b,c in sy: yield (('S',con(a)),s.rh.get(fine(b,c),0),rel)
+                continue
+            if said.get(i)==(m,l) and rel!='not': yield (('A',),i,rel); continue
+            said[i]=(m,l); yield (('K',m,rel),i,rel)
+def write4(items,sec,Y,para,free,ct):
+    out=[[] for _ in para]; y=0; x=0.; g=Y.mean(items,sec); it=None; lk=None
+    while y<len(para):
+        if it is None: it=next(g,None)
+        if it is None: break
+        m,i,rel=it; o=out[y]; pl=place(o[-1] if o else '',not o,para[y])
+        if m not in Y.ix: ct['small word lost']+=1; m=(m[0],m[1],'')
+        f=Y.R[pl][Y.ix[m]]; E_=Y.E[shp(f)]; t=f+E_[i%len(E_)]; ct['ending shared']+=i>=len(E_)
+        w=wd(t)+(SP if o else 0)
+        if x+w<=free[y] or not o: o.append(t); x+=w; it=None; ct['vords']+=1; ct[m[0]]+=1; continue
+        if len(o)>2 and o[-1][-2:] in('ar','or'): o[-1]=o[-1][:-1]+'m'
+        y+=1; x=0.
+    return out
+===== END joined_T145/kp4.py =====
+
+===== BEGIN joined_T145/kp5.py =====
+"""T146: the joined card with a die. Row = what the front says, column = place; a box holds up to six cells of forms that mean the same. One throw a vord: light die -> front cell, dark die -> ending cell."""
+import kp4; from kp4 import *; import random
+def fill(target,forms,cells):
+    """target: meaning -> share wanted (source). forms: list of (form, share in the manuscript). Every form goes to one meaning only: the one with most still to fill. Every meaning gets at least one form."""
+    T=sum(target.values()); left={m:v/T for m,v in target.items()}; S=sum(v for _,v in forms) or 1; box={m:[] for m in target}; order=sorted(target,key=lambda m:-target[m]); fs=[(f,v/S) for f,v in forms]
+    for i,(f,v) in enumerate(fs):
+        empty=[m for m in order if not box[m]]
+        m=max(left,key=lambda m:left[m]) if len(fs)-i>len(empty) or not empty else empty[0]
+        if v==0 and not empty: break
+        if v==0: m=empty[0]
+        box[m].append((f,max(v,1e-5))); left[m]-=v
+    if cells:
+        for m in box:
+            b=sorted(box[m],key=lambda x:-x[1])[:cells]; t=sum(v for _,v in b); q=[max(1,round(cells*v/t)) for _,v in b]
+            while sum(q)>cells: j=max(range(len(q)),key=lambda j:q[j]-cells*b[j][1]/t if q[j]>1 else -9) if any(x>1 for x in q) else len(q)-1; q[j]-=1
+            q=[x for x in q]; 
+            while sum(q)<cells: j=max(range(len(q)),key=lambda j:cells*b[j][1]/t-q[j]); q[j]+=1
+            box[m]=[(f,n_) for (f,_),n_ in zip(b,q) if n_>0]
+    return box
+class Dice(Sys):
+    def __init__(s,streams,sides,rows=36,ne=36,places=36,secs=None,cells=6,nf=200,nend=200,rel=True):
+        super().__init__(streams,sides,rows=rows,ne=ne,places=places,secs=secs); s.cells=cells
+        fr=collections.defaultdict(C); en=collections.defaultdict(C)
+        for i in sides:
+            if secs and F.SIDES[i]['section'] not in secs: continue
+            for y,l in enumerate(V.MS[i]):
+                for j,w in enumerate(l):
+                    f,e=cut(w); pl=place(l[j-1] if j else '',j==0,F.SIDES[i]['para'][y])
+                    if e: fr[pl][f]+=1; en[shp(f)][re.sub('m$','r',e)]+=1
+        tot=sum((fr[p] for p in fr),C()); stable=lambda f:all(cut(f+x)==(f,x) for x in('aiin','y','ol','edy'))
+        cr=C(); ci=C()
+        for k,v in streams.items():
+            L=[(m if m in s.ix else (m[0],m[1],''),i) for m,i,_ in s.mean(v[:9000],k)]; n_=len(L) or 1
+            for m,i in L: cr[m]+=1/n_; ci[i]+=1/n_
+        s.F={}; s.G={}
+        for p in 'PLyno':
+            g=[(f,v) for f,v in fr[p].most_common() if stable(f) and (p=='P' or not re.search('[pf]',f))][:nf]; have={f for f,_ in g}; g+=[(f,0) for f,_ in tot.most_common() if f not in have and stable(f) and (p=='P' or not re.search('[pf]',f))][:80]; s.F[p]=fill({m:cr[m]+1e-6 for m in s.rows},g,cells)
+        base=dict(bare='',tall='k',bench='ch',d='d')
+        for h_ in('bare','tall','bench','d'):
+            g=[(e,v) for e,v in en[h_].most_common() if cut(base[h_]+e)[1]==e][:nend]; have={e for e,_ in g}; g+=[(e,0) for e in s.E[h_] if e not in have]; s.G[h_]=fill({i:ci[i]+1e-6 for i in range(max(ne,len(s.rh)))},g,cells)
+def pick(box,R): return R.choices([f for f,_ in box],weights=[v for _,v in box])[0]
+def write5(items,sec,Y,para,free,ct,R,nodouble=True):
+    out=[[] for _ in para]; y=0; x=0.; g=Y.mean(items,sec); it=None
+    while y<len(para):
+        if it is None: it=next(g,None); a,b=R.random(),R.random()
+        if it is None: break
+        m,i,rel=it; o=out[y]; pl=place(o[-1] if o else '',not o,para[y])
+        if m not in Y.ix: ct['small word lost']+=1; m=(m[0],m[1],'')
+        f=pick(Y.F[pl][m],R); e=pick(Y.G[shp(f)][i],R); t=f+e; w=wd(t)+(SP if o else 0)
+        if x+w<=free[y] or not o: o.append(t); x+=w; it=None; ct['vords']+=1; ct[m[0]]+=1; continue
+        if len(o)>2 and o[-1][-2:] in('ar','or'): o[-1]=o[-1][:-1]+'m'
+        y+=1; x=0.
+    return out
+===== END joined_T145/kp5.py =====
+
+===== BEGIN joined_T145/kp6.py =====
+"""T146 step 2: a card for each section; boxes of six cells; a form goes only where one cell is about its true share. One throw a vord (light die: front, dark die: ending)."""
+import kp5; from kp5 import *; import math
+def cellfill(target,forms,cells=6,must=()):
+    T=sum(target.values()); w={m:v/T/cells for m,v in target.items()}; free={m:cells for m in target}; box={m:[] for m in target}; S=sum(v for _,v in forms) or 1; fs=[(f,v/S) for f,v in forms if v>0]
+    for f,v in fs:
+        c=[(abs(math.log(k*w[m]/v)),-w[m],k,m) for m in free if free[m] for k in {max(1,min(free[m],round(v/w[m])))}]
+        if not c: break
+        d,_,k,m=min(c,key=lambda x:(round(x[0],1),x[1]))
+        if d>1.1: continue
+        box[m].append((f,k)); free[m]-=k
+    spare=[f for f,v in forms if not any(f==g for b in box.values() for g,_ in b)]
+    for m in sorted(target,key=lambda m:-target[m]):
+        if not box[m]: box[m].append((spare.pop(0),cells)); free[m]=0
+        while free[m]: # leftover cells go to the forms already in the box, in proportion
+            j=min(range(len(box[m])),key=lambda j:box[m][j][1]/max(1e-9,dict(fs).get(box[m][j][0],1e-9))); box[m][j]=(box[m][j][0],box[m][j][1]+1); free[m]-=1
+    return box
+class Sec(Sys):
+    """one section: its own word list, its own counts (half 0), its own boxes"""
+    def __init__(s,sec,st,sides,rows=36,places=36,cells=6,own=0.75):
+        super().__init__({sec:st[sec]},sides,rows=rows,ne=36,places=places); fr=collections.defaultdict(C); en=collections.defaultdict(C)
+        lang=[k for k,v in LA.items() if F_NAME(sec) in v]; same=LA[lang[0]] if lang else None
+        for i in sides:
+            S=F.SIDES[i]; wgt=1. if SEC_[i]==sec else (0.15 if same is None or S['section'] in same else 0.)
+            if not wgt: continue
+            for y,l in enumerate(V.MS[i]):
+                for j,w in enumerate(l):
+                    f,e=cut(w)
+                    if e: fr[place(l[j-1] if j else '',j==0,S['para'][y])][f]+=wgt; en[shp(f)][re.sub('m$','r',e)]+=wgt
+        L=[(m if m in s.ix else (m[0],m[1],''),i) for m,i,_ in s.mean(st[sec][:12000],sec)]; cr=C(m for m,_ in L); ci=C(i for _,i in L); stable=lambda f:all(cut(f+x)==(f,x) for x in('aiin','y','ol','edy')); base=dict(bare='',tall='k',bench='ch',d='d'); s.F={}; s.G={}
+        tot=sum(fr.values(),C())
+        for p in 'PLyno':
+            ok=lambda f:stable(f) and (p=='P' or not re.search('[pf]',f)); g=[(f,v) for f,v in fr[p].most_common() if ok(f)]; have={f for f,_ in g}; g+=[(f,0) for f,_ in tot.most_common() if f not in have and ok(f)]; g+=[(f,0) for f in s.R[p] if f not in {x for x,_ in g} and ok(f)]
+            t={m:cr[m]+.5 for m in s.rows}; s.F[p]=cellfill(t,g,cells) if cells else kp5.fill(t,g,0)
+        n=max([36,len(s.rh)]+[i+1 for i in ci])
+        for h_ in base:
+            g=[(e,v) for e,v in en[h_].most_common() if cut(base[h_]+e)[1]==e]; have={e for e,_ in g}; g+=[(e,0) for e in s.E[h_] if e not in have]; al=sum(en.values(),C()); have={e for e,_ in g}; g+=[(e,0) for e,_ in al.most_common() if e not in have and cut(base[h_]+e)[1]==e]
+            t={i:ci[i]+.5 for i in range(n)}; s.G[h_]=cellfill(t,g,cells) if cells else kp5.fill(t,g,0)
+LA=dict(A=('Herbal A','Pharmaceutical'),B=('Herbal B','Baths','Stars','Rosettes')); NM=dict(herbalA='Herbal A',herbalB='Herbal B',pharma='Pharmaceutical',baths='Baths',stars='Stars',rosettes='Rosettes')
+F_NAME=lambda k:NM.get(k,'')
+from g30_book import SEC as SEC_
+===== END joined_T145/kp6.py =====
