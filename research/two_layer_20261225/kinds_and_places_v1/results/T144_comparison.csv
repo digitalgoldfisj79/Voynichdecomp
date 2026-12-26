@@ -1,0 +1,8 @@
+system,42 measures: half chosen on (half 0),SD,42: held-out half (half 1),SD,42: whole book,SD,42: five sections,SD,25 checks held,dice throws per 100 vords,look-ups,decisions,exceptions,facts recovered of 89,facts invented,gives back
+Kinds and Places,2.68,0.14,2.76,0.15,2.68,0.12,2.72,0.16,7,0,59.3,332.7,29.3,19 (medium effort); 10 (low),9; 1,"notes: listed words, spelled names, numbers, some small words"
+Baseline v1,1.8,0.13,1.53,0.17,1.53,0.15,1.85,0.17,19,239.4,181.5,475.3,55.2,3,0,key words from a list of 60
+Naibbe published,3.35,0.12,3.3,0.15,3.28,0.16,3.48,0.21,5,,,,,,,the full plain text
+Naibbe A recipe,3.13,0.1,3.06,0.17,3.1,0.11,3.14,0.1,6,,,,,,,the full plain text
+Naibbe refitted,3.04,0.11,2.71,0.1,2.86,0.09,2.97,0.12,5,,,,,,,the full plain text
+real vords by place,1.65,0.13,1.41,0.16,1.47,0.13,1.46,0.12,12,,,,,,,nothing
+Quimpu,,,,,,,1.37,0.12,,,,,,,,nothing

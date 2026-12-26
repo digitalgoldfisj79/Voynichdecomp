@@ -1,0 +1,90 @@
+fact,type,text,Baseline v1,"Kinds and Places, medium effort","Kinds and Places, low effort"
+F167-1,E,gout (podagra) is the ailment,0,2,0
+F167-2,E,rechbrede (plantain) is an ingredient,0,0,0
+F167-3,E,marsh-mallow roots are an ingredient,0,0,0
+F167-4,E,long hollow-wort (hoylwurtzel) is an ingredient,0,0,0
+F167-5,Q,these are taken in equal amounts,0,0,0
+F167-6,R,honey is mixed in,0,0,0
+F167-7,O,it is laid on the ailing part,1,1,1
+F167-8,R,it eases and lessens the pain,1,1,1
+F167-9,R,birthwort (osterlucie) is good for foul wounds,0,2,1
+F167-10,O,its powder is strewn into the wound,0,2,2
+F167-11,E,a horse sore from riding or carrying,0,0,0
+F167-12,O,horse dung is put on top,0,0,0
+F167-13,R,it heals at once,0,1,0
+F167-14,E,aloe is an ingredient,0,0,0
+F167-15,O,a plaster is made with rose honey,1,1,1
+F167-16,R,"the plaster is good for old sores (cancer, fistula, the wolf)",1,2,2
+F120-1,Q,"oil, 2 pounds",0,2,2
+F120-2,Q,"wax, 8 lot",1,2,2
+F120-3,Q,"gum, 4 lot",1,2,2
+F120-4,Q,"colophony, 4 lot",1,2,2
+F120-5,Q,"mastic, 2 lot",0,1,1
+F120-6,Q,"galbanum, olibanum or resin (gloriet), 2 lot each",0,1,1
+F120-7,O,the oil is put on the fire until it boils,1,1,1
+F120-8,R,the wax goes in after that,0,1,0
+F120-9,R,the colophony and the gum go in when the wax has melted,0,0,0
+F120-10,R,the powder of mastic and olibanum goes in last,0,0,0
+F120-11,O,it is stirred with a spatula over the fire,0,0,0
+F120-12,O,then it is kept,0,0,0
+F120-13,R,it cleans all wounds,0,0,0
+F120-14,R,it heals,1,1,0
+F120-15,O,for the next recipe something is pounded well,1,1,1
+F219-1,O,the prisoner slips out of the prison,0,0,0
+F219-2,R,you shall not take her (negation),0,0,0
+F219-3,R,your enemy can do you no harm,0,0,1
+F219-4,O,he comes at you only with words,0,0,0
+F219-5,R,your hope will not be fulfilled,0,0,0
+F219-6,R,whoever loves God from the heart has virtue,0,2,1
+F219-7,R,a share of all good luck comes to you,1,1,1
+F219-8,E,your honour,0,0,0
+F219-9,E,your heirs,0,0,0
+F219-10,R,God will govern the matter,0,1,1
+F219-11,R,it is settled without strife,0,0,2
+F219-12,E,what you have dreamed,0,0,0
+F219-13,O,take the purchase,0,0,0
+F219-14,R,luck goes with the purchase,0,0,0
+F219-15,R,grieve no more,0,0,0
+F219-16,R,your thing comes back to you,1,0,1
+F137-1,E,the art of hydromancy,0,0,0
+F137-2,E,a pure child sits there,0,1,1
+F137-3,E,a sorcerer,0,0,0
+F137-4,R,he stands behind the child,0,0,0
+F137-5,O,he speaks unknown words into its ears,1,1,1
+F137-6,R,after that he reads unknown words,0,0,0
+F137-7,O,he tells the child to repeat the words,1,1,1
+F137-8,R,no master has explained what the words mean,0,1,1
+F137-9,R,with such words a person takes himself away from God,1,1,1
+F137-10,R,and gives himself to the devil,0,1,0
+F137-11,O,a plea to God to have mercy on the child,0,1,1
+F137-12,E,a prince is addressed,0,1,1
+F137-13,O,the writer has seen the matter often,0,1,1
+F137-14,R,the children got infirmities from it,0,0,0
+F010-1,R,from point e to point h,0,0,0
+F010-2,E,the finial (flower) of the pinnacle's spire,0,0,0
+F010-3,Q,divide into three equal parts,1,2,2
+F010-4,O,put the two letters l and m there,0,1,1
+F010-5,E,a compass,0,2,2
+F010-6,O,set the compass on l,0,0,0
+F010-7,R,open it as far as b,0,0,0
+F010-8,R,put the same width on i,0,0,0
+F010-9,O,make a point below it on the centre line,0,2,1
+F010-10,O,make a k there,0,0,0
+F010-11,O,make a line across at k,0,2,1
+F010-12,R,then set the compass on the centre line in the ground plan,0,0,0
+F010-13,R,open it as far as i,0,0,0
+F002-1,E,a gold coin,0,2,0
+F002-2,Q,it costs 31 Regensburg pence,0,0,1
+F002-3,Q,sum of the hellers 14 pounds 5 shillings 1 heller,0,1,0
+F002-4,Q,7 pounds 27 pence,0,0,0
+F002-5,Q,sum of the pence 238 pounds 3 shillings 16 pence,0,2,1
+F002-6,Q,sum of everything 246 pounds 13 pence,0,2,1
+F002-7,Q,the year 1402,2,2,2
+F002-8,E,Letel Erhart,0,0,0
+F002-9,O,the writer entrusts the exchange to Letel again,0,0,0
+F002-10,R,on the Saturday after Easter week,2,0,1
+F002-11,Q,he gave him 28 pounds of heller,1,1,1
+F002-12,R,on the second Monday before St George's day,1,1,1
+F002-13,Q,he gave him 90 Hungarian guilders,1,2,1
+F002-14,R,on the second Friday before a feast (yeury),2,0,1
+F002-15,Q,he gave Letel 33 pounds,1,2,1

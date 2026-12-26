@@ -1,0 +1,36 @@
+step counts, sum of 20 books {'decisions': 1935931, 'items': 667370, 'lookups': 412554, 'exceptions': 204086, 'vords': 696164, 'syllables': 190276, 'spelled': 112203, 'numbers': 15448, 'written together': 39828, 'same thing twice running, left out': 22844, 'said again': 127165, 'm': 11198, 'dropped': 128866, 'read': 24440, 'units read': 36801}
+sides for Quimpu 187 vords there 31320 {'Kinds and Places': 29603, 'Baseline v1': 31598, 'Naibbe published': 31598, 'Naibbe A recipe': 31598, 'Naibbe refitted': 31598, 'real vords by place': 31320, 'Quimpu': 31310}
+
+half 0  [175s]
+Kinds and Places     42: 2.68 (0.14) | 16: 5.44, within 2 units 3
+Baseline v1          42: 1.80 (0.13)  ours nearer by -0.89, SD 0.19, ratio -4.6 | 16: 3.06, within 2 units 5, ours wins 3 losses 7 FAILS
+Naibbe published     42: 3.35 (0.12)  ours nearer by +0.67, SD 0.19, ratio +3.6 | 16: 6.47, within 2 units 3, ours wins 6 losses 5 UNDECIDED
+Naibbe A recipe      42: 3.13 (0.10)  ours nearer by +0.45, SD 0.18, ratio +2.5 | 16: 6.59, within 2 units 2, ours wins 9 losses 5 UNDECIDED
+Naibbe refitted      42: 3.04 (0.11)  ours nearer by +0.36, SD 0.18, ratio +2.0 | 16: 5.20, within 2 units 3, ours wins 4 losses 6 FAILS
+real vords by place  42: 1.65 (0.13)  ours nearer by -1.03, SD 0.19, ratio -5.3 | 16: 3.90, within 2 units 6, ours wins 2 losses 7 FAILS
+
+half 1  [416s]
+Kinds and Places     42: 2.76 (0.15) | 16: 5.24, within 2 units 3
+Baseline v1          42: 1.53 (0.17)  ours nearer by -1.23, SD 0.23, ratio -5.4 | 16: 3.51, within 2 units 7, ours wins 4 losses 6 FAILS
+Naibbe published     42: 3.30 (0.15)  ours nearer by +0.54, SD 0.21, ratio +2.5 | 16: 6.66, within 2 units 3, ours wins 9 losses 5 UNDECIDED
+Naibbe A recipe      42: 3.06 (0.17)  ours nearer by +0.30, SD 0.23, ratio +1.3 | 16: 6.84, within 2 units 3, ours wins 10 losses 4 HOLDS
+Naibbe refitted      42: 2.71 (0.10)  ours nearer by -0.05, SD 0.18, ratio -0.3 | 16: 5.78, within 2 units 2, ours wins 7 losses 4 UNDECIDED
+real vords by place  42: 1.41 (0.16)  ours nearer by -1.34, SD 0.22, ratio -6.2 | 16: 3.63, within 2 units 8, ours wins 3 losses 6 FAILS
+
+whole  [633s]
+Kinds and Places     42: 2.68 (0.12) | 16: 6.45, within 2 units 2
+Baseline v1          42: 1.53 (0.15)  ours nearer by -1.15, SD 0.19, ratio -6.0 | 16: 4.62, within 2 units 5, ours wins 4 losses 9 FAILS
+Naibbe published     42: 3.28 (0.16)  ours nearer by +0.60, SD 0.20, ratio +3.0 | 16: 7.36, within 2 units 3, ours wins 9 losses 4 HOLDS
+Naibbe A recipe      42: 3.10 (0.11)  ours nearer by +0.42, SD 0.16, ratio +2.5 | 16: 7.40, within 2 units 2, ours wins 10 losses 4 HOLDS
+Naibbe refitted      42: 2.86 (0.09)  ours nearer by +0.18, SD 0.15, ratio +1.2 | 16: 6.31, within 2 units 4, ours wins 6 losses 6 FAILS
+real vords by place  42: 1.47 (0.13)  ours nearer by -1.21, SD 0.17, ratio -7.0 | 16: 4.55, within 2 units 7, ours wins 4 losses 9 FAILS
+
+five sections  [830s]
+Kinds and Places     42: 2.72 (0.16) | 16: 5.42, within 2 units 3
+Baseline v1          42: 1.85 (0.17)  ours nearer by -0.88, SD 0.23, ratio -3.8 | 16: 3.67, within 2 units 6, ours wins 5 losses 8 FAILS
+Naibbe published     42: 3.48 (0.21)  ours nearer by +0.76, SD 0.26, ratio +2.9 | 16: 6.65, within 2 units 3, ours wins 9 losses 4 HOLDS
+Naibbe A recipe      42: 3.14 (0.10)  ours nearer by +0.42, SD 0.19, ratio +2.2 | 16: 6.94, within 2 units 2, ours wins 10 losses 4 HOLDS
+Naibbe refitted      42: 2.97 (0.12)  ours nearer by +0.24, SD 0.20, ratio +1.2 | 16: 5.61, within 2 units 5, ours wins 6 losses 3 UNDECIDED
+real vords by place  42: 1.46 (0.12)  ours nearer by -1.27, SD 0.20, ratio -6.4 | 16: 3.75, within 2 units 7, ours wins 3 losses 8 FAILS
+Quimpu               42: 1.37 (0.12)  ours nearer by -1.35, SD 0.20, ratio -6.8 | 16: 1.74, within 2 units 11, ours wins 2 losses 10 FAILS
+done 830s

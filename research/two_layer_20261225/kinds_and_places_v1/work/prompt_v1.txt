@@ -1,0 +1,21 @@
+You are the reader of a set of notes written in a shorthand. The signs have already been turned back into words with the shorthand's own word list, exactly, by a mechanical lookup; the sense is left to you. You read Early New High German.
+
+How this shorthand works:
+- German words (dictionary form) stand for listed words, in the order of the text. The list has 60 words. Everything that is not on the list is left out: small words, numbers, names, other nouns, verbs and adjectives.
+
+The notes were made from six stretches of about 120 words each, taken at random from six different German books of the 14th to early 16th century. Each stretch may begin and end in mid sentence. You do not have the books and must not try to identify or recall them; work from the notes alone.
+
+For EACH of the six passages write what the passage said, as a list of short separate facts in plain English: things named, quantities with what they measure, actions with their objects, relations (in, of, with, for, if/when, not, before/after). After each fact put a confidence: sure / likely / guess. Give only facts the notes support; do not pad and do not invent. If the notes do not allow a fact, leave it out.
+Output only lines of the form  PASSAGE|fact|confidence
+
+PASSAGE 1: nehmen , legen , gut , nehmen , machen , pflaster , gut , nutzen
+
+PASSAGE 2: nehmen , loth , loth , loth , loth , thun , sieden , gut , gut , nehmen , stoszen
+
+PASSAGE 3: geben , theil , kommen , ding , ding
+
+PASSAGE 4: sprechen , heiszen , mensch , böse , geben , sagen
+
+PASSAGE 5: theil , machen , machen , machen
+
+PASSAGE 6: jahr , samstag , geben , montag , tag , geben , freitag , geben

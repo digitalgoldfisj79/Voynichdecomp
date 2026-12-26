@@ -1,0 +1,89 @@
+F167|1|E|gout (podagra) is the ailment
+F167|2|E|rechbrede (plantain) is an ingredient
+F167|3|E|marsh-mallow roots are an ingredient
+F167|4|E|long hollow-wort (hoylwurtzel) is an ingredient
+F167|5|Q|these are taken in equal amounts
+F167|6|R|honey is mixed in
+F167|7|O|it is laid on the ailing part
+F167|8|R|it eases and lessens the pain
+F167|9|R|birthwort (osterlucie) is good for foul wounds
+F167|10|O|its powder is strewn into the wound
+F167|11|E|a horse sore from riding or carrying
+F167|12|O|horse dung is put on top
+F167|13|R|it heals at once
+F167|14|E|aloe is an ingredient
+F167|15|O|a plaster is made with rose honey
+F167|16|R|the plaster is good for old sores (cancer, fistula, the wolf)
+F120|1|Q|oil, 2 pounds
+F120|2|Q|wax, 8 lot
+F120|3|Q|gum, 4 lot
+F120|4|Q|colophony, 4 lot
+F120|5|Q|mastic, 2 lot
+F120|6|Q|galbanum, olibanum or resin (gloriet), 2 lot each
+F120|7|O|the oil is put on the fire until it boils
+F120|8|R|the wax goes in after that
+F120|9|R|the colophony and the gum go in when the wax has melted
+F120|10|R|the powder of mastic and olibanum goes in last
+F120|11|O|it is stirred with a spatula over the fire
+F120|12|O|then it is kept
+F120|13|R|it cleans all wounds
+F120|14|R|it heals
+F120|15|O|for the next recipe something is pounded well
+F219|1|O|the prisoner slips out of the prison
+F219|2|R|you shall not take her (negation)
+F219|3|R|your enemy can do you no harm
+F219|4|O|he comes at you only with words
+F219|5|R|your hope will not be fulfilled
+F219|6|R|whoever loves God from the heart has virtue
+F219|7|R|a share of all good luck comes to you
+F219|8|E|your honour
+F219|9|E|your heirs
+F219|10|R|God will govern the matter
+F219|11|R|it is settled without strife
+F219|12|E|what you have dreamed
+F219|13|O|take the purchase
+F219|14|R|luck goes with the purchase
+F219|15|R|grieve no more
+F219|16|R|your thing comes back to you
+F137|1|E|the art of hydromancy
+F137|2|E|a pure child sits there
+F137|3|E|a sorcerer
+F137|4|R|he stands behind the child
+F137|5|O|he speaks unknown words into its ears
+F137|6|R|after that he reads unknown words
+F137|7|O|he tells the child to repeat the words
+F137|8|R|no master has explained what the words mean
+F137|9|R|with such words a person takes himself away from God
+F137|10|R|and gives himself to the devil
+F137|11|O|a plea to God to have mercy on the child
+F137|12|E|a prince is addressed
+F137|13|O|the writer has seen the matter often
+F137|14|R|the children got infirmities from it
+F010|1|R|from point e to point h
+F010|2|E|the finial (flower) of the pinnacle's spire
+F010|3|Q|divide into three equal parts
+F010|4|O|put the two letters l and m there
+F010|5|E|a compass
+F010|6|O|set the compass on l
+F010|7|R|open it as far as b
+F010|8|R|put the same width on i
+F010|9|O|make a point below it on the centre line
+F010|10|O|make a k there
+F010|11|O|make a line across at k
+F010|12|R|then set the compass on the centre line in the ground plan
+F010|13|R|open it as far as i
+F002|1|E|a gold coin
+F002|2|Q|it costs 31 Regensburg pence
+F002|3|Q|sum of the hellers 14 pounds 5 shillings 1 heller
+F002|4|Q|7 pounds 27 pence
+F002|5|Q|sum of the pence 238 pounds 3 shillings 16 pence
+F002|6|Q|sum of everything 246 pounds 13 pence
+F002|7|Q|the year 1402
+F002|8|E|Letel Erhart
+F002|9|O|the writer entrusts the exchange to Letel again
+F002|10|R|on the Saturday after Easter week
+F002|11|Q|he gave him 28 pounds of heller
+F002|12|R|on the second Monday before St George's day
+F002|13|Q|he gave him 90 Hungarian guilders
+F002|14|R|on the second Friday before a feast (yeury)
+F002|15|Q|he gave Letel 33 pounds
