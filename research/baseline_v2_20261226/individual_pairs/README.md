@@ -1,0 +1,27 @@
+# Replay guide • v2 individual pairs
+
+Use the updated private Baseline_v2_pairs.zip. The supplied private bundle includes the previous experiment, the reference inputs and the new measurements. The GitHub directory individual_pairs corresponds to pairs in the ZIP. The earlier branch files sit under branch in the ZIP. No source books or external services are required. Use trusted pickle files only.
+
+## Quick checks
+
+1. On the untouched archive run `sha256sum --quiet -c SHA256SUMS` at its root. The primary audit uses the original Baseline v1 tables and reader, tested on simulated writing.
+2. With Python 3.12, NumPy 2.3.5 and Node 24 run `PYTHONPATH=. OPENBLAS_NUM_THREADS=1 python pairs/report.py detail distance grammar` then `PYTHONPATH=. python pairs/check.py`. These regenerate the tables from checkpoints. The checks additionally compare all full-book glyph lengths and all logged page histories.
+3. For a full run on Linux use Bash, GCC, Python headers and SciPy 1.17 as well. In a copy run `bash pairs/replay.sh`. To recompute expensive scores from scratch first move aside the pickle files matching results/{m42,g25,f16}_{ref,first,next,again}_*.pkl. Leave manuscript and v1 checkpoints in place.
+
+## Audit trail
+
+The plan and frozen file checksums are in this directory. The initial eligibility screen was tightened during development after an opening containing a tall sign and one without it caused different joins. The final grid includes 48 directional recipes and 16 development refinements, plus two controls. The five development starts were 79100–79104. pairs/choose.py uses equal weight for four losses, the pooled fixed-weight, unweighted and simulated-weight pair errors plus mean simulated-weight section error. Eligible designs preserving both development rhythms rank first. This is a chosen design objective. It is not the independent 42-measure score.
+
+Candidate 53 permits one directional change per block and up to five more preserving the model's prefix test for that block. The prefix check uses a representative ending initial. The actual tests measure the resulting words with their full endings. Source openings can come from another block on the same section and half. The old and new sheet use the same number of cells. The variant reuses forms and can change their frequencies. Rows are applied after resolving inherited rows. The sixteenth pair and similar overlapping pairs are counted separately.
+
+The unchanged writer runs under an instrumented copy of the original trial harness in memory. For each page the audit compares the ordered sequence of requests and each word's line, position, component and output glyph length, ending, note index and join status. Matching requests use the same random draws. Each simulated page checks all consumed notes. Results preserve page-level counts and exact equality flags. Full traces are regenerated on replay.
+
+The reporting wrapper skips a missing random control on the original streams. This corrected a reporting exception after the freeze. No candidate, data or scoring formula changed. The random control is a single alternative printing with the same number of changed cells per block. It is a diagnostic. The paired null uses sign changes across whole simulated books.
+
+## Result files
+
+- ref means v1, first means v2 candidate 22, next means v2 candidate 53 and sham means the random control.
+- In results, pair_fresh_focus.csv has all comparisons and scopes. Each gain is old error minus new error for fit, or old quantity minus new quantity for counts. Counts are per 100 notes except notes itself. The fixed profile weights each pair by its expected count in the manuscript. Uniform weights each pair equally. Profile uses each book's own expected counts. For sections, pairs without an expected manuscript count are omitted. Zero simulated exposure contributes zero weight to profile and uses ratio zero for fixed and uniform. Profile is the principal section comparison. Pair frequencies are measured within lines. Rhythm follows the earlier continuous word sequence convention.
+- pair_fresh_per.csv and pair_fresh_omit.csv show individual ratios and sensitivity to dropping each pair. The repeat and spare files give the original streams and reserved sides. pair_verified.csv records each run. pair_shapes.csv contains the additional writing check. pair_print.csv lists changed cells, numbered from one. Audit check tables use the zero-based run index, and pair_verified.csv gives the seed.
+- v2_fresh_42.csv compares v1 to candidate 53. Repeat uses original streams. Earlier compares candidate 22 to candidate 53 on the fresh runs. The bounds and components files give omissions, the alternate target and individual squared contributions. The 25-check suite uses its original shuffled expectations and threshold rules. The pair diagnostics use exact shuffle expectations. The separate 16-check vote requires the original manuscript unit and two combined run SD.
+- The paired null SD of a mean is the Euclidean length of the paired differences divided by their count. The section win count enumerates every within-book swap, preserving cross-section dependence. For the 25-check total the existing code uses all swaps on ten original streams and 25,000 sampled swaps for the fresh runs. Exact equality yields a degenerate zero SD. Simulation uncertainty does not cover manuscript choice, prior exploration or history.
