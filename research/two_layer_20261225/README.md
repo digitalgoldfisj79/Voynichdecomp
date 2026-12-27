@@ -34,4 +34,4 @@ Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional. A fresh 
 
 Three chat remarks are paraphrased in this copy of the log; nothing else differs from the working copy. The keys were dealt by Claude and must not be used to read a Voynich page.
 
-**Name:** Baseline v1 has been called **Zedel I** since 27 December 2026 (Ed). The frozen files keep their old names.
+**Name:** Baseline v1 has been called **Zedel I** since 27 December 2026 (Ed), after the zedel of Liechtenauer's fencing tradition: a condensed text, obscure without its gloss. The frozen files keep their old names.

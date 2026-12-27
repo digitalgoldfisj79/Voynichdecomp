@@ -83,7 +83,11 @@ Before:
 > The name Zedel I distinguishes the modern experiment from historical systems.
 
 After:
-> Zedel is an old German spelling of Zettel, a slip of paper, after the strip of words the writer works from. The name also marks this as a modern experiment, not a historical system.
+> The name comes from the German fencing tradition of Johannes Liechtenauer. His zedel was a short text in verse that summed up the art for people already taught it. Its preface says it was written in hidden and secret words so that not everyone would understand it, and 15th-century masters wrote long glosses to explain it. Zedel I works on the same principle: brief notes that mean nothing without the sheet that explains them. The name describes our design. It is not evidence that the Voynich Manuscript is a text of this kind. The two are also obscure in different ways: Liechtenauer's verses are readable German whose meaning is hidden, while Zedel I hides the words themselves.
+
+Why: Ed's reason for the name (27 December 2026). An earlier version of this file said "a slip of paper". That is where the word comes from, not why it was chosen.
+
+Sources: Wiktenauer, "Zettel" (https://wiktenauer.com/wiki/Zettel), which gives "dye zedel der Ritterlichen kunst des fechtens" from Rome, Cod. 44.A.8, fol. 9v (1452), as probably the earliest use of the word for these verses; Wiktenauer, "Johannes Liechtenauer" (https://wiktenauer.com/wiki/Johannes_Liechtenauer).
 
 ## Leave as it is
 All table figures, 19 / 6 / 12 of 25 checks, 1.69 / 3.03 / 1.47, five of nine sections, 412 / 3,550 / 414 entries, 14 of 41 in the 1,000-book test, the statement that no hand trial has been done, and the statement that this is not a decipherment.
