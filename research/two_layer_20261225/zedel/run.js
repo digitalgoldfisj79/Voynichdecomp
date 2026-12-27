@@ -1,0 +1,3 @@
+global.window={}; require('vm').runInThisContext(require('fs').readFileSync('/tmp/zedel/js_zedel-data.js','utf8')); require('vm').runInThisContext(require('fs').readFileSync('/tmp/zedel/js_zedel.js','utf8')); const Z=window.WorldZedel,D=window.WorldZedelData; let n=0,bad=0,notes=0,vords=0;
+for(const p in D.folios) for(let s=0;s<20;s++){ const t=Z.sheet(Z.locate(p)),r=Z.rng(9000+s); const idx=Array.from({length:320},()=>Math.floor(r()*t.words.length)); const w=Z.write(t,Array.from({length:32},(_,i)=>[i%6===0,10]),idx,r); n++; bad+=!w.ok; notes+=w.used; vords+=w.out.flat().length }
+console.log('pages',n,'read back wrong',bad,'notes',notes,'vords',vords,'share',(notes/vords).toFixed(3));

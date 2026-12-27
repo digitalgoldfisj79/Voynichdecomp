@@ -1,7 +1,7 @@
 # Two-layer strand: can a scribe write text like this from tables and dice?
 Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional. A fresh chat attacked it on 25 Dec (`review_v1/`, log T132 and T133): one part fell and two were narrowed.**
 
-**Baseline v1 (frozen 25 Dec 2026): `baseline_v1/BASELINE.md`.** Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T147). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
+**Baseline v1 (frozen 25 Dec 2026): `baseline_v1/BASELINE.md`.** Short state, read first: Supabase `handoff_docs`, key `voynich_two_layer_claude_20261225_HANDOVER`. Full log, corrections at the top: `RESULTS_fresh_20261223.md` (T51 to T148). Earlier log (T1 to T50): `earlier_T1_T50/4_RESULTS_running.md`.
 
 ## Where things are
 | folder | what |
@@ -33,3 +33,5 @@ Work of 21 to 25 December 2026 (Ed Bozzard with Claude). **Provisional. A fresh 
 - Large texts that the scripts write again, and the full-size film (over GitHub's 100 MB limit).
 
 Three chat remarks are paraphrased in this copy of the log; nothing else differs from the working copy. The keys were dealt by Claude and must not be used to read a Voynich page.
+
+**Name:** Baseline v1 has been called **Zedel I** since 27 December 2026 (Ed). The frozen files keep their old names.

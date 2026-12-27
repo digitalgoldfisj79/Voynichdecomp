@@ -2967,3 +2967,10 @@ Predictions: 42 better by 2 SD 45% no; four more checks 60% yes; as near as Base
 - Wrong on every joined card: length rhythm (.00 against .14), different vords (1,900 against 4,628), a line start after q, ch or sh (odds 0.9 against 5.1), p against f at a paragraph start.
 Predictions: confirms 65% yes; blocks nearer by 2 SD on half 0 50% no; within 0.5 of Baseline v1 5% no. Step counts are by code; nobody has done it by hand.
 P(survives 60d): plain card holds at least 4 more checks than any Naibbe on these pages 90%; plain card nearer than published Naibbe on the 42 by 2 SD 88%; joined better than Kinds and Places by at least 4 checks 60%.
+
+## T148 · BASELINE v1 IS NOW CALLED ZEDEL I (Ed, 27 Dec 13:10) · CHECK OF THE PUBLIC PAGE, 27 Dec 13:13
+Page: voynichworld.com/methods/zedel-development, read in full, with its rules and code pages in full; the tables page was checked through its data file, not read line by line.
+**Right:** every figure in its two result sections against SCORECARD.csv, CORRECTIONS.md and T138. The site's scribe and reader code equals build11/engine.js line for line (only the five-figures function is left out). 5,754 table cells compared, 0 different; all folios on the right half-sheet. 4,540 pages written with the site's own code (227 folio keys, 20 seeds): 470,218 notes, 0 pages wrong, 32.4% of vords carry a note.
+**Wrong or missing:** (1) calls the 42 measures "separate" from the design; they were a gate in T112 to T115. (2) no mention of the search of about 4,800 builds. (3) does not say one vord in three carries a word, nor 1.8 against 6.1 bits. (4) sources: one Baths list is Middle Dutch (Bruges 593), Rosettes uses a Book of Nature, Herbal A and B share a list; Gaskell and Bowern not credited. (5) "always adding q" was on an even throw. (6) "reimplementation" though the code is the same.
+**Not settled:** whether the 104 came from Georgenberg alone (T59 on: five herbals; Ed's or GPT's record decides).
+File for ChatGPT, who runs the site: zedel/Zedel_page_changes.md.
